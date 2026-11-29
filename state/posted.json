@@ -7292,6 +7292,10 @@
    "slot": "2026-11-27T19:20",
    "status": "sent"
   },
+  "B0F7LN4NRV": {
+   "slot": "2026-11-29T12:28",
+   "status": "skipped_no_image"
+  },
   "B0F7RPZ9ZC": {
    "message_id": 169355,
    "slot": "2026-11-23T20:20",
