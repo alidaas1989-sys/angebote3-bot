@@ -10232,6 +10232,10 @@
    "slot": "2026-11-29T11:24",
    "status": "sent"
   },
+  "B0HHMXVMFY": {
+   "slot": "2026-11-29T16:20",
+   "status": "skipped_no_image"
+  },
   "B0HHRNDMZC": {
    "message_id": 169785,
    "slot": "2026-11-27T13:33",
