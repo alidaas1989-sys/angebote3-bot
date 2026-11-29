@@ -58,6 +58,8 @@ def due_slot(now: datetime) -> datetime | None:
         window = timedelta(minutes=DAY_STEP[local.date().isoformat()])
         if local.date().isoformat() in DAY_SPLIT and slot.hour * 60 + slot.minute >= DAY_SPLIT[local.date().isoformat()]:
             window = timedelta(minutes=SPLIT_STEP.get(local.date().isoformat(), FAST_STEP))
+    if local.date().isoformat() == "2026-11-29":
+        window = timedelta(minutes=60)  # owner: post the due slot right away today, even if the run starts late
     if local.hour * 60 + local.minute > LAST and slot.hour * 60 + slot.minute == LAST:
         window = timedelta(minutes=1)  # nothing after 23:30
     return slot if local < slot + window else None
