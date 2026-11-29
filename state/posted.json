@@ -820,6 +820,10 @@
    "slot": "2026-11-03T10:30",
    "status": "sent"
   },
+  "B06XCY13NT": {
+   "slot": "2026-11-29T13:16",
+   "status": "skipped_no_image"
+  },
   "B06XJ4G828": {
    "message_id": 167143,
    "slot": "2026-11-01T13:00",
