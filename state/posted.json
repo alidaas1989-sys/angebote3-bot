@@ -8041,6 +8041,10 @@
    "slot": "2026-10-31T17:00",
    "status": "sent"
   },
+  "B0FP8Z27RM": {
+   "slot": "2026-11-29T13:24",
+   "status": "skipped_no_image"
+  },
   "B0FP926PFC": {
    "message_id": 169017,
    "slot": "2026-11-20T21:10",
