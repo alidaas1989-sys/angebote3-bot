@@ -978,6 +978,10 @@
    "slot": "2026-10-27T18:00",
    "status": "sent"
   },
+  "B075RCPZ3P": {
+   "slot": "2026-11-29T16:20",
+   "status": "skipped_no_image"
+  },
   "B075SGVW8K": {
    "message_id": 168830,
    "slot": "2026-11-19T15:45",
