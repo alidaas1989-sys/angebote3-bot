@@ -7020,6 +7020,10 @@
    "slot": "2026-11-23T23:00",
    "status": "sent"
   },
+  "B0F2WFRQVD": {
+   "slot": "2026-11-29T11:48",
+   "status": "skipped_no_image"
+  },
   "B0F2XDPHFR": {
    "message_id": 166899,
    "slot": "2026-10-28T14:15",
