@@ -191,6 +191,19 @@ def send_photo(token: str, chat: str, photo: str | bytes, text: str) -> int:
     return int(payload["result"]["message_id"])
 
 
+def send_text(token: str, chat: str, text: str) -> int:
+    """Text-only post, used when no usable product picture exists."""
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+    response = requests.post(url, data={"chat_id": chat, "text": text}, timeout=(10, 60))
+    try:
+        payload = response.json()
+    except ValueError:
+        raise PermissionError(f"HTTP {response.status_code}") from None
+    if not payload.get("ok"):
+        raise PermissionError(payload.get("description", f"HTTP {response.status_code}"))
+    return int(payload["result"]["message_id"])
+
+
 def process_deletes(state_path: Path, token: str, chat: str) -> None:
     """Delete channel posts listed in state["delete"] and put their deals back in the queue.
 
@@ -239,11 +252,14 @@ def post_one(deals_path: Path, state_path: Path, slot_label: str, token: str, ch
                               fmt_price(deal["price_before"]) if deal.get("price_before") else None, blur,
                               theme=len(state["posted"]))
     except NoProductImage as error:
-        # never post a deal whose picture is empty; the product photo link is the same blank image
-        state["posted"][key] = {"slot": slot_label, "status": "skipped_no_image"}
-        save_state(state_path, state)
-        print(f"لا توجد صورة حقيقية للعرض {key}، تم تجاوزه: {error}")
-        return "skipped"
+        if blur:  # a blurred deal is never posted without its card
+            state["posted"][key] = {"slot": slot_label, "status": "skipped_no_image"}
+            save_state(state_path, state)
+            print(f"لا توجد صورة حقيقية للعرض المموه {key}، تم تجاوزه: {error}")
+            return "skipped"
+        # no usable picture: post the text only
+        print(f"لا توجد صورة صالحة للعرض {key}، سيُنشر بدون صورة: {error}")
+        photo = None
     except Exception as error:
         if blur:  # never fall back to the unblurred product photo
             state["posted"][key] = {"slot": slot_label, "status": "skipped_blur"}
@@ -256,7 +272,7 @@ def post_one(deals_path: Path, state_path: Path, slot_label: str, token: str, ch
     state["posted"][key] = {"slot": slot_label, "status": "pending"}
     save_state(state_path, state)
     try:
-        message_id = send_photo(token, chat, photo, text)
+        message_id = send_photo(token, chat, photo, text) if photo is not None else send_text(token, chat, text)
     except PermissionError as error:
         # Telegram answered with a clear refusal: nothing was posted.
         del state["slots"][slot_label]
