@@ -8818,6 +8818,10 @@
    "slot": "2026-11-17T12:20",
    "status": "sent"
   },
+  "B0GJ32RQLQ": {
+   "slot": "2026-11-29T13:24",
+   "status": "skipped_no_image"
+  },
   "B0GKM4WBKG": {
    "message_id": 167299,
    "slot": "2026-11-03T20:00",
