@@ -31,8 +31,8 @@ FAST_FROM, FAST_STEP = 19 * 60, 5  # from 19:00 one deal every 5 minutes, every 
 
 LATE_LIMIT = 3  # minutes after a slot during which it may still be posted
 DAY_STEP = {"2026-11-19": 5, "2026-11-22": 7, "2026-11-25": 10, "2026-11-27": 4, "2026-11-28": 8, "2026-11-29": 5, "2026-11-30": 7, "2026-12-01": 10}  # per-day override: one deal every N minutes all day
-DAY_SPLIT = {"2026-11-22": 19 * 60, "2026-11-25": 20 * 60, "2026-11-28": 19 * 60, "2026-11-30": 19 * 60 }  # from this minute on that day, use the split step
-SPLIT_STEP = {"2026-11-22": 5, "2026-11-25": 7, "2026-11-28": 5, "2026-11-30": 5 }  # step after the split (default FAST_STEP)
+DAY_SPLIT = {"2026-11-22": 19 * 60, "2026-11-25": 20 * 60, "2026-11-28": 19 * 60, "2026-11-30": 19 * 60, "2026-12-01": 19 * 60 }  # from this minute on that day, use the split step
+SPLIT_STEP = {"2026-11-22": 5, "2026-11-25": 7, "2026-11-28": 5, "2026-11-30": 5, "2026-12-01": 8 }  # step after the split (default FAST_STEP)
 
 
 def slots_for(day) -> list[datetime]:
