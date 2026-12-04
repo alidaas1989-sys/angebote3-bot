@@ -111,7 +111,6 @@ def caption(deal: dict) -> str:
         f"{header}\n\n"
         f"▪ {title}\n\n"
         + (f"{price_line}\n\n" if price_line else "")
-        + (f"{str(deal['coupon']).strip()}\n\n" if deal.get("coupon") else "")
         + f"{link}\n\n"
         "▪ رابط الانضمام إلى القناة 🔗📲📣\n\n"
         f"{CHANNEL_URL}"
