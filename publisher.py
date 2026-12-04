@@ -240,6 +240,46 @@ def process_deletes(state_path: Path, token: str, chat: str) -> None:
     save_state(state_path, state)
 
 
+def process_edits(state_path: Path, token: str, chat: str) -> None:
+    """Edit the text of already-posted messages in place (no delete, no repost).
+
+    Each entry is {"message_id": int, "key": deal key, "text": new full caption}.
+    Tries editMessageCaption first (photo posts), then editMessageText (text posts).
+    """
+    state = load_state(state_path)
+    todo = state.get("edit") or []
+    if not todo or not token:
+        return
+    left = []
+    for item in todo:
+        ok = False
+        last = ""
+        for method, field in (("editMessageCaption", "caption"), ("editMessageText", "text")):
+            try:
+                response = requests.post(f"https://api.telegram.org/bot{token}/{method}",
+                                         data={"chat_id": chat, "message_id": item["message_id"],
+                                               field: item["text"], "disable_web_page_preview": "true"},
+                                         timeout=(10, 30))
+                payload = response.json()
+            except (requests.RequestException, ValueError) as error:
+                last = str(error)
+                continue
+            if payload.get("ok") or "not modified" in str(payload.get("description", "")).lower():
+                ok = True
+                break
+            last = str(payload.get("description", ""))
+        if ok:
+            print(f"تم تعديل المنشور {item['message_id']} للعرض {item['key']}")
+        else:
+            print(f"تعذر تعديل المنشور {item.get('message_id')}: {last}")
+            left.append(item)
+    if left:
+        state["edit"] = left
+    else:
+        state.pop("edit", None)
+    save_state(state_path, state)
+
+
 def post_one(deals_path: Path, state_path: Path, slot_label: str, token: str, chat: str) -> str:
     state = load_state(state_path)
     if slot_label in state["slots"]:
@@ -323,6 +363,8 @@ def main() -> int:
         return 0
     if args.command == "tick":
         process_deletes(Path(args.state), os.environ.get("TELEGRAM_BOT_TOKEN", "").strip(),
+                        os.environ.get("TELEGRAM_CHAT_ID", "").strip() or "@Angebote3")
+        process_edits(Path(args.state), os.environ.get("TELEGRAM_BOT_TOKEN", "").strip(),
                         os.environ.get("TELEGRAM_CHAT_ID", "").strip() or "@Angebote3")
         slot = due_slot(now)
         if not slot:
