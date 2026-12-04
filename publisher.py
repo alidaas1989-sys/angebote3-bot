@@ -154,6 +154,8 @@ def next_deal(deals: list[dict], state: dict) -> tuple[str, dict, str] | None:
             continue
         if key in state["posted"]:
             continue
+        if deal.get("hold"):  # held until its price is verified; stays in the queue
+            continue
         if not image_for(deal):
             print(f"عرض بلا صورة، تم تجاوزه: {key}")
             continue
