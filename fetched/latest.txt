@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FKN158RF",
-    "detailPageURL": "https://www.amazon.de/dp/B0FKN158RF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07KRLCSSK",
+    "detailPageURL": "https://www.amazon.de/dp/B07KRLCSSK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 480,
-       "url": "https://m.media-amazon.com/images/I/51AopXP02sL._SL500_.jpg",
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41YvBkPZQeL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bszatan",
+       "displayValue": "Bestron",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bszatan",
+       "displayValue": "Bestron",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Weihnachtliche Duftkerzen Geschenke für Frauen, 8er Pack 85g Duftkerzen für Zuhause, rauchfreie intensive Aromen mit langer Haltbarkeit, Aromatherapie-Kerzen für Geburtstage, Weihnachtsgeschenke",
+      "displayValue": "Bestron Poffertjes Maker im Retro Design, Mini Pfannkuchen Automat, mit Antihaftbeschichtung, Sweet Dreams, 800 W, Schwarz",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,79 +39,34 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-15T22:59:59Z",
-        "startTime": "2026-12-01T23:00:00Z"
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-12-01T15:45:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 15.29,
+         "amount": 17.99,
          "currency": "EUR",
-         "displayAmount": "15,29 €"
-        },
-        "pricePerUnit": {
-         "amount": 1.91,
-         "currency": "EUR",
-         "displayAmount": "1,91 € / Stück"
+         "displayAmount": "17,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 26.99,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "26,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.7,
+          "amount": 9.0,
           "currency": "EUR",
-          "displayAmount": "4,70 €"
+          "displayAmount": "9,00 €"
          },
-         "percentage": 24
+         "percentage": 33
         }
        },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-15T22:59:59Z",
-        "startTime": "2026-12-01T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 15.29,
-         "currency": "EUR",
-         "displayAmount": "15,29 €"
-        },
-        "pricePerUnit": {
-         "amount": 1.91,
-         "currency": "EUR",
-         "displayAmount": "1,91 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.7,
-          "currency": "EUR",
-          "displayAmount": "4,70 €"
-         },
-         "percentage": 24
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
