@@ -3,466 +3,6 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0H44PLCP3",
-    "detailPageURL": "https://www.amazon.de/dp/B0H44PLCP3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41ryckvvr2L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Xiaomi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Xiaomi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Xiaomi TV 55 Zoll 2026, 4K UHD Smart TV, Fire OS8, HDR10, L55MB-FAVEU | Triple Tuner DVB-C/S/S2/T/T2, 60Hz with 120Hz Game Boost Mode, Voice Control with Alexa, 2GB+32GB",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 389.0,
-         "currency": "EUR",
-         "displayAmount": "389,00 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HBKMGTLV",
-    "detailPageURL": "https://www.amazon.de/dp/B0HBKMGTLV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41fnb+ymhDL._SL500_.jpg",
-       "width": 400
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Amissz",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Amissz",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Amissz Mädchen Schlafanzug Langarm 2-teilig Baumwolle Hausanzug 4-5 Jahre | Oberteil 95% Baumwolle, 5% Elasthan; Hose 96% Polyester, 4% Elasthan. Meerjungfrau-Print mit Sternen 5-12 Jahre, Gr. 110-152",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-16T22:59:59Z",
-        "startTime": "2026-12-02T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.74,
-         "currency": "EUR",
-         "displayAmount": "12,74 €"
-        },
-        "pricePerUnit": {
-         "amount": 6.37,
-         "currency": "EUR",
-         "displayAmount": "6,37 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 28.99,
-          "currency": "EUR",
-          "displayAmount": "28,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 16.25,
-          "currency": "EUR",
-          "displayAmount": "16,25 €"
-         },
-         "percentage": 56
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DTTZXSZ3",
-    "detailPageURL": "https://www.amazon.de/dp/B0DTTZXSZ3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51+V2XLognL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bluewheel Electromobility",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bluewheel Electromobility",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bluewheel Hoverboard 6,5 Zoll, Dual Motor 700 W, Bluetooth, LED | Balance-Reaktion in 0,03 s, Kindersicherheitsmodus per App, pannensichere Vollgummi-Reifen, ab 7 Jahren",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-13T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 184.0,
-         "currency": "EUR",
-         "displayAmount": "184,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 249.0,
-          "currency": "EUR",
-          "displayAmount": "249,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 65.0,
-          "currency": "EUR",
-          "displayAmount": "65,00 €"
-         },
-         "percentage": 26
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09YYC9MR1",
-    "detailPageURL": "https://www.amazon.de/dp/B09YYC9MR1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31DB5t4AgrL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PUMA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "PUMA",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "PUMA Unisex Smash 3.0 Turnschuhe, Gray Tile Puma Black Puma White, 37 EU",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 48.28,
-         "currency": "EUR",
-         "displayAmount": "48,28 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 54.95,
-          "currency": "EUR",
-          "displayAmount": "54,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.67,
-          "currency": "EUR",
-          "displayAmount": "6,67 €"
-         },
-         "percentage": 12
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08PFGC85N",
-    "detailPageURL": "https://www.amazon.de/dp/B08PFGC85N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31LsExljdtL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PUMA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Puma",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Puma Mayze LTH WN's Sneaker für Damen, Puma weiß, 3 UK Narrow",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 74.99,
-         "currency": "EUR",
-         "displayAmount": "74,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 99.95,
-          "currency": "EUR",
-          "displayAmount": "99,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 24.96,
-          "currency": "EUR",
-          "displayAmount": "24,96 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HNC2B36K",
-    "detailPageURL": "https://www.amazon.de/dp/B0HNC2B36K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/4180gJgps7L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Marsyu",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Marsyu",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "2026 Neu Smartwatch Damen mit EKG+HRV/Blutdruck/Menstruationszyklus/Schlaf | 1,97\"AMOLED Elegante Gesundheitsuhr mit Telefonfunktion BMI 24H Herzfrequenz Körpertemperatur SpO2,Fitnessuhr für Android/iOS",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-16T22:59:59Z",
-        "startTime": "2026-12-02T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 59.99,
-         "currency": "EUR",
-         "displayAmount": "59,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 99.99,
-          "currency": "EUR",
-          "displayAmount": "99,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 40.0,
-          "currency": "EUR",
-          "displayAmount": "40,00 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HN7YK43Z",
-    "detailPageURL": "https://www.amazon.de/dp/B0HN7YK43Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41lVBgrX03L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Marsyu",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Marsyu",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "2026 Neue Smartwatch EKG/HRV/Harnsäure/BMI/Stimmung/Emotion Herren Damen | 1,97\" AMOLED Gesundheitsuhr mit Telefonfunktion 24H Herzfrequenz Blutdruck SpO2 Körpertemperatur, Schlaf-Monitor Fitnessuhr",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-16T22:59:59Z",
-        "startTime": "2026-12-02T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 55.99,
-         "currency": "EUR",
-         "displayAmount": "55,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 79.99,
-          "currency": "EUR",
-          "displayAmount": "79,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 24.0,
-          "currency": "EUR",
-          "displayAmount": "24,00 €"
-         },
-         "percentage": 30
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
     "asin": "B0HC7M81ZH",
     "detailPageURL": "https://www.amazon.de/dp/B0HC7M81ZH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
@@ -483,4 +23,55 @@ HTTP 200
       },
       "manufacturer": {
        "displayValue": "Baolubao",
-       "label": "M
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Baolubao 4G Smartwatch Kinder mit GPS und Telefon, SOS-Taste, Schulmodus | Kinder Telefonuhr mit SIM Slot, Taschenlampe，Sprachchat, Schrittzähler, IP68, Kinderuhr für Mädchen Geschenke 4-12 Jahren",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 55.99,
+         "currency": "EUR",
+         "displayAmount": "55,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 129.99,
+          "currency": "EUR",
+          "displayAmount": "129,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 74.0,
+          "currency": "EUR",
+          "displayAmount": "74,00 €"
+         },
+         "percentage": 57
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
