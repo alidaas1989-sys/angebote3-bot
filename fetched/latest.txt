@@ -1,0 +1,77 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0D1QPYCMZ",
+    "detailPageURL": "https://www.amazon.de/dp/B0D1QPYCMZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31LUMtWzYyL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "OUILA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "OUILA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Deckenlampe LED Deckenleuchte Flach Lampe Decke Ø28cm 24W, 3000K, 2000LM, IP44 Wasserfest Rund Modern Schlicht Lampe für Badezimmer, Balkon, Schlafzimmer, Wohnzimmer, Küchenlampe, Kinderzimmer-Schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.72,
+         "currency": "EUR",
+         "displayAmount": "13,72 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.27,
+          "currency": "EUR",
+          "displayAmount": "6,27 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
