@@ -1,11 +1,15 @@
 name: Fetch product data
 
 on:
+  push:
+    # writing ASINs to fetch_request.txt on main starts a fetch (so Claude can request data without the UI)
+    branches: [main]
+    paths: ["fetch_request.txt"]
   workflow_dispatch:
     inputs:
       asins:
         description: "ASINs separated by spaces or commas (up to 10)"
-        required: true
+        required: false
 
 permissions:
   contents: write
@@ -27,6 +31,7 @@ jobs:
           ASINS: ${{ inputs.asins }}
         run: |
           mkdir -p fetched
+          [ -n "$ASINS" ] || ASINS=$(cat fetch_request.txt)
           python tools/creators_fetch.py $ASINS | tee fetched/latest.txt
       - name: Save result to the repo
         if: always()
