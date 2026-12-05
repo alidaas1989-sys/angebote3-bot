@@ -39,9 +39,6 @@ def main() -> int:
         "Content-Type": "application/json",
         "x-marketplace": MARKETPLACE,
     }
-    version = os.environ.get("AMAZON_API_VERSION", "").strip()
-    if version:
-        headers["Authorization"] += f", Version {version.lstrip('v')}"  # sent only if the API asks for it
     payload = {
         "itemIds": asins[:10],
         "itemIdType": "ASIN",
