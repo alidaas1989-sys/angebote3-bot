@@ -3,240 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B07TSSKFNT",
-    "detailPageURL": "https://www.amazon.de/dp/B07TSSKFNT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F17DWP1T",
+    "detailPageURL": "https://www.amazon.de/dp/B0F17DWP1T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Dy1kVQ1fL._SL500_.jpg",
-       "width": 346
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Mister Tee",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Mister Tee",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Mister Tee Jungen Kids Pray Tee T-Shirt, Schwarz (Black 00007), 158-164",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-05T23:00:00Z",
-        "percentClaimed": 25,
-        "startTime": "2026-11-29T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.0,
-         "currency": "EUR",
-         "displayAmount": "9,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 16.9,
-          "currency": "EUR",
-          "displayAmount": "16,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.9,
-          "currency": "EUR",
-          "displayAmount": "7,90 €"
-         },
-         "percentage": 47
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HFR415H1",
-    "detailPageURL": "https://www.amazon.de/dp/B0HFR415H1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51oQosHp5TL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "TUZELIYA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "shenzhenshi luchenkeji youxiangongsi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "TUZELIYA Mama Geschenke, Geburtstagsgeschenk für Mama | Weihnachtsgeschenke Mama, 7-teiliges Beinhaltet Schürze, Tasse, Grußkarte, Socken, Badetücher und Handtuch, Mutter Geschenke",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.99,
-         "currency": "EUR",
-         "displayAmount": "19,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 29.99,
-          "currency": "EUR",
-          "displayAmount": "29,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07NYQK696",
-    "detailPageURL": "https://www.amazon.de/dp/B07NYQK696?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/4110wQNqpAL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "White Omega",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cellavent Healthcare GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Omega 3 Kinder - 518mg Fischöl: 293mg DHA & 173mg EPA - zuckerfrei, geschmacksneutral, leicht zu schlucken - Vergleichssieger 2025 - Omega 3 Kids Fischöl Kapseln - White Omega Kids, 90 Mini Pearlz",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 16.89,
-         "currency": "EUR",
-         "displayAmount": "16,89 €"
-        },
-        "pricePerUnit": {
-         "amount": 187.67,
-         "currency": "EUR",
-         "displayAmount": "187,67 € / kg"
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 15.2,
-         "currency": "EUR",
-         "displayAmount": "15,20 €"
-        },
-        "pricePerUnit": {
-         "amount": 168.89,
-         "currency": "EUR",
-         "displayAmount": "168,89 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 16.89,
-          "currency": "EUR",
-          "displayAmount": "16,89 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "Einmaliger Preis:"
-        },
-        "savings": {
-         "money": {
-          "amount": 1.69,
-          "currency": "EUR",
-          "displayAmount": "1,69 €"
-         },
-         "percentage": 10
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F1N2V6NY",
-    "detailPageURL": "https://www.amazon.de/dp/B0F1N2V6NY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41hV1AAQvAL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41emCw5UxcL._SL500_.jpg",
        "width": 338
       }
      }
@@ -255,7 +28,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Omega 3 hochdosiert – 400 Kapseln – 2000 mg Fischöl pro Tag | EPA 360 mg & DHA 240 mg pro Tagesportion – abgefüllt in Deutschland, laborgeprüft",
+      "displayValue": "MSM Kapseln hochdosiert – 400 Tabletten – 2000 mg pro Tag + Vitamin C | Mit natürlichem Vitamin C – vegan, abgefüllt in Deutschland, laborgeprüft",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -266,31 +39,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 22.9,
+         "amount": 14.95,
          "currency": "EUR",
-         "displayAmount": "22,90 €"
+         "displayAmount": "14,95 €"
         },
         "pricePerUnit": {
-         "amount": 42.57,
+         "amount": 36.55,
          "currency": "EUR",
-         "displayAmount": "42,57 € / kg"
+         "displayAmount": "36,55 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 27.99,
+          "amount": 17.95,
           "currency": "EUR",
-          "displayAmount": "27,99 €"
+          "displayAmount": "17,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.09,
+          "amount": 3.0,
           "currency": "EUR",
-          "displayAmount": "5,09 €"
+          "displayAmount": "3,00 €"
          },
-         "percentage": 18
+         "percentage": 17
         }
        },
        "violatesMAP": false
@@ -299,31 +72,31 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 20.61,
+         "amount": 13.45,
          "currency": "EUR",
-         "displayAmount": "20,61 €"
+         "displayAmount": "13,45 €"
         },
         "pricePerUnit": {
-         "amount": 38.31,
+         "amount": 32.89,
          "currency": "EUR",
-         "displayAmount": "38,31 € / kg"
+         "displayAmount": "32,89 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 27.99,
+          "amount": 17.95,
           "currency": "EUR",
-          "displayAmount": "27,99 €"
+          "displayAmount": "17,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.38,
+          "amount": 4.5,
           "currency": "EUR",
-          "displayAmount": "7,38 €"
+          "displayAmount": "4,50 €"
          },
-         "percentage": 26
+         "percentage": 25
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -333,32 +106,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0DH3KQN49",
-    "detailPageURL": "https://www.amazon.de/dp/B0DH3KQN49?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F59S9JX7",
+    "detailPageURL": "https://www.amazon.de/dp/B0F59S9JX7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41VSJrsRGzL._SL500_.jpg",
-       "width": 362
+       "url": "https://m.media-amazon.com/images/I/41d08+Xdw9L._SL500_.jpg",
+       "width": 351
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "ProNatural Pharma",
+       "displayValue": "Bloom Naturals Beauty Supplements",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ProNatural Pharma",
+       "displayValue": "Supplement Hub GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Omega 3 2000 mg ProNatural Pharma | 240 Kapseln | Hohe Konzentration von 660 mg EPA und 440 mg DHA | 4 Monate",
+      "displayValue": "Vitamin B Komplex hochdosiert – 365 Tabletten - 100% Tagesbedarf | Mit 8 B-Vitaminen (B1, B2, B3, B5, B6, B7, B9, B12) Cholin & Myo-Inositol – vegan, abgefüllt in Deutschland, laborgeprüft",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -369,26 +142,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.97,
+         "amount": 9.99,
          "currency": "EUR",
-         "displayAmount": "12,97 €"
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 109.78,
+         "currency": "EUR",
+         "displayAmount": "109,78 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.95,
+          "amount": 12.95,
           "currency": "EUR",
-          "displayAmount": "17,95 €"
+          "displayAmount": "12,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.98,
+          "amount": 2.96,
           "currency": "EUR",
-          "displayAmount": "4,98 €"
+          "displayAmount": "2,96 €"
          },
-         "percentage": 28
+         "percentage": 23
         }
        },
        "violatesMAP": false
@@ -397,24 +175,29 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 12.32,
+         "amount": 8.99,
          "currency": "EUR",
-         "displayAmount": "12,32 €"
+         "displayAmount": "8,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 98.79,
+         "currency": "EUR",
+         "displayAmount": "98,79 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.95,
+          "amount": 12.95,
           "currency": "EUR",
-          "displayAmount": "17,95 €"
+          "displayAmount": "12,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.63,
+          "amount": 3.96,
           "currency": "EUR",
-          "displayAmount": "5,63 €"
+          "displayAmount": "3,96 €"
          },
          "percentage": 31
         }
@@ -529,32 +312,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0F59S9JX7",
-    "detailPageURL": "https://www.amazon.de/dp/B0F59S9JX7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DH3KQN49",
+    "detailPageURL": "https://www.amazon.de/dp/B0DH3KQN49?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41d08+Xdw9L._SL500_.jpg",
-       "width": 351
+       "url": "https://m.media-amazon.com/images/I/41VSJrsRGzL._SL500_.jpg",
+       "width": 362
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bloom Naturals Beauty Supplements",
+       "displayValue": "ProNatural Pharma",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Supplement Hub GmbH",
+       "displayValue": "ProNatural Pharma",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Vitamin B Komplex hochdosiert – 365 Tabletten - 100% Tagesbedarf | Mit 8 B-Vitaminen (B1, B2, B3, B5, B6, B7, B9, B12) Cholin & Myo-Inositol – vegan, abgefüllt in Deutschland, laborgeprüft",
+      "displayValue": "Omega 3 2000 mg ProNatural Pharma | 240 Kapseln | Hohe Konzentration von 660 mg EPA und 440 mg DHA | 4 Monate",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -565,31 +348,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.99,
+         "amount": 12.97,
          "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 109.78,
-         "currency": "EUR",
-         "displayAmount": "109,78 € / kg"
+         "displayAmount": "12,97 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 12.95,
+          "amount": 17.95,
           "currency": "EUR",
-          "displayAmount": "12,95 €"
+          "displayAmount": "17,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 2.96,
+          "amount": 4.98,
           "currency": "EUR",
-          "displayAmount": "2,96 €"
+          "displayAmount": "4,98 €"
          },
-         "percentage": 23
+         "percentage": 28
         }
        },
        "violatesMAP": false
@@ -598,29 +376,24 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 8.99,
+         "amount": 12.32,
          "currency": "EUR",
-         "displayAmount": "8,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 98.79,
-         "currency": "EUR",
-         "displayAmount": "98,79 € / kg"
+         "displayAmount": "12,32 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 12.95,
+          "amount": 17.95,
           "currency": "EUR",
-          "displayAmount": "12,95 €"
+          "displayAmount": "17,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.96,
+          "amount": 5.63,
           "currency": "EUR",
-          "displayAmount": "3,96 €"
+          "displayAmount": "5,63 €"
          },
          "percentage": 31
         }
@@ -632,13 +405,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0F17DWP1T",
-    "detailPageURL": "https://www.amazon.de/dp/B0F17DWP1T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F1N2V6NY",
+    "detailPageURL": "https://www.amazon.de/dp/B0F1N2V6NY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41emCw5UxcL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41hV1AAQvAL._SL500_.jpg",
        "width": 338
       }
      }
@@ -657,7 +430,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "MSM Kapseln hochdosiert – 400 Tabletten – 2000 mg pro Tag + Vitamin C | Mit natürlichem Vitamin C – vegan, abgefüllt in Deutschland, laborgeprüft",
+      "displayValue": "Omega 3 hochdosiert – 400 Kapseln – 2000 mg Fischöl pro Tag | EPA 360 mg & DHA 240 mg pro Tagesportion – abgefüllt in Deutschland, laborgeprüft",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -668,31 +441,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.95,
+         "amount": 22.9,
          "currency": "EUR",
-         "displayAmount": "14,95 €"
+         "displayAmount": "22,90 €"
         },
         "pricePerUnit": {
-         "amount": 36.55,
+         "amount": 42.57,
          "currency": "EUR",
-         "displayAmount": "36,55 € / kg"
+         "displayAmount": "42,57 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.95,
+          "amount": 27.99,
           "currency": "EUR",
-          "displayAmount": "17,95 €"
+          "displayAmount": "27,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.0,
+          "amount": 5.09,
           "currency": "EUR",
-          "displayAmount": "3,00 €"
+          "displayAmount": "5,09 €"
          },
-         "percentage": 17
+         "percentage": 18
         }
        },
        "violatesMAP": false
@@ -701,34 +474,261 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 13.45,
+         "amount": 20.61,
          "currency": "EUR",
-         "displayAmount": "13,45 €"
+         "displayAmount": "20,61 €"
         },
         "pricePerUnit": {
-         "amount": 32.89,
+         "amount": 38.31,
          "currency": "EUR",
-         "displayAmount": "32,89 € / kg"
+         "displayAmount": "38,31 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.95,
+          "amount": 27.99,
           "currency": "EUR",
-          "displayAmount": "17,95 €"
+          "displayAmount": "27,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.5,
+          "amount": 7.38,
           "currency": "EUR",
-          "displayAmount": "4,50 €"
+          "displayAmount": "7,38 €"
          },
-         "percentage": 25
+         "percentage": 26
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07NYQK696",
+    "detailPageURL": "https://www.amazon.de/dp/B07NYQK696?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/4110wQNqpAL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "White Omega",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cellavent Healthcare GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Omega 3 Kinder - 518mg Fischöl: 293mg DHA & 173mg EPA - zuckerfrei, geschmacksneutral, leicht zu schlucken - Vergleichssieger 2025 - Omega 3 Kids Fischöl Kapseln - White Omega Kids, 90 Mini Pearlz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.89,
+         "currency": "EUR",
+         "displayAmount": "16,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 187.67,
+         "currency": "EUR",
+         "displayAmount": "187,67 € / kg"
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 15.2,
+         "currency": "EUR",
+         "displayAmount": "15,20 €"
+        },
+        "pricePerUnit": {
+         "amount": 168.89,
+         "currency": "EUR",
+         "displayAmount": "168,89 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.89,
+          "currency": "EUR",
+          "displayAmount": "16,89 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "Einmaliger Preis:"
+        },
+        "savings": {
+         "money": {
+          "amount": 1.69,
+          "currency": "EUR",
+          "displayAmount": "1,69 €"
+         },
+         "percentage": 10
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HFR415H1",
+    "detailPageURL": "https://www.amazon.de/dp/B0HFR415H1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51oQosHp5TL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "TUZELIYA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "shenzhenshi luchenkeji youxiangongsi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "TUZELIYA Mama Geschenke, Geburtstagsgeschenk für Mama | Weihnachtsgeschenke Mama, 7-teiliges Beinhaltet Schürze, Tasse, Grußkarte, Socken, Badetücher und Handtuch, Mutter Geschenke",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07TSSKFNT",
+    "detailPageURL": "https://www.amazon.de/dp/B07TSSKFNT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31Dy1kVQ1fL._SL500_.jpg",
+       "width": 346
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Mister Tee",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mister Tee",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Mister Tee Jungen Kids Pray Tee T-Shirt, Schwarz (Black 00007), 158-164",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-05T23:00:00Z",
+        "percentClaimed": 25,
+        "startTime": "2026-11-29T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.0,
+         "currency": "EUR",
+         "displayAmount": "9,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.9,
+          "currency": "EUR",
+          "displayAmount": "16,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.9,
+          "currency": "EUR",
+          "displayAmount": "7,90 €"
+         },
+         "percentage": 47
+        }
+       },
        "violatesMAP": false
       }
      ]
