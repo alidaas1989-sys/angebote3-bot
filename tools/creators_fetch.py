@@ -55,7 +55,7 @@ def main() -> int:
     r = requests.post(ITEMS_URL, headers=headers, json=payload, timeout=30)
     print(f"HTTP {r.status_code}")
     try:
-        print(json.dumps(r.json(), ensure_ascii=False, indent=1)[:12000])
+        print(json.dumps(r.json(), ensure_ascii=False, indent=1)[:400000])
     except ValueError:
         print(r.text[:2000])
     return 0 if r.ok else 1
