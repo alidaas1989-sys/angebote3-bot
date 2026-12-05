@@ -8,7 +8,7 @@ on:
         required: true
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   fetch:
@@ -25,4 +25,15 @@ jobs:
           AMAZON_SECRET_KEY: ${{ secrets.AMAZON_SECRET_KEY }}
           AMAZON_API_VERSION: ${{ secrets.AMAZON_API_VERSION }}
           ASINS: ${{ inputs.asins }}
-        run: python tools/creators_fetch.py $ASINS
+        run: |
+          mkdir -p fetched
+          python tools/creators_fetch.py $ASINS | tee fetched/latest.txt
+      - name: Save result to the repo
+        if: always()
+        run: |
+          git config user.name "angebote3-bot"
+          git config user.email "angebote3-bot@users.noreply.github.com"
+          [ -f fetched/latest.txt ] || exit 0
+          cp fetched/latest.txt "fetched/$(date -u +%Y%m%dT%H%M%S).txt"
+          git add fetched
+          git commit -q -m "Fetched product data" && { git pull -q --rebase && git push -q; } || true
