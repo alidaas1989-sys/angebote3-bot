@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0D1QPYCMZ",
-    "detailPageURL": "https://www.amazon.de/dp/B0D1QPYCMZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FKN158RF",
+    "detailPageURL": "https://www.amazon.de/dp/B0FKN158RF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31LUMtWzYyL._SL500_.jpg",
+       "height": 480,
+       "url": "https://m.media-amazon.com/images/I/51AopXP02sL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "OUILA",
+       "displayValue": "Bszatan",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "OUILA",
+       "displayValue": "Bszatan",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Deckenlampe LED Deckenleuchte Flach Lampe Decke Ø28cm 24W, 3000K, 2000LM, IP44 Wasserfest Rund Modern Schlicht Lampe für Badezimmer, Balkon, Schlafzimmer, Wohnzimmer, Küchenlampe, Kinderzimmer-Schwarz",
+      "displayValue": "Weihnachtliche Duftkerzen Geschenke für Frauen, 8er Pack 85g Duftkerzen für Zuhause, rauchfreie intensive Aromen mit langer Haltbarkeit, Aromatherapie-Kerzen für Geburtstage, Weihnachtsgeschenke",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,15 +39,20 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 13.72,
+         "amount": 15.29,
          "currency": "EUR",
-         "displayAmount": "13,72 €"
+         "displayAmount": "15,29 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.91,
+         "currency": "EUR",
+         "displayAmount": "1,91 € / Stück"
         },
         "savingBasis": {
          "money": {
@@ -60,13 +65,53 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 6.27,
+          "amount": 4.7,
           "currency": "EUR",
-          "displayAmount": "6,27 €"
+          "displayAmount": "4,70 €"
          },
-         "percentage": 31
+         "percentage": 24
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 15.29,
+         "currency": "EUR",
+         "displayAmount": "15,29 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.91,
+         "currency": "EUR",
+         "displayAmount": "1,91 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.7,
+          "currency": "EUR",
+          "displayAmount": "4,70 €"
+         },
+         "percentage": 24
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
