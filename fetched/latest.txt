@@ -1,21 +1,15 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B07KWNTTBH is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B07KRC6T53",
-    "detailPageURL": "https://www.amazon.de/dp/B07KRC6T53?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DGB8LX61",
+    "detailPageURL": "https://www.amazon.de/dp/B0DGB8LX61?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41dX0tC2GmL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31uOKyPlbhL._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Braun",
+       "displayValue": "Tommy Hilfiger",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Braun",
+       "displayValue": "NUOVI PROFUMI SCPA",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Braun TexStyle 3 - Dampfbügeleisen, Dampfstoß 180g/min, Schwarz | FreeGlide 3D SuperCeramic-Bügelsohle, Dampf 45g/min, Präzisionsspitze, Schnellaufheizung, Wassertank 270ml, 2400W, SI3055BK",
+      "displayValue": "Tommy Hilfiger Tommy Impact Together 100 ml, Eau de Toilette Herren | Aquatisch-holziger Duft, Holzige und Mineralische Noten, Weißer Glasflakon mit Blauem Farbverlauf",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,71 +39,65 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 41.9,
+         "amount": 47.04,
          "currency": "EUR",
-         "displayAmount": "41,90 €"
+         "displayAmount": "47,04 €"
+        },
+        "pricePerUnit": {
+         "amount": 470.4,
+         "currency": "EUR",
+         "displayAmount": "470,40 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 74.9,
+          "amount": 84.0,
           "currency": "EUR",
-          "displayAmount": "74,90 €"
+          "displayAmount": "84,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 33.0,
+          "amount": 36.96,
           "currency": "EUR",
-          "displayAmount": "33,00 €"
+          "displayAmount": "36,96 €"
          },
          "percentage": 44
         }
        },
        "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 36.64,
-         "currency": "EUR",
-         "displayAmount": "36,64 €"
-        }
-       },
-       "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B09B6RN49H",
-    "detailPageURL": "https://www.amazon.de/dp/B09B6RN49H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0D8771SM6",
+    "detailPageURL": "https://www.amazon.de/dp/B0D8771SM6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21HiU9JQI4L._SL500_.jpg",
-       "width": 385
+       "url": "https://m.media-amazon.com/images/I/31jqtjrq6eL._SL500_.jpg",
+       "width": 386
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "JACQUELINE de YONG",
+       "displayValue": "Ekouaer",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bestseller A/S",
+       "displayValue": "Ekouaer",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "JDYGEGGO NEW Long Pant JRS NOOS | Weiter Beinschnitt fit, Lang, Casual, Bei max. 30 grad waschen",
+      "displayValue": "Ekouaer Schlafanzug Damen Lang Pyjama Set 2pcs Hausanzug Raglanärmeln Warm Rot XL",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -120,26 +108,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 15.99,
+         "amount": 21.99,
          "currency": "EUR",
-         "displayAmount": "15,99 €"
+         "displayAmount": "21,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 11.0,
+         "currency": "EUR",
+         "displayAmount": "11,00 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.99,
+          "amount": 36.99,
           "currency": "EUR",
-          "displayAmount": "29,99 €"
+          "displayAmount": "36,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 14.0,
+          "amount": 15.0,
           "currency": "EUR",
-          "displayAmount": "14,00 €"
+          "displayAmount": "15,00 €"
          },
-         "percentage": 47
+         "percentage": 41
         }
        },
        "violatesMAP": false
@@ -148,141 +141,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0C4PFJ5CT",
-    "detailPageURL": "https://www.amazon.de/dp/B0C4PFJ5CT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H4H61NGD",
+    "detailPageURL": "https://www.amazon.de/dp/B0H4H61NGD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31d0CWH8YrL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PUMA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "PUMA",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Puma Herren Teamgoal Casuals Hoody Pullover, Medium Gray Heather-Puma White, XL EU",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.64,
-         "currency": "EUR",
-         "displayAmount": "19,64 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.95,
-          "currency": "EUR",
-          "displayAmount": "49,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 30.31,
-          "currency": "EUR",
-          "displayAmount": "30,31 €"
-         },
-         "percentage": 61
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CZPNLTH5",
-    "detailPageURL": "https://www.amazon.de/dp/B0CZPNLTH5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31YfPF9MjpL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "adidas",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "adidas",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "adidas Herren Sportswear Basic 3 Stripes Tricot Track Suit, Black, S",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 39.99,
-         "currency": "EUR",
-         "displayAmount": "39,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 75.0,
-          "currency": "EUR",
-          "displayAmount": "75,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 35.01,
-          "currency": "EUR",
-          "displayAmount": "35,01 €"
-         },
-         "percentage": 47
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FVLQ8KXT",
-    "detailPageURL": "https://www.amazon.de/dp/B0FVLQ8KXT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41hb4pjnB9L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/311OKsKGPsL._SL500_.jpg",
        "width": 375
       }
      }
@@ -290,18 +155,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Cuptacc",
+       "displayValue": "Ekouaer",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Cuptacc",
+       "displayValue": "Ekouaer",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "CUPTACC Pullover Für Damen Oversized Kariert Shirt Langarm Braun Kariert L | Rundhalsausschnitt,Oversized,Farbblock,Drop Schulter,Langarm,Herbst,Winter,Warm,Casual,Bündchen,Braun Kariert,Women",
+      "displayValue": "Ekouaer Schlafanzug Damen Lang Pyjama Set Nachtwäsche, Schwarz M | v-ausschnitt, kuschelig zweiteiler, herbst winter schlafanzüge, langarm hausanzug, einfarbig loungewear set",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -312,9 +177,14 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.99,
+         "amount": 14.99,
          "currency": "EUR",
-         "displayAmount": "9,99 €"
+         "displayAmount": "14,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 7.5,
+         "currency": "EUR",
+         "displayAmount": "7,50 € / Stück"
         },
         "savingBasis": {
          "money": {
@@ -327,11 +197,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 15.0,
+          "amount": 10.0,
           "currency": "EUR",
-          "displayAmount": "15,00 €"
+          "displayAmount": "10,00 €"
          },
-         "percentage": 60
+         "percentage": 40
         }
        },
        "violatesMAP": false
@@ -340,32 +210,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B077VC6DG4",
-    "detailPageURL": "https://www.amazon.de/dp/B077VC6DG4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07W55TF2R",
+    "detailPageURL": "https://www.amazon.de/dp/B07W55TF2R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31stc11Ul+L._SL500_.jpg",
-       "width": 346
+       "url": "https://m.media-amazon.com/images/I/41RkWAwj3yL._SL500_.jpg",
+       "width": 385
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Indicode",
+       "displayValue": "KEFITEVD",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Indicode",
+       "displayValue": "KEFITEVD",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Indicode Herren August Cargohose Outdoorhose aus Baumwolle mit 6 Taschen | Robuste Funktionshose für Outdoor und Freizeit, Herrenhose, Outdoorhose, Freizeithose, Arbeitshose, Stoffhose für Männer",
+      "displayValue": "KEFITEVD Winterjacke Herren Army Arbeitsjacke Fleece Gefüttert Feldjacke | Zeitloses Schwarz Geeignet für jeden Anlass, Fleece-Innenfutter, Rippstrickbündchen, 7 Taschen für Sichere Aufbewahrung, L",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -376,26 +246,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 39.99,
+         "amount": 49.99,
          "currency": "EUR",
-         "displayAmount": "39,99 €"
+         "displayAmount": "49,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 59.99,
+          "amount": 68.98,
           "currency": "EUR",
-          "displayAmount": "59,99 €"
+          "displayAmount": "68,98 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 20.0,
+          "amount": 18.99,
           "currency": "EUR",
-          "displayAmount": "20,00 €"
+          "displayAmount": "18,99 €"
          },
-         "percentage": 33
+         "percentage": 28
         }
        },
        "violatesMAP": false
@@ -404,32 +274,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B082WKQSX5",
-    "detailPageURL": "https://www.amazon.de/dp/B082WKQSX5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09F6MRW98",
+    "detailPageURL": "https://www.amazon.de/dp/B09F6MRW98?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31dQJUbNp9L._SL500_.jpg",
-       "width": 376
+       "url": "https://m.media-amazon.com/images/I/41MVlCeSaXL._SL500_.jpg",
+       "width": 400
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "TOM TAILOR",
+       "displayValue": "KEFITEVD",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Tom Tailor GmbH",
+       "displayValue": "FEIXUN",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "TOM TAILOR Herren Piqué Poloshirt aus Baumwolle",
+      "displayValue": "KEFITEVD Winterjacke Herren Wasserdicht Softshelljacke Warm Jacket Winter | Gefütterte Thermojacke für Männer, Fleece Jacket, winddichte Skijacke und Snowboardjacke, ideal für Outdoor, Schwarzgrau, L",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -440,26 +310,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 11.13,
+         "amount": 49.99,
          "currency": "EUR",
-         "displayAmount": "11,13 €"
+         "displayAmount": "49,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 82.98,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "82,98 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.86,
+          "amount": 32.99,
           "currency": "EUR",
-          "displayAmount": "8,86 €"
+          "displayAmount": "32,99 €"
          },
-         "percentage": 44
+         "percentage": 40
         }
        },
        "violatesMAP": false
@@ -468,32 +338,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CB4GCWRM",
-    "detailPageURL": "https://www.amazon.de/dp/B0CB4GCWRM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H9WX7VT8",
+    "detailPageURL": "https://www.amazon.de/dp/B0H9WX7VT8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41bl3nR7nnL._SL500_.jpg",
-       "width": 376
+       "url": "https://m.media-amazon.com/images/I/41naP-jEOBL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "TOM TAILOR",
+       "displayValue": "ZITY",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "TOM TAILOR GmbH",
+       "displayValue": "ZITY",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "TOM TAILOR Jungen Kinder Tim Skinny Fit Jeans, 10141 - Stone Blue Denim, 92",
+      "displayValue": "ZITY Hemdjacke Jungen Verdicken Hoodie Karierts Jacke Fleecejacke, gr/S | Jungen Sweatjacke Warm Outdoor Fleecejacke Winter Jacken für Junge mit Brusttasche Kinder mit Reißverschluss, Dunkelgrün",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -510,20 +380,20 @@ HTTP 200
         },
         "savingBasis": {
          "money": {
-          "amount": 22.99,
+          "amount": 39.99,
           "currency": "EUR",
-          "displayAmount": "22,99 €"
+          "displayAmount": "39,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.0,
+          "amount": 25.0,
           "currency": "EUR",
-          "displayAmount": "8,00 €"
+          "displayAmount": "25,00 €"
          },
-         "percentage": 35
+         "percentage": 63
         }
        },
        "violatesMAP": false
@@ -532,32 +402,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B07KLY5QFV",
-    "detailPageURL": "https://www.amazon.de/dp/B07KLY5QFV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FMJY7Q1B",
+    "detailPageURL": "https://www.amazon.de/dp/B0FMJY7Q1B?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31F7ucPitDL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/51xPRhcpocL._SL500_.jpg",
+       "width": 421
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Tommy Hilfiger",
+       "displayValue": "ZITY",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "TOMMY HILFIGER",
+       "displayValue": "ZITY",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Tommy Hilfiger Tommy Impact 100 ml, Eau de Toilette Herren | Holzig-aromatischer Duft, Holzige Zitrusnoten, Transparenter Glasflakon",
+      "displayValue": "ZITY Herren Hemdjacke Kariert Gefüttert mit Kapuze und Reißverschluss Warme Flanell Fleecejacke im Holzfäller Stil als Winterjacke für Kalte Tage",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -568,31 +438,231 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 41.51,
+         "amount": 33.24,
          "currency": "EUR",
-         "displayAmount": "41,51 €"
-        },
-        "pricePerUnit": {
-         "amount": 415.1,
-         "currency": "EUR",
-         "displayAmount": "415,10 € / l"
+         "displayAmount": "33,24 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 84.0,
+          "amount": 59.99,
           "currency": "EUR",
-          "displayAmount": "84,00 €"
+          "displayAmount": "59,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 42.49,
+          "amount": 26.75,
           "currency": "EUR",
-          "displayAmount": "42,49 €"
+          "displayAmount": "26,75 €"
          },
-         "percentage": 51
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HS3FZGW4",
+    "detailPageURL": "https://www.amazon.de/dp/B0HS3FZGW4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41iRTtpyZ5L._SL500_.jpg",
+       "width": 421
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ZITY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ZITY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ZITY Kinder Winterjacke Teddyfutter Pufferjacke mit Kapuze | Für Jungen, Mit Kapuze",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-08T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.59,
+         "currency": "EUR",
+         "displayAmount": "26,59 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.4,
+          "currency": "EUR",
+          "displayAmount": "23,40 €"
+         },
+         "percentage": 47
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07Z8Y4PLQ",
+    "detailPageURL": "https://www.amazon.de/dp/B07Z8Y4PLQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31U2c3US0iL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "TACVASEN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "TACVASEN-EU",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "TACVASEN Winterjacke Herren Cargo Arbeitsjacke Warme Übergangsjacke | Baumwolle Gefüttert Vintage Herrenjacke Casual Outdoor Windbreaker Jacke Lang Blouson Für Männer Schwarz L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 45.79,
+         "currency": "EUR",
+         "displayAmount": "45,79 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 76.98,
+          "currency": "EUR",
+          "displayAmount": "76,98 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 31.19,
+          "currency": "EUR",
+          "displayAmount": "31,19 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H7XQ1FQM",
+    "detailPageURL": "https://www.amazon.de/dp/B0H7XQ1FQM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31Ns45A9rYL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tuopuda",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tuopuda",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tuopuda Winterjacke Damen Lang Steppjacke Wasserabweisend Warm Pufferjacke | Mit Stehkragen, Warm Wattiert, Lockerer Schnitt, SBS-Zip, Zip-Taschen, Innentasche, Alltag & Pendeln(GY,M)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-11T22:59:59Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-04T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 42.99,
+         "currency": "EUR",
+         "displayAmount": "42,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 55.99,
+          "currency": "EUR",
+          "displayAmount": "55,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.0,
+          "currency": "EUR",
+          "displayAmount": "13,00 €"
+         },
+         "percentage": 23
         }
        },
        "violatesMAP": false
