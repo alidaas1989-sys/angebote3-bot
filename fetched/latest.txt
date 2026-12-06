@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0F1CMWSSN",
-    "detailPageURL": "https://www.amazon.de/dp/B0F1CMWSSN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FF9FNFNT",
+    "detailPageURL": "https://www.amazon.de/dp/B0FF9FNFNT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41QVxWSPESL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51RTgc1UWxL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Leafigure",
+       "displayValue": "GobiDex",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Leafigure",
+       "displayValue": "SHENZHEN BLACK TECH CO., LTD",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Leafigure 2er Pack Sport Leggings Damen High Waist Sporthose Damen Mit Taschen Gym Leggings Blickdicht für Sport Yoga Schwarze/Leopard SM",
+      "displayValue": "GobiDex 8 teiliges Figurenpaket Magnetische BausteineFiguren | Bewegliche Charaktere und Tiere Kompatibel mit Magnetic Blocks Pädagogisches Rollenspiel Spielzeug für Kinder ab 3 Jahren",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,235 +39,781 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 11.98,
+         "amount": 8.54,
          "currency": "EUR",
-         "displayAmount": "11,98 €"
+         "displayAmount": "8,54 €"
         },
         "pricePerUnit": {
-         "amount": 5.99,
+         "amount": 1.07,
          "currency": "EUR",
-         "displayAmount": "5,99 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 14.99,
-          "currency": "EUR",
-          "displayAmount": "14,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.01,
-          "currency": "EUR",
-          "displayAmount": "3,01 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GYF2WHZK",
-    "detailPageURL": "https://www.amazon.de/dp/B0GYF2WHZK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51i3oQ00KpL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Acoath",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Acoath",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Acoath Insektenfänger 2,4-Zoll Mikroskop, Entdecker Set für Kinder ab 5 | Insektenfänger mit Bildschirm, Kinderlupe, Becherlupen, Forscher Set, Outdoor Spielzeug Geschenke für Kinder",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.98,
-         "currency": "EUR",
-         "displayAmount": "19,98 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 33.99,
-          "currency": "EUR",
-          "displayAmount": "33,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.01,
-          "currency": "EUR",
-          "displayAmount": "14,01 €"
-         },
-         "percentage": 41
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F8TQ4GVB",
-    "detailPageURL": "https://www.amazon.de/dp/B0F8TQ4GVB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51o0VNxTtNL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Acoath",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Acoath",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Acoath Mikroskop für Kinder, Digitales Taschenmikroskop mit 2,0\" IPS-Bildschirm Lupe 200x Vergrößerung, 8 LED Lights Handy Kindermikroskop für Garten Spielzeug - Orange",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.99,
-         "currency": "EUR",
-         "displayAmount": "19,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 31.99,
-          "currency": "EUR",
-          "displayAmount": "31,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.0,
-          "currency": "EUR",
-          "displayAmount": "12,00 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FZGD2FCN",
-    "detailPageURL": "https://www.amazon.de/dp/B0FZGD2FCN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 386,
-       "url": "https://m.media-amazon.com/images/I/41mIEXcZfrL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "A-LuGei",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "A-LuGei",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "【𝟭𝟱 𝗦𝘁ü𝗰𝗸𝗲】A-LuGei Schubladen schminktisch Organizer mit 4 Größen | 【𝗠𝗶𝗹𝗶𝘁ä𝗿𝗾𝘂𝗮𝗹𝗶𝘁ä𝘁】 Organizer Badezimmer Organizer Ordnungssystem Einsetzbar für Kosmetik, Küchen, Makeup, Büro",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-19T22:59:59Z",
-        "startTime": "2026-12-05T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.49,
-         "currency": "EUR",
-         "displayAmount": "9,49 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.63,
-         "currency": "EUR",
-         "displayAmount": "0,63 € / Stück"
+         "displayAmount": "1,07 € / kg"
         },
         "savingBasis": {
          "money": {
           "amount": 12.99,
           "currency": "EUR",
           "displayAmount": "12,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.45,
+          "currency": "EUR",
+          "displayAmount": "4,45 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0027WNBB4",
+    "detailPageURL": "https://www.amazon.de/dp/B0027WNBB4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31eqpYAuPOL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tork",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tork",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tork Mini Spender für Papierhandtücher 553100, Elevation Design, H3 | für Zickzack und Lagenfalz Papierhandtücher - Kompakter H3 Handtuchspender für Falthandtücher zur Einzelblattentnahme, weiß",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 30.95,
+         "currency": "EUR",
+         "displayAmount": "30,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.04,
+          "currency": "EUR",
+          "displayAmount": "14,04 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 30.95,
+         "currency": "EUR",
+         "displayAmount": "30,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.04,
+          "currency": "EUR",
+          "displayAmount": "14,04 €"
+         },
+         "percentage": 31
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0B495VC19",
+    "detailPageURL": "https://www.amazon.de/dp/B0B495VC19?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 487,
+       "url": "https://m.media-amazon.com/images/I/419RSSHSiAL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cardo",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cardo",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cardo Packtalk Edge 2. Helm-KIT JBL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 107.69,
+         "currency": "EUR",
+         "displayAmount": "107,69 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 134.95,
+          "currency": "EUR",
+          "displayAmount": "134,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 27.26,
+          "currency": "EUR",
+          "displayAmount": "27,26 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 92.42,
+         "currency": "EUR",
+         "displayAmount": "92,42 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BKP9ZFJD",
+    "detailPageURL": "https://www.amazon.de/dp/B0BKP9ZFJD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 499,
+       "url": "https://m.media-amazon.com/images/I/41V2B3HpiKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "vitabay",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "vitabay",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vitabay Astaxanthin 12 mg je Softgel – 90 vegane Softgels in Leinsamenöl | laborgeprüft & ohne Konservierungsstoffe – Astaxanthin aus Mikroalge Haematococcus pluvialis in Leinsamenöl – 6 Monate Vorrat",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 20.99,
+         "currency": "EUR",
+         "displayAmount": "20,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 368.25,
+         "currency": "EUR",
+         "displayAmount": "368,25 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 26.99,
+          "currency": "EUR",
+          "displayAmount": "26,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 18.89,
+         "currency": "EUR",
+         "displayAmount": "18,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 331.4,
+         "currency": "EUR",
+         "displayAmount": "331,40 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 26.99,
+          "currency": "EUR",
+          "displayAmount": "26,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.1,
+          "currency": "EUR",
+          "displayAmount": "8,10 €"
+         },
+         "percentage": 30
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6B938PQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6B938PQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31UFkTsU2mL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HP",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "HP",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HP Envy 6120, Multifunktionsdrucker, 3 Monate gratis drucken Instant Ink inklusive, Drucken, Kopieren, Scannen, Mobiler Faxversand, Wi-Fi, Beidseitiger Druck",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 73.91,
+         "currency": "EUR",
+         "displayAmount": "73,91 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 109.9,
+          "currency": "EUR",
+          "displayAmount": "109,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 35.99,
+          "currency": "EUR",
+          "displayAmount": "35,99 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CQ2HMTD4",
+    "detailPageURL": "https://www.amazon.de/dp/B0CQ2HMTD4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41UCJDUIaJL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HP",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "HP",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HP OfficeJet Pro 8132e Multifunktionsdrucker, 3 Monate gratis drucken Instant Ink inklusive, Drucker, Scanner, Kopierer, Fax, WLAN, LAN, Duplex, ePrint, Airprint, Basalt",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 126.9,
+         "currency": "EUR",
+         "displayAmount": "126,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 189.9,
+          "currency": "EUR",
+          "displayAmount": "189,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 63.0,
+          "currency": "EUR",
+          "displayAmount": "63,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 79.99,
+         "currency": "EUR",
+         "displayAmount": "79,99 €"
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 126.9,
+         "currency": "EUR",
+         "displayAmount": "126,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 189.9,
+          "currency": "EUR",
+          "displayAmount": "189,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 63.0,
+          "currency": "EUR",
+          "displayAmount": "63,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GTLD65SS",
+    "detailPageURL": "https://www.amazon.de/dp/B0GTLD65SS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51GF7OD+5CL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "70mai",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "70mai",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "70mai A810 Lite Dashcam Auto 4K, Dashcam Auto Vorne Hinten Wi-Fi 6 25MB/s | Dash Cam mit Parküberwachung, F1.55, HDR, 4G LTE, 2160P Nachtsicht, 180s Notfall-Voraufzeichnung, G-Sensor, Sprachsteuerung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 106.99,
+         "currency": "EUR",
+         "displayAmount": "106,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 149.99,
+          "currency": "EUR",
+          "displayAmount": "149,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 43.0,
+          "currency": "EUR",
+          "displayAmount": "43,00 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07SJHTWCY",
+    "detailPageURL": "https://www.amazon.de/dp/B07SJHTWCY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31Ui+wQKzpL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HP",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "hp",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HP Color Laser MFP 178nwg Multifunktions-Farblaserdrucker, Drucken, Kopieren, Scannen, Wi-Fi, Ethernet, USB, Smart App",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 279.0,
+         "currency": "EUR",
+         "displayAmount": "279,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 369.9,
+          "currency": "EUR",
+          "displayAmount": "369,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 90.9,
+          "currency": "EUR",
+          "displayAmount": "90,90 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 236.84,
+         "currency": "EUR",
+         "displayAmount": "236,84 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CHMMMN28",
+    "detailPageURL": "https://www.amazon.de/dp/B0CHMMMN28?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41JDIJAiCjL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PHILIPS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Philips Consumer Lifestyle B.V.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PHILIPS Shaver Series 3000 – Elektrischer Rasierer für Herren, Nass- und Trockenrasur, Schwarz, mit SkinProtect-Technologie, ausklappbarem Bartschneider, Ladestation und Reisetasche (Modell S3342/13)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-08T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 49.99,
+         "currency": "EUR",
+         "displayAmount": "49,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 49.99,
+         "currency": "EUR",
+         "displayAmount": "49,99 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 89.99,
+          "currency": "EUR",
+          "displayAmount": "89,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 40.0,
+          "currency": "EUR",
+          "displayAmount": "40,00 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FSSQLP32",
+    "detailPageURL": "https://www.amazon.de/dp/B0FSSQLP32?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41vOB1O58WL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BRNR",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Vihado",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BRNR Creatin Monohydrat Pulver, ultrapures Powder, geprüft und rein, Kreatin Monohydrat, 500g",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.9,
+         "currency": "EUR",
+         "displayAmount": "9,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 19.8,
+         "currency": "EUR",
+         "displayAmount": "19,80 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.9,
+          "currency": "EUR",
+          "displayAmount": "12,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.0,
+          "currency": "EUR",
+          "displayAmount": "3,00 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.4,
+         "currency": "EUR",
+         "displayAmount": "9,40 €"
+        },
+        "pricePerUnit": {
+         "amount": 18.8,
+         "currency": "EUR",
+         "displayAmount": "18,80 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.9,
+          "currency": "EUR",
+          "displayAmount": "12,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
@@ -281,346 +827,7 @@ HTTP 200
          "percentage": 27
         }
        },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FD34T1NB",
-    "detailPageURL": "https://www.amazon.de/dp/B0FD34T1NB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51JcXM+G7vL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "A-LuGei",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "A-LuGei",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "A-LuGei 【𝟮𝟴 𝗦𝘁ü𝗰𝗸𝗲】 Schubladen Make up Organizer für Schreibtisch | 【𝗠𝗶𝗹𝗶𝘁ä𝗿𝗾𝘂𝗮𝗹𝗶𝘁ä𝘁】 Organizer Badezimmer Organizer Ordnungssystem Einsetzbar für Kosmetik, Küchen, Makeup, Büro",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-19T22:59:59Z",
-        "startTime": "2026-12-05T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.85,
-         "currency": "EUR",
-         "displayAmount": "12,85 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.14,
-          "currency": "EUR",
-          "displayAmount": "7,14 €"
-         },
-         "percentage": 36
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B01EG5CZQQ",
-    "detailPageURL": "https://www.amazon.de/dp/B01EG5CZQQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/411Mvamaw0L._SL500_.jpg",
-       "width": 264
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "IronMaxx",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "IronMaxx",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "IronMaxx Krea7 Superalkaline Kreatin Tabletten - 90 Stück | hochdosierte 7-Komponenten-Formel | zuckerfrei",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 26.29,
-         "currency": "EUR",
-         "displayAmount": "26,29 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.29,
-         "currency": "EUR",
-         "displayAmount": "0,29 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.9,
-          "currency": "EUR",
-          "displayAmount": "34,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.61,
-          "currency": "EUR",
-          "displayAmount": "8,61 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 24.98,
-         "currency": "EUR",
-         "displayAmount": "24,98 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.28,
-         "currency": "EUR",
-         "displayAmount": "0,28 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.9,
-          "currency": "EUR",
-          "displayAmount": "34,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.92,
-          "currency": "EUR",
-          "displayAmount": "9,92 €"
-         },
-         "percentage": 28
-        }
-       },
        "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BB6Y5T2D",
-    "detailPageURL": "https://www.amazon.de/dp/B0BB6Y5T2D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 433,
-       "url": "https://m.media-amazon.com/images/I/41c0A8e3Q4L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "WELEDA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Weleda AG",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Weleda Mama Schwangerschaft Body Butter mit Sheabutter | 150 ml | Babybauch-Massage Körperbutter beugt Dehnungsstreifen vor Sheabutter Kakaobutter Bio Narbenpflege Schwangerschaftspflege Mama",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.75,
-         "currency": "EUR",
-         "displayAmount": "12,75 €"
-        },
-        "pricePerUnit": {
-         "amount": 85.0,
-         "currency": "EUR",
-         "displayAmount": "85,00 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 16.95,
-          "currency": "EUR",
-          "displayAmount": "16,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.2,
-          "currency": "EUR",
-          "displayAmount": "4,20 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 12.11,
-         "currency": "EUR",
-         "displayAmount": "12,11 €"
-        },
-        "pricePerUnit": {
-         "amount": 80.73,
-         "currency": "EUR",
-         "displayAmount": "80,73 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 16.95,
-          "currency": "EUR",
-          "displayAmount": "16,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.84,
-          "currency": "EUR",
-          "displayAmount": "4,84 €"
-         },
-         "percentage": 29
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F1WZ3QRM",
-    "detailPageURL": "https://www.amazon.de/dp/B0F1WZ3QRM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21mZpF+97DL._SL500_.jpg",
-       "width": 346
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "adidas",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "adidas",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "adidas Damen Vl Court Bold Shoes, Blush Pink/Off White/Gum 3, 39 1/3 EU | Farbenfroh, bequem und nachhaltig – Adidas Plateau Sneaker für Damen.",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 39.9,
-         "currency": "EUR",
-         "displayAmount": "39,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 80.0,
-          "currency": "EUR",
-          "displayAmount": "80,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 40.1,
-          "currency": "EUR",
-          "displayAmount": "40,10 €"
-         },
-         "percentage": 50
-        }
-       },
        "violatesMAP": false
       }
      ]
