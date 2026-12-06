@@ -3,96 +3,27 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B07Z8Y4PLQ",
-    "detailPageURL": "https://www.amazon.de/dp/B07Z8Y4PLQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BGG5LZ2C",
+    "detailPageURL": "https://www.amazon.de/dp/B0BGG5LZ2C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31U2c3US0iL._SL500_.jpg",
-       "width": 375
+       "url": "https://m.media-amazon.com/images/I/418nlBraptL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "TACVASEN",
+       "displayValue": "cloksh",
        "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "TACVASEN-EU",
-       "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "TACVASEN Winterjacke Herren Cargo Arbeitsjacke Warme Übergangsjacke | Baumwolle Gefüttert Vintage Herrenjacke Casual Outdoor Windbreaker Jacke Lang Blouson Für Männer Schwarz L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 45.79,
-         "currency": "EUR",
-         "displayAmount": "45,79 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 76.98,
-          "currency": "EUR",
-          "displayAmount": "76,98 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 31.19,
-          "currency": "EUR",
-          "displayAmount": "31,19 €"
-         },
-         "percentage": 41
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H7XQ1FQM",
-    "detailPageURL": "https://www.amazon.de/dp/B0H7XQ1FQM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Ns45A9rYL._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tuopuda",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tuopuda",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tuopuda Winterjacke Damen Lang Steppjacke Wasserabweisend Warm Pufferjacke | Mit Stehkragen, Warm Wattiert, Lockerer Schnitt, SBS-Zip, Zip-Taschen, Innentasche, Alltag & Pendeln(GY,M)",
+      "displayValue": "LED Einbaustrahler 230V Flach Dimmbar LED Spots 6W IP44 Bad Einbauleuchten Deckenspots Deckenstrahler,Warmweiß 3000K Schwenkbar Einbauspots für Badezimmer Küche Wohnzimmer,6er Set",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -103,33 +34,343 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-11T22:59:59Z",
-        "percentClaimed": 0,
-        "startTime": "2026-12-04T23:00:00Z"
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 42.99,
+         "amount": 27.74,
          "currency": "EUR",
-         "displayAmount": "42,99 €"
+         "displayAmount": "27,74 €"
+        },
+        "pricePerUnit": {
+         "amount": 4.62,
+         "currency": "EUR",
+         "displayAmount": "4,62 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 55.99,
+          "amount": 44.99,
           "currency": "EUR",
-          "displayAmount": "55,99 €"
+          "displayAmount": "44,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 13.0,
+          "amount": 17.25,
           "currency": "EUR",
-          "displayAmount": "13,00 €"
+          "displayAmount": "17,25 €"
          },
-         "percentage": 23
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08N6ZFF3T",
+    "detailPageURL": "https://www.amazon.de/dp/B08N6ZFF3T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41V4xYG2eNL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Thomapyrin",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Sanofi-Aventis GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Thomapyrin TENSION DUO 18 Stk - bei stärkeren Kopfschmerzen | Gegen stärkere Kopfschmerzen - Wirkt 40% stärker als Ibuprofen 400 mg - Kombination aus Ibuprofen und dem Booster Coffein",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.89,
+         "currency": "EUR",
+         "displayAmount": "7,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.44,
+         "currency": "EUR",
+         "displayAmount": "0,44 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 11.66,
+          "currency": "EUR",
+          "displayAmount": "11,66 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.77,
+          "currency": "EUR",
+          "displayAmount": "3,77 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 7.89,
+         "currency": "EUR",
+         "displayAmount": "7,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.44,
+         "currency": "EUR",
+         "displayAmount": "0,44 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 11.66,
+          "currency": "EUR",
+          "displayAmount": "11,66 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.77,
+          "currency": "EUR",
+          "displayAmount": "3,77 €"
+         },
+         "percentage": 32
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01MZ6QPSM",
+    "detailPageURL": "https://www.amazon.de/dp/B01MZ6QPSM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/414jN7SQE2L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Nilfisk",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Nilfisk",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Nilfisk Multi II 30L T Nass Trockensauger mit Steckdose (1400 W) | Gartenstaubsauger mit Edelstahlbehälter, ideal für feste und flüssige Abfälle im Haushalt, in der Werkstatt oder im Auto",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 195.0,
+         "currency": "EUR",
+         "displayAmount": "195,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 249.0,
+          "currency": "EUR",
+          "displayAmount": "249,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 54.0,
+          "currency": "EUR",
+          "displayAmount": "54,00 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07KRC6T53",
+    "detailPageURL": "https://www.amazon.de/dp/B07KRC6T53?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41dX0tC2GmL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Braun",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Braun",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Braun TexStyle 3 - Dampfbügeleisen, Dampfstoß 180g/min, Schwarz | FreeGlide 3D SuperCeramic-Bügelsohle, Dampf 45g/min, Präzisionsspitze, Schnellaufheizung, Wassertank 270ml, 2400W, SI3055BK",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 41.9,
+         "currency": "EUR",
+         "displayAmount": "41,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 74.9,
+          "currency": "EUR",
+          "displayAmount": "74,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 33.0,
+          "currency": "EUR",
+          "displayAmount": "33,00 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 36.64,
+         "currency": "EUR",
+         "displayAmount": "36,64 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09B6RN49H",
+    "detailPageURL": "https://www.amazon.de/dp/B09B6RN49H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21HiU9JQI4L._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JACQUELINE de YONG",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bestseller A/S",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JDYGEGGO NEW Long Pant JRS NOOS | Weiter Beinschnitt fit, Lang, Casual, Bei max. 30 grad waschen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.99,
+         "currency": "EUR",
+         "displayAmount": "15,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.0,
+          "currency": "EUR",
+          "displayAmount": "14,00 €"
+         },
+         "percentage": 47
         }
        },
        "violatesMAP": false
