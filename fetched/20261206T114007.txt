@@ -1,0 +1,695 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0F1CMWSSN",
+    "detailPageURL": "https://www.amazon.de/dp/B0F1CMWSSN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41QVxWSPESL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Leafigure",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Leafigure",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Leafigure 2er Pack Sport Leggings Damen High Waist Sporthose Damen Mit Taschen Gym Leggings Blickdicht für Sport Yoga Schwarze/Leopard SM",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.98,
+         "currency": "EUR",
+         "displayAmount": "11,98 €"
+        },
+        "pricePerUnit": {
+         "amount": 5.99,
+         "currency": "EUR",
+         "displayAmount": "5,99 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 14.99,
+          "currency": "EUR",
+          "displayAmount": "14,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.01,
+          "currency": "EUR",
+          "displayAmount": "3,01 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GYF2WHZK",
+    "detailPageURL": "https://www.amazon.de/dp/B0GYF2WHZK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51i3oQ00KpL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Acoath",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Acoath",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Acoath Insektenfänger 2,4-Zoll Mikroskop, Entdecker Set für Kinder ab 5 | Insektenfänger mit Bildschirm, Kinderlupe, Becherlupen, Forscher Set, Outdoor Spielzeug Geschenke für Kinder",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.98,
+         "currency": "EUR",
+         "displayAmount": "19,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 33.99,
+          "currency": "EUR",
+          "displayAmount": "33,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.01,
+          "currency": "EUR",
+          "displayAmount": "14,01 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F8TQ4GVB",
+    "detailPageURL": "https://www.amazon.de/dp/B0F8TQ4GVB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51o0VNxTtNL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Acoath",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Acoath",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Acoath Mikroskop für Kinder, Digitales Taschenmikroskop mit 2,0\" IPS-Bildschirm Lupe 200x Vergrößerung, 8 LED Lights Handy Kindermikroskop für Garten Spielzeug - Orange",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 31.99,
+          "currency": "EUR",
+          "displayAmount": "31,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.0,
+          "currency": "EUR",
+          "displayAmount": "12,00 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FZGD2FCN",
+    "detailPageURL": "https://www.amazon.de/dp/B0FZGD2FCN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 386,
+       "url": "https://m.media-amazon.com/images/I/41mIEXcZfrL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "A-LuGei",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "A-LuGei",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "【𝟭𝟱 𝗦𝘁ü𝗰𝗸𝗲】A-LuGei Schubladen schminktisch Organizer mit 4 Größen | 【𝗠𝗶𝗹𝗶𝘁ä𝗿𝗾𝘂𝗮𝗹𝗶𝘁ä𝘁】 Organizer Badezimmer Organizer Ordnungssystem Einsetzbar für Kosmetik, Küchen, Makeup, Büro",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-19T22:59:59Z",
+        "startTime": "2026-12-05T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.63,
+         "currency": "EUR",
+         "displayAmount": "0,63 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.99,
+          "currency": "EUR",
+          "displayAmount": "12,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.5,
+          "currency": "EUR",
+          "displayAmount": "3,50 €"
+         },
+         "percentage": 27
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FD34T1NB",
+    "detailPageURL": "https://www.amazon.de/dp/B0FD34T1NB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51JcXM+G7vL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "A-LuGei",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "A-LuGei",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "A-LuGei 【𝟮𝟴 𝗦𝘁ü𝗰𝗸𝗲】 Schubladen Make up Organizer für Schreibtisch | 【𝗠𝗶𝗹𝗶𝘁ä𝗿𝗾𝘂𝗮𝗹𝗶𝘁ä𝘁】 Organizer Badezimmer Organizer Ordnungssystem Einsetzbar für Kosmetik, Küchen, Makeup, Büro",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-19T22:59:59Z",
+        "startTime": "2026-12-05T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.85,
+         "currency": "EUR",
+         "displayAmount": "12,85 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.14,
+          "currency": "EUR",
+          "displayAmount": "7,14 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01EG5CZQQ",
+    "detailPageURL": "https://www.amazon.de/dp/B01EG5CZQQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/411Mvamaw0L._SL500_.jpg",
+       "width": 264
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "IronMaxx",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "IronMaxx",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "IronMaxx Krea7 Superalkaline Kreatin Tabletten - 90 Stück | hochdosierte 7-Komponenten-Formel | zuckerfrei",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.29,
+         "currency": "EUR",
+         "displayAmount": "26,29 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.29,
+         "currency": "EUR",
+         "displayAmount": "0,29 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.9,
+          "currency": "EUR",
+          "displayAmount": "34,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.61,
+          "currency": "EUR",
+          "displayAmount": "8,61 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 24.98,
+         "currency": "EUR",
+         "displayAmount": "24,98 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.28,
+         "currency": "EUR",
+         "displayAmount": "0,28 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.9,
+          "currency": "EUR",
+          "displayAmount": "34,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.92,
+          "currency": "EUR",
+          "displayAmount": "9,92 €"
+         },
+         "percentage": 28
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BB6Y5T2D",
+    "detailPageURL": "https://www.amazon.de/dp/B0BB6Y5T2D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 433,
+       "url": "https://m.media-amazon.com/images/I/41c0A8e3Q4L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "WELEDA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Weleda AG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Weleda Mama Schwangerschaft Body Butter mit Sheabutter | 150 ml | Babybauch-Massage Körperbutter beugt Dehnungsstreifen vor Sheabutter Kakaobutter Bio Narbenpflege Schwangerschaftspflege Mama",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.75,
+         "currency": "EUR",
+         "displayAmount": "12,75 €"
+        },
+        "pricePerUnit": {
+         "amount": 85.0,
+         "currency": "EUR",
+         "displayAmount": "85,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.95,
+          "currency": "EUR",
+          "displayAmount": "16,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.2,
+          "currency": "EUR",
+          "displayAmount": "4,20 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 12.11,
+         "currency": "EUR",
+         "displayAmount": "12,11 €"
+        },
+        "pricePerUnit": {
+         "amount": 80.73,
+         "currency": "EUR",
+         "displayAmount": "80,73 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.95,
+          "currency": "EUR",
+          "displayAmount": "16,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.84,
+          "currency": "EUR",
+          "displayAmount": "4,84 €"
+         },
+         "percentage": 29
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C34RZ84M",
+    "detailPageURL": "https://www.amazon.de/dp/B0C34RZ84M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51A3Q0Ug+dL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Play-Doh",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Hasbro",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Play-Doh Wilder Friseur Spielset mit 6 Dosen, Rollenspielzeug, kreatives Spielzeug für Mädchen und Jungen ab 3 Jahren",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 22.99,
+          "currency": "EUR",
+          "displayAmount": "22,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.0,
+          "currency": "EUR",
+          "displayAmount": "8,00 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F1WZ3QRM",
+    "detailPageURL": "https://www.amazon.de/dp/B0F1WZ3QRM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21mZpF+97DL._SL500_.jpg",
+       "width": 346
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Damen Vl Court Bold Shoes, Blush Pink/Off White/Gum 3, 39 1/3 EU | Farbenfroh, bequem und nachhaltig – Adidas Plateau Sneaker für Damen.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 39.9,
+         "currency": "EUR",
+         "displayAmount": "39,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 80.0,
+          "currency": "EUR",
+          "displayAmount": "80,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 40.1,
+          "currency": "EUR",
+          "displayAmount": "40,10 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

@@ -1,21 +1,15 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B089SVWWWC is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B08LN45JJP",
-    "detailPageURL": "https://www.amazon.de/dp/B08LN45JJP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F1CMWSSN",
+    "detailPageURL": "https://www.amazon.de/dp/B0F1CMWSSN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/61yBT4l1chL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41QVxWSPESL._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,402 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "JOLLY",
+       "displayValue": "Leafigure",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Brevillier - Urban & Sachs GmbH & Co KG",
+       "displayValue": "Leafigure",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Jolly Superstick Crazy Farbstifte 24 Stifte mit 48 Farben",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 17.79,
-         "currency": "EUR",
-         "displayAmount": "17,79 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.74,
-         "currency": "EUR",
-         "displayAmount": "0,74 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 25.99,
-          "currency": "EUR",
-          "displayAmount": "25,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.2,
-          "currency": "EUR",
-          "displayAmount": "8,20 €"
-         },
-         "percentage": 32
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 17.79,
-         "currency": "EUR",
-         "displayAmount": "17,79 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.74,
-         "currency": "EUR",
-         "displayAmount": "0,74 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 25.99,
-          "currency": "EUR",
-          "displayAmount": "25,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.2,
-          "currency": "EUR",
-          "displayAmount": "8,20 €"
-         },
-         "percentage": 32
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0037KHXHS",
-    "detailPageURL": "https://www.amazon.de/dp/B0037KHXHS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/413btC2XWOL._SL500_.jpg",
-       "width": 400
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Dr. Wolz",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Dr. Wolz Zell GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Darmflora plus select Kapseln 20 stk",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.42,
-         "currency": "EUR",
-         "displayAmount": "7,42 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.37,
-         "currency": "EUR",
-         "displayAmount": "0,37 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 10.9,
-          "currency": "EUR",
-          "displayAmount": "10,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.48,
-          "currency": "EUR",
-          "displayAmount": "3,48 €"
-         },
-         "percentage": 32
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 7.05,
-         "currency": "EUR",
-         "displayAmount": "7,05 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.35,
-         "currency": "EUR",
-         "displayAmount": "0,35 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 10.9,
-          "currency": "EUR",
-          "displayAmount": "10,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.85,
-          "currency": "EUR",
-          "displayAmount": "3,85 €"
-         },
-         "percentage": 35
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H9LVZZV1",
-    "detailPageURL": "https://www.amazon.de/dp/B0H9LVZZV1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31OmBEu49ZL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bosch",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bosch",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bosch OneFlow Nass-Trockensauger, Serie 4, BHF41WS, Weiß | Kraftvoller kabelloser 2-in-1 Hartbodenreiniger mit Saug- und Wischfunktion, Selbstreinigend, Anti-Haarverwicklung",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 399.0,
-         "currency": "EUR",
-         "displayAmount": "399,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 599.0,
-          "currency": "EUR",
-          "displayAmount": "599,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 200.0,
-          "currency": "EUR",
-          "displayAmount": "200,00 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 284.58,
-         "currency": "EUR",
-         "displayAmount": "284,58 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0G48MXPKJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0G48MXPKJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/314R6rSOABL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Calvin Klein",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Coty Beauty Germany GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Calvin Klein CK One Night Essence Parfum Intense 50ml | Ein ambrierter, moschusartiger Unisex-Duft mit Iris, Kardamom, Patschuli, Wildleder und Sandelholz, intensiver Abendduft.",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 44.95,
-         "currency": "EUR",
-         "displayAmount": "44,95 €"
-        },
-        "pricePerUnit": {
-         "amount": 449.5,
-         "currency": "EUR",
-         "displayAmount": "449,50 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 73.0,
-          "currency": "EUR",
-          "displayAmount": "73,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 28.05,
-          "currency": "EUR",
-          "displayAmount": "28,05 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 44.95,
-         "currency": "EUR",
-         "displayAmount": "44,95 €"
-        },
-        "pricePerUnit": {
-         "amount": 449.5,
-         "currency": "EUR",
-         "displayAmount": "449,50 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 73.0,
-          "currency": "EUR",
-          "displayAmount": "73,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 28.05,
-          "currency": "EUR",
-          "displayAmount": "28,05 €"
-         },
-         "percentage": 38
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B095Z22QV2",
-    "detailPageURL": "https://www.amazon.de/dp/B095Z22QV2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Z6YpEEXML._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bestron",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bestron",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bestron Poffertjes Maker im Retro Design, Mini Crepe's, Holländische Spezialität, Pfannkuchenautomat mit Antihaftbeschichtung & Kontrollleuchte, Sweet Dreams, Farbe: Mint",
+      "displayValue": "Leafigure 2er Pack Sport Leggings Damen High Waist Sporthose Damen Mit Taschen Gym Leggings Blickdicht für Sport Yoga Schwarze/Leopard SM",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -430,31 +40,36 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-12-01T15:45:00Z"
+        "startTime": "2026-11-30T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 16.99,
+         "amount": 11.98,
          "currency": "EUR",
-         "displayAmount": "16,99 €"
+         "displayAmount": "11,98 €"
+        },
+        "pricePerUnit": {
+         "amount": 5.99,
+         "currency": "EUR",
+         "displayAmount": "5,99 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 26.99,
+          "amount": 14.99,
           "currency": "EUR",
-          "displayAmount": "26,99 €"
+          "displayAmount": "14,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.0,
+          "amount": 3.01,
           "currency": "EUR",
-          "displayAmount": "10,00 €"
+          "displayAmount": "3,01 €"
          },
-         "percentage": 37
+         "percentage": 20
         }
        },
        "violatesMAP": false
@@ -463,13 +78,498 @@ HTTP 200
     }
    },
    {
-    "asin": "B0DNGBHK93",
-    "detailPageURL": "https://www.amazon.de/dp/B0DNGBHK93?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GYF2WHZK",
+    "detailPageURL": "https://www.amazon.de/dp/B0GYF2WHZK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51KJoR3BBlL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51i3oQ00KpL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Acoath",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Acoath",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Acoath Insektenfänger 2,4-Zoll Mikroskop, Entdecker Set für Kinder ab 5 | Insektenfänger mit Bildschirm, Kinderlupe, Becherlupen, Forscher Set, Outdoor Spielzeug Geschenke für Kinder",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.98,
+         "currency": "EUR",
+         "displayAmount": "19,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 33.99,
+          "currency": "EUR",
+          "displayAmount": "33,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.01,
+          "currency": "EUR",
+          "displayAmount": "14,01 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F8TQ4GVB",
+    "detailPageURL": "https://www.amazon.de/dp/B0F8TQ4GVB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51o0VNxTtNL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Acoath",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Acoath",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Acoath Mikroskop für Kinder, Digitales Taschenmikroskop mit 2,0\" IPS-Bildschirm Lupe 200x Vergrößerung, 8 LED Lights Handy Kindermikroskop für Garten Spielzeug - Orange",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 31.99,
+          "currency": "EUR",
+          "displayAmount": "31,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.0,
+          "currency": "EUR",
+          "displayAmount": "12,00 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FZGD2FCN",
+    "detailPageURL": "https://www.amazon.de/dp/B0FZGD2FCN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 386,
+       "url": "https://m.media-amazon.com/images/I/41mIEXcZfrL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "A-LuGei",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "A-LuGei",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "【𝟭𝟱 𝗦𝘁ü𝗰𝗸𝗲】A-LuGei Schubladen schminktisch Organizer mit 4 Größen | 【𝗠𝗶𝗹𝗶𝘁ä𝗿𝗾𝘂𝗮𝗹𝗶𝘁ä𝘁】 Organizer Badezimmer Organizer Ordnungssystem Einsetzbar für Kosmetik, Küchen, Makeup, Büro",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-19T22:59:59Z",
+        "startTime": "2026-12-05T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.63,
+         "currency": "EUR",
+         "displayAmount": "0,63 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.99,
+          "currency": "EUR",
+          "displayAmount": "12,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.5,
+          "currency": "EUR",
+          "displayAmount": "3,50 €"
+         },
+         "percentage": 27
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FD34T1NB",
+    "detailPageURL": "https://www.amazon.de/dp/B0FD34T1NB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51JcXM+G7vL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "A-LuGei",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "A-LuGei",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "A-LuGei 【𝟮𝟴 𝗦𝘁ü𝗰𝗸𝗲】 Schubladen Make up Organizer für Schreibtisch | 【𝗠𝗶𝗹𝗶𝘁ä𝗿𝗾𝘂𝗮𝗹𝗶𝘁ä𝘁】 Organizer Badezimmer Organizer Ordnungssystem Einsetzbar für Kosmetik, Küchen, Makeup, Büro",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-19T22:59:59Z",
+        "startTime": "2026-12-05T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.85,
+         "currency": "EUR",
+         "displayAmount": "12,85 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.14,
+          "currency": "EUR",
+          "displayAmount": "7,14 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01EG5CZQQ",
+    "detailPageURL": "https://www.amazon.de/dp/B01EG5CZQQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/411Mvamaw0L._SL500_.jpg",
+       "width": 264
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "IronMaxx",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "IronMaxx",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "IronMaxx Krea7 Superalkaline Kreatin Tabletten - 90 Stück | hochdosierte 7-Komponenten-Formel | zuckerfrei",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.29,
+         "currency": "EUR",
+         "displayAmount": "26,29 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.29,
+         "currency": "EUR",
+         "displayAmount": "0,29 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.9,
+          "currency": "EUR",
+          "displayAmount": "34,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.61,
+          "currency": "EUR",
+          "displayAmount": "8,61 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 24.98,
+         "currency": "EUR",
+         "displayAmount": "24,98 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.28,
+         "currency": "EUR",
+         "displayAmount": "0,28 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.9,
+          "currency": "EUR",
+          "displayAmount": "34,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.92,
+          "currency": "EUR",
+          "displayAmount": "9,92 €"
+         },
+         "percentage": 28
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BB6Y5T2D",
+    "detailPageURL": "https://www.amazon.de/dp/B0BB6Y5T2D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 433,
+       "url": "https://m.media-amazon.com/images/I/41c0A8e3Q4L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "WELEDA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Weleda AG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Weleda Mama Schwangerschaft Body Butter mit Sheabutter | 150 ml | Babybauch-Massage Körperbutter beugt Dehnungsstreifen vor Sheabutter Kakaobutter Bio Narbenpflege Schwangerschaftspflege Mama",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.75,
+         "currency": "EUR",
+         "displayAmount": "12,75 €"
+        },
+        "pricePerUnit": {
+         "amount": 85.0,
+         "currency": "EUR",
+         "displayAmount": "85,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.95,
+          "currency": "EUR",
+          "displayAmount": "16,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.2,
+          "currency": "EUR",
+          "displayAmount": "4,20 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 12.11,
+         "currency": "EUR",
+         "displayAmount": "12,11 €"
+        },
+        "pricePerUnit": {
+         "amount": 80.73,
+         "currency": "EUR",
+         "displayAmount": "80,73 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.95,
+          "currency": "EUR",
+          "displayAmount": "16,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.84,
+          "currency": "EUR",
+          "displayAmount": "4,84 €"
+         },
+         "percentage": 29
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C34RZ84M",
+    "detailPageURL": "https://www.amazon.de/dp/B0C34RZ84M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51A3Q0Ug+dL._SL500_.jpg",
        "width": 500
       }
      }
@@ -488,7 +588,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Play-Doh Bunte Konditorei mit Spielzeug-Ofen, Werkzeugen, Accessoires und 11 Dosen Knetmasse zum Formen, Backen und Dekorieren, Bastel-Set für Mädchen und Jungen ab 4 Jahren",
+      "displayValue": "Play-Doh Wilder Friseur Spielset mit 6 Dosen, Rollenspielzeug, kreatives Spielzeug für Mädchen und Jungen ab 3 Jahren",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -496,76 +596,6 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 24.99,
-         "currency": "EUR",
-         "displayAmount": "24,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.99,
-          "currency": "EUR",
-          "displayAmount": "34,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
-         },
-         "percentage": 29
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CRL94ZY9",
-    "detailPageURL": "https://www.amazon.de/dp/B0CRL94ZY9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 495,
-       "url": "https://m.media-amazon.com/images/I/41FD6su55yL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bestron",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bestron Nederland BV",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bestron Mini-Waffeleisen für klassische Waffeln, kleiner Waffelmaker mit Antihaftbeschichtung, für Kindergeburtstage, Familienfeiern, Ostern oder Weihnachten, Satin Collection, Farbe: Hellbeige",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-12-01T15:45:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
@@ -575,20 +605,20 @@ HTTP 200
         },
         "savingBasis": {
          "money": {
-          "amount": 18.99,
+          "amount": 22.99,
           "currency": "EUR",
-          "displayAmount": "18,99 €"
+          "displayAmount": "22,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.0,
+          "amount": 8.0,
           "currency": "EUR",
-          "displayAmount": "4,00 €"
+          "displayAmount": "8,00 €"
          },
-         "percentage": 21
+         "percentage": 35
         }
        },
        "violatesMAP": false
@@ -597,32 +627,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0BG75RX3C",
-    "detailPageURL": "https://www.amazon.de/dp/B0BG75RX3C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F1WZ3QRM",
+    "detailPageURL": "https://www.amazon.de/dp/B0F1WZ3QRM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Kyd8PO-TL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/21mZpF+97DL._SL500_.jpg",
+       "width": 346
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Leafigure",
+       "displayValue": "adidas",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Leafigure",
+       "displayValue": "adidas",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Leafigure High Waist Leggings für Damen Blickdicht für Sport Gym Yoga XXL | Extrem Weich，4-Wege-Stretch，Nicht Durchsichtig，sportleggins damen lang",
+      "displayValue": "adidas Damen Vl Court Bold Shoes, Blush Pink/Off White/Gum 3, 39 1/3 EU | Farbenfroh, bequem und nachhaltig – Adidas Plateau Sneaker für Damen.",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -630,105 +660,29 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 6.79,
+         "amount": 39.9,
          "currency": "EUR",
-         "displayAmount": "6,79 €"
+         "displayAmount": "39,90 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 9.99,
+          "amount": 80.0,
           "currency": "EUR",
-          "displayAmount": "9,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.2,
-          "currency": "EUR",
-          "displayAmount": "3,20 €"
-         },
-         "percentage": 32
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H6BFZKLQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6BFZKLQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31SEgs3zPrL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Leafigure",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Leafigure",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Leafigure Jogginghose Damen mit Zugband und Taschen | Geradeschnitt Baggy Sporthose Freizeithose für Training Yoga Alltag",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.33,
-         "currency": "EUR",
-         "displayAmount": "9,33 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 14.99,
-          "currency": "EUR",
-          "displayAmount": "14,99 €"
+          "displayAmount": "80,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.66,
+          "amount": 40.1,
           "currency": "EUR",
-          "displayAmount": "5,66 €"
+          "displayAmount": "40,10 €"
          },
-         "percentage": 38
+         "percentage": 50
         }
        },
        "violatesMAP": false
