@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0F17DWP1T",
-    "detailPageURL": "https://www.amazon.de/dp/B0F17DWP1T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GHP2Q3HC",
+    "detailPageURL": "https://www.amazon.de/dp/B0GHP2Q3HC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41emCw5UxcL._SL500_.jpg",
-       "width": 338
+       "url": "https://m.media-amazon.com/images/I/41E19ash-aL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bloom Naturals Beauty Supplements",
+       "displayValue": "Vihado",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Supplement Hub GmbH",
+       "displayValue": "Vihado",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "MSM Kapseln hochdosiert – 400 Tabletten – 2000 mg pro Tag + Vitamin C | Mit natürlichem Vitamin C – vegan, abgefüllt in Deutschland, laborgeprüft",
+      "displayValue": "Vihado Lysin Tabletten, 365 vegane Tabletten, 800 mg L-Lysin | Jahresvorrat, hochdosiert, fermentiertes L Lysin HCL",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -36,67 +36,79 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-18T22:59:59Z",
+        "startTime": "2026-12-04T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.95,
+         "amount": 10.78,
          "currency": "EUR",
-         "displayAmount": "14,95 €"
+         "displayAmount": "10,78 €"
         },
         "pricePerUnit": {
-         "amount": 36.55,
+         "amount": 25.68,
          "currency": "EUR",
-         "displayAmount": "36,55 € / kg"
+         "displayAmount": "25,68 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.95,
+          "amount": 17.9,
           "currency": "EUR",
-          "displayAmount": "17,95 €"
+          "displayAmount": "17,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.0,
+          "amount": 7.12,
           "currency": "EUR",
-          "displayAmount": "3,00 €"
+          "displayAmount": "7,12 €"
          },
-         "percentage": 17
+         "percentage": 40
         }
        },
        "violatesMAP": false
       },
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-18T22:59:59Z",
+        "startTime": "2026-12-04T23:00:00Z"
+       },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 13.45,
+         "amount": 10.24,
          "currency": "EUR",
-         "displayAmount": "13,45 €"
+         "displayAmount": "10,24 €"
         },
         "pricePerUnit": {
-         "amount": 32.89,
+         "amount": 24.39,
          "currency": "EUR",
-         "displayAmount": "32,89 € / kg"
+         "displayAmount": "24,39 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.95,
+          "amount": 17.9,
           "currency": "EUR",
-          "displayAmount": "17,95 €"
+          "displayAmount": "17,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.5,
+          "amount": 7.66,
           "currency": "EUR",
-          "displayAmount": "4,50 €"
+          "displayAmount": "7,66 €"
          },
-         "percentage": 25
+         "percentage": 43
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -106,32 +118,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0F59S9JX7",
-    "detailPageURL": "https://www.amazon.de/dp/B0F59S9JX7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BH4JC2S5",
+    "detailPageURL": "https://www.amazon.de/dp/B0BH4JC2S5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41d08+Xdw9L._SL500_.jpg",
-       "width": 351
+       "url": "https://m.media-amazon.com/images/I/41ki-n0BE+L._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bloom Naturals Beauty Supplements",
+       "displayValue": "Belkin",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Supplement Hub GmbH",
+       "displayValue": "Belkin",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Vitamin B Komplex hochdosiert – 365 Tabletten - 100% Tagesbedarf | Mit 8 B-Vitaminen (B1, B2, B3, B5, B6, B7, B9, B12) Cholin & Myo-Inositol – vegan, abgefüllt in Deutschland, laborgeprüft",
+      "displayValue": "Belkin Sound Form Mini On-Ear-Kopfhörer mit Kabel für Kinder, Mit integriertem Mikrofon für die Schule, Für Reisen, Zum Spielen, Für Geräte mit 3,5-mm-Klinkenanschluss, Rosa, One Size",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -139,69 +151,151 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-06T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.99,
+         "amount": 12.99,
          "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 109.78,
-         "currency": "EUR",
-         "displayAmount": "109,78 € / kg"
+         "displayAmount": "12,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 12.95,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "12,95 €"
+          "displayAmount": "19,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 2.96,
+          "amount": 7.0,
           "currency": "EUR",
-          "displayAmount": "2,96 €"
+          "displayAmount": "7,00 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H9Z39X2K",
+    "detailPageURL": "https://www.amazon.de/dp/B0H9Z39X2K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51wVVpt2xWL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Biscoff",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Lotus Bakeries",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Lotus Biscoff Doppelkekse Mixbox | 3 Sorten | 16 Packungen x 55g (880g) | 5 x Biscoff-Creme, 5 x Schokoladen- und 6 x Vanillegeschmack | Nur Natürliche Inhaltsstoffe | Ohne Farbstoffe",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-09T22:59:59Z",
+        "startTime": "2026-11-25T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.99,
+         "currency": "EUR",
+         "displayAmount": "10,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 12.49,
+         "currency": "EUR",
+         "displayAmount": "12,49 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.49,
+          "currency": "EUR",
+          "displayAmount": "13,49 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.5,
+          "currency": "EUR",
+          "displayAmount": "2,50 €"
+         },
+         "percentage": 19
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-09T22:59:59Z",
+        "startTime": "2026-11-25T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 10.44,
+         "currency": "EUR",
+         "displayAmount": "10,44 €"
+        },
+        "pricePerUnit": {
+         "amount": 11.86,
+         "currency": "EUR",
+         "displayAmount": "11,86 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.49,
+          "currency": "EUR",
+          "displayAmount": "13,49 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.05,
+          "currency": "EUR",
+          "displayAmount": "3,05 €"
          },
          "percentage": 23
         }
        },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 8.99,
-         "currency": "EUR",
-         "displayAmount": "8,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 98.79,
-         "currency": "EUR",
-         "displayAmount": "98,79 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 12.95,
-          "currency": "EUR",
-          "displayAmount": "12,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.96,
-          "currency": "EUR",
-          "displayAmount": "3,96 €"
-         },
-         "percentage": 31
-        }
-       },
        "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
@@ -209,32 +303,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0DZ3JPB83",
-    "detailPageURL": "https://www.amazon.de/dp/B0DZ3JPB83?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H62SDLC1",
+    "detailPageURL": "https://www.amazon.de/dp/B0H62SDLC1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41tCpmEz2kL._SL500_.jpg",
-       "width": 338
+       "height": 355,
+       "url": "https://m.media-amazon.com/images/I/41XONUCCGHL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bloom Naturals Beauty Supplements",
+       "displayValue": "Cadbury",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Supplement Hub GmbH",
+       "displayValue": "Mondelez",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Zink Tabletten hochdosiert 25 mg – 400 Tabletten | Mit Zink-Bisglycinat – vegan, abgefüllt in Deutschland, laborgeprüft",
+      "displayValue": "Cadbury Biscoff Schokoladenkugeln mit Füllung, 100,5 g (1er-Packung) | Pralinen mit reichhaltigem Schokoladen- und Biscoff-Geschmack, ideal zum Verschenken und als Weihnachtsleckerei.",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -245,99 +339,65 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 6.95,
+         "amount": 13.99,
          "currency": "EUR",
-         "displayAmount": "6,95 €"
+         "displayAmount": "13,99 €"
         },
         "pricePerUnit": {
-         "amount": 78.98,
+         "amount": 139.2,
          "currency": "EUR",
-         "displayAmount": "78,98 € / kg"
+         "displayAmount": "139,20 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 9.95,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "9,95 €"
+          "displayAmount": "19,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.0,
+          "amount": 6.0,
           "currency": "EUR",
-          "displayAmount": "3,00 €"
+          "displayAmount": "6,00 €"
          },
          "percentage": 30
         }
        },
        "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 6.25,
-         "currency": "EUR",
-         "displayAmount": "6,25 €"
-        },
-        "pricePerUnit": {
-         "amount": 71.02,
-         "currency": "EUR",
-         "displayAmount": "71,02 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 9.95,
-          "currency": "EUR",
-          "displayAmount": "9,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.7,
-          "currency": "EUR",
-          "displayAmount": "3,70 €"
-         },
-         "percentage": 37
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0DH3KQN49",
-    "detailPageURL": "https://www.amazon.de/dp/B0DH3KQN49?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GVQMQY3W",
+    "detailPageURL": "https://www.amazon.de/dp/B0GVQMQY3W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41VSJrsRGzL._SL500_.jpg",
-       "width": 362
+       "url": "https://m.media-amazon.com/images/I/31TVETPsGXL._SL500_.jpg",
+       "width": 400
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "ProNatural Pharma",
+       "displayValue": "Acer",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ProNatural Pharma",
+       "displayValue": "BIWIN",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Omega 3 2000 mg ProNatural Pharma | 240 Kapseln | Hohe Konzentration von 660 mg EPA und 440 mg DHA | 4 Monate",
+      "displayValue": "Acer MSC100 Micro SD Karte 64GB, UHS-I U3 V30 A1 C10 Speicherkarte, Lesegeschwindigkeit bis zu 100 MB/s, 4K-UHD-Videoaufzeichnung für Dashcam/Überwachungskamera/Smartphone/Tablet",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -345,176 +405,51 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-17T22:59:59Z",
+        "percentClaimed": 27,
+        "startTime": "2026-12-03T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.97,
+         "amount": 13.99,
          "currency": "EUR",
-         "displayAmount": "12,97 €"
+         "displayAmount": "13,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.95,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "17,95 €"
+          "displayAmount": "19,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.98,
+          "amount": 6.0,
           "currency": "EUR",
-          "displayAmount": "4,98 €"
+          "displayAmount": "6,00 €"
          },
-         "percentage": 28
+         "percentage": 30
         }
        },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 12.32,
-         "currency": "EUR",
-         "displayAmount": "12,32 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 17.95,
-          "currency": "EUR",
-          "displayAmount": "17,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.63,
-          "currency": "EUR",
-          "displayAmount": "5,63 €"
-         },
-         "percentage": 31
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0F1N2V6NY",
-    "detailPageURL": "https://www.amazon.de/dp/B0F1N2V6NY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B082KV7S69",
+    "detailPageURL": "https://www.amazon.de/dp/B082KV7S69?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41hV1AAQvAL._SL500_.jpg",
-       "width": 338
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bloom Naturals Beauty Supplements",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Supplement Hub GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Omega 3 hochdosiert – 400 Kapseln – 2000 mg Fischöl pro Tag | EPA 360 mg & DHA 240 mg pro Tagesportion – abgefüllt in Deutschland, laborgeprüft",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 22.9,
-         "currency": "EUR",
-         "displayAmount": "22,90 €"
-        },
-        "pricePerUnit": {
-         "amount": 42.57,
-         "currency": "EUR",
-         "displayAmount": "42,57 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 27.99,
-          "currency": "EUR",
-          "displayAmount": "27,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.09,
-          "currency": "EUR",
-          "displayAmount": "5,09 €"
-         },
-         "percentage": 18
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 20.61,
-         "currency": "EUR",
-         "displayAmount": "20,61 €"
-        },
-        "pricePerUnit": {
-         "amount": 38.31,
-         "currency": "EUR",
-         "displayAmount": "38,31 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 27.99,
-          "currency": "EUR",
-          "displayAmount": "27,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.38,
-          "currency": "EUR",
-          "displayAmount": "7,38 €"
-         },
-         "percentage": 26
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07NYQK696",
-    "detailPageURL": "https://www.amazon.de/dp/B07NYQK696?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/4110wQNqpAL._SL500_.jpg",
+       "height": 419,
+       "url": "https://m.media-amazon.com/images/I/41gl5tvWETL._SL500_.jpg",
        "width": 500
       }
      }
@@ -522,18 +457,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "White Omega",
+       "displayValue": "Acer",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Cellavent Healthcare GmbH",
+       "displayValue": "Acer",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Omega 3 Kinder - 518mg Fischöl: 293mg DHA & 173mg EPA - zuckerfrei, geschmacksneutral, leicht zu schlucken - Vergleichssieger 2025 - Omega 3 Kids Fischöl Kapseln - White Omega Kids, 90 Mini Pearlz",
+      "displayValue": "Acer Nitro VG270UP6 Gaming Monitor 27 Zoll (68,6 cm ) WQHD, 144Hz | 27 Zoll (68,6 cm Bildschirm) WQHD, 144Hz, 1ms(VRB), HDMI 2.0, DP 1.4, FreeSync, 90% DCI-P3, VESA",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -541,66 +476,50 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 16.89,
+         "amount": 115.0,
          "currency": "EUR",
-         "displayAmount": "16,89 €"
-        },
-        "pricePerUnit": {
-         "amount": 187.67,
-         "currency": "EUR",
-         "displayAmount": "187,67 € / kg"
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 15.2,
-         "currency": "EUR",
-         "displayAmount": "15,20 €"
-        },
-        "pricePerUnit": {
-         "amount": 168.89,
-         "currency": "EUR",
-         "displayAmount": "168,89 € / kg"
+         "displayAmount": "115,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 16.89,
+          "amount": 168.0,
           "currency": "EUR",
-          "displayAmount": "16,89 €"
+          "displayAmount": "168,00 €"
          },
          "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "Einmaliger Preis:"
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 1.69,
+          "amount": 53.0,
           "currency": "EUR",
-          "displayAmount": "1,69 €"
+          "displayAmount": "53,00 €"
          },
-         "percentage": 10
+         "percentage": 32
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0HFR415H1",
-    "detailPageURL": "https://www.amazon.de/dp/B0HFR415H1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FRS9974Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0FRS9974Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51oQosHp5TL._SL500_.jpg",
+       "height": 444,
+       "url": "https://m.media-amazon.com/images/I/41h4Idb3EsL._SL500_.jpg",
        "width": 500
       }
      }
@@ -608,18 +527,158 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "TUZELIYA",
+       "displayValue": "Acer",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "shenzhenshi luchenkeji youxiangongsi",
+       "displayValue": "Acer",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "TUZELIYA Mama Geschenke, Geburtstagsgeschenk für Mama | Weihnachtsgeschenke Mama, 7-teiliges Beinhaltet Schürze, Tasse, Grußkarte, Socken, Badetücher und Handtuch, Mutter Geschenke",
+      "displayValue": "Acer Predator XB253QF3 Gaming Monitor 25 Zoll (62,2 cm) Full HD, 320Hz ium | 25 Zoll (62,2 cm Bildschirm) Full HD, 320Hz, 1ms(VRB), HDMI 2.0, DP 1.4, höhenverstellbar, Pivot, VESA",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 128.94,
+         "currency": "EUR",
+         "displayAmount": "128,94 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 198.0,
+          "currency": "EUR",
+          "displayAmount": "198,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 69.06,
+          "currency": "EUR",
+          "displayAmount": "69,06 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HQN8M77D",
+    "detailPageURL": "https://www.amazon.de/dp/B0HQN8M77D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51856smIUlL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "lenbest",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "lenbest",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "lenbest Air Power Fußball LED Schwebender Ball Fliegender Ball | Indoor Fußball Kinder Spielzeug Geschenk Jungen Mädchen 3 4 5 6 7 8 9 10 Jahre Geburtstag Weihnachten",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.99,
+         "currency": "EUR",
+         "displayAmount": "15,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.0,
+          "currency": "EUR",
+          "displayAmount": "14,00 €"
+         },
+         "percentage": 47
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0G4GL45HP",
+    "detailPageURL": "https://www.amazon.de/dp/B0G4GL45HP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/4144E8nRYJL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MATEIN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "MATEIN",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MATEIN Handgepäck Rucksack 40x30x20 Für Ryanair, Rucksack Damen, Pfauengrün | Tagesrucksack Elegant, Rucksacktasche Modern, Reiserucksack mit Laptopfach, Travel Backpack für Alltag, Uni und Kurzreisen",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -636,97 +695,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.99,
+         "amount": 17.99,
          "currency": "EUR",
-         "displayAmount": "19,99 €"
+         "displayAmount": "17,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.99,
+          "amount": 24.99,
           "currency": "EUR",
-          "displayAmount": "29,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07TSSKFNT",
-    "detailPageURL": "https://www.amazon.de/dp/B07TSSKFNT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Dy1kVQ1fL._SL500_.jpg",
-       "width": 346
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Mister Tee",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Mister Tee",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Mister Tee Jungen Kids Pray Tee T-Shirt, Schwarz (Black 00007), 158-164",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-05T23:00:00Z",
-        "percentClaimed": 25,
-        "startTime": "2026-11-29T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.0,
-         "currency": "EUR",
-         "displayAmount": "9,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 16.9,
-          "currency": "EUR",
-          "displayAmount": "16,90 €"
+          "displayAmount": "24,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.9,
+          "amount": 7.0,
           "currency": "EUR",
-          "displayAmount": "7,90 €"
+          "displayAmount": "7,00 €"
          },
-         "percentage": 47
+         "percentage": 28
         }
        },
        "violatesMAP": false
