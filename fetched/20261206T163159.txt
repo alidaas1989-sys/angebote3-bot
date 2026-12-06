@@ -1,0 +1,142 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B07Z8Y4PLQ",
+    "detailPageURL": "https://www.amazon.de/dp/B07Z8Y4PLQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31U2c3US0iL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "TACVASEN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "TACVASEN-EU",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "TACVASEN Winterjacke Herren Cargo Arbeitsjacke Warme Übergangsjacke | Baumwolle Gefüttert Vintage Herrenjacke Casual Outdoor Windbreaker Jacke Lang Blouson Für Männer Schwarz L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 45.79,
+         "currency": "EUR",
+         "displayAmount": "45,79 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 76.98,
+          "currency": "EUR",
+          "displayAmount": "76,98 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 31.19,
+          "currency": "EUR",
+          "displayAmount": "31,19 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H7XQ1FQM",
+    "detailPageURL": "https://www.amazon.de/dp/B0H7XQ1FQM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31Ns45A9rYL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tuopuda",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tuopuda",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tuopuda Winterjacke Damen Lang Steppjacke Wasserabweisend Warm Pufferjacke | Mit Stehkragen, Warm Wattiert, Lockerer Schnitt, SBS-Zip, Zip-Taschen, Innentasche, Alltag & Pendeln(GY,M)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-11T22:59:59Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-04T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 42.99,
+         "currency": "EUR",
+         "displayAmount": "42,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 55.99,
+          "currency": "EUR",
+          "displayAmount": "55,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.0,
+          "currency": "EUR",
+          "displayAmount": "13,00 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
