@@ -3,498 +3,14 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B07VPPGKZM",
-    "detailPageURL": "https://www.amazon.de/dp/B07VPPGKZM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B082KV7S69",
+    "detailPageURL": "https://www.amazon.de/dp/B082KV7S69?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41wzVGk7v-L._SL500_.jpg",
+       "height": 419,
+       "url": "https://m.media-amazon.com/images/I/41gl5tvWETL._SL500_.jpg",
        "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PURE GOLD",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Pure Gold",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Pure Gold Manuka Honig MGO 300+ 500 g, roh, aus Neuseeland, laborgeprüft | Unpasteurisiert, per GPS rückverfolgbar bis zum Bienenstock, MPI-Kriterien erfüllt, ohne Zusatzstoffe",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-15T22:59:59Z",
-        "startTime": "2026-12-01T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 24.53,
-         "currency": "EUR",
-         "displayAmount": "24,53 €"
-        },
-        "pricePerUnit": {
-         "amount": 49.06,
-         "currency": "EUR",
-         "displayAmount": "49,06 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 28.88,
-          "currency": "EUR",
-          "displayAmount": "28,88 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.35,
-          "currency": "EUR",
-          "displayAmount": "4,35 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-15T22:59:59Z",
-        "startTime": "2026-12-01T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 23.3,
-         "currency": "EUR",
-         "displayAmount": "23,30 €"
-        },
-        "pricePerUnit": {
-         "amount": 46.6,
-         "currency": "EUR",
-         "displayAmount": "46,60 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 28.88,
-          "currency": "EUR",
-          "displayAmount": "28,88 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.58,
-          "currency": "EUR",
-          "displayAmount": "5,58 €"
-         },
-         "percentage": 19
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GHP2Q3HC",
-    "detailPageURL": "https://www.amazon.de/dp/B0GHP2Q3HC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41E19ash-aL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Vihado",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Vihado",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Vihado Lysin Tabletten, 365 vegane Tabletten, 800 mg L-Lysin | Jahresvorrat, hochdosiert, fermentiertes L Lysin HCL",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-18T22:59:59Z",
-        "startTime": "2026-12-04T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 10.78,
-         "currency": "EUR",
-         "displayAmount": "10,78 €"
-        },
-        "pricePerUnit": {
-         "amount": 25.68,
-         "currency": "EUR",
-         "displayAmount": "25,68 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 17.9,
-          "currency": "EUR",
-          "displayAmount": "17,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.12,
-          "currency": "EUR",
-          "displayAmount": "7,12 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-18T22:59:59Z",
-        "startTime": "2026-12-04T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 10.24,
-         "currency": "EUR",
-         "displayAmount": "10,24 €"
-        },
-        "pricePerUnit": {
-         "amount": 24.39,
-         "currency": "EUR",
-         "displayAmount": "24,39 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 17.9,
-          "currency": "EUR",
-          "displayAmount": "17,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.66,
-          "currency": "EUR",
-          "displayAmount": "7,66 €"
-         },
-         "percentage": 43
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BH4JC2S5",
-    "detailPageURL": "https://www.amazon.de/dp/B0BH4JC2S5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41ki-n0BE+L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Belkin",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Belkin",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Belkin Sound Form Mini On-Ear-Kopfhörer mit Kabel für Kinder, Mit integriertem Mikrofon für die Schule, Für Reisen, Zum Spielen, Für Geräte mit 3,5-mm-Klinkenanschluss, Rosa, One Size",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-06T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.99,
-         "currency": "EUR",
-         "displayAmount": "12,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.0,
-          "currency": "EUR",
-          "displayAmount": "7,00 €"
-         },
-         "percentage": 35
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H9Z39X2K",
-    "detailPageURL": "https://www.amazon.de/dp/B0H9Z39X2K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51wVVpt2xWL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Biscoff",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Lotus Bakeries",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Lotus Biscoff Doppelkekse Mixbox | 3 Sorten | 16 Packungen x 55g (880g) | 5 x Biscoff-Creme, 5 x Schokoladen- und 6 x Vanillegeschmack | Nur Natürliche Inhaltsstoffe | Ohne Farbstoffe",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-09T22:59:59Z",
-        "startTime": "2026-11-25T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 10.99,
-         "currency": "EUR",
-         "displayAmount": "10,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 12.49,
-         "currency": "EUR",
-         "displayAmount": "12,49 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 13.49,
-          "currency": "EUR",
-          "displayAmount": "13,49 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 2.5,
-          "currency": "EUR",
-          "displayAmount": "2,50 €"
-         },
-         "percentage": 19
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-09T22:59:59Z",
-        "startTime": "2026-11-25T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 10.44,
-         "currency": "EUR",
-         "displayAmount": "10,44 €"
-        },
-        "pricePerUnit": {
-         "amount": 11.86,
-         "currency": "EUR",
-         "displayAmount": "11,86 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 13.49,
-          "currency": "EUR",
-          "displayAmount": "13,49 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.05,
-          "currency": "EUR",
-          "displayAmount": "3,05 €"
-         },
-         "percentage": 23
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H62SDLC1",
-    "detailPageURL": "https://www.amazon.de/dp/B0H62SDLC1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 355,
-       "url": "https://m.media-amazon.com/images/I/41XONUCCGHL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cadbury",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Mondelez",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cadbury Biscoff Schokoladenkugeln mit Füllung, 100,5 g (1er-Packung) | Pralinen mit reichhaltigem Schokoladen- und Biscoff-Geschmack, ideal zum Verschenken und als Weihnachtsleckerei.",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 13.99,
-         "currency": "EUR",
-         "displayAmount": "13,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 139.2,
-         "currency": "EUR",
-         "displayAmount": "139,20 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.0,
-          "currency": "EUR",
-          "displayAmount": "6,00 €"
-         },
-         "percentage": 30
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GVQMQY3W",
-    "detailPageURL": "https://www.amazon.de/dp/B0GVQMQY3W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31TVETPsGXL._SL500_.jpg",
-       "width": 400
       }
      }
     },
@@ -506,13 +22,13 @@ HTTP 200
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "BIWIN",
+       "displayValue": "Acer",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Acer MSC100 Micro SD Karte 64GB, UHS-I U3 V30 A1 C10 Speicherkarte, Lesegeschwindigkeit bis zu 100 MB/s, 4K-UHD-Videoaufzeichnung für Dashcam/Überwachungskamera/Smartphone/Tablet",
+      "displayValue": "Acer Nitro VG270UP6 Gaming Monitor 27 Zoll (68,6 cm ) WQHD, 144Hz | 27 Zoll (68,6 cm Bildschirm) WQHD, 144Hz, 1ms(VRB), HDMI 2.0, DP 1.4, FreeSync, 90% DCI-P3, VESA",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -523,33 +39,312 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-17T22:59:59Z",
-        "percentClaimed": 27,
-        "startTime": "2026-12-03T23:00:00Z"
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 13.99,
+         "amount": 115.0,
          "currency": "EUR",
-         "displayAmount": "13,99 €"
+         "displayAmount": "115,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 168.0,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "168,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.0,
+          "amount": 53.0,
           "currency": "EUR",
-          "displayAmount": "6,00 €"
+          "displayAmount": "53,00 €"
          },
-         "percentage": 30
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FRS9974Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0FRS9974Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 444,
+       "url": "https://m.media-amazon.com/images/I/41h4Idb3EsL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Acer",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Acer",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Acer Predator XB253QF3 Gaming Monitor 25 Zoll (62,2 cm) Full HD, 320Hz ium | 25 Zoll (62,2 cm Bildschirm) Full HD, 320Hz, 1ms(VRB), HDMI 2.0, DP 1.4, höhenverstellbar, Pivot, VESA",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 128.94,
+         "currency": "EUR",
+         "displayAmount": "128,94 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 198.0,
+          "currency": "EUR",
+          "displayAmount": "198,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 69.06,
+          "currency": "EUR",
+          "displayAmount": "69,06 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B074CTF7DP",
+    "detailPageURL": "https://www.amazon.de/dp/B074CTF7DP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41vFae2T4tL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "maamgic",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "MaaMgic",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "maamgic Schal Damen, Geschenke für Frauen zum Nikolaus, warmer Winterschal | weiches Kaschmirgefühl, Stola, Geschenke für Mama, Freundinnen & Kolleginnen, Weihnachtsgeschenke, Geburtstagsgeschenke",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.99,
+          "currency": "EUR",
+          "displayAmount": "18,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.0,
+          "currency": "EUR",
+          "displayAmount": "9,00 €"
+         },
+         "percentage": 47
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HQN8M77D",
+    "detailPageURL": "https://www.amazon.de/dp/B0HQN8M77D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51856smIUlL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "lenbest",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "lenbest",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "lenbest Air Power Fußball LED Schwebender Ball Fliegender Ball | Indoor Fußball Kinder Spielzeug Geschenk Jungen Mädchen 3 4 5 6 7 8 9 10 Jahre Geburtstag Weihnachten",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.99,
+         "currency": "EUR",
+         "displayAmount": "15,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.0,
+          "currency": "EUR",
+          "displayAmount": "14,00 €"
+         },
+         "percentage": 47
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0G4GL45HP",
+    "detailPageURL": "https://www.amazon.de/dp/B0G4GL45HP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/4144E8nRYJL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MATEIN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "MATEIN",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MATEIN Handgepäck Rucksack 40x30x20 Für Ryanair, Rucksack Damen, Pfauengrün | Tagesrucksack Elegant, Rucksacktasche Modern, Reiserucksack mit Laptopfach, Travel Backpack für Alltag, Uni und Kurzreisen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.99,
+         "currency": "EUR",
+         "displayAmount": "17,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.99,
+          "currency": "EUR",
+          "displayAmount": "24,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.0,
+          "currency": "EUR",
+          "displayAmount": "7,00 €"
+         },
+         "percentage": 28
         }
        },
        "violatesMAP": false
