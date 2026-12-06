@@ -1,15 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B089SVWWWC is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FF9FNFNT",
-    "detailPageURL": "https://www.amazon.de/dp/B0FF9FNFNT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08LN45JJP",
+    "detailPageURL": "https://www.amazon.de/dp/B08LN45JJP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51RTgc1UWxL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/61yBT4l1chL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +23,402 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "GobiDex",
+       "displayValue": "JOLLY",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "SHENZHEN BLACK TECH CO., LTD",
+       "displayValue": "Brevillier - Urban & Sachs GmbH & Co KG",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "GobiDex 8 teiliges Figurenpaket Magnetische BausteineFiguren | Bewegliche Charaktere und Tiere Kompatibel mit Magnetic Blocks Pädagogisches Rollenspiel Spielzeug für Kinder ab 3 Jahren",
+      "displayValue": "Jolly Superstick Crazy Farbstifte 24 Stifte mit 48 Farben",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.79,
+         "currency": "EUR",
+         "displayAmount": "17,79 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.74,
+         "currency": "EUR",
+         "displayAmount": "0,74 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 25.99,
+          "currency": "EUR",
+          "displayAmount": "25,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.2,
+          "currency": "EUR",
+          "displayAmount": "8,20 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 17.79,
+         "currency": "EUR",
+         "displayAmount": "17,79 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.74,
+         "currency": "EUR",
+         "displayAmount": "0,74 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 25.99,
+          "currency": "EUR",
+          "displayAmount": "25,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.2,
+          "currency": "EUR",
+          "displayAmount": "8,20 €"
+         },
+         "percentage": 32
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0037KHXHS",
+    "detailPageURL": "https://www.amazon.de/dp/B0037KHXHS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/413btC2XWOL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Dr. Wolz",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Dr. Wolz Zell GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Darmflora plus select Kapseln 20 stk",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.42,
+         "currency": "EUR",
+         "displayAmount": "7,42 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.37,
+         "currency": "EUR",
+         "displayAmount": "0,37 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 10.9,
+          "currency": "EUR",
+          "displayAmount": "10,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.48,
+          "currency": "EUR",
+          "displayAmount": "3,48 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 7.05,
+         "currency": "EUR",
+         "displayAmount": "7,05 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.35,
+         "currency": "EUR",
+         "displayAmount": "0,35 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 10.9,
+          "currency": "EUR",
+          "displayAmount": "10,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.85,
+          "currency": "EUR",
+          "displayAmount": "3,85 €"
+         },
+         "percentage": 35
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H9LVZZV1",
+    "detailPageURL": "https://www.amazon.de/dp/B0H9LVZZV1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31OmBEu49ZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bosch",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bosch",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bosch OneFlow Nass-Trockensauger, Serie 4, BHF41WS, Weiß | Kraftvoller kabelloser 2-in-1 Hartbodenreiniger mit Saug- und Wischfunktion, Selbstreinigend, Anti-Haarverwicklung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 399.0,
+         "currency": "EUR",
+         "displayAmount": "399,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 599.0,
+          "currency": "EUR",
+          "displayAmount": "599,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 200.0,
+          "currency": "EUR",
+          "displayAmount": "200,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 284.58,
+         "currency": "EUR",
+         "displayAmount": "284,58 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0G48MXPKJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0G48MXPKJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/314R6rSOABL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Coty Beauty Germany GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein CK One Night Essence Parfum Intense 50ml | Ein ambrierter, moschusartiger Unisex-Duft mit Iris, Kardamom, Patschuli, Wildleder und Sandelholz, intensiver Abendduft.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 44.95,
+         "currency": "EUR",
+         "displayAmount": "44,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 449.5,
+         "currency": "EUR",
+         "displayAmount": "449,50 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 73.0,
+          "currency": "EUR",
+          "displayAmount": "73,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 28.05,
+          "currency": "EUR",
+          "displayAmount": "28,05 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 44.95,
+         "currency": "EUR",
+         "displayAmount": "44,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 449.5,
+         "currency": "EUR",
+         "displayAmount": "449,50 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 73.0,
+          "currency": "EUR",
+          "displayAmount": "73,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 28.05,
+          "currency": "EUR",
+          "displayAmount": "28,05 €"
+         },
+         "percentage": 38
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B095Z22QV2",
+    "detailPageURL": "https://www.amazon.de/dp/B095Z22QV2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Z6YpEEXML._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bestron",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bestron",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bestron Poffertjes Maker im Retro Design, Mini Crepe's, Holländische Spezialität, Pfannkuchenautomat mit Antihaftbeschichtung & Kontrollleuchte, Sweet Dreams, Farbe: Mint",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,257 +429,15 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-15T22:59:59Z",
-        "startTime": "2026-12-01T23:00:00Z"
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-12-01T15:45:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 8.54,
+         "amount": 16.99,
          "currency": "EUR",
-         "displayAmount": "8,54 €"
-        },
-        "pricePerUnit": {
-         "amount": 1.07,
-         "currency": "EUR",
-         "displayAmount": "1,07 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 12.99,
-          "currency": "EUR",
-          "displayAmount": "12,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.45,
-          "currency": "EUR",
-          "displayAmount": "4,45 €"
-         },
-         "percentage": 34
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0027WNBB4",
-    "detailPageURL": "https://www.amazon.de/dp/B0027WNBB4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31eqpYAuPOL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tork",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tork",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tork Mini Spender für Papierhandtücher 553100, Elevation Design, H3 | für Zickzack und Lagenfalz Papierhandtücher - Kompakter H3 Handtuchspender für Falthandtücher zur Einzelblattentnahme, weiß",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 30.95,
-         "currency": "EUR",
-         "displayAmount": "30,95 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 44.99,
-          "currency": "EUR",
-          "displayAmount": "44,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.04,
-          "currency": "EUR",
-          "displayAmount": "14,04 €"
-         },
-         "percentage": 31
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 30.95,
-         "currency": "EUR",
-         "displayAmount": "30,95 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 44.99,
-          "currency": "EUR",
-          "displayAmount": "44,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.04,
-          "currency": "EUR",
-          "displayAmount": "14,04 €"
-         },
-         "percentage": 31
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0B495VC19",
-    "detailPageURL": "https://www.amazon.de/dp/B0B495VC19?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 487,
-       "url": "https://m.media-amazon.com/images/I/419RSSHSiAL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cardo",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cardo",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cardo Packtalk Edge 2. Helm-KIT JBL",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 107.69,
-         "currency": "EUR",
-         "displayAmount": "107,69 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 134.95,
-          "currency": "EUR",
-          "displayAmount": "134,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 27.26,
-          "currency": "EUR",
-          "displayAmount": "27,26 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 92.42,
-         "currency": "EUR",
-         "displayAmount": "92,42 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BKP9ZFJD",
-    "detailPageURL": "https://www.amazon.de/dp/B0BKP9ZFJD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 499,
-       "url": "https://m.media-amazon.com/images/I/41V2B3HpiKL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "vitabay",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "vitabay",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Vitabay Astaxanthin 12 mg je Softgel – 90 vegane Softgels in Leinsamenöl | laborgeprüft & ohne Konservierungsstoffe – Astaxanthin aus Mikroalge Haematococcus pluvialis in Leinsamenöl – 6 Monate Vorrat",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 20.99,
-         "currency": "EUR",
-         "displayAmount": "20,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 368.25,
-         "currency": "EUR",
-         "displayAmount": "368,25 € / kg"
+         "displayAmount": "16,99 €"
         },
         "savingBasis": {
          "money": {
@@ -302,60 +450,26 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 6.0,
+          "amount": 10.0,
           "currency": "EUR",
-          "displayAmount": "6,00 €"
+          "displayAmount": "10,00 €"
          },
-         "percentage": 22
+         "percentage": 37
         }
        },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 18.89,
-         "currency": "EUR",
-         "displayAmount": "18,89 €"
-        },
-        "pricePerUnit": {
-         "amount": 331.4,
-         "currency": "EUR",
-         "displayAmount": "331,40 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 26.99,
-          "currency": "EUR",
-          "displayAmount": "26,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.1,
-          "currency": "EUR",
-          "displayAmount": "8,10 €"
-         },
-         "percentage": 30
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0H6B938PQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6B938PQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DNGBHK93",
+    "detailPageURL": "https://www.amazon.de/dp/B0DNGBHK93?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31UFkTsU2mL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51KJoR3BBlL._SL500_.jpg",
        "width": 500
       }
      }
@@ -363,18 +477,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "HP",
+       "displayValue": "Play-Doh",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "HP",
+       "displayValue": "Hasbro",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "HP Envy 6120, Multifunktionsdrucker, 3 Monate gratis drucken Instant Ink inklusive, Drucken, Kopieren, Scannen, Mobiler Faxversand, Wi-Fi, Beidseitiger Druck",
+      "displayValue": "Play-Doh Bunte Konditorei mit Spielzeug-Ofen, Werkzeugen, Accessoires und 11 Dosen Knetmasse zum Formen, Backen und Dekorieren, Bastel-Set für Mädchen und Jungen ab 4 Jahren",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -385,192 +499,24 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 73.91,
+         "amount": 24.99,
          "currency": "EUR",
-         "displayAmount": "73,91 €"
+         "displayAmount": "24,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 109.9,
+          "amount": 34.99,
           "currency": "EUR",
-          "displayAmount": "109,90 €"
+          "displayAmount": "34,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 35.99,
+          "amount": 10.0,
           "currency": "EUR",
-          "displayAmount": "35,99 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CQ2HMTD4",
-    "detailPageURL": "https://www.amazon.de/dp/B0CQ2HMTD4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41UCJDUIaJL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "HP",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "HP",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "HP OfficeJet Pro 8132e Multifunktionsdrucker, 3 Monate gratis drucken Instant Ink inklusive, Drucker, Scanner, Kopierer, Fax, WLAN, LAN, Duplex, ePrint, Airprint, Basalt",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 126.9,
-         "currency": "EUR",
-         "displayAmount": "126,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 189.9,
-          "currency": "EUR",
-          "displayAmount": "189,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 63.0,
-          "currency": "EUR",
-          "displayAmount": "63,00 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 79.99,
-         "currency": "EUR",
-         "displayAmount": "79,99 €"
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 126.9,
-         "currency": "EUR",
-         "displayAmount": "126,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 189.9,
-          "currency": "EUR",
-          "displayAmount": "189,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 63.0,
-          "currency": "EUR",
-          "displayAmount": "63,00 €"
-         },
-         "percentage": 33
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GTLD65SS",
-    "detailPageURL": "https://www.amazon.de/dp/B0GTLD65SS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51GF7OD+5CL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "70mai",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "70mai",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "70mai A810 Lite Dashcam Auto 4K, Dashcam Auto Vorne Hinten Wi-Fi 6 25MB/s | Dash Cam mit Parküberwachung, F1.55, HDR, 4G LTE, 2160P Nachtsicht, 180s Notfall-Voraufzeichnung, G-Sensor, Sprachsteuerung",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 106.99,
-         "currency": "EUR",
-         "displayAmount": "106,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 149.99,
-          "currency": "EUR",
-          "displayAmount": "149,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 43.0,
-          "currency": "EUR",
-          "displayAmount": "43,00 €"
+          "displayAmount": "10,00 €"
          },
          "percentage": 29
         }
@@ -581,13 +527,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B07SJHTWCY",
-    "detailPageURL": "https://www.amazon.de/dp/B07SJHTWCY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CRL94ZY9",
+    "detailPageURL": "https://www.amazon.de/dp/B0CRL94ZY9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Ui+wQKzpL._SL500_.jpg",
+       "height": 495,
+       "url": "https://m.media-amazon.com/images/I/41FD6su55yL._SL500_.jpg",
        "width": 500
       }
      }
@@ -595,93 +541,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "HP",
+       "displayValue": "Bestron",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "hp",
+       "displayValue": "Bestron Nederland BV",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "HP Color Laser MFP 178nwg Multifunktions-Farblaserdrucker, Drucken, Kopieren, Scannen, Wi-Fi, Ethernet, USB, Smart App",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 279.0,
-         "currency": "EUR",
-         "displayAmount": "279,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 369.9,
-          "currency": "EUR",
-          "displayAmount": "369,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 90.9,
-          "currency": "EUR",
-          "displayAmount": "90,90 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 236.84,
-         "currency": "EUR",
-         "displayAmount": "236,84 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CHMMMN28",
-    "detailPageURL": "https://www.amazon.de/dp/B0CHMMMN28?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41JDIJAiCjL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips Consumer Lifestyle B.V.",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "PHILIPS Shaver Series 3000 – Elektrischer Rasierer für Herren, Nass- und Trockenrasur, Schwarz, mit SkinProtect-Technologie, ausklappbarem Bartschneider, Ladestation und Reisetasche (Modell S3342/13)",
+      "displayValue": "Bestron Mini-Waffeleisen für klassische Waffeln, kleiner Waffelmaker mit Antihaftbeschichtung, für Kindergeburtstage, Familienfeiern, Ostern oder Weihnachten, Satin Collection, Farbe: Hellbeige",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -692,37 +563,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-08T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-12-01T15:45:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 49.99,
+         "amount": 14.99,
          "currency": "EUR",
-         "displayAmount": "49,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 49.99,
-         "currency": "EUR",
-         "displayAmount": "49,99 € / Stück"
+         "displayAmount": "14,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 89.99,
+          "amount": 18.99,
           "currency": "EUR",
-          "displayAmount": "89,99 €"
+          "displayAmount": "18,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 40.0,
+          "amount": 4.0,
           "currency": "EUR",
-          "displayAmount": "40,00 €"
+          "displayAmount": "4,00 €"
          },
-         "percentage": 44
+         "percentage": 21
         }
        },
        "violatesMAP": false
@@ -731,32 +597,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FSSQLP32",
-    "detailPageURL": "https://www.amazon.de/dp/B0FSSQLP32?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BG75RX3C",
+    "detailPageURL": "https://www.amazon.de/dp/B0BG75RX3C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41vOB1O58WL._SL500_.jpg",
-       "width": 375
+       "url": "https://m.media-amazon.com/images/I/31Kyd8PO-TL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "BRNR",
+       "displayValue": "Leafigure",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Vihado",
+       "displayValue": "Leafigure",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "BRNR Creatin Monohydrat Pulver, ultrapures Powder, geprüft und rein, Kreatin Monohydrat, 500g",
+      "displayValue": "Leafigure High Waist Leggings für Damen Blickdicht für Sport Gym Yoga XXL | Extrem Weich，4-Wege-Stretch，Nicht Durchsichtig，sportleggins damen lang",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -764,70 +630,107 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.9,
+         "amount": 6.79,
          "currency": "EUR",
-         "displayAmount": "9,90 €"
-        },
-        "pricePerUnit": {
-         "amount": 19.8,
-         "currency": "EUR",
-         "displayAmount": "19,80 € / kg"
+         "displayAmount": "6,79 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 12.9,
+          "amount": 9.99,
           "currency": "EUR",
-          "displayAmount": "12,90 €"
+          "displayAmount": "9,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 3.0,
+          "amount": 3.2,
           "currency": "EUR",
-          "displayAmount": "3,00 €"
+          "displayAmount": "3,20 €"
          },
-         "percentage": 23
+         "percentage": 32
         }
        },
        "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6BFZKLQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6BFZKLQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31SEgs3zPrL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Leafigure",
+       "label": "Brand",
+       "locale": "de_DE"
       },
+      "manufacturer": {
+       "displayValue": "Leafigure",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Leafigure Jogginghose Damen mit Zugband und Taschen | Geradeschnitt Baggy Sporthose Freizeithose für Training Yoga Alltag",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
       {
-       "isBuyBoxWinner": false,
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.4,
+         "amount": 9.33,
          "currency": "EUR",
-         "displayAmount": "9,40 €"
-        },
-        "pricePerUnit": {
-         "amount": 18.8,
-         "currency": "EUR",
-         "displayAmount": "18,80 € / kg"
+         "displayAmount": "9,33 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 12.9,
+          "amount": 14.99,
           "currency": "EUR",
-          "displayAmount": "12,90 €"
+          "displayAmount": "14,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.5,
+          "amount": 5.66,
           "currency": "EUR",
-          "displayAmount": "3,50 €"
+          "displayAmount": "5,66 €"
          },
-         "percentage": 27
+         "percentage": 38
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
