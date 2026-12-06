@@ -4,394 +4,14 @@ HTTP 200
   {
    "code": "ItemNotAccessible",
    "message": "The ItemId B0874WHB1Q is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0BZZM9VX5 is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
-   {
-    "asin": "B09Q6GVNL7",
-    "detailPageURL": "https://www.amazon.de/dp/B09Q6GVNL7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 346,
-       "url": "https://m.media-amazon.com/images/I/11a-YxGCitL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Denon",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Denon",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Denon DHT-S517 3.1.2 Soundbar System mit Kabellosem Subwoofer - Schwarz | Große Sound Bar TV, 3D Audio Dolby Atmos, Drahtloser Subwoofer, HDMI EARC Und Bluetooth, Denon Dialog Enhancer",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 299.9,
-         "currency": "EUR",
-         "displayAmount": "299,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 399.0,
-          "currency": "EUR",
-          "displayAmount": "399,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 99.1,
-          "currency": "EUR",
-          "displayAmount": "99,10 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 259.99,
-         "currency": "EUR",
-         "displayAmount": "259,99 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B000OS135E",
-    "detailPageURL": "https://www.amazon.de/dp/B000OS135E?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/413Loi3CwgL._SL500_.jpg",
-       "width": 473
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "WELEDA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Weleda AG",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "WELEDA Mama Damm Massageöl 50ml Jojobaöl Sesamöl vegan Bio Schwangerschaft | Naturkosmetik Schwangerschaftsöl beugt Dammrissen bei Geburt vor erhöht Hautelastizität Bio Körperöl Dammmassage Geburt Mama",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.56,
-         "currency": "EUR",
-         "displayAmount": "9,56 €"
-        },
-        "pricePerUnit": {
-         "amount": 191.2,
-         "currency": "EUR",
-         "displayAmount": "191,20 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 13.95,
-          "currency": "EUR",
-          "displayAmount": "13,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.39,
-          "currency": "EUR",
-          "displayAmount": "4,39 €"
-         },
-         "percentage": 31
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 9.08,
-         "currency": "EUR",
-         "displayAmount": "9,08 €"
-        },
-        "pricePerUnit": {
-         "amount": 181.6,
-         "currency": "EUR",
-         "displayAmount": "181,60 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 13.95,
-          "currency": "EUR",
-          "displayAmount": "13,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.87,
-          "currency": "EUR",
-          "displayAmount": "4,87 €"
-         },
-         "percentage": 35
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B001AM7KHS",
-    "detailPageURL": "https://www.amazon.de/dp/B001AM7KHS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41ho8oe-UhL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Basica",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "basica",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Basica® Compact kleine Basentabletten zum Schlucken - 120 Stück | normale Säure-Basen-Balance | praktisch für unterwegs | vegan, laktosefrei, ohne Zucker | verschiedene basische Mineralien",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.18,
-         "currency": "EUR",
-         "displayAmount": "14,18 €"
-        },
-        "pricePerUnit": {
-         "amount": 177.25,
-         "currency": "EUR",
-         "displayAmount": "177,25 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 20.0,
-          "currency": "EUR",
-          "displayAmount": "20,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.82,
-          "currency": "EUR",
-          "displayAmount": "5,82 €"
-         },
-         "percentage": 29
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 13.47,
-         "currency": "EUR",
-         "displayAmount": "13,47 €"
-        },
-        "pricePerUnit": {
-         "amount": 168.38,
-         "currency": "EUR",
-         "displayAmount": "168,38 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 20.0,
-          "currency": "EUR",
-          "displayAmount": "20,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.53,
-          "currency": "EUR",
-          "displayAmount": "6,53 €"
-         },
-         "percentage": 33
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07JBC5SXY",
-    "detailPageURL": "https://www.amazon.de/dp/B07JBC5SXY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41-xe9rVKmL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Raab Vitalfood",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Raab Vitalfood GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Raab Vitalfood® Magnesiumcitrat Pulver (340 g) - 100% Magnesiumcitrat ohne Zusätze, gut zu dosieren, ideal für Sportler - für Muskeln, Nerven, Elektrolyt-Haushalt - laborgeprüft, vegan",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 13.9,
-         "currency": "EUR",
-         "displayAmount": "13,90 €"
-        },
-        "pricePerUnit": {
-         "amount": 40.88,
-         "currency": "EUR",
-         "displayAmount": "40,88 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.9,
-          "currency": "EUR",
-          "displayAmount": "19,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.0,
-          "currency": "EUR",
-          "displayAmount": "6,00 €"
-         },
-         "percentage": 30
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 13.2,
-         "currency": "EUR",
-         "displayAmount": "13,20 €"
-        },
-        "pricePerUnit": {
-         "amount": 38.82,
-         "currency": "EUR",
-         "displayAmount": "38,82 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.9,
-          "currency": "EUR",
-          "displayAmount": "19,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.7,
-          "currency": "EUR",
-          "displayAmount": "6,70 €"
-         },
-         "percentage": 34
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
    {
     "asin": "B000VYFD52",
     "detailPageURL": "https://www.amazon.de/dp/B000VYFD52?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
@@ -552,6 +172,272 @@ HTTP 200
           "displayAmount": "79,92 €"
          },
          "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FV8MDQLX",
+    "detailPageURL": "https://www.amazon.de/dp/B0FV8MDQLX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51c+KI0eY0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "KRÄUTERLAND N A T U R - Ö L M Ü H L E",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "KRÄUTERLAND N A T U R - Ö L M Ü H L E",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "NEWBEELAND Manuka Honig MGO 550+ Direktimport aus Neuseeland 250g | chargengeprüfter MGO-Gehalt, cremig-zähflüssige Textur, herber & kräftiger Geschmack, lichtgeschütztes Glas",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "PRIME_EXCLUSIVE"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 39.83,
+         "currency": "EUR",
+         "displayAmount": "39,83 €"
+        },
+        "pricePerUnit": {
+         "amount": 159.32,
+         "currency": "EUR",
+         "displayAmount": "159,32 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 47.99,
+          "currency": "EUR",
+          "displayAmount": "47,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.16,
+          "currency": "EUR",
+          "displayAmount": "8,16 €"
+         },
+         "percentage": 17
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 47.99,
+         "currency": "EUR",
+         "displayAmount": "47,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 191.96,
+         "currency": "EUR",
+         "displayAmount": "191,96 € / kg"
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 43.19,
+         "currency": "EUR",
+         "displayAmount": "43,19 €"
+        },
+        "pricePerUnit": {
+         "amount": 172.76,
+         "currency": "EUR",
+         "displayAmount": "172,76 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 47.99,
+          "currency": "EUR",
+          "displayAmount": "47,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "Einmaliger Preis:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.8,
+          "currency": "EUR",
+          "displayAmount": "4,80 €"
+         },
+         "percentage": 10
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FVF575J4",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVF575J4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41j42QWmJLL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Dyson",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Dyson",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Dyson Spot+Scrub™ AI Roboterstaubsauger, Selbstentleerung, Nasswalze | Grüner Lichtstrahl für Fleckensichtbarkeit, HD-Kamera mit KI-Erkennung, Heißwasser-Walzenwäsche, Schwarz und Blau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 549.0,
+         "currency": "EUR",
+         "displayAmount": "549,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 1199.0,
+          "currency": "EUR",
+          "displayAmount": "1.199,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 650.0,
+          "currency": "EUR",
+          "displayAmount": "650,00 €"
+         },
+         "percentage": 54
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 532.53,
+         "currency": "EUR",
+         "displayAmount": "532,53 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09S3MPW7M",
+    "detailPageURL": "https://www.amazon.de/dp/B09S3MPW7M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41uPKDoPi-L._SL500_.jpg",
+       "width": 442
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Steens",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Steens",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Steens Manuka Honey MGO 1122+ - 225 g rein roher 100% zertifizierter UMF 24+ - über Manuka Honig 1000 MGO - abgefüllt und versiegelt in Neuseeland",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 89.9,
+         "currency": "EUR",
+         "displayAmount": "89,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 399.56,
+         "currency": "EUR",
+         "displayAmount": "399,56 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 149.95,
+          "currency": "EUR",
+          "displayAmount": "149,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 60.05,
+          "currency": "EUR",
+          "displayAmount": "60,05 €"
+         },
+         "percentage": 40
         }
        },
        "violatesMAP": false
@@ -727,6 +613,70 @@ HTTP 200
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01MZ6QPSM",
+    "detailPageURL": "https://www.amazon.de/dp/B01MZ6QPSM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/414jN7SQE2L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Nilfisk",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Nilfisk",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Nilfisk Multi II 30L T Nass Trockensauger mit Steckdose (1400 W) | Gartenstaubsauger mit Edelstahlbehälter, ideal für feste und flüssige Abfälle im Haushalt, in der Werkstatt oder im Auto",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 195.0,
+         "currency": "EUR",
+         "displayAmount": "195,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 249.0,
+          "currency": "EUR",
+          "displayAmount": "249,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 54.0,
+          "currency": "EUR",
+          "displayAmount": "54,00 €"
+         },
+         "percentage": 22
+        }
+       },
        "violatesMAP": false
       }
      ]

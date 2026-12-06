@@ -1,0 +1,687 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0874WHB1Q is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0BZZM9VX5 is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B000VYFD52",
+    "detailPageURL": "https://www.amazon.de/dp/B000VYFD52?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41JmfiC5mQL._SL500_.jpg",
+       "width": 305
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "WELEDA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Weleda AG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Weleda Mama Schwangerschaftsöl mit Mandelöl für Dehnungsstreifen | 100 ml | Naturkosmetik Babybauch-Massageöl beugt Dehnungsstreifen vor verbessert Hautelastizität Bio Mama Pflege vegan Schwangerschaft",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.56,
+         "currency": "EUR",
+         "displayAmount": "13,56 €"
+        },
+        "pricePerUnit": {
+         "amount": 135.6,
+         "currency": "EUR",
+         "displayAmount": "135,60 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.95,
+          "currency": "EUR",
+          "displayAmount": "17,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.39,
+          "currency": "EUR",
+          "displayAmount": "4,39 €"
+         },
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 12.88,
+         "currency": "EUR",
+         "displayAmount": "12,88 €"
+        },
+        "pricePerUnit": {
+         "amount": 128.8,
+         "currency": "EUR",
+         "displayAmount": "128,80 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.95,
+          "currency": "EUR",
+          "displayAmount": "17,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.07,
+          "currency": "EUR",
+          "displayAmount": "5,07 €"
+         },
+         "percentage": 28
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B018YP9896",
+    "detailPageURL": "https://www.amazon.de/dp/B018YP9896?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 341,
+       "url": "https://m.media-amazon.com/images/I/316Bkp3GmOL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bosch Professional",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bosch Professional",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bosch Professional 18V System Akku Säbelsäge GSA 18 V-LI C (Compact Version, inkl. 3x Säbelsägeblatt, ohne Akku/Ladegerät, L-BOXX)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 154.99,
+         "currency": "EUR",
+         "displayAmount": "154,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 234.91,
+          "currency": "EUR",
+          "displayAmount": "234,91 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 79.92,
+          "currency": "EUR",
+          "displayAmount": "79,92 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FV8MDQLX",
+    "detailPageURL": "https://www.amazon.de/dp/B0FV8MDQLX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51c+KI0eY0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "KRÄUTERLAND N A T U R - Ö L M Ü H L E",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "KRÄUTERLAND N A T U R - Ö L M Ü H L E",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "NEWBEELAND Manuka Honig MGO 550+ Direktimport aus Neuseeland 250g | chargengeprüfter MGO-Gehalt, cremig-zähflüssige Textur, herber & kräftiger Geschmack, lichtgeschütztes Glas",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "PRIME_EXCLUSIVE"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 39.83,
+         "currency": "EUR",
+         "displayAmount": "39,83 €"
+        },
+        "pricePerUnit": {
+         "amount": 159.32,
+         "currency": "EUR",
+         "displayAmount": "159,32 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 47.99,
+          "currency": "EUR",
+          "displayAmount": "47,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.16,
+          "currency": "EUR",
+          "displayAmount": "8,16 €"
+         },
+         "percentage": 17
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 47.99,
+         "currency": "EUR",
+         "displayAmount": "47,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 191.96,
+         "currency": "EUR",
+         "displayAmount": "191,96 € / kg"
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 43.19,
+         "currency": "EUR",
+         "displayAmount": "43,19 €"
+        },
+        "pricePerUnit": {
+         "amount": 172.76,
+         "currency": "EUR",
+         "displayAmount": "172,76 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 47.99,
+          "currency": "EUR",
+          "displayAmount": "47,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "Einmaliger Preis:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.8,
+          "currency": "EUR",
+          "displayAmount": "4,80 €"
+         },
+         "percentage": 10
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FVF575J4",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVF575J4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41j42QWmJLL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Dyson",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Dyson",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Dyson Spot+Scrub™ AI Roboterstaubsauger, Selbstentleerung, Nasswalze | Grüner Lichtstrahl für Fleckensichtbarkeit, HD-Kamera mit KI-Erkennung, Heißwasser-Walzenwäsche, Schwarz und Blau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 549.0,
+         "currency": "EUR",
+         "displayAmount": "549,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 1199.0,
+          "currency": "EUR",
+          "displayAmount": "1.199,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 650.0,
+          "currency": "EUR",
+          "displayAmount": "650,00 €"
+         },
+         "percentage": 54
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 532.53,
+         "currency": "EUR",
+         "displayAmount": "532,53 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09S3MPW7M",
+    "detailPageURL": "https://www.amazon.de/dp/B09S3MPW7M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41uPKDoPi-L._SL500_.jpg",
+       "width": 442
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Steens",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Steens",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Steens Manuka Honey MGO 1122+ - 225 g rein roher 100% zertifizierter UMF 24+ - über Manuka Honig 1000 MGO - abgefüllt und versiegelt in Neuseeland",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 89.9,
+         "currency": "EUR",
+         "displayAmount": "89,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 399.56,
+         "currency": "EUR",
+         "displayAmount": "399,56 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 149.95,
+          "currency": "EUR",
+          "displayAmount": "149,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 60.05,
+          "currency": "EUR",
+          "displayAmount": "60,05 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BGG5LZ2C",
+    "detailPageURL": "https://www.amazon.de/dp/B0BGG5LZ2C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/418nlBraptL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "cloksh",
+       "label": "Brand",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LED Einbaustrahler 230V Flach Dimmbar LED Spots 6W IP44 Bad Einbauleuchten Deckenspots Deckenstrahler,Warmweiß 3000K Schwenkbar Einbauspots für Badezimmer Küche Wohnzimmer,6er Set",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.74,
+         "currency": "EUR",
+         "displayAmount": "27,74 €"
+        },
+        "pricePerUnit": {
+         "amount": 4.62,
+         "currency": "EUR",
+         "displayAmount": "4,62 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.25,
+          "currency": "EUR",
+          "displayAmount": "17,25 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08N6ZFF3T",
+    "detailPageURL": "https://www.amazon.de/dp/B08N6ZFF3T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41V4xYG2eNL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Thomapyrin",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Sanofi-Aventis GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Thomapyrin TENSION DUO 18 Stk - bei stärkeren Kopfschmerzen | Gegen stärkere Kopfschmerzen - Wirkt 40% stärker als Ibuprofen 400 mg - Kombination aus Ibuprofen und dem Booster Coffein",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.89,
+         "currency": "EUR",
+         "displayAmount": "7,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.44,
+         "currency": "EUR",
+         "displayAmount": "0,44 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 11.66,
+          "currency": "EUR",
+          "displayAmount": "11,66 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.77,
+          "currency": "EUR",
+          "displayAmount": "3,77 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 7.89,
+         "currency": "EUR",
+         "displayAmount": "7,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.44,
+         "currency": "EUR",
+         "displayAmount": "0,44 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 11.66,
+          "currency": "EUR",
+          "displayAmount": "11,66 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.77,
+          "currency": "EUR",
+          "displayAmount": "3,77 €"
+         },
+         "percentage": 32
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01MZ6QPSM",
+    "detailPageURL": "https://www.amazon.de/dp/B01MZ6QPSM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/414jN7SQE2L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Nilfisk",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Nilfisk",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Nilfisk Multi II 30L T Nass Trockensauger mit Steckdose (1400 W) | Gartenstaubsauger mit Edelstahlbehälter, ideal für feste und flüssige Abfälle im Haushalt, in der Werkstatt oder im Auto",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 195.0,
+         "currency": "EUR",
+         "displayAmount": "195,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 249.0,
+          "currency": "EUR",
+          "displayAmount": "249,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 54.0,
+          "currency": "EUR",
+          "displayAmount": "54,00 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
