@@ -1,0 +1,855 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0DKK565V8",
+    "detailPageURL": "https://www.amazon.de/dp/B0DKK565V8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41iQzFOkZOL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "benuta",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "benuta",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "benuta Basic Baumwollteppich Ron - Weiß 300x400 cm - Handwebteppich aus 100% Baumwolle - Style: Uni, Minimalistisch, Natural Living - Pflegeleicht für Wohnzimmer Schlafzimmer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 291.58,
+         "currency": "EUR",
+         "displayAmount": "291,58 €"
+        },
+        "pricePerUnit": {
+         "amount": 24.3,
+         "currency": "EUR",
+         "displayAmount": "24,30 € / Quadratmeter"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 799.0,
+          "currency": "EUR",
+          "displayAmount": "799,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 507.42,
+          "currency": "EUR",
+          "displayAmount": "507,42 €"
+         },
+         "percentage": 64
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07JBC5SXY",
+    "detailPageURL": "https://www.amazon.de/dp/B07JBC5SXY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41-xe9rVKmL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Raab Vitalfood",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Raab Vitalfood GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Raab Vitalfood® Magnesiumcitrat Pulver (340 g) - 100% Magnesiumcitrat ohne Zusätze, gut zu dosieren, ideal für Sportler - für Muskeln, Nerven, Elektrolyt-Haushalt - laborgeprüft, vegan",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.9,
+         "currency": "EUR",
+         "displayAmount": "13,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 40.88,
+         "currency": "EUR",
+         "displayAmount": "40,88 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.9,
+          "currency": "EUR",
+          "displayAmount": "19,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 13.2,
+         "currency": "EUR",
+         "displayAmount": "13,20 €"
+        },
+        "pricePerUnit": {
+         "amount": 38.82,
+         "currency": "EUR",
+         "displayAmount": "38,82 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.9,
+          "currency": "EUR",
+          "displayAmount": "19,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.7,
+          "currency": "EUR",
+          "displayAmount": "6,70 €"
+         },
+         "percentage": 34
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DD7KDSPX",
+    "detailPageURL": "https://www.amazon.de/dp/B0DD7KDSPX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41aJx-7RTZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Shark",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Shark",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Shark SpeedStyle Pro Haartrockner, 5 Aufsätze, Faltbarer Griff, Schwarz | Hohe Leistung, für alle Haartypen, Kopfhautschutz, leicht, keine Hitzeschäden, Aufbewahrungsbeutel - HD752EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 139.95,
+         "currency": "EUR",
+         "displayAmount": "139,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 229.99,
+          "currency": "EUR",
+          "displayAmount": "229,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 90.04,
+          "currency": "EUR",
+          "displayAmount": "90,04 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BW16MGQ5",
+    "detailPageURL": "https://www.amazon.de/dp/B0BW16MGQ5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/414BgMyNiLL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "IBUFLAM",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "A. Nattermann & Cie. GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ibuflam Akut 400 mg Schmerztabletten - 2x50 Stk bei Fieber & Erkältung | Schnelle Wirkung zur Linderung von Schmerzen, Fieber & Erkältung mit Ibuprofen 400 mg",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.06,
+         "currency": "EUR",
+         "displayAmount": "17,06 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.17,
+         "currency": "EUR",
+         "displayAmount": "0,17 € / Stück"
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 16.85,
+         "currency": "EUR",
+         "displayAmount": "16,85 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.17,
+         "currency": "EUR",
+         "displayAmount": "0,17 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.74,
+          "currency": "EUR",
+          "displayAmount": "17,74 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Einmaliger Preis:"
+        },
+        "savings": {
+         "money": {
+          "amount": 0.89,
+          "currency": "EUR",
+          "displayAmount": "0,89 €"
+         },
+         "percentage": 5
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B095SM7TW6",
+    "detailPageURL": "https://www.amazon.de/dp/B095SM7TW6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/410bOjxoa+L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "WeightWorld",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Comfort Click Ltd",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "WeightWorld Ashwagandha Gummies - 1200mg/Portion - 120 Vegane Gummibärchen | 2 Monate Vorrat, Natürlicher Himbeergeschmack, Täglich 2 Gummibärchen, Glutenfrei, Withania Somnifera",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.99,
+         "currency": "EUR",
+         "displayAmount": "15,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.99,
+          "currency": "EUR",
+          "displayAmount": "23,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.0,
+          "currency": "EUR",
+          "displayAmount": "8,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 14.39,
+         "currency": "EUR",
+         "displayAmount": "14,39 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.99,
+          "currency": "EUR",
+          "displayAmount": "23,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.6,
+          "currency": "EUR",
+          "displayAmount": "9,60 €"
+         },
+         "percentage": 40
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B000VYFD52",
+    "detailPageURL": "https://www.amazon.de/dp/B000VYFD52?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41JmfiC5mQL._SL500_.jpg",
+       "width": 305
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "WELEDA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Weleda AG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Weleda Mama Schwangerschaftsöl mit Mandelöl für Dehnungsstreifen | 100 ml | Naturkosmetik Babybauch-Massageöl beugt Dehnungsstreifen vor verbessert Hautelastizität Bio Mama Pflege vegan Schwangerschaft",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.56,
+         "currency": "EUR",
+         "displayAmount": "13,56 €"
+        },
+        "pricePerUnit": {
+         "amount": 135.6,
+         "currency": "EUR",
+         "displayAmount": "135,60 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.95,
+          "currency": "EUR",
+          "displayAmount": "17,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.39,
+          "currency": "EUR",
+          "displayAmount": "4,39 €"
+         },
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 12.88,
+         "currency": "EUR",
+         "displayAmount": "12,88 €"
+        },
+        "pricePerUnit": {
+         "amount": 128.8,
+         "currency": "EUR",
+         "displayAmount": "128,80 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.95,
+          "currency": "EUR",
+          "displayAmount": "17,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.07,
+          "currency": "EUR",
+          "displayAmount": "5,07 €"
+         },
+         "percentage": 28
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B018YP9896",
+    "detailPageURL": "https://www.amazon.de/dp/B018YP9896?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 341,
+       "url": "https://m.media-amazon.com/images/I/316Bkp3GmOL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bosch Professional",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bosch Professional",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bosch Professional 18V System Akku Säbelsäge GSA 18 V-LI C (Compact Version, inkl. 3x Säbelsägeblatt, ohne Akku/Ladegerät, L-BOXX)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 154.99,
+         "currency": "EUR",
+         "displayAmount": "154,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 234.91,
+          "currency": "EUR",
+          "displayAmount": "234,91 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 79.92,
+          "currency": "EUR",
+          "displayAmount": "79,92 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FV8MDQLX",
+    "detailPageURL": "https://www.amazon.de/dp/B0FV8MDQLX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51c+KI0eY0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "KRÄUTERLAND N A T U R - Ö L M Ü H L E",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "KRÄUTERLAND N A T U R - Ö L M Ü H L E",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "NEWBEELAND Manuka Honig MGO 550+ Direktimport aus Neuseeland 250g | chargengeprüfter MGO-Gehalt, cremig-zähflüssige Textur, herber & kräftiger Geschmack, lichtgeschütztes Glas",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "PRIME_EXCLUSIVE"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 39.83,
+         "currency": "EUR",
+         "displayAmount": "39,83 €"
+        },
+        "pricePerUnit": {
+         "amount": 159.32,
+         "currency": "EUR",
+         "displayAmount": "159,32 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 47.99,
+          "currency": "EUR",
+          "displayAmount": "47,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.16,
+          "currency": "EUR",
+          "displayAmount": "8,16 €"
+         },
+         "percentage": 17
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 47.99,
+         "currency": "EUR",
+         "displayAmount": "47,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 191.96,
+         "currency": "EUR",
+         "displayAmount": "191,96 € / kg"
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 43.19,
+         "currency": "EUR",
+         "displayAmount": "43,19 €"
+        },
+        "pricePerUnit": {
+         "amount": 172.76,
+         "currency": "EUR",
+         "displayAmount": "172,76 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 47.99,
+          "currency": "EUR",
+          "displayAmount": "47,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "Einmaliger Preis:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.8,
+          "currency": "EUR",
+          "displayAmount": "4,80 €"
+         },
+         "percentage": 10
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FVF575J4",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVF575J4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41j42QWmJLL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Dyson",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Dyson",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Dyson Spot+Scrub™ AI Roboterstaubsauger, Selbstentleerung, Nasswalze | Grüner Lichtstrahl für Fleckensichtbarkeit, HD-Kamera mit KI-Erkennung, Heißwasser-Walzenwäsche, Schwarz und Blau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 549.0,
+         "currency": "EUR",
+         "displayAmount": "549,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 1199.0,
+          "currency": "EUR",
+          "displayAmount": "1.199,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 650.0,
+          "currency": "EUR",
+          "displayAmount": "650,00 €"
+         },
+         "percentage": 54
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 532.53,
+         "currency": "EUR",
+         "displayAmount": "532,53 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09S3MPW7M",
+    "detailPageURL": "https://www.amazon.de/dp/B09S3MPW7M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41uPKDoPi-L._SL500_.jpg",
+       "width": 442
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Steens",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Steens",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Steens Manuka Honey MGO 1122+ - 225 g rein roher 100% zertifizierter UMF 24+ - über Manuka Honig 1000 MGO - abgefüllt und versiegelt in Neuseeland",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 89.9,
+         "currency": "EUR",
+         "displayAmount": "89,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 399.56,
+         "currency": "EUR",
+         "displayAmount": "399,56 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 149.95,
+          "currency": "EUR",
+          "displayAmount": "149,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 60.05,
+          "currency": "EUR",
+          "displayAmount": "60,05 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
