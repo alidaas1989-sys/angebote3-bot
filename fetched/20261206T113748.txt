@@ -1,0 +1,677 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0FF9FNFNT",
+    "detailPageURL": "https://www.amazon.de/dp/B0FF9FNFNT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51RTgc1UWxL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "GobiDex",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "SHENZHEN BLACK TECH CO., LTD",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "GobiDex 8 teiliges Figurenpaket Magnetische BausteineFiguren | Bewegliche Charaktere und Tiere Kompatibel mit Magnetic Blocks Pädagogisches Rollenspiel Spielzeug für Kinder ab 3 Jahren",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.54,
+         "currency": "EUR",
+         "displayAmount": "8,54 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.07,
+         "currency": "EUR",
+         "displayAmount": "1,07 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.99,
+          "currency": "EUR",
+          "displayAmount": "12,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.45,
+          "currency": "EUR",
+          "displayAmount": "4,45 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0B495VC19",
+    "detailPageURL": "https://www.amazon.de/dp/B0B495VC19?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 487,
+       "url": "https://m.media-amazon.com/images/I/419RSSHSiAL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cardo",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cardo",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cardo Packtalk Edge 2. Helm-KIT JBL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 107.69,
+         "currency": "EUR",
+         "displayAmount": "107,69 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 134.95,
+          "currency": "EUR",
+          "displayAmount": "134,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 27.26,
+          "currency": "EUR",
+          "displayAmount": "27,26 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 92.42,
+         "currency": "EUR",
+         "displayAmount": "92,42 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BKP9ZFJD",
+    "detailPageURL": "https://www.amazon.de/dp/B0BKP9ZFJD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 499,
+       "url": "https://m.media-amazon.com/images/I/41V2B3HpiKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "vitabay",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "vitabay",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vitabay Astaxanthin 12 mg je Softgel – 90 vegane Softgels in Leinsamenöl | laborgeprüft & ohne Konservierungsstoffe – Astaxanthin aus Mikroalge Haematococcus pluvialis in Leinsamenöl – 6 Monate Vorrat",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 20.99,
+         "currency": "EUR",
+         "displayAmount": "20,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 368.25,
+         "currency": "EUR",
+         "displayAmount": "368,25 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 26.99,
+          "currency": "EUR",
+          "displayAmount": "26,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 18.89,
+         "currency": "EUR",
+         "displayAmount": "18,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 331.4,
+         "currency": "EUR",
+         "displayAmount": "331,40 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 26.99,
+          "currency": "EUR",
+          "displayAmount": "26,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.1,
+          "currency": "EUR",
+          "displayAmount": "8,10 €"
+         },
+         "percentage": 30
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CQ2HMTD4",
+    "detailPageURL": "https://www.amazon.de/dp/B0CQ2HMTD4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41UCJDUIaJL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HP",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "HP",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HP OfficeJet Pro 8132e Multifunktionsdrucker, 3 Monate gratis drucken Instant Ink inklusive, Drucker, Scanner, Kopierer, Fax, WLAN, LAN, Duplex, ePrint, Airprint, Basalt",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 126.9,
+         "currency": "EUR",
+         "displayAmount": "126,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 189.9,
+          "currency": "EUR",
+          "displayAmount": "189,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 63.0,
+          "currency": "EUR",
+          "displayAmount": "63,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 79.99,
+         "currency": "EUR",
+         "displayAmount": "79,99 €"
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 126.9,
+         "currency": "EUR",
+         "displayAmount": "126,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 189.9,
+          "currency": "EUR",
+          "displayAmount": "189,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 63.0,
+          "currency": "EUR",
+          "displayAmount": "63,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0037KHXHS",
+    "detailPageURL": "https://www.amazon.de/dp/B0037KHXHS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/413btC2XWOL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Dr. Wolz",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Dr. Wolz Zell GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Darmflora plus select Kapseln 20 stk",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.42,
+         "currency": "EUR",
+         "displayAmount": "7,42 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.37,
+         "currency": "EUR",
+         "displayAmount": "0,37 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 10.9,
+          "currency": "EUR",
+          "displayAmount": "10,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.48,
+          "currency": "EUR",
+          "displayAmount": "3,48 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 7.05,
+         "currency": "EUR",
+         "displayAmount": "7,05 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.35,
+         "currency": "EUR",
+         "displayAmount": "0,35 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 10.9,
+          "currency": "EUR",
+          "displayAmount": "10,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.85,
+          "currency": "EUR",
+          "displayAmount": "3,85 €"
+         },
+         "percentage": 35
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CRL94ZY9",
+    "detailPageURL": "https://www.amazon.de/dp/B0CRL94ZY9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 495,
+       "url": "https://m.media-amazon.com/images/I/41FD6su55yL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bestron",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bestron Nederland BV",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bestron Mini-Waffeleisen für klassische Waffeln, kleiner Waffelmaker mit Antihaftbeschichtung, für Kindergeburtstage, Familienfeiern, Ostern oder Weihnachten, Satin Collection, Farbe: Hellbeige",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-12-01T15:45:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.99,
+          "currency": "EUR",
+          "displayAmount": "18,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.0,
+          "currency": "EUR",
+          "displayAmount": "4,00 €"
+         },
+         "percentage": 21
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BG75RX3C",
+    "detailPageURL": "https://www.amazon.de/dp/B0BG75RX3C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31Kyd8PO-TL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Leafigure",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Leafigure",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Leafigure High Waist Leggings für Damen Blickdicht für Sport Gym Yoga XXL | Extrem Weich，4-Wege-Stretch，Nicht Durchsichtig，sportleggins damen lang",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 6.79,
+         "currency": "EUR",
+         "displayAmount": "6,79 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 9.99,
+          "currency": "EUR",
+          "displayAmount": "9,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.2,
+          "currency": "EUR",
+          "displayAmount": "3,20 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6BFZKLQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6BFZKLQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31SEgs3zPrL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Leafigure",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Leafigure",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Leafigure Jogginghose Damen mit Zugband und Taschen | Geradeschnitt Baggy Sporthose Freizeithose für Training Yoga Alltag",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.33,
+         "currency": "EUR",
+         "displayAmount": "9,33 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 14.99,
+          "currency": "EUR",
+          "displayAmount": "14,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.66,
+          "currency": "EUR",
+          "displayAmount": "5,66 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
