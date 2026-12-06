@@ -1,0 +1,542 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0DWX3PQHN",
+    "detailPageURL": "https://www.amazon.de/dp/B0DWX3PQHN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41EZgxJS1IL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "CIVO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "CIVO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "CIVO Uhren Herren Chronograph Edelstahl: Silber Armbanduhr Analog mit Datum | Wasserdicht Quarz Herrenuhr Grünes Zifferblatt mit Leuchtzeiger für den Business-Mann Casual - Geschenk für Vater Ehemann",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-06T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.9,
+         "currency": "EUR",
+         "displayAmount": "18,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.09,
+          "currency": "EUR",
+          "displayAmount": "11,09 €"
+         },
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B093CBBKG8",
+    "detailPageURL": "https://www.amazon.de/dp/B093CBBKG8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51uuZ9LHXwL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Duracell",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Duracell",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "DURACELL Optimum AA Alkaline-Batterien (12 Stück) 1.5V, LR06 | 200% mehr Power Boost Actives – für Geräte mit hohem Strombedarf, Überwachungssystemem - 0% Plastikverpackung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.83,
+         "currency": "EUR",
+         "displayAmount": "0,83 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.99,
+          "currency": "EUR",
+          "displayAmount": "17,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.0,
+          "currency": "EUR",
+          "displayAmount": "8,00 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.79,
+         "currency": "EUR",
+         "displayAmount": "0,79 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.99,
+          "currency": "EUR",
+          "displayAmount": "17,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.5,
+          "currency": "EUR",
+          "displayAmount": "8,50 €"
+         },
+         "percentage": 47
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FMRW68TM",
+    "detailPageURL": "https://www.amazon.de/dp/B0FMRW68TM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41TFIAjqv+L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "FlyFrost",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FlyFrost",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Digitalkamera für Kinder, 44MP 1080P, 16X Zoom, 32GB Kompaktkamera, Schwarz | Kompakte Kamera mit Akku, 20 Filtern, Aufhelllicht, Selbstauslöser und Webcam-Modus für Kinder, Jugendliche und Einsteiger",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 45.99,
+         "currency": "EUR",
+         "displayAmount": "45,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.99,
+          "currency": "EUR",
+          "displayAmount": "69,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 24.0,
+          "currency": "EUR",
+          "displayAmount": "24,00 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F1D4JF2Y",
+    "detailPageURL": "https://www.amazon.de/dp/B0F1D4JF2Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31FnLmYWkmL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "OZYILIAN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "OZYILIAN-125",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Damen、Cami、Bodycon、Kleid、Casual、Basic、Solid、Spaghetti Strap、Maxikleid、TikTok Influencer (Khaki-1, S)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.49,
+         "currency": "EUR",
+         "displayAmount": "7,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.88,
+          "currency": "EUR",
+          "displayAmount": "17,88 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.39,
+          "currency": "EUR",
+          "displayAmount": "10,39 €"
+         },
+         "percentage": 58
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07QCFVV9M",
+    "detailPageURL": "https://www.amazon.de/dp/B07QCFVV9M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51vALwp2rrL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Livabliss",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Surya",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Livabliss Milano Marietta Teppich 160x220 cm – Beige, Orange, Grau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-06T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 65.99,
+         "currency": "EUR",
+         "displayAmount": "65,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 105.99,
+          "currency": "EUR",
+          "displayAmount": "105,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 40.0,
+          "currency": "EUR",
+          "displayAmount": "40,00 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09ZGB2NS4",
+    "detailPageURL": "https://www.amazon.de/dp/B09ZGB2NS4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51lvA52yzML._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Livabliss",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Surya",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Livabliss Moga Mayfair Vintage Teppich 160x220 cm – Grau, Blau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-06T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 67.99,
+         "currency": "EUR",
+         "displayAmount": "67,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 98.99,
+          "currency": "EUR",
+          "displayAmount": "98,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 31.0,
+          "currency": "EUR",
+          "displayAmount": "31,00 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09ZGK7L14",
+    "detailPageURL": "https://www.amazon.de/dp/B09ZGK7L14?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/619JWO85S8L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Livabliss",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Surya",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Livabliss Mati Ascot Vintage Teppich 160x220 cm – Grau, Blau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-06T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 63.64,
+         "currency": "EUR",
+         "displayAmount": "63,64 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 98.99,
+          "currency": "EUR",
+          "displayAmount": "98,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 35.35,
+          "currency": "EUR",
+          "displayAmount": "35,35 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
