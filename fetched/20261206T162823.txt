@@ -1,0 +1,213 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B01EG5CZQQ",
+    "detailPageURL": "https://www.amazon.de/dp/B01EG5CZQQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/411Mvamaw0L._SL500_.jpg",
+       "width": 264
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "IronMaxx",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "IronMaxx",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "IronMaxx Krea7 Superalkaline Kreatin Tabletten - 90 Stück | hochdosierte 7-Komponenten-Formel | zuckerfrei",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.29,
+         "currency": "EUR",
+         "displayAmount": "26,29 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.29,
+         "currency": "EUR",
+         "displayAmount": "0,29 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.9,
+          "currency": "EUR",
+          "displayAmount": "34,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.61,
+          "currency": "EUR",
+          "displayAmount": "8,61 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 24.98,
+         "currency": "EUR",
+         "displayAmount": "24,98 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.28,
+         "currency": "EUR",
+         "displayAmount": "0,28 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.9,
+          "currency": "EUR",
+          "displayAmount": "34,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.92,
+          "currency": "EUR",
+          "displayAmount": "9,92 €"
+         },
+         "percentage": 28
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FSSQLP32",
+    "detailPageURL": "https://www.amazon.de/dp/B0FSSQLP32?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41vOB1O58WL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BRNR",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Vihado",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BRNR Creatin Monohydrat Pulver, ultrapures Powder, geprüft und rein, Kreatin Monohydrat, 500g",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.9,
+         "currency": "EUR",
+         "displayAmount": "9,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 19.8,
+         "currency": "EUR",
+         "displayAmount": "19,80 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.9,
+          "currency": "EUR",
+          "displayAmount": "12,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.0,
+          "currency": "EUR",
+          "displayAmount": "3,00 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.4,
+         "currency": "EUR",
+         "displayAmount": "9,40 €"
+        },
+        "pricePerUnit": {
+         "amount": 18.8,
+         "currency": "EUR",
+         "displayAmount": "18,80 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.9,
+          "currency": "EUR",
+          "displayAmount": "12,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.5,
+          "currency": "EUR",
+          "displayAmount": "3,50 €"
+         },
+         "percentage": 27
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
