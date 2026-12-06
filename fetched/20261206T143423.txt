@@ -1,0 +1,737 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0874WHB1Q is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B09Q6GVNL7",
+    "detailPageURL": "https://www.amazon.de/dp/B09Q6GVNL7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 346,
+       "url": "https://m.media-amazon.com/images/I/11a-YxGCitL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Denon",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Denon",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Denon DHT-S517 3.1.2 Soundbar System mit Kabellosem Subwoofer - Schwarz | Große Sound Bar TV, 3D Audio Dolby Atmos, Drahtloser Subwoofer, HDMI EARC Und Bluetooth, Denon Dialog Enhancer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 299.9,
+         "currency": "EUR",
+         "displayAmount": "299,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 399.0,
+          "currency": "EUR",
+          "displayAmount": "399,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 99.1,
+          "currency": "EUR",
+          "displayAmount": "99,10 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 259.99,
+         "currency": "EUR",
+         "displayAmount": "259,99 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B000OS135E",
+    "detailPageURL": "https://www.amazon.de/dp/B000OS135E?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/413Loi3CwgL._SL500_.jpg",
+       "width": 473
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "WELEDA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Weleda AG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "WELEDA Mama Damm Massageöl 50ml Jojobaöl Sesamöl vegan Bio Schwangerschaft | Naturkosmetik Schwangerschaftsöl beugt Dammrissen bei Geburt vor erhöht Hautelastizität Bio Körperöl Dammmassage Geburt Mama",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.56,
+         "currency": "EUR",
+         "displayAmount": "9,56 €"
+        },
+        "pricePerUnit": {
+         "amount": 191.2,
+         "currency": "EUR",
+         "displayAmount": "191,20 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.95,
+          "currency": "EUR",
+          "displayAmount": "13,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.39,
+          "currency": "EUR",
+          "displayAmount": "4,39 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.08,
+         "currency": "EUR",
+         "displayAmount": "9,08 €"
+        },
+        "pricePerUnit": {
+         "amount": 181.6,
+         "currency": "EUR",
+         "displayAmount": "181,60 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.95,
+          "currency": "EUR",
+          "displayAmount": "13,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.87,
+          "currency": "EUR",
+          "displayAmount": "4,87 €"
+         },
+         "percentage": 35
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B001AM7KHS",
+    "detailPageURL": "https://www.amazon.de/dp/B001AM7KHS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41ho8oe-UhL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Basica",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "basica",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Basica® Compact kleine Basentabletten zum Schlucken - 120 Stück | normale Säure-Basen-Balance | praktisch für unterwegs | vegan, laktosefrei, ohne Zucker | verschiedene basische Mineralien",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.18,
+         "currency": "EUR",
+         "displayAmount": "14,18 €"
+        },
+        "pricePerUnit": {
+         "amount": 177.25,
+         "currency": "EUR",
+         "displayAmount": "177,25 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.82,
+          "currency": "EUR",
+          "displayAmount": "5,82 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 13.47,
+         "currency": "EUR",
+         "displayAmount": "13,47 €"
+        },
+        "pricePerUnit": {
+         "amount": 168.38,
+         "currency": "EUR",
+         "displayAmount": "168,38 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.53,
+          "currency": "EUR",
+          "displayAmount": "6,53 €"
+         },
+         "percentage": 33
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07JBC5SXY",
+    "detailPageURL": "https://www.amazon.de/dp/B07JBC5SXY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41-xe9rVKmL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Raab Vitalfood",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Raab Vitalfood GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Raab Vitalfood® Magnesiumcitrat Pulver (340 g) - 100% Magnesiumcitrat ohne Zusätze, gut zu dosieren, ideal für Sportler - für Muskeln, Nerven, Elektrolyt-Haushalt - laborgeprüft, vegan",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.9,
+         "currency": "EUR",
+         "displayAmount": "13,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 40.88,
+         "currency": "EUR",
+         "displayAmount": "40,88 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.9,
+          "currency": "EUR",
+          "displayAmount": "19,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 13.2,
+         "currency": "EUR",
+         "displayAmount": "13,20 €"
+        },
+        "pricePerUnit": {
+         "amount": 38.82,
+         "currency": "EUR",
+         "displayAmount": "38,82 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.9,
+          "currency": "EUR",
+          "displayAmount": "19,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.7,
+          "currency": "EUR",
+          "displayAmount": "6,70 €"
+         },
+         "percentage": 34
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B000VYFD52",
+    "detailPageURL": "https://www.amazon.de/dp/B000VYFD52?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41JmfiC5mQL._SL500_.jpg",
+       "width": 305
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "WELEDA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Weleda AG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Weleda Mama Schwangerschaftsöl mit Mandelöl für Dehnungsstreifen | 100 ml | Naturkosmetik Babybauch-Massageöl beugt Dehnungsstreifen vor verbessert Hautelastizität Bio Mama Pflege vegan Schwangerschaft",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.56,
+         "currency": "EUR",
+         "displayAmount": "13,56 €"
+        },
+        "pricePerUnit": {
+         "amount": 135.6,
+         "currency": "EUR",
+         "displayAmount": "135,60 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.95,
+          "currency": "EUR",
+          "displayAmount": "17,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.39,
+          "currency": "EUR",
+          "displayAmount": "4,39 €"
+         },
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 12.88,
+         "currency": "EUR",
+         "displayAmount": "12,88 €"
+        },
+        "pricePerUnit": {
+         "amount": 128.8,
+         "currency": "EUR",
+         "displayAmount": "128,80 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.95,
+          "currency": "EUR",
+          "displayAmount": "17,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.07,
+          "currency": "EUR",
+          "displayAmount": "5,07 €"
+         },
+         "percentage": 28
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B018YP9896",
+    "detailPageURL": "https://www.amazon.de/dp/B018YP9896?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 341,
+       "url": "https://m.media-amazon.com/images/I/316Bkp3GmOL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bosch Professional",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bosch Professional",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bosch Professional 18V System Akku Säbelsäge GSA 18 V-LI C (Compact Version, inkl. 3x Säbelsägeblatt, ohne Akku/Ladegerät, L-BOXX)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 154.99,
+         "currency": "EUR",
+         "displayAmount": "154,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 234.91,
+          "currency": "EUR",
+          "displayAmount": "234,91 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 79.92,
+          "currency": "EUR",
+          "displayAmount": "79,92 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BGG5LZ2C",
+    "detailPageURL": "https://www.amazon.de/dp/B0BGG5LZ2C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/418nlBraptL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "cloksh",
+       "label": "Brand",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LED Einbaustrahler 230V Flach Dimmbar LED Spots 6W IP44 Bad Einbauleuchten Deckenspots Deckenstrahler,Warmweiß 3000K Schwenkbar Einbauspots für Badezimmer Küche Wohnzimmer,6er Set",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.74,
+         "currency": "EUR",
+         "displayAmount": "27,74 €"
+        },
+        "pricePerUnit": {
+         "amount": 4.62,
+         "currency": "EUR",
+         "displayAmount": "4,62 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.25,
+          "currency": "EUR",
+          "displayAmount": "17,25 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08N6ZFF3T",
+    "detailPageURL": "https://www.amazon.de/dp/B08N6ZFF3T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41V4xYG2eNL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Thomapyrin",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Sanofi-Aventis GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Thomapyrin TENSION DUO 18 Stk - bei stärkeren Kopfschmerzen | Gegen stärkere Kopfschmerzen - Wirkt 40% stärker als Ibuprofen 400 mg - Kombination aus Ibuprofen und dem Booster Coffein",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.89,
+         "currency": "EUR",
+         "displayAmount": "7,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.44,
+         "currency": "EUR",
+         "displayAmount": "0,44 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 11.66,
+          "currency": "EUR",
+          "displayAmount": "11,66 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.77,
+          "currency": "EUR",
+          "displayAmount": "3,77 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 7.89,
+         "currency": "EUR",
+         "displayAmount": "7,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.44,
+         "currency": "EUR",
+         "displayAmount": "0,44 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 11.66,
+          "currency": "EUR",
+          "displayAmount": "11,66 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.77,
+          "currency": "EUR",
+          "displayAmount": "3,77 €"
+         },
+         "percentage": 32
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

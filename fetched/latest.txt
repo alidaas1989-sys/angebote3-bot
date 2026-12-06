@@ -1,15 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0874WHB1Q is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0F1CMWSSN",
-    "detailPageURL": "https://www.amazon.de/dp/B0F1CMWSSN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09Q6GVNL7",
+    "detailPageURL": "https://www.amazon.de/dp/B09Q6GVNL7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41QVxWSPESL._SL500_.jpg",
+       "height": 346,
+       "url": "https://m.media-amazon.com/images/I/11a-YxGCitL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,93 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Leafigure",
+       "displayValue": "Denon",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Leafigure",
+       "displayValue": "Denon",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Leafigure 2er Pack Sport Leggings Damen High Waist Sporthose Damen Mit Taschen Gym Leggings Blickdicht für Sport Yoga Schwarze/Leopard SM",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.98,
-         "currency": "EUR",
-         "displayAmount": "11,98 €"
-        },
-        "pricePerUnit": {
-         "amount": 5.99,
-         "currency": "EUR",
-         "displayAmount": "5,99 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 14.99,
-          "currency": "EUR",
-          "displayAmount": "14,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.01,
-          "currency": "EUR",
-          "displayAmount": "3,01 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GYF2WHZK",
-    "detailPageURL": "https://www.amazon.de/dp/B0GYF2WHZK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51i3oQ00KpL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Acoath",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Acoath",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Acoath Insektenfänger 2,4-Zoll Mikroskop, Entdecker Set für Kinder ab 5 | Insektenfänger mit Bildschirm, Kinderlupe, Becherlupen, Forscher Set, Outdoor Spielzeug Geschenke für Kinder",
+      "displayValue": "Denon DHT-S517 3.1.2 Soundbar System mit Kabellosem Subwoofer - Schwarz | Große Sound Bar TV, 3D Audio Dolby Atmos, Drahtloser Subwoofer, HDMI EARC Und Bluetooth, Denon Dialog Enhancer",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -114,308 +45,24 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.98,
+         "amount": 299.9,
          "currency": "EUR",
-         "displayAmount": "19,98 €"
+         "displayAmount": "299,90 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 33.99,
+          "amount": 399.0,
           "currency": "EUR",
-          "displayAmount": "33,99 €"
+          "displayAmount": "399,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 14.01,
+          "amount": 99.1,
           "currency": "EUR",
-          "displayAmount": "14,01 €"
-         },
-         "percentage": 41
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F8TQ4GVB",
-    "detailPageURL": "https://www.amazon.de/dp/B0F8TQ4GVB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51o0VNxTtNL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Acoath",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Acoath",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Acoath Mikroskop für Kinder, Digitales Taschenmikroskop mit 2,0\" IPS-Bildschirm Lupe 200x Vergrößerung, 8 LED Lights Handy Kindermikroskop für Garten Spielzeug - Orange",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.99,
-         "currency": "EUR",
-         "displayAmount": "19,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 31.99,
-          "currency": "EUR",
-          "displayAmount": "31,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.0,
-          "currency": "EUR",
-          "displayAmount": "12,00 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FZGD2FCN",
-    "detailPageURL": "https://www.amazon.de/dp/B0FZGD2FCN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 386,
-       "url": "https://m.media-amazon.com/images/I/41mIEXcZfrL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "A-LuGei",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "A-LuGei",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "【𝟭𝟱 𝗦𝘁ü𝗰𝗸𝗲】A-LuGei Schubladen schminktisch Organizer mit 4 Größen | 【𝗠𝗶𝗹𝗶𝘁ä𝗿𝗾𝘂𝗮𝗹𝗶𝘁ä𝘁】 Organizer Badezimmer Organizer Ordnungssystem Einsetzbar für Kosmetik, Küchen, Makeup, Büro",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-19T22:59:59Z",
-        "startTime": "2026-12-05T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.49,
-         "currency": "EUR",
-         "displayAmount": "9,49 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.63,
-         "currency": "EUR",
-         "displayAmount": "0,63 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 12.99,
-          "currency": "EUR",
-          "displayAmount": "12,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.5,
-          "currency": "EUR",
-          "displayAmount": "3,50 €"
-         },
-         "percentage": 27
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FD34T1NB",
-    "detailPageURL": "https://www.amazon.de/dp/B0FD34T1NB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51JcXM+G7vL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "A-LuGei",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "A-LuGei",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "A-LuGei 【𝟮𝟴 𝗦𝘁ü𝗰𝗸𝗲】 Schubladen Make up Organizer für Schreibtisch | 【𝗠𝗶𝗹𝗶𝘁ä𝗿𝗾𝘂𝗮𝗹𝗶𝘁ä𝘁】 Organizer Badezimmer Organizer Ordnungssystem Einsetzbar für Kosmetik, Küchen, Makeup, Büro",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-19T22:59:59Z",
-        "startTime": "2026-12-05T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.85,
-         "currency": "EUR",
-         "displayAmount": "12,85 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.14,
-          "currency": "EUR",
-          "displayAmount": "7,14 €"
-         },
-         "percentage": 36
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B01EG5CZQQ",
-    "detailPageURL": "https://www.amazon.de/dp/B01EG5CZQQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/411Mvamaw0L._SL500_.jpg",
-       "width": 264
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "IronMaxx",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "IronMaxx",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "IronMaxx Krea7 Superalkaline Kreatin Tabletten - 90 Stück | hochdosierte 7-Komponenten-Formel | zuckerfrei",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 26.29,
-         "currency": "EUR",
-         "displayAmount": "26,29 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.29,
-         "currency": "EUR",
-         "displayAmount": "0,29 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.9,
-          "currency": "EUR",
-          "displayAmount": "34,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.61,
-          "currency": "EUR",
-          "displayAmount": "8,61 €"
+          "displayAmount": "99,10 €"
          },
          "percentage": 25
         }
@@ -426,48 +73,25 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 24.98,
+         "amount": 259.99,
          "currency": "EUR",
-         "displayAmount": "24,98 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.28,
-         "currency": "EUR",
-         "displayAmount": "0,28 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.9,
-          "currency": "EUR",
-          "displayAmount": "34,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.92,
-          "currency": "EUR",
-          "displayAmount": "9,92 €"
-         },
-         "percentage": 28
+         "displayAmount": "259,99 €"
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0BB6Y5T2D",
-    "detailPageURL": "https://www.amazon.de/dp/B0BB6Y5T2D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B000OS135E",
+    "detailPageURL": "https://www.amazon.de/dp/B000OS135E?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 433,
-       "url": "https://m.media-amazon.com/images/I/41c0A8e3Q4L._SL500_.jpg",
-       "width": 500
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/413Loi3CwgL._SL500_.jpg",
+       "width": 473
       }
      }
     },
@@ -485,7 +109,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Weleda Mama Schwangerschaft Body Butter mit Sheabutter | 150 ml | Babybauch-Massage Körperbutter beugt Dehnungsstreifen vor Sheabutter Kakaobutter Bio Narbenpflege Schwangerschaftspflege Mama",
+      "displayValue": "WELEDA Mama Damm Massageöl 50ml Jojobaöl Sesamöl vegan Bio Schwangerschaft | Naturkosmetik Schwangerschaftsöl beugt Dammrissen bei Geburt vor erhöht Hautelastizität Bio Körperöl Dammmassage Geburt Mama",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -496,31 +120,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.75,
+         "amount": 9.56,
          "currency": "EUR",
-         "displayAmount": "12,75 €"
+         "displayAmount": "9,56 €"
         },
         "pricePerUnit": {
-         "amount": 85.0,
+         "amount": 191.2,
          "currency": "EUR",
-         "displayAmount": "85,00 € / l"
+         "displayAmount": "191,20 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 16.95,
+          "amount": 13.95,
           "currency": "EUR",
-          "displayAmount": "16,95 €"
+          "displayAmount": "13,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.2,
+          "amount": 4.39,
           "currency": "EUR",
-          "displayAmount": "4,20 €"
+          "displayAmount": "4,39 €"
          },
-         "percentage": 25
+         "percentage": 31
         }
        },
        "violatesMAP": false
@@ -529,31 +153,31 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 12.11,
+         "amount": 9.08,
          "currency": "EUR",
-         "displayAmount": "12,11 €"
+         "displayAmount": "9,08 €"
         },
         "pricePerUnit": {
-         "amount": 80.73,
+         "amount": 181.6,
          "currency": "EUR",
-         "displayAmount": "80,73 € / l"
+         "displayAmount": "181,60 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 16.95,
+          "amount": 13.95,
           "currency": "EUR",
-          "displayAmount": "16,95 €"
+          "displayAmount": "13,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.84,
+          "amount": 4.87,
           "currency": "EUR",
-          "displayAmount": "4,84 €"
+          "displayAmount": "4,87 €"
          },
-         "percentage": 29
+         "percentage": 35
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -563,13 +187,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0C34RZ84M",
-    "detailPageURL": "https://www.amazon.de/dp/B0C34RZ84M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B001AM7KHS",
+    "detailPageURL": "https://www.amazon.de/dp/B001AM7KHS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51A3Q0Ug+dL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41ho8oe-UhL._SL500_.jpg",
        "width": 500
       }
      }
@@ -577,18 +201,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Play-Doh",
+       "displayValue": "Basica",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Hasbro",
+       "displayValue": "basica",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Play-Doh Wilder Friseur Spielset mit 6 Dosen, Rollenspielzeug, kreatives Spielzeug für Mädchen und Jungen ab 3 Jahren",
+      "displayValue": "Basica® Compact kleine Basentabletten zum Schlucken - 120 Stück | normale Säure-Basen-Balance | praktisch für unterwegs | vegan, laktosefrei, ohne Zucker | verschiedene basische Mineralien",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -599,26 +223,335 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.99,
+         "amount": 14.18,
          "currency": "EUR",
-         "displayAmount": "14,99 €"
+         "displayAmount": "14,18 €"
+        },
+        "pricePerUnit": {
+         "amount": 177.25,
+         "currency": "EUR",
+         "displayAmount": "177,25 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 22.99,
+          "amount": 20.0,
           "currency": "EUR",
-          "displayAmount": "22,99 €"
+          "displayAmount": "20,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.0,
+          "amount": 5.82,
           "currency": "EUR",
-          "displayAmount": "8,00 €"
+          "displayAmount": "5,82 €"
          },
-         "percentage": 35
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 13.47,
+         "currency": "EUR",
+         "displayAmount": "13,47 €"
+        },
+        "pricePerUnit": {
+         "amount": 168.38,
+         "currency": "EUR",
+         "displayAmount": "168,38 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.53,
+          "currency": "EUR",
+          "displayAmount": "6,53 €"
+         },
+         "percentage": 33
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07JBC5SXY",
+    "detailPageURL": "https://www.amazon.de/dp/B07JBC5SXY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41-xe9rVKmL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Raab Vitalfood",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Raab Vitalfood GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Raab Vitalfood® Magnesiumcitrat Pulver (340 g) - 100% Magnesiumcitrat ohne Zusätze, gut zu dosieren, ideal für Sportler - für Muskeln, Nerven, Elektrolyt-Haushalt - laborgeprüft, vegan",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.9,
+         "currency": "EUR",
+         "displayAmount": "13,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 40.88,
+         "currency": "EUR",
+         "displayAmount": "40,88 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.9,
+          "currency": "EUR",
+          "displayAmount": "19,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 13.2,
+         "currency": "EUR",
+         "displayAmount": "13,20 €"
+        },
+        "pricePerUnit": {
+         "amount": 38.82,
+         "currency": "EUR",
+         "displayAmount": "38,82 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.9,
+          "currency": "EUR",
+          "displayAmount": "19,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.7,
+          "currency": "EUR",
+          "displayAmount": "6,70 €"
+         },
+         "percentage": 34
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B000VYFD52",
+    "detailPageURL": "https://www.amazon.de/dp/B000VYFD52?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41JmfiC5mQL._SL500_.jpg",
+       "width": 305
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "WELEDA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Weleda AG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Weleda Mama Schwangerschaftsöl mit Mandelöl für Dehnungsstreifen | 100 ml | Naturkosmetik Babybauch-Massageöl beugt Dehnungsstreifen vor verbessert Hautelastizität Bio Mama Pflege vegan Schwangerschaft",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.56,
+         "currency": "EUR",
+         "displayAmount": "13,56 €"
+        },
+        "pricePerUnit": {
+         "amount": 135.6,
+         "currency": "EUR",
+         "displayAmount": "135,60 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.95,
+          "currency": "EUR",
+          "displayAmount": "17,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.39,
+          "currency": "EUR",
+          "displayAmount": "4,39 €"
+         },
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 12.88,
+         "currency": "EUR",
+         "displayAmount": "12,88 €"
+        },
+        "pricePerUnit": {
+         "amount": 128.8,
+         "currency": "EUR",
+         "displayAmount": "128,80 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.95,
+          "currency": "EUR",
+          "displayAmount": "17,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.07,
+          "currency": "EUR",
+          "displayAmount": "5,07 €"
+         },
+         "percentage": 28
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B018YP9896",
+    "detailPageURL": "https://www.amazon.de/dp/B018YP9896?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 341,
+       "url": "https://m.media-amazon.com/images/I/316Bkp3GmOL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bosch Professional",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bosch Professional",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bosch Professional 18V System Akku Säbelsäge GSA 18 V-LI C (Compact Version, inkl. 3x Säbelsägeblatt, ohne Akku/Ladegerät, L-BOXX)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 154.99,
+         "currency": "EUR",
+         "displayAmount": "154,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 234.91,
+          "currency": "EUR",
+          "displayAmount": "234,91 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 79.92,
+          "currency": "EUR",
+          "displayAmount": "79,92 €"
+         },
+         "percentage": 34
         }
        },
        "violatesMAP": false
@@ -627,32 +560,102 @@ HTTP 200
     }
    },
    {
-    "asin": "B0F1WZ3QRM",
-    "detailPageURL": "https://www.amazon.de/dp/B0F1WZ3QRM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BGG5LZ2C",
+    "detailPageURL": "https://www.amazon.de/dp/B0BGG5LZ2C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21mZpF+97DL._SL500_.jpg",
-       "width": 346
+       "url": "https://m.media-amazon.com/images/I/418nlBraptL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "adidas",
+       "displayValue": "cloksh",
+       "label": "Brand",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LED Einbaustrahler 230V Flach Dimmbar LED Spots 6W IP44 Bad Einbauleuchten Deckenspots Deckenstrahler,Warmweiß 3000K Schwenkbar Einbauspots für Badezimmer Küche Wohnzimmer,6er Set",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.74,
+         "currency": "EUR",
+         "displayAmount": "27,74 €"
+        },
+        "pricePerUnit": {
+         "amount": 4.62,
+         "currency": "EUR",
+         "displayAmount": "4,62 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.25,
+          "currency": "EUR",
+          "displayAmount": "17,25 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08N6ZFF3T",
+    "detailPageURL": "https://www.amazon.de/dp/B08N6ZFF3T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41V4xYG2eNL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Thomapyrin",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "adidas",
+       "displayValue": "Sanofi-Aventis GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "adidas Damen Vl Court Bold Shoes, Blush Pink/Off White/Gum 3, 39 1/3 EU | Farbenfroh, bequem und nachhaltig – Adidas Plateau Sneaker für Damen.",
+      "displayValue": "Thomapyrin TENSION DUO 18 Stk - bei stärkeren Kopfschmerzen | Gegen stärkere Kopfschmerzen - Wirkt 40% stärker als Ibuprofen 400 mg - Kombination aus Ibuprofen und dem Booster Coffein",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -663,28 +666,67 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 39.9,
+         "amount": 7.89,
          "currency": "EUR",
-         "displayAmount": "39,90 €"
+         "displayAmount": "7,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.44,
+         "currency": "EUR",
+         "displayAmount": "0,44 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 80.0,
+          "amount": 11.66,
           "currency": "EUR",
-          "displayAmount": "80,00 €"
+          "displayAmount": "11,66 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 40.1,
+          "amount": 3.77,
           "currency": "EUR",
-          "displayAmount": "40,10 €"
+          "displayAmount": "3,77 €"
          },
-         "percentage": 50
+         "percentage": 32
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 7.89,
+         "currency": "EUR",
+         "displayAmount": "7,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.44,
+         "currency": "EUR",
+         "displayAmount": "0,44 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 11.66,
+          "currency": "EUR",
+          "displayAmount": "11,66 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.77,
+          "currency": "EUR",
+          "displayAmount": "3,77 €"
+         },
+         "percentage": 32
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
