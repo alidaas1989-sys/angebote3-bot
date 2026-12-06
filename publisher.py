@@ -26,7 +26,7 @@ TZ = ZoneInfo("Europe/Berlin")
 CHANNEL_URL = "https://t.me/Angebote3"
 ASIN_RE = re.compile(r"/(?:dp|gp/product|gp/aw/d)/([A-Z0-9]{10})(?:[/?]|$)", re.I)
 DAY_START, LAST, STEP = 9 * 60, 23 * 60 + 45, 10  # one deal every 10 minutes all day (owner, from 28 Nov)
-FAST_FROM, FAST_STEP = 19 * 60, 5  # from 19:00 one deal every 5 minutes, every day (owner, 28 Nov)
+FAST_FROM, FAST_STEP = 19 * 60, 8  # from 19:00 one deal every 8 minutes, every day (owner, 6 Dec)
 
 
 LATE_LIMIT = 3  # minutes after a slot during which it may still be posted
