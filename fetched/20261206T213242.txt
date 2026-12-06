@@ -1,0 +1,523 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0H33Y2JFX",
+    "detailPageURL": "https://www.amazon.de/dp/B0H33Y2JFX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41hoTkLI4EL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tuopuda",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tuopuda",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tuopuda Wintermantel Damen Winterjacke Lang Steppmantel mit Kapuze | Reversibler Winterjacke, Warmer Winterparka mit Sherpa Fleece, Reißverschluss und Taschen,Armee grün,M",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 49.99,
+         "currency": "EUR",
+         "displayAmount": "49,99 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DTPK87WT",
+    "detailPageURL": "https://www.amazon.de/dp/B0DTPK87WT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31sNlIoNFOL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Mud Kingdom",
+       "label": "Brand",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Mud Kingdom 4 Jahre Mädchen Baseballjacke Streifen Stehkragen Sport-Outdoorbekleidung für Kleinkindmädchen Reißverschluss Schnelltrocknende Oberteile Gelb",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 4.4,
+         "currency": "EUR",
+         "displayAmount": "4,40 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.99,
+          "currency": "EUR",
+          "displayAmount": "21,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.59,
+          "currency": "EUR",
+          "displayAmount": "17,59 €"
+         },
+         "percentage": 80
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FGQ9J5BK",
+    "detailPageURL": "https://www.amazon.de/dp/B0FGQ9J5BK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/61bVgkpGTSL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Pourbibi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Pourbibi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Pourbibi Magnetische Bausteine,108 Teile Magnetbausteine, Professioneller | Magnetspielzeug,Magnetische Spielzeug Magnetblöcke für Kinder ab 3 4 5 6 7 8 9 Jahre,Baue Magnet Welt,Weihnachten,Halloween",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-07T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.96,
+         "currency": "EUR",
+         "displayAmount": "19,96 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.18,
+         "currency": "EUR",
+         "displayAmount": "0,18 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 31.99,
+          "currency": "EUR",
+          "displayAmount": "31,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.03,
+          "currency": "EUR",
+          "displayAmount": "12,03 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0B7NGDK7J",
+    "detailPageURL": "https://www.amazon.de/dp/B0B7NGDK7J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41fT4KEWKKL._SL500_.jpg",
+       "width": 485
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "XINDUM",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "XINDUM",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "XINDUM Rauchmelder 10 Jahre Batterie Eigenständiges 3er Set | TÜV Rheinland Zertifiziert EN14604 Rauchmelder, Mini Fotoelektronischer Feuermelder mit Stumm-Funktion, 85 dB lauter Alarm,",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.99,
+         "currency": "EUR",
+         "displayAmount": "22,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 7.66,
+         "currency": "EUR",
+         "displayAmount": "7,66 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 38.0,
+          "currency": "EUR",
+          "displayAmount": "38,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.01,
+          "currency": "EUR",
+          "displayAmount": "15,01 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BQ8QBTHL",
+    "detailPageURL": "https://www.amazon.de/dp/B0BQ8QBTHL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/517jaaUx7DL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "STONE REEF",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "STONE REEF",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Forstnerbohrer Set 12-teilig 10-50 mm Topfbohrer Astlochbohrer Holz | 12 Durchmesser von 10 bis 50 mm in einer Box - vom Dübelloch bis zum Topfband",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-08T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 34.96,
+         "currency": "EUR",
+         "displayAmount": "34,96 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.91,
+         "currency": "EUR",
+         "displayAmount": "2,91 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.03,
+          "currency": "EUR",
+          "displayAmount": "15,03 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GPWTVK5K",
+    "detailPageURL": "https://www.amazon.de/dp/B0GPWTVK5K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41o0-VjyeIL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "CIVO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "CIVO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "CIVO Vintage Armbanduhr Damen Römische: Rechteckig Gehäuse Gold Edelstahl | Grünes Zifferblatt Zarte Damenuhr Elegant Analog Quarz für Alltag Arbeit - Dresswatch Modeaccessoires Geschenk für Frauen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-06T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.96,
+         "currency": "EUR",
+         "displayAmount": "19,96 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.03,
+          "currency": "EUR",
+          "displayAmount": "10,03 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BPJTWV66",
+    "detailPageURL": "https://www.amazon.de/dp/B0BPJTWV66?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41j50Fb6OOL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "plantomol",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "plantomol",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Leber-Kur Kapseln Mariendistel Artischocke Löwenzahn Cholin - Leber-Kapseln | 120 Leber Komplex Kapseln - Mariendistel Kapseln hochdosiert mit Artischockenextrakt Leber-Kapseln - Bitterstoffe Kapseln",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-07T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.9,
+         "currency": "EUR",
+         "displayAmount": "17,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 179.0,
+         "currency": "EUR",
+         "displayAmount": "179,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.9,
+          "currency": "EUR",
+          "displayAmount": "23,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-07T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 16.11,
+         "currency": "EUR",
+         "displayAmount": "16,11 €"
+        },
+        "pricePerUnit": {
+         "amount": 161.1,
+         "currency": "EUR",
+         "displayAmount": "161,10 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.9,
+          "currency": "EUR",
+          "displayAmount": "23,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.79,
+          "currency": "EUR",
+          "displayAmount": "7,79 €"
+         },
+         "percentage": 33
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
