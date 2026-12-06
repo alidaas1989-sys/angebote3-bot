@@ -1,0 +1,525 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B084QYJKR3",
+    "detailPageURL": "https://www.amazon.de/dp/B084QYJKR3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41DNB5g89zL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "SAMU",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PAUL HARTMANN AG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Samu Classic Maxi Wöchnerinnen-Vorlagen Wochenbettbinden Einlagen | 56 St.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.9,
+         "currency": "EUR",
+         "displayAmount": "7,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.14,
+         "currency": "EUR",
+         "displayAmount": "0,14 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.49,
+          "currency": "EUR",
+          "displayAmount": "12,49 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.59,
+          "currency": "EUR",
+          "displayAmount": "4,59 €"
+         },
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 7.11,
+         "currency": "EUR",
+         "displayAmount": "7,11 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.13,
+         "currency": "EUR",
+         "displayAmount": "0,13 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.49,
+          "currency": "EUR",
+          "displayAmount": "12,49 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.38,
+          "currency": "EUR",
+          "displayAmount": "5,38 €"
+         },
+         "percentage": 43
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B06XXMJ32C",
+    "detailPageURL": "https://www.amazon.de/dp/B06XXMJ32C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41NNkRbep7L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "AAVALABS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "AAVALABS",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Beta Carotin Kapseln Hochdosiert für Bräune 25000 IE Vitamin A Hochdosiert - Beta Carotin Bräunungskapseln mit Lyc-O-Beta und Extra Virgin Olivenöl für einen strahlenden Teint - 180 Softgel-Kapseln",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 20.99,
+         "currency": "EUR",
+         "displayAmount": "20,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 173.47,
+         "currency": "EUR",
+         "displayAmount": "173,47 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 25.99,
+          "currency": "EUR",
+          "displayAmount": "25,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.0,
+          "currency": "EUR",
+          "displayAmount": "5,00 €"
+         },
+         "percentage": 19
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 18.89,
+         "currency": "EUR",
+         "displayAmount": "18,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 156.12,
+         "currency": "EUR",
+         "displayAmount": "156,12 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 25.99,
+          "currency": "EUR",
+          "displayAmount": "25,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.1,
+          "currency": "EUR",
+          "displayAmount": "7,10 €"
+         },
+         "percentage": 27
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DKK565V8",
+    "detailPageURL": "https://www.amazon.de/dp/B0DKK565V8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41iQzFOkZOL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "benuta",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "benuta",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "benuta Basic Baumwollteppich Ron - Weiß 300x400 cm - Handwebteppich aus 100% Baumwolle - Style: Uni, Minimalistisch, Natural Living - Pflegeleicht für Wohnzimmer Schlafzimmer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 291.58,
+         "currency": "EUR",
+         "displayAmount": "291,58 €"
+        },
+        "pricePerUnit": {
+         "amount": 24.3,
+         "currency": "EUR",
+         "displayAmount": "24,30 € / Quadratmeter"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 799.0,
+          "currency": "EUR",
+          "displayAmount": "799,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 507.42,
+          "currency": "EUR",
+          "displayAmount": "507,42 €"
+         },
+         "percentage": 64
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DD7KDSPX",
+    "detailPageURL": "https://www.amazon.de/dp/B0DD7KDSPX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41aJx-7RTZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Shark",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Shark",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Shark SpeedStyle Pro Haartrockner, 5 Aufsätze, Faltbarer Griff, Schwarz | Hohe Leistung, für alle Haartypen, Kopfhautschutz, leicht, keine Hitzeschäden, Aufbewahrungsbeutel - HD752EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 139.95,
+         "currency": "EUR",
+         "displayAmount": "139,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 229.99,
+          "currency": "EUR",
+          "displayAmount": "229,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 90.04,
+          "currency": "EUR",
+          "displayAmount": "90,04 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BW16MGQ5",
+    "detailPageURL": "https://www.amazon.de/dp/B0BW16MGQ5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/414BgMyNiLL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "IBUFLAM",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "A. Nattermann & Cie. GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ibuflam Akut 400 mg Schmerztabletten - 2x50 Stk bei Fieber & Erkältung | Schnelle Wirkung zur Linderung von Schmerzen, Fieber & Erkältung mit Ibuprofen 400 mg",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.06,
+         "currency": "EUR",
+         "displayAmount": "17,06 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.17,
+         "currency": "EUR",
+         "displayAmount": "0,17 € / Stück"
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 16.68,
+         "currency": "EUR",
+         "displayAmount": "16,68 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.17,
+         "currency": "EUR",
+         "displayAmount": "0,17 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.56,
+          "currency": "EUR",
+          "displayAmount": "17,56 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Einmaliger Preis:"
+        },
+        "savings": {
+         "money": {
+          "amount": 0.88,
+          "currency": "EUR",
+          "displayAmount": "0,88 €"
+         },
+         "percentage": 5
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B095SM7TW6",
+    "detailPageURL": "https://www.amazon.de/dp/B095SM7TW6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/410bOjxoa+L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "WeightWorld",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Comfort Click Ltd",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "WeightWorld Ashwagandha Gummies - 1200mg/Portion - 120 Vegane Gummibärchen | 2 Monate Vorrat, Natürlicher Himbeergeschmack, Täglich 2 Gummibärchen, Glutenfrei, Withania Somnifera",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.99,
+         "currency": "EUR",
+         "displayAmount": "15,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.99,
+          "currency": "EUR",
+          "displayAmount": "23,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.0,
+          "currency": "EUR",
+          "displayAmount": "8,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 14.39,
+         "currency": "EUR",
+         "displayAmount": "14,39 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.99,
+          "currency": "EUR",
+          "displayAmount": "23,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.6,
+          "currency": "EUR",
+          "displayAmount": "9,60 €"
+         },
+         "percentage": 40
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
