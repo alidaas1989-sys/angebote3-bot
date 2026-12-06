@@ -3,32 +3,102 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B01EG5CZQQ",
-    "detailPageURL": "https://www.amazon.de/dp/B01EG5CZQQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HN7YK43Z",
+    "detailPageURL": "https://www.amazon.de/dp/B0HN7YK43Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/411Mvamaw0L._SL500_.jpg",
-       "width": 264
+       "url": "https://m.media-amazon.com/images/I/41lVBgrX03L._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "IronMaxx",
+       "displayValue": "Marsyu",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "IronMaxx",
+       "displayValue": "Marsyu",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "IronMaxx Krea7 Superalkaline Kreatin Tabletten - 90 Stück | hochdosierte 7-Komponenten-Formel | zuckerfrei",
+      "displayValue": "2026 Neue Smartwatch EKG/HRV/Harnsäure/BMI/Stimmung/Emotion Herren Damen | 1,97\" AMOLED Gesundheitsuhr mit Telefonfunktion 24H Herzfrequenz Blutdruck SpO2 Körpertemperatur, Schlaf-Monitor Fitnessuhr",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-16T22:59:59Z",
+        "startTime": "2026-12-02T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 55.99,
+         "currency": "EUR",
+         "displayAmount": "55,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.99,
+          "currency": "EUR",
+          "displayAmount": "79,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 24.0,
+          "currency": "EUR",
+          "displayAmount": "24,00 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H44PLCP3",
+    "detailPageURL": "https://www.amazon.de/dp/B0H44PLCP3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41ryckvvr2L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi TV 55 Zoll 2026, 4K UHD Smart TV, Fire OS8, HDR10, L55MB-FAVEU | Triple Tuner DVB-C/S/S2/T/T2, 60Hz with 120Hz Game Boost Mode, Voice Control with Alexa, 2GB+32GB",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,29 +109,286 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 26.29,
+         "amount": 389.0,
          "currency": "EUR",
-         "displayAmount": "26,29 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.29,
+         "displayAmount": "389,00 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HC7M81ZH",
+    "detailPageURL": "https://www.amazon.de/dp/B0HC7M81ZH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41t6zcMsABL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Baolubao",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Baolubao",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Baolubao 4G Smartwatch Kinder mit GPS und Telefon, SOS-Taste, Schulmodus | Kinder Telefonuhr mit SIM Slot, Taschenlampe，Sprachchat, Schrittzähler, IP68, Kinderuhr für Mädchen Geschenke 4-12 Jahren",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 55.99,
          "currency": "EUR",
-         "displayAmount": "0,29 € / Stück"
+         "displayAmount": "55,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 34.9,
+          "amount": 129.99,
           "currency": "EUR",
-          "displayAmount": "34,90 €"
+          "displayAmount": "129,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 74.0,
+          "currency": "EUR",
+          "displayAmount": "74,00 €"
+         },
+         "percentage": 57
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HBKMGTLV",
+    "detailPageURL": "https://www.amazon.de/dp/B0HBKMGTLV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41fnb+ymhDL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Amissz",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Amissz",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Amissz Mädchen Schlafanzug Langarm 2-teilig Baumwolle Hausanzug 4-5 Jahre | Oberteil 95% Baumwolle, 5% Elasthan; Hose 96% Polyester, 4% Elasthan. Meerjungfrau-Print mit Sternen 5-12 Jahre, Gr. 110-152",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-16T22:59:59Z",
+        "startTime": "2026-12-02T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.74,
+         "currency": "EUR",
+         "displayAmount": "12,74 €"
+        },
+        "pricePerUnit": {
+         "amount": 6.37,
+         "currency": "EUR",
+         "displayAmount": "6,37 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 28.99,
+          "currency": "EUR",
+          "displayAmount": "28,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.61,
+          "amount": 16.25,
           "currency": "EUR",
-          "displayAmount": "8,61 €"
+          "displayAmount": "16,25 €"
+         },
+         "percentage": 56
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DTTZXSZ3",
+    "detailPageURL": "https://www.amazon.de/dp/B0DTTZXSZ3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51+V2XLognL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bluewheel Electromobility",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bluewheel Electromobility",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bluewheel Hoverboard 6,5 Zoll, Dual Motor 700 W, Bluetooth, LED | Balance-Reaktion in 0,03 s, Kindersicherheitsmodus per App, pannensichere Vollgummi-Reifen, ab 7 Jahren",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-13T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 184.0,
+         "currency": "EUR",
+         "displayAmount": "184,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 249.0,
+          "currency": "EUR",
+          "displayAmount": "249,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 65.0,
+          "currency": "EUR",
+          "displayAmount": "65,00 €"
+         },
+         "percentage": 26
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09Q6GVNL7",
+    "detailPageURL": "https://www.amazon.de/dp/B09Q6GVNL7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 346,
+       "url": "https://m.media-amazon.com/images/I/11a-YxGCitL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Denon",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Denon",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Denon DHT-S517 3.1.2 Soundbar System mit Kabellosem Subwoofer - Schwarz | Große Sound Bar TV, 3D Audio Dolby Atmos, Drahtloser Subwoofer, HDMI EARC Und Bluetooth, Denon Dialog Enhancer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 299.9,
+         "currency": "EUR",
+         "displayAmount": "299,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 399.0,
+          "currency": "EUR",
+          "displayAmount": "399,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 99.1,
+          "currency": "EUR",
+          "displayAmount": "99,10 €"
          },
          "percentage": 25
         }
@@ -72,66 +399,43 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 24.98,
+         "amount": 259.99,
          "currency": "EUR",
-         "displayAmount": "24,98 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.28,
-         "currency": "EUR",
-         "displayAmount": "0,28 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.9,
-          "currency": "EUR",
-          "displayAmount": "34,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.92,
-          "currency": "EUR",
-          "displayAmount": "9,92 €"
-         },
-         "percentage": 28
+         "displayAmount": "259,99 €"
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0FSSQLP32",
-    "detailPageURL": "https://www.amazon.de/dp/B0FSSQLP32?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B000OS135E",
+    "detailPageURL": "https://www.amazon.de/dp/B000OS135E?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41vOB1O58WL._SL500_.jpg",
-       "width": 375
+       "url": "https://m.media-amazon.com/images/I/413Loi3CwgL._SL500_.jpg",
+       "width": 473
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "BRNR",
+       "displayValue": "WELEDA",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Vihado",
+       "displayValue": "Weleda AG",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "BRNR Creatin Monohydrat Pulver, ultrapures Powder, geprüft und rein, Kreatin Monohydrat, 500g",
+      "displayValue": "WELEDA Mama Damm Massageöl 50ml Jojobaöl Sesamöl vegan Bio Schwangerschaft | Naturkosmetik Schwangerschaftsöl beugt Dammrissen bei Geburt vor erhöht Hautelastizität Bio Körperöl Dammmassage Geburt Mama",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -142,31 +446,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.9,
+         "amount": 9.56,
          "currency": "EUR",
-         "displayAmount": "9,90 €"
+         "displayAmount": "9,56 €"
         },
         "pricePerUnit": {
-         "amount": 19.8,
+         "amount": 191.2,
          "currency": "EUR",
-         "displayAmount": "19,80 € / kg"
+         "displayAmount": "191,20 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 12.9,
+          "amount": 13.95,
           "currency": "EUR",
-          "displayAmount": "12,90 €"
+          "displayAmount": "13,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.0,
+          "amount": 4.39,
           "currency": "EUR",
-          "displayAmount": "3,00 €"
+          "displayAmount": "4,39 €"
          },
-         "percentage": 23
+         "percentage": 31
         }
        },
        "violatesMAP": false
@@ -175,29 +479,338 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 9.4,
+         "amount": 9.08,
          "currency": "EUR",
-         "displayAmount": "9,40 €"
+         "displayAmount": "9,08 €"
         },
         "pricePerUnit": {
-         "amount": 18.8,
+         "amount": 181.6,
          "currency": "EUR",
-         "displayAmount": "18,80 € / kg"
+         "displayAmount": "181,60 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 12.9,
+          "amount": 13.95,
           "currency": "EUR",
-          "displayAmount": "12,90 €"
+          "displayAmount": "13,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.5,
+          "amount": 4.87,
           "currency": "EUR",
-          "displayAmount": "3,50 €"
+          "displayAmount": "4,87 €"
+         },
+         "percentage": 35
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B084QYJKR3",
+    "detailPageURL": "https://www.amazon.de/dp/B084QYJKR3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41DNB5g89zL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "SAMU",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PAUL HARTMANN AG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Samu Classic Maxi Wöchnerinnen-Vorlagen Wochenbettbinden Einlagen | 56 St.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.9,
+         "currency": "EUR",
+         "displayAmount": "7,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.14,
+         "currency": "EUR",
+         "displayAmount": "0,14 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.49,
+          "currency": "EUR",
+          "displayAmount": "12,49 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.59,
+          "currency": "EUR",
+          "displayAmount": "4,59 €"
+         },
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 7.11,
+         "currency": "EUR",
+         "displayAmount": "7,11 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.13,
+         "currency": "EUR",
+         "displayAmount": "0,13 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.49,
+          "currency": "EUR",
+          "displayAmount": "12,49 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.38,
+          "currency": "EUR",
+          "displayAmount": "5,38 €"
+         },
+         "percentage": 43
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B001AM7KHS",
+    "detailPageURL": "https://www.amazon.de/dp/B001AM7KHS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41ho8oe-UhL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Basica",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "basica",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Basica® Compact kleine Basentabletten zum Schlucken - 120 Stück | normale Säure-Basen-Balance | praktisch für unterwegs | vegan, laktosefrei, ohne Zucker | verschiedene basische Mineralien",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.18,
+         "currency": "EUR",
+         "displayAmount": "14,18 €"
+        },
+        "pricePerUnit": {
+         "amount": 177.25,
+         "currency": "EUR",
+         "displayAmount": "177,25 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.82,
+          "currency": "EUR",
+          "displayAmount": "5,82 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 13.47,
+         "currency": "EUR",
+         "displayAmount": "13,47 €"
+        },
+        "pricePerUnit": {
+         "amount": 168.38,
+         "currency": "EUR",
+         "displayAmount": "168,38 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.53,
+          "currency": "EUR",
+          "displayAmount": "6,53 €"
+         },
+         "percentage": 33
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B06XXMJ32C",
+    "detailPageURL": "https://www.amazon.de/dp/B06XXMJ32C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41NNkRbep7L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "AAVALABS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "AAVALABS",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Beta Carotin Kapseln Hochdosiert für Bräune 25000 IE Vitamin A Hochdosiert - Beta Carotin Bräunungskapseln mit Lyc-O-Beta und Extra Virgin Olivenöl für einen strahlenden Teint - 180 Softgel-Kapseln",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 20.99,
+         "currency": "EUR",
+         "displayAmount": "20,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 173.47,
+         "currency": "EUR",
+         "displayAmount": "173,47 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 25.99,
+          "currency": "EUR",
+          "displayAmount": "25,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.0,
+          "currency": "EUR",
+          "displayAmount": "5,00 €"
+         },
+         "percentage": 19
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 18.89,
+         "currency": "EUR",
+         "displayAmount": "18,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 156.12,
+         "currency": "EUR",
+         "displayAmount": "156,12 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 25.99,
+          "currency": "EUR",
+          "displayAmount": "25,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.1,
+          "currency": "EUR",
+          "displayAmount": "7,10 €"
          },
          "percentage": 27
         }
