@@ -166,6 +166,8 @@ def next_deal(deals: list[dict], state: dict) -> tuple[str, dict, str] | None:
             continue
         if deal.get("hold"):  # held until its price is verified; stays in the queue
             continue
+        if deal.get("not_before") and datetime.now(TZ) < datetime.fromisoformat(deal["not_before"]):
+            continue  # scheduled start: this deal waits until its not_before time (Berlin)
         if not image_for(deal):
             print(f"عرض بلا صورة، تم تجاوزه: {key}")
             continue
