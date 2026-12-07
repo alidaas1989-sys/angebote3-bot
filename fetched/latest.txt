@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B08Z4HCGDH",
-    "detailPageURL": "https://www.amazon.de/dp/B08Z4HCGDH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F1953SXT",
+    "detailPageURL": "https://www.amazon.de/dp/B0F1953SXT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Y5zBVQe9L._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41GgCDMSMaL._SL500_.jpg",
+       "width": 411
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Instant Pot",
+       "displayValue": "MÖLLER'S",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Instant Pot",
+       "displayValue": "Mollers",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Instant Pot Duo 7-in-1-Multikocher 5,7 l – gebürstetes Edelstahl, großer Schnellkochtopf, Schongarer, Reiskocher, Sauteuse, Joghurtbereiter, Dampfgarer und Speisenwärmer, spülmaschinenfest",
+      "displayValue": "Moller’s ® | Lebertran Kapseln | Omega-3-Fettsäuren DHA & EPA, Enthält Vitamin A, D & E, Unterstützt Immunsystem, Herzfunktion, Gehirnfunktion & Sehkraft | 160 Stück",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,66 +45,35 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 64.99,
+         "amount": 13.9,
          "currency": "EUR",
-         "displayAmount": "64,99 €"
+         "displayAmount": "13,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 86.88,
+         "currency": "EUR",
+         "displayAmount": "86,88 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 109.99,
+          "amount": 19.9,
           "currency": "EUR",
-          "displayAmount": "109,99 €"
+          "displayAmount": "19,90 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 45.0,
+          "amount": 6.0,
           "currency": "EUR",
-          "displayAmount": "45,00 €"
+          "displayAmount": "6,00 €"
          },
-         "percentage": 41
+         "percentage": 30
         }
        },
        "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GTLD65SS",
-    "detailPageURL": "https://www.amazon.de/dp/B0GTLD65SS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51GF7OD+5CL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "70mai",
-       "label": "Brand",
-       "locale": "de_DE"
       },
-      "manufacturer": {
-       "displayValue": "70mai",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "70mai A810 Lite Dashcam Auto 4K, Dashcam Auto Vorne Hinten Wi-Fi 6 25MB/s | Dash Cam mit Parküberwachung, F1.55, HDR, 4G LTE, 2160P Nachtsicht, 180s Notfall-Voraufzeichnung, G-Sensor, Sprachsteuerung",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
       {
        "dealDetails": {
         "accessType": "ALL",
@@ -112,110 +81,105 @@ HTTP 200
         "endTime": "2026-12-20T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 89.99,
-         "currency": "EUR",
-         "displayAmount": "89,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 149.99,
-          "currency": "EUR",
-          "displayAmount": "149,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 60.0,
-          "currency": "EUR",
-          "displayAmount": "60,00 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HHHXZFVJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0HHHXZFVJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31EWC89dgLL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "roborock",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "roborock",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "roborock F25 Steam Nass Trockensauger mit Dampf, 180 °C Dampfmopp | 25.000 Pa Staubsauger mit Wischfunktion, 80 Min Laufzeit, 95 °C Selbstreinigung, Dampfsauger für eingetrocknete Flecken",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 319.0,
-         "currency": "EUR",
-         "displayAmount": "319,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 589.0,
-          "currency": "EUR",
-          "displayAmount": "589,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 270.0,
-          "currency": "EUR",
-          "displayAmount": "270,00 €"
-         },
-         "percentage": 46
-        }
-       },
-       "violatesMAP": false
-      },
-      {
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 303.05,
+         "amount": 12.51,
          "currency": "EUR",
-         "displayAmount": "303,05 €"
+         "displayAmount": "12,51 €"
+        },
+        "pricePerUnit": {
+         "amount": 78.19,
+         "currency": "EUR",
+         "displayAmount": "78,19 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.9,
+          "currency": "EUR",
+          "displayAmount": "19,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.39,
+          "currency": "EUR",
+          "displayAmount": "7,39 €"
+         },
+         "percentage": 37
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09HMTF4WT",
+    "detailPageURL": "https://www.amazon.de/dp/B09HMTF4WT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31Bjbt0xtGL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "DANISH ENDURANCE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "DANISH ENDURANCE",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "DANISH ENDURANCE 2er Pack Kompressions Hose, Lang, Schwarz, XL | Lauftights mit 4-Wege-Stretch, Schnelltrocknend mit Seitentaschen, für Laufen, Workouts & Gym Training",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:45:00Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.95,
+         "currency": "EUR",
+         "displayAmount": "27,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.95,
+          "currency": "EUR",
+          "displayAmount": "39,95 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.0,
+          "currency": "EUR",
+          "displayAmount": "12,00 €"
+         },
+         "percentage": 30
         }
        },
        "violatesMAP": false
@@ -224,13 +188,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B08VNK43R1",
-    "detailPageURL": "https://www.amazon.de/dp/B08VNK43R1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0C2J2DK28",
+    "detailPageURL": "https://www.amazon.de/dp/B0C2J2DK28?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41jjiZ0gvmL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41tdS5oWCFL._SL500_.jpg",
        "width": 400
       }
      }
@@ -249,7 +213,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Cosana Manuka Honig 400+ MGO, UMF 13+, direkt aus Neuseeland, 500g | Echtheit zertifiziert durch UMF, QR-Rückverfolgbar, Laborgeprüft, Eigene Abfüllanlage NZ, 100% Pur, Naturbelassen",
+      "displayValue": "Cosana Manuka Honig 250+ MGO, UMF 9+, direkt aus Neuseeland, 250g | Echtheit zertifiziert durch UMF, QR-Rückverfolgbar, Laborgeprüft, Eigene Abfüllanlage NZ, 100% Pur, Naturbelassen",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -266,31 +230,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 44.9,
+         "amount": 20.9,
          "currency": "EUR",
-         "displayAmount": "44,90 €"
+         "displayAmount": "20,90 €"
         },
         "pricePerUnit": {
-         "amount": 89.8,
+         "amount": 83.6,
          "currency": "EUR",
-         "displayAmount": "89,80 € / kg"
+         "displayAmount": "83,60 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 58.9,
+          "amount": 26.9,
           "currency": "EUR",
-          "displayAmount": "58,90 €"
+          "displayAmount": "26,90 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 14.0,
+          "amount": 6.0,
           "currency": "EUR",
-          "displayAmount": "14,00 €"
+          "displayAmount": "6,00 €"
          },
-         "percentage": 24
+         "percentage": 22
         }
        },
        "violatesMAP": false
@@ -305,107 +269,188 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 40.41,
+         "amount": 18.81,
          "currency": "EUR",
-         "displayAmount": "40,41 €"
+         "displayAmount": "18,81 €"
         },
         "pricePerUnit": {
-         "amount": 80.82,
+         "amount": 75.24,
          "currency": "EUR",
-         "displayAmount": "80,82 € / kg"
+         "displayAmount": "75,24 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 58.9,
+          "amount": 26.9,
           "currency": "EUR",
-          "displayAmount": "58,90 €"
+          "displayAmount": "26,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.09,
+          "currency": "EUR",
+          "displayAmount": "8,09 €"
+         },
+         "percentage": 30
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GX7H78V3",
+    "detailPageURL": "https://www.amazon.de/dp/B0GX7H78V3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41aYrBMUu5L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ninja",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Ninja",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ninja Luxe Café Mini Plus 2-in-1 Kaffeemaschine mit Auto-Milchsystem | Smarte Mini Siebträgermaschine, integ. Waage & Mahlwerk, 60 Mahlgrade & autom. Michsystem - ES351EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 369.99,
+         "currency": "EUR",
+         "displayAmount": "369,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 499.99,
+          "currency": "EUR",
+          "displayAmount": "499,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 130.0,
+          "currency": "EUR",
+          "displayAmount": "130,00 €"
+         },
+         "percentage": 26
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 340.15,
+         "currency": "EUR",
+         "displayAmount": "340,15 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0D63L3NJ3",
+    "detailPageURL": "https://www.amazon.de/dp/B0D63L3NJ3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41rd4UCAzyL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Allegra",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "A. Nattermann & Cie. GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Allegra 6x2 Stk Allergie Tabletten Schmelztabletten mit Bilastin | Allergietabletten als Schmelztabletten bei Heuschnupfen, Hausstaub- und Tierhaarallergie. Macht nicht müder* und wirkt 24 Std",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-13T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.44,
+         "currency": "EUR",
+         "displayAmount": "9,44 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.79,
+         "currency": "EUR",
+         "displayAmount": "0,79 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 14.64,
+          "currency": "EUR",
+          "displayAmount": "14,64 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 18.49,
+          "amount": 5.2,
           "currency": "EUR",
-          "displayAmount": "18,49 €"
+          "displayAmount": "5,20 €"
          },
-         "percentage": 31
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B085TCS9FD",
-    "detailPageURL": "https://www.amazon.de/dp/B085TCS9FD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31ok1CrKIdL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "VILLAGE11FACTORY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "EZEKIEL COSMETIC",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "[VILLAGE11FACTORY] AHA 12% GLYCOLIC ACID BODY LOTION (300 g) For Reibeisenhaut - Exfoliating AHA body lotion for rough, bumpy skin, KP, smoother texture and daily hydration - Korean skincare",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.96,
-         "currency": "EUR",
-         "displayAmount": "12,96 €"
-        },
-        "pricePerUnit": {
-         "amount": 43.2,
-         "currency": "EUR",
-         "displayAmount": "43,20 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 21.62,
-          "currency": "EUR",
-          "displayAmount": "21,62 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.66,
-          "currency": "EUR",
-          "displayAmount": "8,66 €"
-         },
-         "percentage": 40
+         "percentage": 36
         }
        },
        "violatesMAP": false
@@ -414,37 +459,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
+        "endTime": "2026-12-13T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 11.66,
+         "amount": 9.44,
          "currency": "EUR",
-         "displayAmount": "11,66 €"
+         "displayAmount": "9,44 €"
         },
         "pricePerUnit": {
-         "amount": 38.87,
+         "amount": 0.79,
          "currency": "EUR",
-         "displayAmount": "38,87 € / kg"
+         "displayAmount": "0,79 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 21.62,
+          "amount": 14.64,
           "currency": "EUR",
-          "displayAmount": "21,62 €"
+          "displayAmount": "14,64 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 9.96,
+          "amount": 5.2,
           "currency": "EUR",
-          "displayAmount": "9,96 €"
+          "displayAmount": "5,20 €"
          },
-         "percentage": 46
+         "percentage": 36
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -454,13 +499,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GXB4644X",
-    "detailPageURL": "https://www.amazon.de/dp/B0GXB4644X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H3M291T4",
+    "detailPageURL": "https://www.amazon.de/dp/B0H3M291T4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31lIbalncHL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41d80u91bCL._SL500_.jpg",
        "width": 500
       }
      }
@@ -468,18 +513,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Shark",
+       "displayValue": "Ninja",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Shark",
+       "displayValue": "Ninja",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Shark PowerLite Akku-Staubsauger, 40 Min. Laufzeit, Anti Hair Wrap | Einfache Reinigung auf verschiedenen Oberflächen, Aufbewahrungsclip am Saugrohr, FloorDetect-Technologie - BU1623EU",
+      "displayValue": "Ninja AutoBarista Kaffeevollautomat, 1-2 Tassen, Espresso, 10 Getränkeprogramme, Silber, Filterkaffee & Cold Brew, 4 Milchaufschäum-Voreinstellungen, spülmaschinengeeignete Teile - AE1021EU",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -490,21 +535,102 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
+        "endTime": "2026-12-20T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 169.99,
+         "amount": 649.99,
          "currency": "EUR",
-         "displayAmount": "169,99 €"
+         "displayAmount": "649,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 219.99,
+          "amount": 829.99,
           "currency": "EUR",
-          "displayAmount": "219,99 €"
+          "displayAmount": "829,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 180.0,
+          "currency": "EUR",
+          "displayAmount": "180,00 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 617.49,
+         "currency": "EUR",
+         "displayAmount": "617,49 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07GXS35PG",
+    "detailPageURL": "https://www.amazon.de/dp/B07GXS35PG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 380,
+       "url": "https://m.media-amazon.com/images/I/41n33PwVS0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bissell",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BISSELL",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BISSELL SpotClean ProHeat Teppichreiniger 330W 36988 | Polsterreiniger mit HeatWave Technologie, kompakter Nasssauger für Teppiche, Polster, Auto & mehr",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-17T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 99.99,
+         "currency": "EUR",
+         "displayAmount": "99,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 149.99,
+          "currency": "EUR",
+          "displayAmount": "149,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
@@ -515,7 +641,7 @@ HTTP 200
           "currency": "EUR",
           "displayAmount": "50,00 €"
          },
-         "percentage": 23
+         "percentage": 33
         }
        },
        "violatesMAP": false
@@ -524,32 +650,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H75BJSL5",
-    "detailPageURL": "https://www.amazon.de/dp/B0H75BJSL5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CKYVVP5X",
+    "detailPageURL": "https://www.amazon.de/dp/B0CKYVVP5X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31DcWR0KzEL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41PTdi2M-zL._SL500_.jpg",
+       "width": 350
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "roborock",
+       "displayValue": "Meta Quest",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "roborock",
+       "displayValue": "Meta",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "roborock F25 Pro Turbo Nass Trockensauger, 25.000 Pa, 60 Min Laufzeit | 180° Lay-Flat Saugwischer, HyperScrub Tiefenreinigungs, 95°C Hochtemperatur Selbstreinigung, Anti-Tangle, WLAN",
+      "displayValue": "Meta Quest-Geschenkgutschein - für Deutschland - per Post",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -560,15 +686,86 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 4,
+        "startTime": "2026-12-07T07:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 42.5,
+         "currency": "EUR",
+         "displayAmount": "42,50 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 50.0,
+          "currency": "EUR",
+          "displayAmount": "50,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.5,
+          "currency": "EUR",
+          "displayAmount": "7,50 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F45BLD1H",
+    "detailPageURL": "https://www.amazon.de/dp/B0F45BLD1H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41GcaoKbGzL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "XIAOMI",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi TV F Pro 75 (190 cm), 4K UHD QLED, Smart TV, Fire OS8, HDR10+, MEMC | Triple Tuner DVB-C/S/S2/T/T2, 60Hz with 120Hz Game Boost Mode, Voice Control with Alexa, 2GB + 32GB",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 359.0,
+         "amount": 469.0,
          "currency": "EUR",
-         "displayAmount": "359,00 €"
+         "displayAmount": "469,00 €"
         },
         "savingBasis": {
          "money": {
@@ -576,239 +773,133 @@ HTTP 200
           "currency": "EUR",
           "displayAmount": "549,00 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 190.0,
+          "amount": 80.0,
           "currency": "EUR",
-          "displayAmount": "190,00 €"
+          "displayAmount": "80,00 €"
          },
-         "percentage": 35
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08JZ6MPF3",
+    "detailPageURL": "https://www.amazon.de/dp/B08JZ6MPF3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41HIsLA0KJL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MÖLLER'S",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mollers",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Moller’s ® | Omega 3 Kapseln | Fischöl | Skandinavische Omega-3 Nahrungsergänzungsmittel mit EPA, DHA, Vitamin A, D und E | 166 Jahre alte Marke | Gesundheit für jeden Tag | 112 omega-3 kapseln",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.9,
+         "currency": "EUR",
+         "displayAmount": "12,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.12,
+         "currency": "EUR",
+         "displayAmount": "0,12 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.9,
+          "currency": "EUR",
+          "displayAmount": "18,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 32
         }
        },
        "violatesMAP": false
       },
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 351.82,
+         "amount": 11.61,
          "currency": "EUR",
-         "displayAmount": "351,82 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DWK6P2GH",
-    "detailPageURL": "https://www.amazon.de/dp/B0DWK6P2GH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31oGgq5rwyL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "roborock",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "roborock",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "roborock Q10 S5+ Set Saugroboter mit Wischfunktion, 10.000 Pa Saugkraft | Dual Anti-Tangle System, Auto Lifting Mopping, ReactiveTech-Hindernisvermeidung, Ideal für Tierhaare, Teppiche (Weiß)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 199.0,
+         "displayAmount": "11,61 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.1,
          "currency": "EUR",
-         "displayAmount": "199,00 €"
+         "displayAmount": "0,10 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 359.99,
+          "amount": 18.9,
           "currency": "EUR",
-          "displayAmount": "359,99 €"
+          "displayAmount": "18,90 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 160.99,
+          "amount": 7.29,
           "currency": "EUR",
-          "displayAmount": "160,99 €"
+          "displayAmount": "7,29 €"
          },
-         "percentage": 45
+         "percentage": 39
         }
        },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HB55291Z",
-    "detailPageURL": "https://www.amazon.de/dp/B0HB55291Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31sZ2Y+Od2L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Shark",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Shark",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Shark PowerLite Clean & Empty Pet, Akkustaubsauger, bis zu 40 Min. Laufzeit | Akku-Staubsauger, automatisch entleerende Station, einfache Reinigung auf allen Oberflächen, HEPA-Filter, BU3623EUTPK",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 249.99,
-         "currency": "EUR",
-         "displayAmount": "249,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 319.99,
-          "currency": "EUR",
-          "displayAmount": "319,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 70.0,
-          "currency": "EUR",
-          "displayAmount": "70,00 €"
-         },
-         "percentage": 22
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0B7MLQZZ7",
-    "detailPageURL": "https://www.amazon.de/dp/B0B7MLQZZ7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31BmPOEkwhL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Lacoste",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Movado Group",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Lacoste Analog Quarzuhr für Herren Kollektion LACOSTE.12.12 mit Weisses Silikonarmband - 2011169",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 53.99,
-         "currency": "EUR",
-         "displayAmount": "53,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 99.0,
-          "currency": "EUR",
-          "displayAmount": "99,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 45.01,
-          "currency": "EUR",
-          "displayAmount": "45,01 €"
-         },
-         "percentage": 45
-        }
-       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
