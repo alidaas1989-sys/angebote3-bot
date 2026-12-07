@@ -3,295 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FDL5W3D8",
-    "detailPageURL": "https://www.amazon.de/dp/B0FDL5W3D8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H99SSKSK",
+    "detailPageURL": "https://www.amazon.de/dp/B0H99SSKSK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31ViqcXv+-L._SL500_.jpg",
-       "width": 229
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Chino",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-12T23:00:00Z",
-        "percentClaimed": 0,
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 20.6,
-         "currency": "EUR",
-         "displayAmount": "20,60 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 129.9,
-          "currency": "EUR",
-          "displayAmount": "129,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 109.3,
-          "currency": "EUR",
-          "displayAmount": "109,30 €"
-         },
-         "percentage": 84
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FDL41CQT",
-    "detailPageURL": "https://www.amazon.de/dp/B0FDL41CQT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31XdjO4fD6L._SL500_.jpg",
-       "width": 279
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Herren Hemdjacke Extra Lw Shirt Jacket Leicht, Grün (Eclipse Green), XL",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-12T23:00:00Z",
-        "percentClaimed": 0,
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 44.6,
-         "currency": "EUR",
-         "displayAmount": "44,60 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 199.9,
-          "currency": "EUR",
-          "displayAmount": "199,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 155.3,
-          "currency": "EUR",
-          "displayAmount": "155,30 €"
-         },
-         "percentage": 78
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FDDZHL5F",
-    "detailPageURL": "https://www.amazon.de/dp/B0FDDZHL5F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31nULg7o14L._SL500_.jpg",
-       "width": 248
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Jeans",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Jeans",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Jeans Herren 2er Pack T-Shirts Kurzarm Slim Linear mit Rundhalsausschnitt, Mehrfarbig (Ecru/Bahama Green), XXL",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 25.76,
-         "currency": "EUR",
-         "displayAmount": "25,76 €"
-        },
-        "pricePerUnit": {
-         "amount": 12.88,
-         "currency": "EUR",
-         "displayAmount": "12,88 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 54.9,
-          "currency": "EUR",
-          "displayAmount": "54,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 29.14,
-          "currency": "EUR",
-          "displayAmount": "29,14 €"
-         },
-         "percentage": 53
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CSDPWZ8D",
-    "detailPageURL": "https://www.amazon.de/dp/B0CSDPWZ8D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31itU7GFK0L._SL500_.jpg",
-       "width": 221
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "S/S T-Shirt",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-12T23:00:00Z",
-        "percentClaimed": 16,
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 16.6,
-         "currency": "EUR",
-         "displayAmount": "16,60 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.9,
-          "currency": "EUR",
-          "displayAmount": "49,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 33.3,
-          "currency": "EUR",
-          "displayAmount": "33,30 €"
-         },
-         "percentage": 67
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FF5C8PLH",
-    "detailPageURL": "https://www.amazon.de/dp/B0FF5C8PLH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31qRftB4PkL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41PnMtTVXrL._SL500_.jpg",
        "width": 500
       }
      }
@@ -299,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Amazon Essentials",
+       "displayValue": "Bosch",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Amazon Essentials",
+       "displayValue": "Bosch",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Amazon Essentials Herren Moderner Oversized Fit Parka Jacke mit Kapuze, Dark Teal Green, L",
+      "displayValue": "Bosch HomeCafé Siebträger- und Kaffeemaschine Serie 4, PFE401C3, Edelstahl | Integriertes Mahlwerk | 58-mm-Profi-Siebträger | 30 Mahlgrade | 5 Direktwahl-Optionen | 4 Siebe und PID-Temperaturregelung",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -322,32 +40,42 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "percentClaimed": 15,
         "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 13.1,
+         "amount": 449.99,
          "currency": "EUR",
-         "displayAmount": "13,10 €"
+         "displayAmount": "449,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 16.97,
+          "amount": 549.0,
           "currency": "EUR",
-          "displayAmount": "16,97 €"
+          "displayAmount": "549,00 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 3.87,
+          "amount": 99.01,
           "currency": "EUR",
-          "displayAmount": "3,87 €"
+          "displayAmount": "99,01 €"
          },
-         "percentage": 23
+         "percentage": 18
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 427.49,
+         "currency": "EUR",
+         "displayAmount": "427,49 €"
         }
        },
        "violatesMAP": false
@@ -356,13 +84,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B07XMD25RT",
-    "detailPageURL": "https://www.amazon.de/dp/B07XMD25RT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07FQZS853",
+    "detailPageURL": "https://www.amazon.de/dp/B07FQZS853?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/311nRAA3K2L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41oTTE7-JzL._SL500_.jpg",
        "width": 500
       }
      }
@@ -370,18 +98,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Amazon Basics",
+       "displayValue": "Bosch",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Amazon",
+       "displayValue": "Bosch",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Amazon Basics Elektrische Kaffeemühle, schwarz",
+      "displayValue": "Bosch Kompakt-Küchenmaschine MultiTalent 8, 45 Funktionen, XXL-Rührschüssel 3,9 L, Mixer 1,5 L, Universalmesser, Rührbesen, schneiden und raspeln (fein,grob), 1250 W, weiß/edelstahl, MC812S814",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -393,32 +121,31 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "percentClaimed": 1,
         "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 11.96,
+         "amount": 124.99,
          "currency": "EUR",
-         "displayAmount": "11,96 €"
+         "displayAmount": "124,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 16.64,
+          "amount": 149.99,
           "currency": "EUR",
-          "displayAmount": "16,64 €"
+          "displayAmount": "149,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 4.68,
+          "amount": 25.0,
           "currency": "EUR",
-          "displayAmount": "4,68 €"
+          "displayAmount": "25,00 €"
          },
-         "percentage": 28
+         "percentage": 17
         }
        },
        "violatesMAP": false
@@ -427,13 +154,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B008WK1R7U",
-    "detailPageURL": "https://www.amazon.de/dp/B008WK1R7U?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DYK9LK3D",
+    "detailPageURL": "https://www.amazon.de/dp/B0DYK9LK3D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31fPQojaesL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31aDZDY9ypL._SL500_.jpg",
        "width": 500
       }
      }
@@ -446,13 +173,13 @@ HTTP 200
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bosch",
+       "displayValue": "Bosch Hausgeräte",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Bosch Handrührgerät, 2 Rührbesen, 2 Knethaken, Edelstahl, spülmaschinenfest, Pürierstab, Mixbecher, 5 Stufen plus Turbostufe, 450 W, weiß, ErgoMixx MFQ36440",
+      "displayValue": "Bosch Heißluftfritteuse, Serie 6, XXL AirFryer, MAF671B0, Schwarz | 7,2 L Volumen, bis zu 5 Portionen, 7 voreingestellte Programme, beleuchtetes Sichtfenster, spülmaschinengeeignet, Oberhitze",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -469,26 +196,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 32.99,
+         "amount": 99.0,
          "currency": "EUR",
-         "displayAmount": "32,99 €"
+         "displayAmount": "99,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 49.99,
+          "amount": 127.38,
           "currency": "EUR",
-          "displayAmount": "49,99 €"
+          "displayAmount": "127,38 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 17.0,
+          "amount": 28.38,
           "currency": "EUR",
-          "displayAmount": "17,00 €"
+          "displayAmount": "28,38 €"
          },
-         "percentage": 34
+         "percentage": 22
         }
        },
        "violatesMAP": false
@@ -497,13 +224,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0041G5R3Y",
-    "detailPageURL": "https://www.amazon.de/dp/B0041G5R3Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H7K2NZJ5",
+    "detailPageURL": "https://www.amazon.de/dp/B0H7K2NZJ5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41fwi15bu-L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31u7wRgLAEL._SL500_.jpg",
        "width": 500
       }
      }
@@ -522,7 +249,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Bosch Küchenmaschine Serie 4, Schüssel 3,9 L spülmaschinenfest, Mixer 1,25 L, Fleischwolf, Zitruspresse, Knethaken, Rührbesen, Durchlaufschnitzler, 3 Scheiben, 900 W, Anthrazit/Silber, MUM56340",
+      "displayValue": "Bosch Heißluftfritteuse, Serie 4, Flexschublade, MAFD490B0, Schwarz | 10L (oder 2*5L) Schublade, mit herausnehmbarer Trennwand, 6 Programme, bis zu 230 Grad, spülmaschinengeeignet, PFAS frei",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -539,26 +266,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 249.0,
+         "amount": 149.99,
          "currency": "EUR",
-         "displayAmount": "249,00 €"
+         "displayAmount": "149,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 379.0,
+          "amount": 249.99,
           "currency": "EUR",
-          "displayAmount": "379,00 €"
+          "displayAmount": "249,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 130.0,
+          "amount": 100.0,
           "currency": "EUR",
-          "displayAmount": "130,00 €"
+          "displayAmount": "100,00 €"
          },
-         "percentage": 34
+         "percentage": 40
         }
        },
        "violatesMAP": false
@@ -567,13 +294,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FNDKZ925",
-    "detailPageURL": "https://www.amazon.de/dp/B0FNDKZ925?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HF8SMV7T",
+    "detailPageURL": "https://www.amazon.de/dp/B0HF8SMV7T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41lu7TWv2bL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/417KoiEi5+L._SL500_.jpg",
        "width": 500
       }
      }
@@ -592,77 +319,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Bosch Küchenmaschine Serie 4, 1000W, 3,9L Edelstahlschüssel, MUM58710, rot | Durchlaufschnitzler inkl. 3 Scheiben, extra starker Motor, 7 Geschwindigkeitsstufen, Knethaken mit Schlag und Rührbesen,",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 179.0,
-         "currency": "EUR",
-         "displayAmount": "179,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 329.0,
-          "currency": "EUR",
-          "displayAmount": "329,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 150.0,
-          "currency": "EUR",
-          "displayAmount": "150,00 €"
-         },
-         "percentage": 46
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H99LLYFS",
-    "detailPageURL": "https://www.amazon.de/dp/B0H99LLYFS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31axOzJ2npL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bosch",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bosch",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bosch Staubsauger beutellos Serie 2 inkl. Polsterdüse, BGS05AM, Blau | Leicht und kompakt | 2in1 Möbelpinsel und Fugendüse | Hygiene-Filtersystem | 700 W",
+      "displayValue": "Bosch MultiTalent 3 Küchenmaschine, MCM3631M, Schwarz | 800 Watt | 50 Funktionen | SmartStorage | 1,25 l Mixeraufsatz | 2,3 l Schüssel mit Deckel | Schneidwendescheibe",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -685,20 +342,370 @@ HTTP 200
         },
         "savingBasis": {
          "money": {
-          "amount": 99.99,
+          "amount": 99.0,
           "currency": "EUR",
-          "displayAmount": "99,99 €"
+          "displayAmount": "99,00 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 20.99,
+          "amount": 20.0,
           "currency": "EUR",
-          "displayAmount": "20,99 €"
+          "displayAmount": "20,00 €"
          },
-         "percentage": 21
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09CL6WGYF",
+    "detailPageURL": "https://www.amazon.de/dp/B09CL6WGYF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31jXYeZOWdL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bosch",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bosch Hausgeräte",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bosch Mini-Standmixer, Smoothie Maker, Mini-Highspeed-Mixer, bis zu 40.000 rpm, 450 W, ToGo-Flasche, 4-Klingen-Messer, spülm. Teile, Made in Europe, VitaPower Serie 2 MMB2111T",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 36.99,
+         "currency": "EUR",
+         "displayAmount": "36,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 74.99,
+          "currency": "EUR",
+          "displayAmount": "74,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 38.0,
+          "currency": "EUR",
+          "displayAmount": "38,00 €"
+         },
+         "percentage": 51
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BW1569QC",
+    "detailPageURL": "https://www.amazon.de/dp/B0BW1569QC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31uiqsGjhBL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bosch",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bosch Hausgeräte",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bosch Stabmixer ErgoMaster Serie 6, 4 Edelstahl-Klingen, einhändig bedienbar, verschleißfreie Keramik-Kupplung, langlebig, Luftkühlung, Zerkleinerer, Kartoffelstampfer, Schneebesen, 1000 W, MSM6M673",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 99.0,
+         "currency": "EUR",
+         "displayAmount": "99,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 159.99,
+          "currency": "EUR",
+          "displayAmount": "159,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 60.99,
+          "currency": "EUR",
+          "displayAmount": "60,99 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DTKR5HRC",
+    "detailPageURL": "https://www.amazon.de/dp/B0DTKR5HRC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31FiD+xrpIL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bosch",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bosch",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bosch kabelloser Akku-Staubsauger Unlimited 9, BBS921TBA, Grün | HEPA Filtersystem, LED-Display, leichte Entleerung der Staubbox mit Staubkomprimierung, austauschbarer Akku, LED-Licht",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 299.0,
+         "currency": "EUR",
+         "displayAmount": "299,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 399.0,
+          "currency": "EUR",
+          "displayAmount": "399,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 100.0,
+          "currency": "EUR",
+          "displayAmount": "100,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FHQT4B6M",
+    "detailPageURL": "https://www.amazon.de/dp/B0FHQT4B6M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41j5xPeadUL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Russell Hobbs",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Russell Hobbs Deutschland GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Russell Hobbs Stabmixer 3-in-1, Rot, 600 ml, Mit Mixbecher, 27142-56 | Vielseitiger Küchenhelfer, 2 Geschwindigkeitsstufen Plus Impulsfunktion, Abnehmbarer Edelstahlaufsatz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 20.99,
+         "currency": "EUR",
+         "displayAmount": "20,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.99,
+          "currency": "EUR",
+          "displayAmount": "39,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 19.0,
+          "currency": "EUR",
+          "displayAmount": "19,00 €"
+         },
+         "percentage": 48
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08BWPBPW5",
+    "detailPageURL": "https://www.amazon.de/dp/B08BWPBPW5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51NnnO-w1DL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Arebos",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Arebos Gmbh",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Arebos Küchenmaschine 1500 W 6 L | Knetmaschine Teigmaschine | Schwarz | Rührmaschine für Pizzateig & Brot | Edelstahl-Rührschüssel | Rührhaken, Knethaken & Schneebesen | 6 Stufen | Küchenmixer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 75.9,
+         "currency": "EUR",
+         "displayAmount": "75,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 119.9,
+          "currency": "EUR",
+          "displayAmount": "119,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 44.0,
+          "currency": "EUR",
+          "displayAmount": "44,00 €"
+         },
+         "percentage": 37
         }
        },
        "violatesMAP": false
