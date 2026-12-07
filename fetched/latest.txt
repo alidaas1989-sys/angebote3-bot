@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0H99SSKSK",
-    "detailPageURL": "https://www.amazon.de/dp/B0H99SSKSK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B00GYDH84I",
+    "detailPageURL": "https://www.amazon.de/dp/B00GYDH84I?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41PnMtTVXrL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41SfSZqIxVL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bosch",
+       "displayValue": "Durex",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bosch",
+       "displayValue": "Reckitt Benckiser Deutschland GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Bosch HomeCafé Siebträger- und Kaffeemaschine Serie 4, PFE401C3, Edelstahl | Integriertes Mahlwerk | 58-mm-Profi-Siebträger | 30 Mahlgrade | 5 Direktwahl-Optionen | 4 Siebe und PID-Temperaturregelung",
+      "displayValue": "Durex Play Gleitgel Mixpack – 3er Set Wasserbasiertes Intimgel für sie & ihn | Kondom- & Toy-geeignet | Intensiv, Wärmend & Aloe Vera Massage-Gel | Diskret, Hautfreundlich, Leicht Abwaschbar",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,26 +45,326 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 449.99,
+         "amount": 11.99,
          "currency": "EUR",
-         "displayAmount": "449,99 €"
+         "displayAmount": "11,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 79.93,
+         "currency": "EUR",
+         "displayAmount": "79,93 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 549.0,
+          "amount": 20.87,
           "currency": "EUR",
-          "displayAmount": "549,00 €"
+          "displayAmount": "20,87 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.88,
+          "currency": "EUR",
+          "displayAmount": "8,88 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 11.99,
+         "currency": "EUR",
+         "displayAmount": "11,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 79.93,
+         "currency": "EUR",
+         "displayAmount": "79,93 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 20.87,
+          "currency": "EUR",
+          "displayAmount": "20,87 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.88,
+          "currency": "EUR",
+          "displayAmount": "8,88 €"
+         },
+         "percentage": 43
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B071P67LCY",
+    "detailPageURL": "https://www.amazon.de/dp/B071P67LCY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/417+3KlryrL._SL500_.jpg",
+       "width": 455
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Wehle Sports",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FNW International GmbH.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Wehle Collagen Pulver – 1000g Peptide Typ 1, 2 & 3, Kollagen Hydrolysat | Collapure® Markenrohstoff, Geschmacksneutral – abgefüllt in Deutschland, laborgeprüft",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 33.99,
+         "currency": "EUR",
+         "displayAmount": "33,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 33.99,
+         "currency": "EUR",
+         "displayAmount": "33,99 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.0,
+          "currency": "EUR",
+          "displayAmount": "11,00 €"
+         },
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 30.59,
+         "currency": "EUR",
+         "displayAmount": "30,59 €"
+        },
+        "pricePerUnit": {
+         "amount": 30.59,
+         "currency": "EUR",
+         "displayAmount": "30,59 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.4,
+          "currency": "EUR",
+          "displayAmount": "14,40 €"
+         },
+         "percentage": 32
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FZM45927",
+    "detailPageURL": "https://www.amazon.de/dp/B0FZM45927?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/415BXQcza1L._SL500_.jpg",
+       "width": 411
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "XPLORA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "XPLORA Technologies Limited",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "XPLORA X6 Play BVB-Edition Telefon Uhr für Kinder (eSIM) - GPS, Anrufe | mit BVB Live-Ticker, Anrufe, Nachrichten, GPS, Kamera - inkl. kostenlosem Tarif-Vertrag für 3 Mon. (GELB & SCHWARZ)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 99.0,
+         "currency": "EUR",
+         "displayAmount": "99,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 149.0,
+          "currency": "EUR",
+          "displayAmount": "149,00 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 99.01,
+          "amount": 50.0,
           "currency": "EUR",
-          "displayAmount": "99,01 €"
+          "displayAmount": "50,00 €"
          },
-         "percentage": 18
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H2ND6MJ4",
+    "detailPageURL": "https://www.amazon.de/dp/B0H2ND6MJ4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41-FA62L1ZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "De'Longhi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "De'Longhi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "De'Longhi Magnifica Duo – Kaffeevollautomat 20 Getränke Silber | Kaffeemaschine mit LatteCrema Hot & Cool-Milchaufschäumer, Heiße & Kalte Getränke, Cold Brew, Farbdisplay, ECAM332.80.SXB",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 549.98,
+         "currency": "EUR",
+         "displayAmount": "549,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 699.99,
+          "currency": "EUR",
+          "displayAmount": "699,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 150.01,
+          "currency": "EUR",
+          "displayAmount": "150,01 €"
+         },
+         "percentage": 21
         }
        },
        "violatesMAP": false
@@ -73,9 +373,9 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 427.49,
+         "amount": 511.48,
          "currency": "EUR",
-         "displayAmount": "427,49 €"
+         "displayAmount": "511,48 €"
         }
        },
        "violatesMAP": false
@@ -84,13 +384,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B07FQZS853",
-    "detailPageURL": "https://www.amazon.de/dp/B07FQZS853?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09QSJLBXJ",
+    "detailPageURL": "https://www.amazon.de/dp/B09QSJLBXJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41oTTE7-JzL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41gn08NhH6L._SL500_.jpg",
        "width": 500
       }
      }
@@ -98,18 +398,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bosch",
+       "displayValue": "cellavent healthcare",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bosch",
+       "displayValue": "Cellavent Healthcare GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Bosch Kompakt-Küchenmaschine MultiTalent 8, 45 Funktionen, XXL-Rührschüssel 3,9 L, Mixer 1,5 L, Universalmesser, Rührbesen, schneiden und raspeln (fein,grob), 1250 W, weiß/edelstahl, MC812S814",
+      "displayValue": "Brokkolisprossen Extrakt Kapseln | höchstdosiert | 280.000 mg Brokkoli | 99% stabilisiertes Sulforaphan | 3.600 mg Brokkolisprossen pro Kapsel | 60% besser bioverfügbar | Brassica PLUS",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -126,206 +426,35 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 124.99,
+         "amount": 17.45,
          "currency": "EUR",
-         "displayAmount": "124,99 €"
+         "displayAmount": "17,45 €"
+        },
+        "pricePerUnit": {
+         "amount": 2107.49,
+         "currency": "EUR",
+         "displayAmount": "2.107,49 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 149.99,
+          "amount": 24.95,
           "currency": "EUR",
-          "displayAmount": "149,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 25.0,
-          "currency": "EUR",
-          "displayAmount": "25,00 €"
-         },
-         "percentage": 17
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DYK9LK3D",
-    "detailPageURL": "https://www.amazon.de/dp/B0DYK9LK3D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31aDZDY9ypL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bosch",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bosch Hausgeräte",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bosch Heißluftfritteuse, Serie 6, XXL AirFryer, MAF671B0, Schwarz | 7,2 L Volumen, bis zu 5 Portionen, 7 voreingestellte Programme, beleuchtetes Sichtfenster, spülmaschinengeeignet, Oberhitze",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 99.0,
-         "currency": "EUR",
-         "displayAmount": "99,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 127.38,
-          "currency": "EUR",
-          "displayAmount": "127,38 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 28.38,
-          "currency": "EUR",
-          "displayAmount": "28,38 €"
-         },
-         "percentage": 22
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H7K2NZJ5",
-    "detailPageURL": "https://www.amazon.de/dp/B0H7K2NZJ5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31u7wRgLAEL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bosch",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bosch",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bosch Heißluftfritteuse, Serie 4, Flexschublade, MAFD490B0, Schwarz | 10L (oder 2*5L) Schublade, mit herausnehmbarer Trennwand, 6 Programme, bis zu 230 Grad, spülmaschinengeeignet, PFAS frei",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 149.99,
-         "currency": "EUR",
-         "displayAmount": "149,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 249.99,
-          "currency": "EUR",
-          "displayAmount": "249,99 €"
+          "displayAmount": "24,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 100.0,
+          "amount": 7.5,
           "currency": "EUR",
-          "displayAmount": "100,00 €"
+          "displayAmount": "7,50 €"
          },
-         "percentage": 40
+         "percentage": 30
         }
        },
        "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HF8SMV7T",
-    "detailPageURL": "https://www.amazon.de/dp/B0HF8SMV7T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/417KoiEi5+L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bosch",
-       "label": "Brand",
-       "locale": "de_DE"
       },
-      "manufacturer": {
-       "displayValue": "Bosch",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bosch MultiTalent 3 Küchenmaschine, MCM3631M, Schwarz | 800 Watt | 50 Funktionen | SmartStorage | 1,25 l Mixeraufsatz | 2,3 l Schüssel mit Deckel | Schneidwendescheibe",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
       {
        "dealDetails": {
         "accessType": "ALL",
@@ -333,114 +462,50 @@ HTTP 200
         "endTime": "2026-12-20T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
-       "isBuyBoxWinner": true,
+       "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 79.0,
+         "amount": 16.58,
          "currency": "EUR",
-         "displayAmount": "79,00 €"
+         "displayAmount": "16,58 €"
+        },
+        "pricePerUnit": {
+         "amount": 2002.42,
+         "currency": "EUR",
+         "displayAmount": "2.002,42 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 99.0,
+          "amount": 24.95,
           "currency": "EUR",
-          "displayAmount": "99,00 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 20.0,
-          "currency": "EUR",
-          "displayAmount": "20,00 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09CL6WGYF",
-    "detailPageURL": "https://www.amazon.de/dp/B09CL6WGYF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31jXYeZOWdL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bosch",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bosch Hausgeräte",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bosch Mini-Standmixer, Smoothie Maker, Mini-Highspeed-Mixer, bis zu 40.000 rpm, 450 W, ToGo-Flasche, 4-Klingen-Messer, spülm. Teile, Made in Europe, VitaPower Serie 2 MMB2111T",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 36.99,
-         "currency": "EUR",
-         "displayAmount": "36,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 74.99,
-          "currency": "EUR",
-          "displayAmount": "74,99 €"
+          "displayAmount": "24,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 38.0,
+          "amount": 8.37,
           "currency": "EUR",
-          "displayAmount": "38,00 €"
+          "displayAmount": "8,37 €"
          },
-         "percentage": 51
+         "percentage": 34
         }
        },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0BW1569QC",
-    "detailPageURL": "https://www.amazon.de/dp/B0BW1569QC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FFGQ7L2T",
+    "detailPageURL": "https://www.amazon.de/dp/B0FFGQ7L2T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31uiqsGjhBL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31DiTELl5RL._SL500_.jpg",
        "width": 500
       }
      }
@@ -448,18 +513,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bosch",
+       "displayValue": "roborock",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bosch Hausgeräte",
+       "displayValue": "roborock",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Bosch Stabmixer ErgoMaster Serie 6, 4 Edelstahl-Klingen, einhändig bedienbar, verschleißfreie Keramik-Kupplung, langlebig, Luftkühlung, Zerkleinerer, Kartoffelstampfer, Schneebesen, 1000 W, MSM6M673",
+      "displayValue": "roborock Qrevo Curv 2 Pro Saugroboter mit Wischfunktion&Hebarem Wischmopp | 25.000 Pa HyperForce Saugkraft, Dual Anti-Tangle-System, 100°C Heißwasser-Moppwäsche, Reactive Al-Hinderniserkennung (Weiß)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -476,94 +541,24 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 99.0,
+         "amount": 599.0,
          "currency": "EUR",
-         "displayAmount": "99,00 €"
+         "displayAmount": "599,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 159.99,
+          "amount": 799.0,
           "currency": "EUR",
-          "displayAmount": "159,99 €"
+          "displayAmount": "799,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 60.99,
+          "amount": 200.0,
           "currency": "EUR",
-          "displayAmount": "60,99 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DTKR5HRC",
-    "detailPageURL": "https://www.amazon.de/dp/B0DTKR5HRC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31FiD+xrpIL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bosch",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bosch",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bosch kabelloser Akku-Staubsauger Unlimited 9, BBS921TBA, Grün | HEPA Filtersystem, LED-Display, leichte Entleerung der Staubbox mit Staubkomprimierung, austauschbarer Akku, LED-Licht",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 299.0,
-         "currency": "EUR",
-         "displayAmount": "299,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 399.0,
-          "currency": "EUR",
-          "displayAmount": "399,00 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 100.0,
-          "currency": "EUR",
-          "displayAmount": "100,00 €"
+          "displayAmount": "200,00 €"
          },
          "percentage": 25
         }
@@ -574,32 +569,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FHQT4B6M",
-    "detailPageURL": "https://www.amazon.de/dp/B0FHQT4B6M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07CQ397YC",
+    "detailPageURL": "https://www.amazon.de/dp/B07CQ397YC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41j5xPeadUL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31mx4JwBcqL._SL500_.jpg",
+       "width": 399
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Russell Hobbs",
+       "displayValue": "Cosphera",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Russell Hobbs Deutschland GmbH",
+       "displayValue": "Cosphera",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Russell Hobbs Stabmixer 3-in-1, Rot, 600 ml, Mit Mixbecher, 27142-56 | Vielseitiger Küchenhelfer, 2 Geschwindigkeitsstufen Plus Impulsfunktion, Abnehmbarer Edelstahlaufsatz",
+      "displayValue": "Cosphera Haar-Vitamine - Hochdosiert mit Biotin, Selen und Zink als Beitrag zum Erhalt normaler Haare. Plus Folsäure & Hirse Samen Extrakt (reich an Silizium) - 120 vegane Kapseln im 2 Monatsvorrat.",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -610,32 +605,158 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
+        "endTime": "2026-12-16T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 20.99,
+         "amount": 22.42,
          "currency": "EUR",
-         "displayAmount": "20,99 €"
+         "displayAmount": "22,42 €"
+        },
+        "pricePerUnit": {
+         "amount": 329.71,
+         "currency": "EUR",
+         "displayAmount": "329,71 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.99,
+          "amount": 29.9,
           "currency": "EUR",
-          "displayAmount": "39,99 €"
+          "displayAmount": "29,90 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 19.0,
+          "amount": 7.48,
           "currency": "EUR",
-          "displayAmount": "19,00 €"
+          "displayAmount": "7,48 €"
          },
-         "percentage": 48
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-16T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 20.18,
+         "currency": "EUR",
+         "displayAmount": "20,18 €"
+        },
+        "pricePerUnit": {
+         "amount": 296.76,
+         "currency": "EUR",
+         "displayAmount": "296,76 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.9,
+          "currency": "EUR",
+          "displayAmount": "29,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.72,
+          "currency": "EUR",
+          "displayAmount": "9,72 €"
+         },
+         "percentage": 33
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H62PJHDM",
+    "detailPageURL": "https://www.amazon.de/dp/B0H62PJHDM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31K8bXd3AKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Google",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Google",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Google Pixel 11 Pro XL – Smartphone ohne SIM-Lock - Fog, 256GB | Android Smartphone mit Gemini Intelligence, mehr als 30 Stunden Akkulaufzeit und 6,8 Zoll großem Super Actua-Display",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 998.45,
+         "currency": "EUR",
+         "displayAmount": "998,45 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 1399.0,
+          "currency": "EUR",
+          "displayAmount": "1.399,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 400.55,
+          "currency": "EUR",
+          "displayAmount": "400,55 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 968.5,
+         "currency": "EUR",
+         "displayAmount": "968,50 €"
         }
        },
        "violatesMAP": false
@@ -644,13 +765,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B08BWPBPW5",
-    "detailPageURL": "https://www.amazon.de/dp/B08BWPBPW5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H62T8RPM",
+    "detailPageURL": "https://www.amazon.de/dp/B0H62T8RPM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51NnnO-w1DL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31EJ73xvLNL._SL500_.jpg",
        "width": 500
       }
      }
@@ -658,18 +779,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Arebos",
+       "displayValue": "Google",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Arebos Gmbh",
+       "displayValue": "Google",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Arebos Küchenmaschine 1500 W 6 L | Knetmaschine Teigmaschine | Schwarz | Rührmaschine für Pizzateig & Brot | Edelstahl-Rührschüssel | Rührhaken, Knethaken & Schneebesen | 6 Stufen | Küchenmixer",
+      "displayValue": "Google Pixel 11 Pro – Smartphone ohne SIM-Lock - Obsidian, 256GB | Android Smartphone mit Gemini Intelligence, mehr als 30 Stunden Akkulaufzeit und 6,3 Zoll großem Super Actua-Display",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -680,32 +801,113 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
+        "endTime": "2026-12-22T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 75.9,
+         "amount": 831.95,
          "currency": "EUR",
-         "displayAmount": "75,90 €"
+         "displayAmount": "831,95 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 119.9,
+          "amount": 1199.0,
           "currency": "EUR",
-          "displayAmount": "119,90 €"
+          "displayAmount": "1.199,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 44.0,
+          "amount": 367.05,
           "currency": "EUR",
-          "displayAmount": "44,00 €"
+          "displayAmount": "367,05 €"
          },
-         "percentage": 37
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 806.99,
+         "currency": "EUR",
+         "displayAmount": "806,99 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DPHT4KB1",
+    "detailPageURL": "https://www.amazon.de/dp/B0DPHT4KB1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/318g7WJpYrL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock F25 GT Gen 2 Nass Trockensauger, 20.000 Pa, 180° Lay-Flat Design | 90°C Hochtemperatur Selbstreinigung, Akku Staubsauger mit Wischfunktion, Wischsauger Kabellos Anti-Tangle für HarteBoden",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 149.0,
+         "currency": "EUR",
+         "displayAmount": "149,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 188.97,
+          "currency": "EUR",
+          "displayAmount": "188,97 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 39.97,
+          "currency": "EUR",
+          "displayAmount": "39,97 €"
+         },
+         "percentage": 21
         }
        },
        "violatesMAP": false
