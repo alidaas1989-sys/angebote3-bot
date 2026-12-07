@@ -68,12 +68,17 @@ def due_slot(now: datetime) -> datetime | None:
 
 
 def fast_slot(now: datetime) -> datetime | None:
-    """The 10-minute grid used by deals marked "fast" (one every 10 minutes, 09:00 to 23:30)."""
+    """Grid for deals marked "fast": every 10 minutes until 20:00, then every 8 minutes until 23:30."""
     local = now.astimezone(TZ)
     minutes = local.hour * 60 + local.minute
     if not DAY_START <= minutes <= LAST:
         return None
-    floored = minutes - minutes % 10
+    if minutes < 20 * 60:  # fast deals: every 10 minutes until 20:00
+        floored = minutes - minutes % 10
+    else:  # then every 8 minutes, counted from 20:00, up to 23:30
+        floored = 20 * 60 + (minutes - 20 * 60) // 8 * 8
+        if floored > 23 * 60 + 30:
+            return None
     return datetime(local.year, local.month, local.day, floored // 60, floored % 60, tzinfo=TZ)
 
 
