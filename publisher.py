@@ -306,7 +306,7 @@ def post_one(deals_path: Path, state_path: Path, slot_label: str, token: str, ch
     try:
         photo = card_from_url(photo, fmt_price(deal.get("price_now") or 1),
                               fmt_price(deal["price_before"]) if deal.get("price_before") else None, blur,
-                              theme=len(state["posted"]))
+                              theme=len(state["posted"]), no_price=bool(deal.get("card_no_price")))
     except NoProductImage as error:
         if blur:  # a blurred deal is never posted without its card
             state["posted"][key] = {"slot": slot_label, "status": "skipped_no_image"}

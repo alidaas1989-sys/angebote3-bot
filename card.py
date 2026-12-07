@@ -35,7 +35,7 @@ def centered(draw: ImageDraw.ImageDraw, y: int, text: str, fnt, fill) -> tuple[i
     return draw.textbbox((x, y), text, font=fnt)
 
 
-def build_card(product: Image.Image, price_now: str, price_before: str | None, blur: bool = False, theme: int = 0) -> bytes:
+def build_card(product: Image.Image, price_now: str, price_before: str | None, blur: bool = False, theme: int = 0, no_price: bool = False) -> bytes:
     bg, TXT, SUB = THEMES[theme % len(THEMES)]
     now = Decimal(price_now)
     card = Image.new("RGB", (W, H), (255, 255, 255))
@@ -47,7 +47,8 @@ def build_card(product: Image.Image, price_now: str, price_before: str | None, b
     draw = ImageDraw.Draw(card)
     draw.rectangle([PANEL_X, 0, W, H], fill=bg)
     before = Decimal(price_before) if price_before else None
-    if before is None or (1 - now / before) < Decimal("0.25"):
+    if no_price or before is None or (1 - now / before) < Decimal("0.25"):
+        # no_price: deals flagged "card_no_price" (Spar-Abo deals) show no prices on the image
         # discount under 25% (or none): the image carries no prices, only the channel branding
         centered(draw, 285, "Tägliche Angebote", font(40), TXT)
         centered(draw, 380, "t.me/Angebote3", font(34, bold=False), SUB)
@@ -69,11 +70,11 @@ def build_card(product: Image.Image, price_now: str, price_before: str | None, b
     return out.getvalue()
 
 
-def card_from_url(image_url: str, price_now: str, price_before: str | None, blur: bool = False, theme: int = 0) -> bytes:
+def card_from_url(image_url: str, price_now: str, price_before: str | None, blur: bool = False, theme: int = 0, no_price: bool = False) -> bytes:
     response = requests.get(image_url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
     response.raise_for_status()
     product = Image.open(io.BytesIO(response.content))
     if min(product.size) < MIN_SIDE:
         # Amazon answers unknown /images/P/ links with a 1x1 placeholder: the card would show no product
         raise NoProductImage(f"صورة فارغة {product.size[0]}x{product.size[1]}")
-    return build_card(product, price_now, price_before, blur, theme)
+    return build_card(product, price_now, price_before, blur, theme, no_price)
