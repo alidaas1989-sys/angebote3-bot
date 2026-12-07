@@ -3,13 +3,60 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0HG9TSYVJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0HG9TSYVJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FDL67TJV",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDL67TJV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51keWQGYfWL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31ENJ+aZREL._SL500_.jpg",
+       "width": 249
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Herren Sweatshirt Brand Love Stripe mit Rundhalsausschnitt, Rot (Medium Red), M",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 51.04,
+         "currency": "EUR",
+         "displayAmount": "51,04 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FVY4DW6Y",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVY4DW6Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 205,
+       "url": "https://m.media-amazon.com/images/I/31Vd-J8JWCL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +64,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "SOOGOOEY",
+       "displayValue": "Tommy Hilfiger",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "SOOGOOEY",
+       "displayValue": "Tommy Hilfiger",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Digitalkamera 4K: 16G Digital Kamera Klappdisplay Schwarz Kamera für Kinder | 16X Digitalzoom - Autofokus Kompaktkamera Mini- Fotoapparat - Fotokamera mit 1000mAh Akku - Digital Camera für Teenager",
+      "displayValue": "Tommy Hilfiger Men Icon Court Light Leather FM0FM05946 Low-Top, Blau, Größe 40",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,8 +86,467 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 13,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 32.7,
+         "currency": "EUR",
+         "displayAmount": "32,70 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.9,
+          "currency": "EUR",
+          "displayAmount": "99,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 67.2,
+          "currency": "EUR",
+          "displayAmount": "67,20 €"
+         },
+         "percentage": 67
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FDFPRQGH",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDFPRQGH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31xnth09-cL._SL500_.jpg",
+       "width": 266
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Jeans",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Jeans",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Jeans Herren Hoodie Entry Sign mit Bauchtasche, Blau (Dark Night Navy), XL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 49.45,
+         "currency": "EUR",
+         "displayAmount": "49,45 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 52.58,
+          "currency": "EUR",
+          "displayAmount": "52,58 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.13,
+          "currency": "EUR",
+          "displayAmount": "3,13 €"
+         },
+         "percentage": 6
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FDGJCCPX",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDGJCCPX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/3185mFa82ZL._SL500_.jpg",
+       "width": 266
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Herren T-Shirt Kurzarm Brand Love Stripe aus Baumwolle, Beige (Sandalwood), L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 12,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.9,
+         "currency": "EUR",
+         "displayAmount": "13,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 22.18,
+          "currency": "EUR",
+          "displayAmount": "22,18 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.28,
+          "currency": "EUR",
+          "displayAmount": "8,28 €"
+         },
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FDL499W2",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDL499W2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/414xNGrAw1L._SL500_.jpg",
+       "width": 271
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Herren Hemd Flex Poplin Gingham Shirt mit Karos, Grün (Nouveau Green/Check), L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 35.0,
+         "currency": "EUR",
+         "displayAmount": "35,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.0,
+          "currency": "EUR",
+          "displayAmount": "44,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.0,
+          "currency": "EUR",
+          "displayAmount": "9,00 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FDGPC2H4",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDGPC2H4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41JcFel9RCL._SL500_.jpg",
+       "width": 273
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Mädchen T-Shirt Kurzarm Puff Print aus Baumwolle, Grau (Light Grey Heather), 7 Jahre",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.99,
+         "currency": "EUR",
+         "displayAmount": "17,99 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FDGPHWLW",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDGPHWLW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31S+QucdHsL._SL500_.jpg",
+       "width": 265
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Mädchen Pullover Pointelle Cable mit Rundhalsausschnitt, Weiß (Ivory Silk), 2 Jahre",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 31.7,
+         "currency": "EUR",
+         "displayAmount": "31,70 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 64.9,
+          "currency": "EUR",
+          "displayAmount": "64,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 33.2,
+          "currency": "EUR",
+          "displayAmount": "33,20 €"
+         },
+         "percentage": 51
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DT4PVV5J",
+    "detailPageURL": "https://www.amazon.de/dp/B0DT4PVV5J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 240,
+       "url": "https://m.media-amazon.com/images/I/31FmQMm70rL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Damen Cupsole Sneaker Casual mit Teddy-Fell, Schwarz (Black), 36",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 23.5,
+         "currency": "EUR",
+         "displayAmount": "23,50 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.11,
+          "currency": "EUR",
+          "displayAmount": "29,11 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.61,
+          "currency": "EUR",
+          "displayAmount": "5,61 €"
+         },
+         "percentage": 19
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HJ8F8F7Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0HJ8F8F7Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41yT-tKbBJL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "FJJVILLEY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FJJVILLEY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "2.4\" Handy Selfie Monitor für iPhone iOS 9.0+, Android 2.0+, HarmonyOS 3.0 | 30m Kabellos, 2H Akku, 1080p Unterstützung, Wifi Privatübertragung, Magnetisch, für Vlogging, TikTok & YouTube Live",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
@@ -73,13 +579,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B07G4SRVMP",
-    "detailPageURL": "https://www.amazon.de/dp/B07G4SRVMP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0D79B5VMT",
+    "detailPageURL": "https://www.amazon.de/dp/B0D79B5VMT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41bwaqz2Z5L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/410RZvV32WL._SL500_.jpg",
        "width": 500
       }
      }
@@ -87,18 +593,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Tommy Hilfiger",
+       "displayValue": "TIRTIR",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
+       "displayValue": "TIRTIR Co., Ltd.",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Tommy Hilfiger Multi Zifferblatt Quarz Uhr für Damen mit Silbernes Edelstahl-Mesh-Gliederarmband - 1781942",
+      "displayValue": "TIRTIR Mask Fit Red Cushion Foundation | Volle Deckkraft, Leicht & Hautnah, Satin Glow Finish | Koreanisches Cushion Make-up, Tattoo-Abdeckung, Aufbauend (0,15 Fl Oz), 34N Pecan",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -115,66 +621,35 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 86.73,
+         "amount": 6.0,
          "currency": "EUR",
-         "displayAmount": "86,73 €"
+         "displayAmount": "6,00 €"
+        },
+        "pricePerUnit": {
+         "amount": 1500.0,
+         "currency": "EUR",
+         "displayAmount": "1.500,00 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 131.82,
+          "amount": 15.0,
           "currency": "EUR",
-          "displayAmount": "131,82 €"
+          "displayAmount": "15,00 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 45.09,
+          "amount": 9.0,
           "currency": "EUR",
-          "displayAmount": "45,09 €"
+          "displayAmount": "9,00 €"
          },
-         "percentage": 34
+         "percentage": 60
         }
        },
        "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07G4SXRJ3",
-    "detailPageURL": "https://www.amazon.de/dp/B07G4SXRJ3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41HX7HpqYiL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
       },
-      "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Multi Zifferblatt Quarz Uhr für Damen mit Silbernes Edelstahlarmband - 1781976",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
       {
        "dealDetails": {
         "accessType": "ALL",
@@ -182,513 +657,37 @@ HTTP 200
         "endTime": "2026-12-20T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 93.27,
-         "currency": "EUR",
-         "displayAmount": "93,27 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 179.0,
-          "currency": "EUR",
-          "displayAmount": "179,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 85.73,
-          "currency": "EUR",
-          "displayAmount": "85,73 €"
-         },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B084W4W6Q7",
-    "detailPageURL": "https://www.amazon.de/dp/B084W4W6Q7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41d05m6pRFL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Movado Group",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Damen 40mm Quarzuhr - Blush Sunray Zifferblatt, Edelstahl-Mesh-Armband - 1782244",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 69.99,
-         "currency": "EUR",
-         "displayAmount": "69,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 92.78,
-          "currency": "EUR",
-          "displayAmount": "92,78 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 22.79,
-          "currency": "EUR",
-          "displayAmount": "22,79 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09536GMG1",
-    "detailPageURL": "https://www.amazon.de/dp/B09536GMG1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31fNZiIDtmS._SL500_.jpg",
-       "width": 281
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Multi Zifferblatt Quarz Uhr für Damen mit Silbernes Edelstahlarmband - 1782384",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 90.39,
-         "currency": "EUR",
-         "displayAmount": "90,39 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 169.0,
-          "currency": "EUR",
-          "displayAmount": "169,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 78.61,
-          "currency": "EUR",
-          "displayAmount": "78,61 €"
-         },
-         "percentage": 47
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0D787TRM4",
-    "detailPageURL": "https://www.amazon.de/dp/B0D787TRM4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31UltUXcRcL._SL500_.jpg",
-       "width": 281
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Movado Group Sàrl",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Zwei-Zeiger-Quarzwerk-Uhr für Damen mit Weisses Silikonarmband - 1782735",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 67.19,
-         "currency": "EUR",
-         "displayAmount": "67,19 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 99.0,
-          "currency": "EUR",
-          "displayAmount": "99,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 31.81,
-          "currency": "EUR",
-          "displayAmount": "31,81 €"
-         },
-         "percentage": 32
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B01NABCQJ6",
-    "detailPageURL": "https://www.amazon.de/dp/B01NABCQJ6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41m6O5YjQtL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "contributors": [
-       {
-        "locale": "de_DE",
-        "name": "Tommy Hilfiger",
-        "role": "Designer",
-        "roleType": "designer"
-       }
-      ],
-      "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger|Herren|H2285Arlow 1D Fm0Fm00596|Shoes, Grey (Steel Grey), 43 EU",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 41.17,
-         "currency": "EUR",
-         "displayAmount": "41,17 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 69.9,
-          "currency": "EUR",
-          "displayAmount": "69,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 28.73,
-          "currency": "EUR",
-          "displayAmount": "28,73 €"
-         },
-         "percentage": 41
-        }
-       },
-       "violatesMAP": false
-      },
-      {
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 33.77,
+         "amount": 5.7,
          "currency": "EUR",
-         "displayAmount": "33,77 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07SNV63SX",
-    "detailPageURL": "https://www.amazon.de/dp/B07SNV63SX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31yfRZT0blL._SL500_.jpg",
-       "width": 277
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Levi's",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Levi's",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Levi's Herren Original Housemark V-Neck T-Shirt, Dress Blues, XL",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-12T23:00:00Z",
-        "percentClaimed": 3,
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.5,
+         "displayAmount": "5,70 €"
+        },
+        "pricePerUnit": {
+         "amount": 1425.0,
          "currency": "EUR",
-         "displayAmount": "12,50 €"
+         "displayAmount": "1.425,00 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 15.69,
+          "amount": 15.0,
           "currency": "EUR",
-          "displayAmount": "15,69 €"
+          "displayAmount": "15,00 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 3.19,
+          "amount": 9.3,
           "currency": "EUR",
-          "displayAmount": "3,19 €"
+          "displayAmount": "9,30 €"
          },
-         "percentage": 20
+         "percentage": 62
         }
        },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GF9XM5L7",
-    "detailPageURL": "https://www.amazon.de/dp/B0GF9XM5L7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/311KiRQ-XFL._SL500_.jpg",
-       "width": 235
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Herren Brand Love RWB Graphic Tee Mw0mw44875 S/S T-Shirt, White, L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-12T23:00:00Z",
-        "percentClaimed": 62,
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.0,
-         "currency": "EUR",
-         "displayAmount": "14,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.9,
-          "currency": "EUR",
-          "displayAmount": "39,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 25.9,
-          "currency": "EUR",
-          "displayAmount": "25,90 €"
-         },
-         "percentage": 65
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FDL7J4LB",
-    "detailPageURL": "https://www.amazon.de/dp/B0FDL7J4LB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31YvVsLKvfL._SL500_.jpg",
-       "width": 254
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "S/S T-Shirt",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 25.6,
-         "currency": "EUR",
-         "displayAmount": "25,60 €"
-        }
-       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
