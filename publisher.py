@@ -67,6 +67,16 @@ def due_slot(now: datetime) -> datetime | None:
     return slot if local < slot + window else None
 
 
+def fast_slot(now: datetime) -> datetime | None:
+    """The 10-minute grid used by deals marked "fast" (one every 10 minutes, 09:00 to 23:30)."""
+    local = now.astimezone(TZ)
+    minutes = local.hour * 60 + local.minute
+    if not DAY_START <= minutes <= LAST:
+        return None
+    floored = minutes - minutes % 10
+    return datetime(local.year, local.month, local.day, floored // 60, floored % 60, tzinfo=TZ)
+
+
 def in_posting_hours(now: datetime) -> bool:
     local = now.astimezone(TZ)
     return DAY_START <= local.hour * 60 + local.minute <= LAST
@@ -368,11 +378,13 @@ def main() -> int:
                         os.environ.get("TELEGRAM_CHAT_ID", "").strip() or "@Angebote3")
         process_edits(Path(args.state), os.environ.get("TELEGRAM_BOT_TOKEN", "").strip(),
                         os.environ.get("TELEGRAM_CHAT_ID", "").strip() or "@Angebote3")
-        slot = due_slot(now)
+        picked_now = next_deal(read_deals(Path(args.deals)), load_state(Path(args.state)))
+        fast = bool(picked_now and picked_now[1].get("fast"))  # "fast": one deal every 10 minutes
+        slot = fast_slot(now) if fast else due_slot(now)
         if not slot:
             print("ليس موعد نشر الآن")
             return 0
-        if now.astimezone(TZ) - slot > timedelta(minutes=LATE_LIMIT):
+        if not fast and now.astimezone(TZ) - slot > timedelta(minutes=LATE_LIMIT):
             # a slot that is already minutes old (queue just refilled, or the schedule changed mid-day)
             # is skipped, so deals never go out back to back
             print("ليس موعد نشر الآن")
