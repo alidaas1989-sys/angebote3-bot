@@ -1,34 +1,325 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B015OK4ESY is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0F1953SXT",
-    "detailPageURL": "https://www.amazon.de/dp/B0F1953SXT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DT4T7VH8",
+    "detailPageURL": "https://www.amazon.de/dp/B0DT4T7VH8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41GgCDMSMaL._SL500_.jpg",
-       "width": 411
+       "height": 258,
+       "url": "https://m.media-amazon.com/images/I/31ogXav+pNL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "MÖLLER'S",
+       "displayValue": "Tommy Jeans",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Mollers",
+       "displayValue": "Tommy Jeans",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Moller’s ® | Lebertran Kapseln | Omega-3-Fettsäuren DHA & EPA, Enthält Vitamin A, D & E, Unterstützt Immunsystem, Herzfunktion, Gehirnfunktion & Sehkraft | 160 Stück",
+      "displayValue": "TOMMY JEANS Damen Flatform Sneaker Pearlized mit Plateau, Schwarz (Black), 40",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 50,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 36.6,
+         "currency": "EUR",
+         "displayAmount": "36,60 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 109.9,
+          "currency": "EUR",
+          "displayAmount": "109,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 73.3,
+          "currency": "EUR",
+          "displayAmount": "73,30 €"
+         },
+         "percentage": 67
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F62ZC1K3",
+    "detailPageURL": "https://www.amazon.de/dp/B0F62ZC1K3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31PXswCR3jL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PUMA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PUMA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PUMA CAVEN III Unisex-Sneaker, Weiß-Perlenrosa-Gold, 12 UK",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.3,
+         "currency": "EUR",
+         "displayAmount": "19,30 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 64.95,
+          "currency": "EUR",
+          "displayAmount": "64,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 45.65,
+          "currency": "EUR",
+          "displayAmount": "45,65 €"
+         },
+         "percentage": 70
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GFGFM2NS",
+    "detailPageURL": "https://www.amazon.de/dp/B0GFGFM2NS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31IQdw+6arL._SL500_.jpg",
+       "width": 277
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Jeans",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Jeans",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Jeans Herren Tjm City Ready Bomber Dm0dm22032 Andere Jacken (1 Stück), Schwarz (Schwarz), S",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 66,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 80.2,
+         "currency": "EUR",
+         "displayAmount": "80,20 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 249.9,
+          "currency": "EUR",
+          "displayAmount": "249,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 169.7,
+          "currency": "EUR",
+          "displayAmount": "169,70 €"
+         },
+         "percentage": 68
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08KGFJ444",
+    "detailPageURL": "https://www.amazon.de/dp/B08KGFJ444?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31+n7eylDnL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cecotec",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Cecotec",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
+      "manufacturer": {
+       "displayValue": "Cecotec",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cecotec Beutelloser Stabsauger Conga Popstar 1000 DuoStick Easy | 2-in-1 Funktion als Handgerät, 600 W, 15 kPa Saugkraft, Zyklon-System, Hocheffizienzfilter, 6 m Aktionsradius, 800 ml",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.9,
+         "currency": "EUR",
+         "displayAmount": "27,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.9,
+          "currency": "EUR",
+          "displayAmount": "49,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 22.0,
+          "currency": "EUR",
+          "displayAmount": "22,00 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H1VYZP3R",
+    "detailPageURL": "https://www.amazon.de/dp/B0H1VYZP3R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41y7EZwFeGL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Sekey",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Sekey",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Sekey Lichtdurchlässig Seitenzugrollo ohne Bohren Klemmfix Fensterrollo Sichtschutz und Sonnenschutz 80x220cm Grau",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,35 +336,137 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 13.9,
+         "amount": 9.49,
          "currency": "EUR",
-         "displayAmount": "13,90 €"
-        },
-        "pricePerUnit": {
-         "amount": 86.88,
-         "currency": "EUR",
-         "displayAmount": "86,88 € / kg"
+         "displayAmount": "9,49 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.9,
+          "amount": 28.99,
           "currency": "EUR",
-          "displayAmount": "19,90 €"
+          "displayAmount": "28,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.0,
+          "amount": 19.5,
           "currency": "EUR",
-          "displayAmount": "6,00 €"
+          "displayAmount": "19,50 €"
          },
-         "percentage": 30
+         "percentage": 67
         }
        },
        "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07C828S2P",
+    "detailPageURL": "https://www.amazon.de/dp/B07C828S2P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/3182sqVvk+L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PUMA",
+       "label": "Brand",
+       "locale": "de_DE"
       },
+      "manufacturer": {
+       "displayValue": "Puma",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PUMA Unisex Icra Trainer SD Shoes, Peacoat-Puma White, 43 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 18,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 25.1,
+         "currency": "EUR",
+         "displayAmount": "25,10 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 54.95,
+          "currency": "EUR",
+          "displayAmount": "54,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 29.85,
+          "currency": "EUR",
+          "displayAmount": "29,85 €"
+         },
+         "percentage": 54
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CJM3JVK5",
+    "detailPageURL": "https://www.amazon.de/dp/B0CJM3JVK5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/316M81RQEEL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Palado",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Palado",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Palado Damen Stiefeletten Lefkada 2 – bequeme Boots - robuste Stiefel - leicht gefütterte Schnürstiefel Schwarz UK7 - EU40",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
       {
        "dealDetails": {
         "accessType": "ALL",
@@ -81,69 +474,63 @@ HTTP 200
         "endTime": "2026-12-20T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
-       "isBuyBoxWinner": false,
+       "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.51,
+         "amount": 24.99,
          "currency": "EUR",
-         "displayAmount": "12,51 €"
-        },
-        "pricePerUnit": {
-         "amount": 78.19,
-         "currency": "EUR",
-         "displayAmount": "78,19 € / kg"
+         "displayAmount": "24,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.9,
+          "amount": 99.99,
           "currency": "EUR",
-          "displayAmount": "19,90 €"
+          "displayAmount": "99,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.39,
+          "amount": 75.0,
           "currency": "EUR",
-          "displayAmount": "7,39 €"
+          "displayAmount": "75,00 €"
          },
-         "percentage": 37
+         "percentage": 75
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B09HMTF4WT",
-    "detailPageURL": "https://www.amazon.de/dp/B09HMTF4WT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DWTH8ZFW",
+    "detailPageURL": "https://www.amazon.de/dp/B0DWTH8ZFW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Bjbt0xtGL._SL500_.jpg",
-       "width": 400
+       "url": "https://m.media-amazon.com/images/I/31dEx2JVwVL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "DANISH ENDURANCE",
+       "displayValue": "SMARTBOX",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "DANISH ENDURANCE",
+       "displayValue": "Pactastic GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "DANISH ENDURANCE 2er Pack Kompressions Hose, Lang, Schwarz, XL | Lauftights mit 4-Wege-Stretch, Schnelltrocknend mit Seitentaschen, für Laufen, Workouts & Gym Training",
+      "displayValue": "SMARTBOX Kabinenkoffer Erweiterbar 37x23x55 cm, 42–48L Handgepäck Koffer | Leichter Hartschalen Trolley aus Polypropylen, 4 Doppelrollen, TSA Schloss, Carry On Bordgepäck (Edition 01)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -160,26 +547,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 27.95,
+         "amount": 42.46,
          "currency": "EUR",
-         "displayAmount": "27,95 €"
+         "displayAmount": "42,46 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.95,
+          "amount": 119.95,
           "currency": "EUR",
-          "displayAmount": "39,95 €"
+          "displayAmount": "119,95 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 12.0,
+          "amount": 77.49,
           "currency": "EUR",
-          "displayAmount": "12,00 €"
+          "displayAmount": "77,49 €"
          },
-         "percentage": 30
+         "percentage": 65
         }
        },
        "violatesMAP": false
@@ -188,32 +575,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0C2J2DK28",
-    "detailPageURL": "https://www.amazon.de/dp/B0C2J2DK28?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FQWPGB93",
+    "detailPageURL": "https://www.amazon.de/dp/B0FQWPGB93?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41tdS5oWCFL._SL500_.jpg",
-       "width": 400
+       "url": "https://m.media-amazon.com/images/I/412axVgecjL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Cosana",
+       "displayValue": "Palado",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Cosana New Zealand",
+       "displayValue": "Palado",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Cosana Manuka Honig 250+ MGO, UMF 9+, direkt aus Neuseeland, 250g | Echtheit zertifiziert durch UMF, QR-Rückverfolgbar, Laborgeprüft, Eigene Abfüllanlage NZ, 100% Pur, Naturbelassen",
+      "displayValue": "Palado Damen Stiefeletten Pheara – elegante Boots Made in Portugal - ungefütterte Stiefel für die Übergangszeit - moderne Ankle-Boots Braun UK7 - EU40",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -230,401 +617,9 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 20.9,
+         "amount": 49.99,
          "currency": "EUR",
-         "displayAmount": "20,90 €"
-        },
-        "pricePerUnit": {
-         "amount": 83.6,
-         "currency": "EUR",
-         "displayAmount": "83,60 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 26.9,
-          "currency": "EUR",
-          "displayAmount": "26,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.0,
-          "currency": "EUR",
-          "displayAmount": "6,00 €"
-         },
-         "percentage": 22
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 18.81,
-         "currency": "EUR",
-         "displayAmount": "18,81 €"
-        },
-        "pricePerUnit": {
-         "amount": 75.24,
-         "currency": "EUR",
-         "displayAmount": "75,24 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 26.9,
-          "currency": "EUR",
-          "displayAmount": "26,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.09,
-          "currency": "EUR",
-          "displayAmount": "8,09 €"
-         },
-         "percentage": 30
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GX7H78V3",
-    "detailPageURL": "https://www.amazon.de/dp/B0GX7H78V3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41aYrBMUu5L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Ninja",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Ninja",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Ninja Luxe Café Mini Plus 2-in-1 Kaffeemaschine mit Auto-Milchsystem | Smarte Mini Siebträgermaschine, integ. Waage & Mahlwerk, 60 Mahlgrade & autom. Michsystem - ES351EU",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 369.99,
-         "currency": "EUR",
-         "displayAmount": "369,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 499.99,
-          "currency": "EUR",
-          "displayAmount": "499,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 130.0,
-          "currency": "EUR",
-          "displayAmount": "130,00 €"
-         },
-         "percentage": 26
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 340.15,
-         "currency": "EUR",
-         "displayAmount": "340,15 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0D63L3NJ3",
-    "detailPageURL": "https://www.amazon.de/dp/B0D63L3NJ3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41rd4UCAzyL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Allegra",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "A. Nattermann & Cie. GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Allegra 6x2 Stk Allergie Tabletten Schmelztabletten mit Bilastin | Allergietabletten als Schmelztabletten bei Heuschnupfen, Hausstaub- und Tierhaarallergie. Macht nicht müder* und wirkt 24 Std",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-13T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.44,
-         "currency": "EUR",
-         "displayAmount": "9,44 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.79,
-         "currency": "EUR",
-         "displayAmount": "0,79 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 14.64,
-          "currency": "EUR",
-          "displayAmount": "14,64 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.2,
-          "currency": "EUR",
-          "displayAmount": "5,20 €"
-         },
-         "percentage": 36
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-13T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 9.44,
-         "currency": "EUR",
-         "displayAmount": "9,44 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.79,
-         "currency": "EUR",
-         "displayAmount": "0,79 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 14.64,
-          "currency": "EUR",
-          "displayAmount": "14,64 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.2,
-          "currency": "EUR",
-          "displayAmount": "5,20 €"
-         },
-         "percentage": 36
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H3M291T4",
-    "detailPageURL": "https://www.amazon.de/dp/B0H3M291T4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41d80u91bCL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Ninja",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Ninja",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Ninja AutoBarista Kaffeevollautomat, 1-2 Tassen, Espresso, 10 Getränkeprogramme, Silber, Filterkaffee & Cold Brew, 4 Milchaufschäum-Voreinstellungen, spülmaschinengeeignete Teile - AE1021EU",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 649.99,
-         "currency": "EUR",
-         "displayAmount": "649,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 829.99,
-          "currency": "EUR",
-          "displayAmount": "829,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 180.0,
-          "currency": "EUR",
-          "displayAmount": "180,00 €"
-         },
-         "percentage": 22
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 617.49,
-         "currency": "EUR",
-         "displayAmount": "617,49 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07GXS35PG",
-    "detailPageURL": "https://www.amazon.de/dp/B07GXS35PG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 380,
-       "url": "https://m.media-amazon.com/images/I/41n33PwVS0L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bissell",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "BISSELL",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "BISSELL SpotClean ProHeat Teppichreiniger 330W 36988 | Polsterreiniger mit HeatWave Technologie, kompakter Nasssauger für Teppiche, Polster, Auto & mehr",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-17T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 99.99,
-         "currency": "EUR",
-         "displayAmount": "99,99 €"
+         "displayAmount": "49,99 €"
         },
         "savingBasis": {
          "money": {
@@ -637,269 +632,13 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 50.0,
+          "amount": 100.0,
           "currency": "EUR",
-          "displayAmount": "50,00 €"
+          "displayAmount": "100,00 €"
          },
-         "percentage": 33
+         "percentage": 67
         }
        },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CKYVVP5X",
-    "detailPageURL": "https://www.amazon.de/dp/B0CKYVVP5X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41PTdi2M-zL._SL500_.jpg",
-       "width": 350
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Meta Quest",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Meta",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Meta Quest-Geschenkgutschein - für Deutschland - per Post",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "percentClaimed": 4,
-        "startTime": "2026-12-07T07:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 42.5,
-         "currency": "EUR",
-         "displayAmount": "42,50 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 50.0,
-          "currency": "EUR",
-          "displayAmount": "50,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.5,
-          "currency": "EUR",
-          "displayAmount": "7,50 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F45BLD1H",
-    "detailPageURL": "https://www.amazon.de/dp/B0F45BLD1H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41GcaoKbGzL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Xiaomi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "XIAOMI",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Xiaomi TV F Pro 75 (190 cm), 4K UHD QLED, Smart TV, Fire OS8, HDR10+, MEMC | Triple Tuner DVB-C/S/S2/T/T2, 60Hz with 120Hz Game Boost Mode, Voice Control with Alexa, 2GB + 32GB",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 469.0,
-         "currency": "EUR",
-         "displayAmount": "469,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 549.0,
-          "currency": "EUR",
-          "displayAmount": "549,00 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 80.0,
-          "currency": "EUR",
-          "displayAmount": "80,00 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08JZ6MPF3",
-    "detailPageURL": "https://www.amazon.de/dp/B08JZ6MPF3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41HIsLA0KJL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MÖLLER'S",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Mollers",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Moller’s ® | Omega 3 Kapseln | Fischöl | Skandinavische Omega-3 Nahrungsergänzungsmittel mit EPA, DHA, Vitamin A, D und E | 166 Jahre alte Marke | Gesundheit für jeden Tag | 112 omega-3 kapseln",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.9,
-         "currency": "EUR",
-         "displayAmount": "12,90 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.12,
-         "currency": "EUR",
-         "displayAmount": "0,12 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 18.9,
-          "currency": "EUR",
-          "displayAmount": "18,90 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.0,
-          "currency": "EUR",
-          "displayAmount": "6,00 €"
-         },
-         "percentage": 32
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 11.61,
-         "currency": "EUR",
-         "displayAmount": "11,61 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.1,
-         "currency": "EUR",
-         "displayAmount": "0,10 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 18.9,
-          "currency": "EUR",
-          "displayAmount": "18,90 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.29,
-          "currency": "EUR",
-          "displayAmount": "7,29 €"
-         },
-         "percentage": 39
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
