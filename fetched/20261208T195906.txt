@@ -1,0 +1,761 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B08FBGZDSC is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0HGG7DN72",
+    "detailPageURL": "https://www.amazon.de/dp/B0HGG7DN72?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41KijMPZyEL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi POCO C95 Pro, Smartphone 6+128 GB, Schwarz, 7500mAh, 45W Laden | Immersives 6,9\" Display mit 120 Hz, Leistungsstarker Helio G91-Ultra Prozessor, 50 MP KI-Dual-Kamerasystem, HyperOS 3",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 174.9,
+         "currency": "EUR",
+         "displayAmount": "174,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 279.9,
+          "currency": "EUR",
+          "displayAmount": "279,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 105.0,
+          "currency": "EUR",
+          "displayAmount": "105,00 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HGG8KX8B",
+    "detailPageURL": "https://www.amazon.de/dp/B0HGG8KX8B?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41jr5-vtEzL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi POCO C95 Pro, Smartphone 8+256 GB, Grün, 7500mAh, 45W Schnellladen | Immersives 6,9\" Display mit 120 Hz, Leistungsstarker Helio G91-Ultra Prozessor, 50 MP KI-Dual-Kamerasystem, HyperOS 3",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 204.9,
+         "currency": "EUR",
+         "displayAmount": "204,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 329.9,
+          "currency": "EUR",
+          "displayAmount": "329,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 125.0,
+          "currency": "EUR",
+          "displayAmount": "125,00 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07D2GQJWJ",
+    "detailPageURL": "https://www.amazon.de/dp/B07D2GQJWJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/312pzhjgUTL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "LOOVARA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "LOOVARA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LOOVARA Gleitgel Massageöl 250 ml, 2 - in- 1 pflegendes & mit Aloe Vera, Natürlich, kondomsicher, Ideal für Toys, Made in EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.07,
+         "currency": "EUR",
+         "displayAmount": "8,07 €"
+        },
+        "pricePerUnit": {
+         "amount": 32.28,
+         "currency": "EUR",
+         "displayAmount": "32,28 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 11.99,
+          "currency": "EUR",
+          "displayAmount": "11,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.92,
+          "currency": "EUR",
+          "displayAmount": "3,92 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 7.67,
+         "currency": "EUR",
+         "displayAmount": "7,67 €"
+        },
+        "pricePerUnit": {
+         "amount": 30.68,
+         "currency": "EUR",
+         "displayAmount": "30,68 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 11.99,
+          "currency": "EUR",
+          "displayAmount": "11,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.32,
+          "currency": "EUR",
+          "displayAmount": "4,32 €"
+         },
+         "percentage": 36
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09XR6J4DZ",
+    "detailPageURL": "https://www.amazon.de/dp/B09XR6J4DZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31KSv95inrL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MY.SIZE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "R&S Consumer goods",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MY.SIZE Lube Me 2in1 Gleitgel | Gleitmittel geruchsneutral | Wasserbasiertes Playgel | Lubricant Gel für Toys & Latexkondome geeignet | 100 ml",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 5.99,
+         "currency": "EUR",
+         "displayAmount": "5,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 59.9,
+         "currency": "EUR",
+         "displayAmount": "59,90 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.95,
+          "currency": "EUR",
+          "displayAmount": "12,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.96,
+          "currency": "EUR",
+          "displayAmount": "6,96 €"
+         },
+         "percentage": 54
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 5.39,
+         "currency": "EUR",
+         "displayAmount": "5,39 €"
+        },
+        "pricePerUnit": {
+         "amount": 53.9,
+         "currency": "EUR",
+         "displayAmount": "53,90 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.95,
+          "currency": "EUR",
+          "displayAmount": "12,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.56,
+          "currency": "EUR",
+          "displayAmount": "7,56 €"
+         },
+         "percentage": 58
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09XR6F8ZN",
+    "detailPageURL": "https://www.amazon.de/dp/B09XR6F8ZN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41aA+M-L+ZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MY.SIZE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "R&S Consumer goods",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MY.SIZE Lube Me Premium Gleitgel Vegan 100 ml | Gleitmittel ohne tierische Inhaltsstoffe | Lubricant Gel für Toys & Latexkondome geeignet",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 5.99,
+         "currency": "EUR",
+         "displayAmount": "5,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 59.9,
+         "currency": "EUR",
+         "displayAmount": "59,90 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 9.99,
+          "currency": "EUR",
+          "displayAmount": "9,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.0,
+          "currency": "EUR",
+          "displayAmount": "4,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09GYM3RHR",
+    "detailPageURL": "https://www.amazon.de/dp/B09GYM3RHR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21GYy9noZrL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "hummel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "hummel",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "hummel Kids Actus Recycled Sneaker, Blue, Size 34",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 20,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.1,
+         "currency": "EUR",
+         "displayAmount": "22,10 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.95,
+          "currency": "EUR",
+          "displayAmount": "39,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.85,
+          "currency": "EUR",
+          "displayAmount": "17,85 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H4HBPMPR",
+    "detailPageURL": "https://www.amazon.de/dp/B0H4HBPMPR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/418STJC57YL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "REDMI Note 17, Smartphone 6+256 GB, Sky Teal, 7700 mAh Akku | 50MP Kamera, 45W HyperCharge, 6,99\" FHD+ GOLED-Display, Xiaomi HyperOS 3, Staub- und Spritzwasserschutz nach IP65",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 229.9,
+         "currency": "EUR",
+         "displayAmount": "229,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 299.9,
+          "currency": "EUR",
+          "displayAmount": "299,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 70.0,
+          "currency": "EUR",
+          "displayAmount": "70,00 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 223.0,
+         "currency": "EUR",
+         "displayAmount": "223,00 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6XYBPZC",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6XYBPZC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41aE8Nvt31L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi POCO X8, Smartphone 12+256 GB, Schwarz, 8340mAh Akku, 67W Laden | 6,83\"-1,5K-AMOLED-Display, Snapdragon® 6s Gen 4, 50-MP-Kamera mit OIS, Sonnenlicht-Display mit 3.500 Nits, Xiaomi HyperOS 3",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 309.9,
+         "currency": "EUR",
+         "displayAmount": "309,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 449.9,
+          "currency": "EUR",
+          "displayAmount": "449,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 140.0,
+          "currency": "EUR",
+          "displayAmount": "140,00 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 300.6,
+         "currency": "EUR",
+         "displayAmount": "300,60 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08KYB18MX",
+    "detailPageURL": "https://www.amazon.de/dp/B08KYB18MX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51cBBDvWPHL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "CRAZE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "CRAZE",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "CRAZE MAGIC SLIME Schleimlabor Bibi Blocksberg DIY Schleim Spielset Glitzer-Schleim im Kessel zum Selbermachen 25123",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.6,
+         "currency": "EUR",
+         "displayAmount": "13,60 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.99,
+          "currency": "EUR",
+          "displayAmount": "18,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.39,
+          "currency": "EUR",
+          "displayAmount": "5,39 €"
+         },
+         "percentage": 28
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
