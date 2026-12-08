@@ -1,25 +1,148 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0D6R7XH65 is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B008TLGIA8 is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B00GYDH84I",
-    "detailPageURL": "https://www.amazon.de/dp/B00GYDH84I?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DPKSN2SN",
+    "detailPageURL": "https://www.amazon.de/dp/B0DPKSN2SN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41SfSZqIxVL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41D8NMdij-L._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Litherday",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Litherday",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Litherday Shorts Damen Sportshorts Kurz Hosen High Waist Bermuda Shorts mit Taschen Elastischer Bund Baumwolle Sommer Jogginghose Traininghose Laufshorts Dunkelrosa XXL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 4.99,
+         "currency": "EUR",
+         "displayAmount": "4,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 9.99,
+          "currency": "EUR",
+          "displayAmount": "9,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.0,
+          "currency": "EUR",
+          "displayAmount": "5,00 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GSVJWMMZ",
+    "detailPageURL": "https://www.amazon.de/dp/B0GSVJWMMZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41MKm-yww3L._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Briyat",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Briyat",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Briyat Boxershorts Damen Baumwolle Unterhosen Hipster Unterwäsche Frauen Pantys Panties Hotpants Underwear Women Unterhose Boyshorts Slip Mehrpack XL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 5.99,
+         "currency": "EUR",
+         "displayAmount": "5,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.5,
+         "currency": "EUR",
+         "displayAmount": "1,50 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 6.99,
+          "currency": "EUR",
+          "displayAmount": "6,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 1.0,
+          "currency": "EUR",
+          "displayAmount": "1,00 €"
+         },
+         "percentage": 14
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FMKNPNFB",
+    "detailPageURL": "https://www.amazon.de/dp/B0FMKNPNFB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51gdzQI1JkL._SL500_.jpg",
        "width": 500
       }
      }
@@ -27,18 +150,93 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Durex",
+       "displayValue": "Artistro",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Reckitt Benckiser Deutschland GmbH",
+       "displayValue": "ARTISTRO",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Durex Play Gleitgel Mixpack – 3er Set Wasserbasiertes Intimgel für sie & ihn | Kondom- & Toy-geeignet | Intensiv, Wärmend & Aloe Vera Massage-Gel | Diskret, Hautfreundlich, Leicht Abwaschbar",
+      "displayValue": "ARTISTRO 72 Acrylstifte Dual-Tip Brush+Fein für Stein, Stoff, Holz & Glas | Weihnachtsbasteln & Geschenk für Kinder, praktische Aufbewahrungstasche hält das Set beisammen, schnell trocknend",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.28,
+         "currency": "EUR",
+         "displayAmount": "0,28 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 35.99,
+          "currency": "EUR",
+          "displayAmount": "35,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.0,
+          "currency": "EUR",
+          "displayAmount": "16,00 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09GKR56PD",
+    "detailPageURL": "https://www.amazon.de/dp/B09GKR56PD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31FzDrvWnxL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Kenwood",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "KENWOOD",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Kenwood Titanium Chef Baker - Küchenmaschine 5l+3,5l Schüsseln 1200W Silber | Küchenmaschine, Integrierte Waage, LightLift-rührarm, Edelstahlschüsseln, K-haken, Knethaken, Schneebesen, KVC85.004SI",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -55,31 +253,193 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 11.99,
+         "amount": 356.66,
          "currency": "EUR",
-         "displayAmount": "11,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 79.93,
-         "currency": "EUR",
-         "displayAmount": "79,93 € / l"
+         "displayAmount": "356,66 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 20.87,
+          "amount": 479.0,
           "currency": "EUR",
-          "displayAmount": "20,87 €"
+          "displayAmount": "479,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.88,
+          "amount": 122.34,
           "currency": "EUR",
-          "displayAmount": "8,88 €"
+          "displayAmount": "122,34 €"
          },
-         "percentage": 43
+         "percentage": 26
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 338.83,
+         "currency": "EUR",
+         "displayAmount": "338,83 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H75BJSL5",
+    "detailPageURL": "https://www.amazon.de/dp/B0H75BJSL5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31DcWR0KzEL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock F25 Pro Turbo Nass Trockensauger, 25.000 Pa, 60 Min Laufzeit | 180° Lay-Flat Saugwischer, HyperScrub Tiefenreinigungs, 95°C Hochtemperatur Selbstreinigung, Anti-Tangle, WLAN",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 359.0,
+         "currency": "EUR",
+         "displayAmount": "359,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 549.0,
+          "currency": "EUR",
+          "displayAmount": "549,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 190.0,
+          "currency": "EUR",
+          "displayAmount": "190,00 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 351.82,
+         "currency": "EUR",
+         "displayAmount": "351,82 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01KHILJ5O",
+    "detailPageURL": "https://www.amazon.de/dp/B01KHILJ5O?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 408,
+       "url": "https://m.media-amazon.com/images/I/41H3R03qoZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PHILIPS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Philips",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PHILIPS LED Classic GU10 Lampe, 6er Pack | Warmweißes LED Licht, Reflektor Spot, 355 lm, 50 W, Energiesparende LED Beleuchtung mit langer Nutzlebensdauer, Nicht dimmbar",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T09:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.89,
+         "currency": "EUR",
+         "displayAmount": "10,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.82,
+         "currency": "EUR",
+         "displayAmount": "1,82 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.09,
+          "currency": "EUR",
+          "displayAmount": "17,09 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.2,
+          "currency": "EUR",
+          "displayAmount": "6,20 €"
+         },
+         "percentage": 36
         }
        },
        "violatesMAP": false
@@ -89,36 +449,36 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "startTime": "2026-12-07T09:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 11.99,
+         "amount": 10.89,
          "currency": "EUR",
-         "displayAmount": "11,99 €"
+         "displayAmount": "10,89 €"
         },
         "pricePerUnit": {
-         "amount": 79.93,
+         "amount": 1.82,
          "currency": "EUR",
-         "displayAmount": "79,93 € / l"
+         "displayAmount": "1,82 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 20.87,
+          "amount": 17.09,
           "currency": "EUR",
-          "displayAmount": "20,87 €"
+          "displayAmount": "17,09 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.88,
+          "amount": 6.2,
           "currency": "EUR",
-          "displayAmount": "8,88 €"
+          "displayAmount": "6,20 €"
          },
-         "percentage": 43
+         "percentage": 36
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -128,13 +488,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CF8LR85B",
-    "detailPageURL": "https://www.amazon.de/dp/B0CF8LR85B?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DYK9SXY5",
+    "detailPageURL": "https://www.amazon.de/dp/B0DYK9SXY5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41AmhPVSXsL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31-W0IQjMZL._SL500_.jpg",
        "width": 500
       }
      }
@@ -142,378 +502,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "WOLTU",
+       "displayValue": "Bosch",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "WOLTU",
+       "displayValue": "Bosch",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "WOLTU Bücherregal Kinder Montessori mit 5 Fächern Weiß | Kinderregal; Spielzeugregal; Aufbewahrungsregal; Kinderzimmer; Spielzimmer; 70x80x30 cm",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 45.04,
-         "currency": "EUR",
-         "displayAmount": "45,04 €"
-        },
-        "pricePerUnit": {
-         "amount": 9.01,
-         "currency": "EUR",
-         "displayAmount": "9,01 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 62.99,
-          "currency": "EUR",
-          "displayAmount": "62,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 17.95,
-          "currency": "EUR",
-          "displayAmount": "17,95 €"
-         },
-         "percentage": 28
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07RLB1XZZ",
-    "detailPageURL": "https://www.amazon.de/dp/B07RLB1XZZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21wPcA0WmrL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "WOLTU",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "WOLTU",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "WOLTU Bücherregal mit 4 Fächern, Würfelregal Selbsttragend, Weiß | Nordisches Holzlager, Selbsttragend mit Kippschutz für Schlafzimmer Wohnzimmer Arbeitszimmer Büro, 59.8 x 59.6 x 29 cm",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 28.49,
-         "currency": "EUR",
-         "displayAmount": "28,49 €"
-        },
-        "pricePerUnit": {
-         "amount": 7.12,
-         "currency": "EUR",
-         "displayAmount": "7,12 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.99,
-          "currency": "EUR",
-          "displayAmount": "39,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 11.5,
-          "currency": "EUR",
-          "displayAmount": "11,50 €"
-         },
-         "percentage": 29
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09GYG7PV6",
-    "detailPageURL": "https://www.amazon.de/dp/B09GYG7PV6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41J7QK3q2UL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "WOLTU",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "WOLTU",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "WOLTU Kinder Bücherregal Wand 3 Ablagen Wandregal Grün Holz | E1 MDF; Kiefernholz; Kinderzimmer; Spielzimmer; Wandregal; Buchaufbewahrung",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 26.72,
-         "currency": "EUR",
-         "displayAmount": "26,72 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 36.99,
-          "currency": "EUR",
-          "displayAmount": "36,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.27,
-          "currency": "EUR",
-          "displayAmount": "10,27 €"
-         },
-         "percentage": 28
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BNBHY3WJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0BNBHY3WJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Hdu5T2+7L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "WOLTU",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "WOLTU",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "WOLTU Kinder Bücherregal Wand 4 Ablagen Wandregal Grau Holz | E1 MDF; Kiefernholz; Kinderzimmer; Spielzimmer;Buchaufbewahrung",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 25.26,
-         "currency": "EUR",
-         "displayAmount": "25,26 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 46.99,
-          "currency": "EUR",
-          "displayAmount": "46,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 21.73,
-          "currency": "EUR",
-          "displayAmount": "21,73 €"
-         },
-         "percentage": 46
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GDCWY7GQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0GDCWY7GQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/418SkNdZuGL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "WOLTU",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "WOLTU",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "WOLTU Bücherregal Kinder mit Kippsicherung 4 Ebenen Weiß | Kippsicherung; Holz; MDF; Kinderzimmer; Kindergarten; 80x12x118cm",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 31.38,
-         "currency": "EUR",
-         "displayAmount": "31,38 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 59.99,
-          "currency": "EUR",
-          "displayAmount": "59,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 28.61,
-          "currency": "EUR",
-          "displayAmount": "28,61 €"
-         },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H1RVDSGP",
-    "detailPageURL": "https://www.amazon.de/dp/B0H1RVDSGP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Yn19sz2SL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "roborock",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "roborock",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "roborock Qrevo Edge 2 Flow Saugroboter mit Wischwalze, 35.000 Pa Saugkraft | Selbstreinigung mit Wasserdruck, Flexible Moppwalze, Dual Anti-Tangle, 8,98 cm ultraflach, AI erkennt 280+ Objektarten",
+      "displayValue": "Bosch Heißluftfritteuse, Serie 4, XL Air Fryer, MAF462B0, Schwarz | 6,1 L Kapazität, spülmaschinengeeignet, 7 Voreinstellungen, Auftaufunktion, gleichmäßige Garergebnisse, ohne Vorheizen",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -530,26 +530,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 599.99,
+         "amount": 79.0,
          "currency": "EUR",
-         "displayAmount": "599,99 €"
+         "displayAmount": "79,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 899.99,
+          "amount": 99.9,
           "currency": "EUR",
-          "displayAmount": "899,99 €"
+          "displayAmount": "99,90 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 300.0,
+          "amount": 20.9,
           "currency": "EUR",
-          "displayAmount": "300,00 €"
+          "displayAmount": "20,90 €"
          },
-         "percentage": 33
+         "percentage": 21
         }
        },
        "violatesMAP": false
@@ -558,32 +558,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B077FZDNJ2",
-    "detailPageURL": "https://www.amazon.de/dp/B077FZDNJ2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F7LNF526",
+    "detailPageURL": "https://www.amazon.de/dp/B0F7LNF526?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51tMwYnCBdL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31qP3X38-jL._SL500_.jpg",
+       "width": 400
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "BEDSURE",
+       "displayValue": "qeedo",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bedshe",
+       "displayValue": "qeedo",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "BEDSURE Sherpa Kuscheldecke Flauschig 150x200 - Sofadecke, Grau | Dicke Wolldecke, Weich Tagesdecke, Geschenke für Frauen, Warm Wohndecke für Couch, Schlafzimmer & Wohnzimmer,Waschbar",
+      "displayValue": "qeedo Teddy Kuscheldecke Outdoor 200 x 140 cm - weiche Teddy Fleecedecke wasserabweisend & raschelfrei - Camping Decke mit Poncho- und Kissenfunktion - Outdoor Decke für Camping und Garten",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -594,33 +594,172 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "percentClaimed": 43,
-        "startTime": "2026-12-07T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 16.99,
+         "amount": 39.99,
          "currency": "EUR",
-         "displayAmount": "16,99 €"
+         "displayAmount": "39,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 23.99,
+          "amount": 54.99,
           "currency": "EUR",
-          "displayAmount": "23,99 €"
+          "displayAmount": "54,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.0,
+          "amount": 15.0,
           "currency": "EUR",
-          "displayAmount": "7,00 €"
+          "displayAmount": "15,00 €"
          },
-         "percentage": 29
+         "percentage": 27
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GXB4644X",
+    "detailPageURL": "https://www.amazon.de/dp/B0GXB4644X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31lIbalncHL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Shark",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Shark",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Shark PowerLite Akku-Staubsauger, 40 Min. Laufzeit, Anti Hair Wrap | Einfache Reinigung auf verschiedenen Oberflächen, Aufbewahrungsclip am Saugrohr, FloorDetect-Technologie - BU1623EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 169.99,
+         "currency": "EUR",
+         "displayAmount": "169,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 219.99,
+          "currency": "EUR",
+          "displayAmount": "219,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 50.0,
+          "currency": "EUR",
+          "displayAmount": "50,00 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H7K2NZJ5",
+    "detailPageURL": "https://www.amazon.de/dp/B0H7K2NZJ5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31u7wRgLAEL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bosch",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bosch",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bosch Heißluftfritteuse, Serie 4, Flexschublade, MAFD490B0, Schwarz | 10L (oder 2*5L) Schublade, mit herausnehmbarer Trennwand, 6 Programme, bis zu 230 Grad, spülmaschinengeeignet, PFAS frei",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 149.99,
+         "currency": "EUR",
+         "displayAmount": "149,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 249.99,
+          "currency": "EUR",
+          "displayAmount": "249,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 100.0,
+          "currency": "EUR",
+          "displayAmount": "100,00 €"
+         },
+         "percentage": 40
         }
        },
        "violatesMAP": false
