@@ -1,29 +1,15 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0F6YHZHHR is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0F8QSLQLK is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0FC64RCDX is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B06XCHFWJ6",
-    "detailPageURL": "https://www.amazon.de/dp/B06XCHFWJ6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H99LW9QF",
+    "detailPageURL": "https://www.amazon.de/dp/B0H99LW9QF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 364,
-       "url": "https://m.media-amazon.com/images/I/41sIC960QBL._SL500_.jpg",
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31H1wj6nwzL._SL500_.jpg",
        "width": 500
       }
      }
@@ -31,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Moncada Fighting",
+       "displayValue": "roborock",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Moncada Fighting",
+       "displayValue": "roborock",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Moncada Fighting® Boxbandagen mit Daumenschlaufe für Boxen, MMA, Kickboxen | Halbelastische Bandagen mit breitem Klettverschluss, 4m lang, Extra breiter Klett, Schnell trocknend & waschbar",
+      "displayValue": "roborock F25 Lite Combo Nass Trockensauger & Akkusauger 4-in-1 | 25.000 Pa, 60 Min Laufzeit, 95°C Hochtemperatur Selbstreinigung, Anti-Tangle",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -53,32 +39,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
+        "endTime": "2027-01-03T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 7.99,
+         "amount": 349.0,
          "currency": "EUR",
-         "displayAmount": "7,99 €"
+         "displayAmount": "349,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 10.99,
+          "amount": 499.0,
           "currency": "EUR",
-          "displayAmount": "10,99 €"
+          "displayAmount": "499,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.0,
+          "amount": 150.0,
           "currency": "EUR",
-          "displayAmount": "3,00 €"
+          "displayAmount": "150,00 €"
          },
-         "percentage": 27
+         "percentage": 30
         }
        },
        "violatesMAP": false
@@ -87,13 +73,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0BQVV818B",
-    "detailPageURL": "https://www.amazon.de/dp/B0BQVV818B?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B079BR3SKK",
+    "detailPageURL": "https://www.amazon.de/dp/B079BR3SKK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/4183NfR29NL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31dmqoi5HgL._SL500_.jpg",
        "width": 500
       }
      }
@@ -101,18 +87,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Diesel",
+       "displayValue": "Lindby",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Fossil Group",
+       "displayValue": "Lindby",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Diesel Herrenuhr Spiked, Chronographenwerk, 49MM Silbernes Edelstahlgehäuse mit Edelstahlarmband, DZ4627",
+      "displayValue": "Lindby Textil Deckenlampe Wohnzimmer Braun Weiß Grau, Deckenleuchte modern | Mehrfarbige Stofflampe rund 56 cm, Schlafzimmerlampe 3-flammig, Wohnzimmerlampe E27 ohne Leuchtmittel, Flurlampe Decke",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -123,32 +109,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-07T14:00:00Z"
+        "endTime": "2026-12-20T22:45:00Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 111.49,
+         "amount": 50.99,
          "currency": "EUR",
-         "displayAmount": "111,49 €"
+         "displayAmount": "50,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 167.4,
+          "amount": 73.51,
           "currency": "EUR",
-          "displayAmount": "167,40 €"
+          "displayAmount": "73,51 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 55.91,
+          "amount": 22.52,
           "currency": "EUR",
-          "displayAmount": "55,91 €"
+          "displayAmount": "22,52 €"
          },
-         "percentage": 33
+         "percentage": 31
         }
        },
        "violatesMAP": false
@@ -157,32 +143,27 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H2D3H8RR",
-    "detailPageURL": "https://www.amazon.de/dp/B0H2D3H8RR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BJPG1V6Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0BJPG1V6Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41ROqIZ9a7L._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/21MReEYM+BL._SL500_.jpg",
+       "width": 336
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Ultenic",
+       "displayValue": "Heinrich´s",
        "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Ultenic",
-       "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Ultenic Nass Trockensauger, 180° flach Saugwischer[Dunkelviolett] | 55 Min Laufzeit Saugwischer Kabellos, Selbstreinigung, 0mm Beide Kantenreinigen, Anti-Tangle, ideal für Hartböden, Ecken",
+      "displayValue": "Heinrich´s freistehender Kühlschrank 242L, kühlschrank ohne gefrierfach, XXL, Vollraumkühlschrank, LED-Beleuchtung, Standkühlschrank mit 5Glasablagen, Türanschlag wechselbar, leise 40dB, (inox)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -199,37 +180,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 139.98,
+         "amount": 259.99,
          "currency": "EUR",
-         "displayAmount": "139,98 €"
+         "displayAmount": "259,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 239.99,
+          "amount": 309.99,
           "currency": "EUR",
-          "displayAmount": "239,99 €"
+          "displayAmount": "309,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 100.01,
+          "amount": 50.0,
           "currency": "EUR",
-          "displayAmount": "100,01 €"
+          "displayAmount": "50,00 €"
          },
-         "percentage": 42
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 124.96,
-         "currency": "EUR",
-         "displayAmount": "124,96 €"
+         "percentage": 16
         }
        },
        "violatesMAP": false
@@ -238,13 +208,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H3M291T4",
-    "detailPageURL": "https://www.amazon.de/dp/B0H3M291T4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B099NJBY9M",
+    "detailPageURL": "https://www.amazon.de/dp/B099NJBY9M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41d80u91bCL._SL500_.jpg",
+       "height": 481,
+       "url": "https://m.media-amazon.com/images/I/411BMxXUTYL._SL500_.jpg",
        "width": 500
       }
      }
@@ -252,18 +222,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Ninja",
+       "displayValue": "PHILIPS",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Ninja",
+       "displayValue": "Philips Consumer Lifestyle B.V.",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Ninja AutoBarista Kaffeevollautomat, 1-2 Tassen, Espresso, 10 Getränkeprogramme, Silber, Filterkaffee & Cold Brew, 4 Milchaufschäum-Voreinstellungen, spülmaschinengeeignete Teile - AE1021EU",
+      "displayValue": "Philips Sonicare 3100 elektrische Zahnbürste, Schallzahnbürste, Andruckkontrolle und Timer, Weiß, Zweierpack, Modell HX3675/13",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -273,44 +243,33 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "badge": "Endet in ",
+        "endTime": "2026-12-08T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 649.99,
+         "amount": 42.99,
          "currency": "EUR",
-         "displayAmount": "649,99 €"
+         "displayAmount": "42,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 829.99,
+          "amount": 99.99,
           "currency": "EUR",
-          "displayAmount": "829,99 €"
+          "displayAmount": "99,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 180.0,
+          "amount": 57.0,
           "currency": "EUR",
-          "displayAmount": "180,00 €"
+          "displayAmount": "57,00 €"
          },
-         "percentage": 22
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 617.41,
-         "currency": "EUR",
-         "displayAmount": "617,41 €"
+         "percentage": 57
         }
        },
        "violatesMAP": false
@@ -319,8 +278,8 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H1MRN6CF",
-    "detailPageURL": "https://www.amazon.de/dp/B0H1MRN6CF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HC71528Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0HC71528Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
@@ -344,7 +303,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Vexilar V14 Pro Akku Staubsauger Kabellos 60KPA/500W/60Min | Akku Staubsauger mit Grünes Licht, 2.1kg Ultraleicht, Selbststehend, 6-Stufen-Filtration für Teppiche, Tierhaare, Hartböden",
+      "displayValue": "Vexilar V14 Pro Akku Staubsauger Kabellos 60KPA/500W/60Min | Kabelloser Staubsauger mit Grünes Licht, Selbststehend, 6-Stufen-Filtration, LED-Display, für Teppiche/Tierhaare/Hartböden",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -355,8 +314,8 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-16T22:59:59Z",
-        "startTime": "2026-12-02T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
@@ -389,149 +348,9 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 83.77,
+         "amount": 87.49,
          "currency": "EUR",
-         "displayAmount": "83,77 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08CY3HC5R",
-    "detailPageURL": "https://www.amazon.de/dp/B08CY3HC5R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31CYOkMy0uL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Philips Beutelloser Staubsauger 2000 Serie, 850W, Blau | 8,8 m Aktionsradius, Mehrzweckdüse, Super-Clean-Luftfilter, 1,3 L Tankvolumen (XB2125/09)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 79.79,
-         "currency": "EUR",
-         "displayAmount": "79,79 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 99.99,
-          "currency": "EUR",
-          "displayAmount": "99,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 20.2,
-          "currency": "EUR",
-          "displayAmount": "20,20 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H4M63D8G",
-    "detailPageURL": "https://www.amazon.de/dp/B0H4M63D8G?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41sJo2wKUcL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Ateroll",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Shenzhen Vangoo Technology Co., Ltd",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Ateroll Luftentfeuchter 16L/24h, für 20–35 m², leise 36dB, Wäschetrocknung | Automatische Entfeuchtung, Schlafmodus, 3-farbige Feuchtigkeitsanzeige, 24-Stunden-Timer & Dauerentwässerung",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 99.98,
-         "currency": "EUR",
-         "displayAmount": "99,98 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 199.99,
-          "currency": "EUR",
-          "displayAmount": "199,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 100.01,
-          "currency": "EUR",
-          "displayAmount": "100,01 €"
-         },
-         "percentage": 50
+         "displayAmount": "87,49 €"
         }
        },
        "violatesMAP": false
