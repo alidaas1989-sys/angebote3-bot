@@ -1,21 +1,15 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B08FBGZDSC is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0HGG7DN72",
-    "detailPageURL": "https://www.amazon.de/dp/B0HGG7DN72?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09PYVX732",
+    "detailPageURL": "https://www.amazon.de/dp/B09PYVX732?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41KijMPZyEL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41B1RHGOTsL._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Xiaomi",
+       "displayValue": "Creano",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Xiaomi",
+       "displayValue": "Creano GmbH, In der Wanne 1, 31832 Springe",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Xiaomi POCO C95 Pro, Smartphone 6+128 GB, Schwarz, 7500mAh, 45W Laden | Immersives 6,9\" Display mit 120 Hz, Leistungsstarker Helio G91-Ultra Prozessor, 50 MP KI-Dual-Kamerasystem, HyperOS 3",
+      "displayValue": "Creano® doppelwandige Gläser 400ml „DG-V“, 2er Set, großes Thermoglas | doppelwandig aus Borosilikatglas, Kaffeegläser, Teegläser, Latte Gläser, Doppelwandgläser",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -51,171 +45,176 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 174.9,
+         "amount": 11.81,
          "currency": "EUR",
-         "displayAmount": "174,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 279.9,
-          "currency": "EUR",
-          "displayAmount": "279,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 105.0,
-          "currency": "EUR",
-          "displayAmount": "105,00 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HGG8KX8B",
-    "detailPageURL": "https://www.amazon.de/dp/B0HGG8KX8B?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41jr5-vtEzL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Xiaomi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Xiaomi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Xiaomi POCO C95 Pro, Smartphone 8+256 GB, Grün, 7500mAh, 45W Schnellladen | Immersives 6,9\" Display mit 120 Hz, Leistungsstarker Helio G91-Ultra Prozessor, 50 MP KI-Dual-Kamerasystem, HyperOS 3",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 204.9,
-         "currency": "EUR",
-         "displayAmount": "204,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 329.9,
-          "currency": "EUR",
-          "displayAmount": "329,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 125.0,
-          "currency": "EUR",
-          "displayAmount": "125,00 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07D2GQJWJ",
-    "detailPageURL": "https://www.amazon.de/dp/B07D2GQJWJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/312pzhjgUTL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "LOOVARA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "LOOVARA",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "LOOVARA Gleitgel Massageöl 250 ml, 2 - in- 1 pflegendes & mit Aloe Vera, Natürlich, kondomsicher, Ideal für Toys, Made in EU",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 8.07,
-         "currency": "EUR",
-         "displayAmount": "8,07 €"
+         "displayAmount": "11,81 €"
         },
         "pricePerUnit": {
-         "amount": 32.28,
+         "amount": 5.91,
          "currency": "EUR",
-         "displayAmount": "32,28 € / l"
+         "displayAmount": "5,91 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 11.99,
+          "amount": 17.9,
           "currency": "EUR",
-          "displayAmount": "11,99 €"
+          "displayAmount": "17,90 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.92,
+          "amount": 6.09,
           "currency": "EUR",
-          "displayAmount": "3,92 €"
+          "displayAmount": "6,09 €"
          },
-         "percentage": 33
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HJYYY7JW",
+    "detailPageURL": "https://www.amazon.de/dp/B0HJYYY7JW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31myCUS1anL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi Clip, Open-Ear-Kopfhörer, Clip-On Earbuds, 38 Std. Laufzeit, Rosa | 5,5 g leicht, bequemer Sitz mit Formgedächtnislegierung, Hi-Res-Codec, 4-Mikrofon-KI-ANC, 11-mm-Treiber, IP57 wasserfest",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 126.98,
+         "currency": "EUR",
+         "displayAmount": "126,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 149.99,
+          "currency": "EUR",
+          "displayAmount": "149,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.01,
+          "currency": "EUR",
+          "displayAmount": "23,01 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CCJ3SRB9",
+    "detailPageURL": "https://www.amazon.de/dp/B0CCJ3SRB9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31ThorNdS4L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "COSRX",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "CosRX Co., Ltd.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "COSRX 6 Peptide Collagen Serum mit Copper Peptide, Anti-Aging Toner | Toner Gesicht für Hauterneuerung & Straffung, mit Niacinamid & Hyaluronsäure, Hautpflege-Booster, Korean Skincare 150ml",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.0,
+         "currency": "EUR",
+         "displayAmount": "14,00 €"
+        },
+        "pricePerUnit": {
+         "amount": 93.33,
+         "currency": "EUR",
+         "displayAmount": "93,33 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 25.0,
+          "currency": "EUR",
+          "displayAmount": "25,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.0,
+          "currency": "EUR",
+          "displayAmount": "11,00 €"
+         },
+         "percentage": 44
         }
        },
        "violatesMAP": false
@@ -230,31 +229,31 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 7.67,
+         "amount": 13.3,
          "currency": "EUR",
-         "displayAmount": "7,67 €"
+         "displayAmount": "13,30 €"
         },
         "pricePerUnit": {
-         "amount": 30.68,
+         "amount": 88.67,
          "currency": "EUR",
-         "displayAmount": "30,68 € / l"
+         "displayAmount": "88,67 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 11.99,
+          "amount": 25.0,
           "currency": "EUR",
-          "displayAmount": "11,99 €"
+          "displayAmount": "25,00 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.32,
+          "amount": 11.7,
           "currency": "EUR",
-          "displayAmount": "4,32 €"
+          "displayAmount": "11,70 €"
          },
-         "percentage": 36
+         "percentage": 47
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -264,13 +263,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B09XR6J4DZ",
-    "detailPageURL": "https://www.amazon.de/dp/B09XR6J4DZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09GG7LYV6",
+    "detailPageURL": "https://www.amazon.de/dp/B09GG7LYV6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31KSv95inrL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51ZzGFEJnwL._SL500_.jpg",
        "width": 500
       }
      }
@@ -278,18 +277,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "MY.SIZE",
+       "displayValue": "KIDUKU",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "R&S Consumer goods",
+       "displayValue": "DWD-Company GmbH & Co. KG",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "MY.SIZE Lube Me 2in1 Gleitgel | Gleitmittel geruchsneutral | Wasserbasiertes Playgel | Lubricant Gel für Toys & Latexkondome geeignet | 100 ml",
+      "displayValue": "KIDUKU® 3 in 1 Kinderwagen XXL Set inkl. Babywanne Buggy Auto-Babyschale | Kombikinderwagen Komplettset mit Sportsitz Fußsack Vollgummireifen Wickeltasche Handwärmer Regenschutz Kindertisch ECE R129",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -306,86 +305,41 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 5.99,
+         "amount": 170.89,
          "currency": "EUR",
-         "displayAmount": "5,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 59.9,
-         "currency": "EUR",
-         "displayAmount": "59,90 € / l"
+         "displayAmount": "170,89 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 12.95,
+          "amount": 249.79,
           "currency": "EUR",
-          "displayAmount": "12,95 €"
+          "displayAmount": "249,79 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.96,
+          "amount": 78.9,
           "currency": "EUR",
-          "displayAmount": "6,96 €"
+          "displayAmount": "78,90 €"
          },
-         "percentage": 54
+         "percentage": 32
         }
        },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 5.39,
-         "currency": "EUR",
-         "displayAmount": "5,39 €"
-        },
-        "pricePerUnit": {
-         "amount": 53.9,
-         "currency": "EUR",
-         "displayAmount": "53,90 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 12.95,
-          "currency": "EUR",
-          "displayAmount": "12,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.56,
-          "currency": "EUR",
-          "displayAmount": "7,56 €"
-         },
-         "percentage": 58
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B09XR6F8ZN",
-    "detailPageURL": "https://www.amazon.de/dp/B09XR6F8ZN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H4H1SZ8K",
+    "detailPageURL": "https://www.amazon.de/dp/B0H4H1SZ8K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41aA+M-L+ZL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41N5f0aZnFL._SL500_.jpg",
        "width": 500
       }
      }
@@ -393,18 +347,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "MY.SIZE",
+       "displayValue": "Xiaomi",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "R&S Consumer goods",
+       "displayValue": "Xiaomi",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "MY.SIZE Lube Me Premium Gleitgel Vegan 100 ml | Gleitmittel ohne tierische Inhaltsstoffe | Lubricant Gel für Toys & Latexkondome geeignet",
+      "displayValue": "REDMI Note 17 5G, Smartphone 6+128 GB, Black, 7700 mAh Akku | Snapdragon® 4 Gen 4, 45W TurboCharge, 6,99\" FHD+ AMOLED-Display, Xiaomi HyperOS, Staub- und Spritzwasserschutz nach IP65",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -421,23 +375,93 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 5.99,
+         "amount": 249.9,
          "currency": "EUR",
-         "displayAmount": "5,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 59.9,
-         "currency": "EUR",
-         "displayAmount": "59,90 € / l"
+         "displayAmount": "249,90 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 9.99,
+          "amount": 349.9,
           "currency": "EUR",
-          "displayAmount": "9,99 €"
+          "displayAmount": "349,90 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 100.0,
+          "currency": "EUR",
+          "displayAmount": "100,00 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CRF3Y5SY",
+    "detailPageURL": "https://www.amazon.de/dp/B0CRF3Y5SY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/510lLWNAuDL._SL500_.jpg",
+       "width": 337
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Q honey",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Q honey",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Q Honey Cremiger Roher Wildblütenhonig aus Litauen 1 kg - Streichzart | Cremiger Honig aus Litauen, roh, ohne Zusatzstoffe. London Honey Awards 2025/26 Goldmedaille Paris & Brüssel.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.99,
+          "currency": "EUR",
+          "displayAmount": "23,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
@@ -445,93 +469,62 @@ HTTP 200
           "currency": "EUR",
           "displayAmount": "4,00 €"
          },
-         "percentage": 40
+         "percentage": 17
         }
        },
        "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09GYM3RHR",
-    "detailPageURL": "https://www.amazon.de/dp/B09GYM3RHR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21GYy9noZrL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "hummel",
-       "label": "Brand",
-       "locale": "de_DE"
       },
-      "manufacturer": {
-       "displayValue": "hummel",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "hummel Kids Actus Recycled Sneaker, Blue, Size 34",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
       {
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-12T23:00:00Z",
-        "percentClaimed": 20,
+        "endTime": "2026-12-20T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
-       "isBuyBoxWinner": true,
+       "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 22.1,
+         "amount": 17.99,
          "currency": "EUR",
-         "displayAmount": "22,10 €"
+         "displayAmount": "17,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 17.99,
+         "currency": "EUR",
+         "displayAmount": "17,99 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.95,
+          "amount": 23.99,
           "currency": "EUR",
-          "displayAmount": "39,95 €"
+          "displayAmount": "23,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 17.85,
+          "amount": 6.0,
           "currency": "EUR",
-          "displayAmount": "17,85 €"
+          "displayAmount": "6,00 €"
          },
-         "percentage": 45
+         "percentage": 25
         }
        },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0H4HBPMPR",
-    "detailPageURL": "https://www.amazon.de/dp/B0H4HBPMPR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07DWYX3KZ",
+    "detailPageURL": "https://www.amazon.de/dp/B07DWYX3KZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/418STJC57YL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/414E1KmJH4L._SL500_.jpg",
        "width": 500
       }
      }
@@ -539,18 +532,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Xiaomi",
+       "displayValue": "Arebos",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Xiaomi",
+       "displayValue": "Arebos Gmbh",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "REDMI Note 17, Smartphone 6+256 GB, Sky Teal, 7700 mAh Akku | 50MP Kamera, 45W HyperCharge, 6,99\" FHD+ GOLED-Display, Xiaomi HyperOS 3, Staub- und Spritzwasserschutz nach IP65",
+      "displayValue": "Arebos Schwerlastregal | 180x75x45 cm | 875 kg Tragkraft | Silber | Regal | Regale, Metall, Kellerregal, Metallregal, Lagerregal, Standregal, Steckregal, Abstellraum, Regalsystem, Lastenregal",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -567,26 +560,171 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 229.9,
+         "amount": 26.51,
          "currency": "EUR",
-         "displayAmount": "229,90 €"
+         "displayAmount": "26,51 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 299.9,
+          "amount": 34.9,
           "currency": "EUR",
-          "displayAmount": "299,90 €"
+          "displayAmount": "34,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 70.0,
+          "amount": 8.39,
           "currency": "EUR",
-          "displayAmount": "70,00 €"
+          "displayAmount": "8,39 €"
          },
-         "percentage": 23
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C1SVH1JC",
+    "detailPageURL": "https://www.amazon.de/dp/B0C1SVH1JC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/418ODlviFKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "FableKids",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Arebos Gmbh",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "FableKids Kindersitz mit Isofix Schwarz | 76-150 cm | ab 15 Monate | i-Size | Autositz, Kinderautositz, Autokindersitz, Kindersitz Auto, verstellbare Kopfstütze, 3-Punkt-Sicherheitsgurt, ECE R129/03",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 75.87,
+         "currency": "EUR",
+         "displayAmount": "75,87 €"
+        },
+        "pricePerUnit": {
+         "amount": 75.87,
+         "currency": "EUR",
+         "displayAmount": "75,87 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.9,
+          "currency": "EUR",
+          "displayAmount": "99,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 24.03,
+          "currency": "EUR",
+          "displayAmount": "24,03 €"
+         },
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FLQBHCCQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0FLQBHCCQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31An6tGxI1L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ninja",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Ninja",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ninja Speedi Multikocher & Heißluftfritteuse, 5,7 L, 12-in-1, Stone Gold | Slow Cooker zum Langsamkochen, Grillen, Backen - ON500EUSTGD",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 169.99,
+         "currency": "EUR",
+         "displayAmount": "169,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 229.99,
+          "currency": "EUR",
+          "displayAmount": "229,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 60.0,
+          "currency": "EUR",
+          "displayAmount": "60,00 €"
+         },
+         "percentage": 26
         }
        },
        "violatesMAP": false
@@ -595,9 +733,9 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 223.0,
+         "amount": 151.74,
          "currency": "EUR",
-         "displayAmount": "223,00 €"
+         "displayAmount": "151,74 €"
         }
        },
        "violatesMAP": false
@@ -606,13 +744,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H6XYBPZC",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6XYBPZC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GV1BDYGQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0GV1BDYGQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41aE8Nvt31L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41vWtOE41WL._SL500_.jpg",
        "width": 500
       }
      }
@@ -620,18 +758,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Xiaomi",
+       "displayValue": "Ninja",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Xiaomi",
+       "displayValue": "Ninja",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Xiaomi POCO X8, Smartphone 12+256 GB, Schwarz, 8340mAh Akku, 67W Laden | 6,83\"-1,5K-AMOLED-Display, Snapdragon® 6s Gen 4, 50-MP-Kamera mit OIS, Sonnenlicht-Display mit 3.500 Nits, Xiaomi HyperOS 3",
+      "displayValue": "Ninja UltraCrush Mixer, 1,9 l, 3 Geschwindigkeitsstufen, Schwarz | Manueller Impulsmodus, Fassungsvermögen für Flüssigkeiten, für Smoothies, Dips, Soßen und mehr - BP201EU",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -648,107 +786,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 309.9,
+         "amount": 79.99,
          "currency": "EUR",
-         "displayAmount": "309,90 €"
+         "displayAmount": "79,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 449.9,
+          "amount": 119.99,
           "currency": "EUR",
-          "displayAmount": "449,90 €"
+          "displayAmount": "119,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 140.0,
+          "amount": 40.0,
           "currency": "EUR",
-          "displayAmount": "140,00 €"
+          "displayAmount": "40,00 €"
          },
-         "percentage": 31
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 300.6,
-         "currency": "EUR",
-         "displayAmount": "300,60 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08KYB18MX",
-    "detailPageURL": "https://www.amazon.de/dp/B08KYB18MX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51cBBDvWPHL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "CRAZE",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "CRAZE",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "CRAZE MAGIC SLIME Schleimlabor Bibi Blocksberg DIY Schleim Spielset Glitzer-Schleim im Kessel zum Selbermachen 25123",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 13.6,
-         "currency": "EUR",
-         "displayAmount": "13,60 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 18.99,
-          "currency": "EUR",
-          "displayAmount": "18,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.39,
-          "currency": "EUR",
-          "displayAmount": "5,39 €"
-         },
-         "percentage": 28
+         "percentage": 33
         }
        },
        "violatesMAP": false
