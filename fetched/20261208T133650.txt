@@ -1,0 +1,374 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0H26RB46K is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0HB55291Z",
+    "detailPageURL": "https://www.amazon.de/dp/B0HB55291Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31sZ2Y+Od2L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Shark",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Shark",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Shark PowerLite Clean & Empty Pet, Akkustaubsauger, bis zu 40 Min. Laufzeit | Akku-Staubsauger, automatisch entleerende Station, einfache Reinigung auf Allen Oberflächen, HEPA-Filter, BU3623EUTPK",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 249.99,
+         "currency": "EUR",
+         "displayAmount": "249,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 319.99,
+          "currency": "EUR",
+          "displayAmount": "319,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 70.0,
+          "currency": "EUR",
+          "displayAmount": "70,00 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HHMXT5ZT",
+    "detailPageURL": "https://www.amazon.de/dp/B0HHMXT5ZT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41+wfXQaM8L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi 18 Pro 12+256GB Black",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "PRIME_EXCLUSIVE",
+        "badge": "Begrenzt auf Prime",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 1189.9,
+         "currency": "EUR",
+         "displayAmount": "1.189,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 1399.9,
+          "currency": "EUR",
+          "displayAmount": "1.399,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 210.0,
+          "currency": "EUR",
+          "displayAmount": "210,00 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 1399.9,
+         "currency": "EUR",
+         "displayAmount": "1.399,90 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HDY5XJ7Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0HDY5XJ7Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31iyQicBz0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "IRONCK",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "IRONCK",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "IRONCK Bücherregal mit 2 Türen, Standregal mit 6 Ebenen mit Bogen-Design | Weiß Vitrinenschrank , höhenverstellbare Böden, Aufbewahrungsregal für Wohnzimmer, Arbeitszimmer, 180x24x60 cm",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 55.99,
+         "currency": "EUR",
+         "displayAmount": "55,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.99,
+          "currency": "EUR",
+          "displayAmount": "69,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.0,
+          "currency": "EUR",
+          "displayAmount": "14,00 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B00M1Q4COG",
+    "detailPageURL": "https://www.amazon.de/dp/B00M1Q4COG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41BPu3j1kbL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Siemens",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Siemens",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Siemens Staubsauger mit Beutel synchropower VS06B112A, Bodenstaubsauger, Hygiene-Filter, Bodendüse für Parkett, Teppich, Fliesen, langes Kabel, Fugendüse, 700 W, schwarz, 700 Watt",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 64.99,
+         "currency": "EUR",
+         "displayAmount": "64,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.0,
+          "currency": "EUR",
+          "displayAmount": "99,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 34.01,
+          "currency": "EUR",
+          "displayAmount": "34,01 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DCG2F6VJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0DCG2F6VJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/414ufXWhzeL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bosch",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bosch",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bosch Staubsauger mit Beutel, Serie 8, 700W, BGL8XPER, Blau | Ideal für Allergiker, Hygiene-Filter, XXL-Polsterdüse, XXL-Fugendüse, langes Kabel, 10 Jahre Motorgarantie, leise",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 189.0,
+         "currency": "EUR",
+         "displayAmount": "189,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 349.0,
+          "currency": "EUR",
+          "displayAmount": "349,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 160.0,
+          "currency": "EUR",
+          "displayAmount": "160,00 €"
+         },
+         "percentage": 46
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
