@@ -1,0 +1,787 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B001O8MI2K",
+    "detailPageURL": "https://www.amazon.de/dp/B001O8MI2K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31ml5OfIlmL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HUGO BOSS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Coty Beauty Germany GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Boss Bottled Eau de Toilette für Männer 200ml",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 46.69,
+         "currency": "EUR",
+         "displayAmount": "46,69 €"
+        },
+        "pricePerUnit": {
+         "amount": 233.45,
+         "currency": "EUR",
+         "displayAmount": "233,45 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.0,
+          "currency": "EUR",
+          "displayAmount": "99,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 52.31,
+          "currency": "EUR",
+          "displayAmount": "52,31 €"
+         },
+         "percentage": 53
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 46.69,
+         "currency": "EUR",
+         "displayAmount": "46,69 €"
+        },
+        "pricePerUnit": {
+         "amount": 233.45,
+         "currency": "EUR",
+         "displayAmount": "233,45 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.0,
+          "currency": "EUR",
+          "displayAmount": "99,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 52.31,
+          "currency": "EUR",
+          "displayAmount": "52,31 €"
+         },
+         "percentage": 53
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DB6G12W7",
+    "detailPageURL": "https://www.amazon.de/dp/B0DB6G12W7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31IA2KYhNqL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HUGO BOSS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Coty Beauty Germany GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BOSS Bottled Absolu Parfum Intense for Men 100 ml",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.01,
+         "currency": "EUR",
+         "displayAmount": "59,01 €"
+        },
+        "pricePerUnit": {
+         "amount": 590.1,
+         "currency": "EUR",
+         "displayAmount": "590,10 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 145.0,
+          "currency": "EUR",
+          "displayAmount": "145,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 85.99,
+          "currency": "EUR",
+          "displayAmount": "85,99 €"
+         },
+         "percentage": 59
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F1C881C3",
+    "detailPageURL": "https://www.amazon.de/dp/B0F1C881C3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/317bODq725L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HUGO BOSS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Coty Beauty Germany GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Hugo Boss Bottled Beyond Eau de Parfum für Herren | Holziger Duft für Herren mit frischem Ingwer und sinnlichem Leder, strahlender Duft für Tag und Nacht.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 80.73,
+         "currency": "EUR",
+         "displayAmount": "80,73 €"
+        },
+        "pricePerUnit": {
+         "amount": 538.2,
+         "currency": "EUR",
+         "displayAmount": "538,20 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 158.0,
+          "currency": "EUR",
+          "displayAmount": "158,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 77.27,
+          "currency": "EUR",
+          "displayAmount": "77,27 €"
+         },
+         "percentage": 49
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 80.73,
+         "currency": "EUR",
+         "displayAmount": "80,73 €"
+        },
+        "pricePerUnit": {
+         "amount": 538.2,
+         "currency": "EUR",
+         "displayAmount": "538,20 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 158.0,
+          "currency": "EUR",
+          "displayAmount": "158,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 77.27,
+          "currency": "EUR",
+          "displayAmount": "77,27 €"
+         },
+         "percentage": 49
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B084W4W6Q7",
+    "detailPageURL": "https://www.amazon.de/dp/B084W4W6Q7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41d05m6pRFL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Movado Group",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Damen 40mm Quarzuhr - Blush Sunray Zifferblatt, Edelstahl-Mesh-Armband - 1782244",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 69.99,
+         "currency": "EUR",
+         "displayAmount": "69,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 92.78,
+          "currency": "EUR",
+          "displayAmount": "92,78 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 22.79,
+          "currency": "EUR",
+          "displayAmount": "22,79 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08ZJJT997",
+    "detailPageURL": "https://www.amazon.de/dp/B08ZJJT997?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41AKodX2K5L._SL500_.jpg",
+       "width": 491
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "the carpet",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "the carpet",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "the carpet Relax Moderner Flauschiger Kurzflor Teppich, Anti-Rutsch Unterseite, Waschbar bis 30 Grad, Super Soft, Felloptik, Anthrazit, 80 x 150 cm",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.37,
+         "currency": "EUR",
+         "displayAmount": "12,37 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.98,
+          "currency": "EUR",
+          "displayAmount": "19,98 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.61,
+          "currency": "EUR",
+          "displayAmount": "7,61 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07PWHRSRT",
+    "detailPageURL": "https://www.amazon.de/dp/B07PWHRSRT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41j16uyppfL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ANTONIO ROSSI",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FM London",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ANTONIO ROSSI Herren (12er-pack) Herren-boxer-hipster Fitted Boxer Hipsters, Schwarz, M EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 30.76,
+         "currency": "EUR",
+         "displayAmount": "30,76 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.56,
+         "currency": "EUR",
+         "displayAmount": "2,56 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.59,
+          "currency": "EUR",
+          "displayAmount": "39,59 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.83,
+          "currency": "EUR",
+          "displayAmount": "8,83 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07DP3JTQL",
+    "detailPageURL": "https://www.amazon.de/dp/B07DP3JTQL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41wZqVSLiBL._SL500_.jpg",
+       "width": 460
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PVH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Herren 3er Pack Boxershorts Briefs Boxer Brief Stretch, Schwarz (Black W Black Wb), M",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.3,
+         "currency": "EUR",
+         "displayAmount": "22,30 €"
+        },
+        "pricePerUnit": {
+         "amount": 7.43,
+         "currency": "EUR",
+         "displayAmount": "7,43 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.9,
+          "currency": "EUR",
+          "displayAmount": "44,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 22.6,
+          "currency": "EUR",
+          "displayAmount": "22,60 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09S5SR76Z",
+    "detailPageURL": "https://www.amazon.de/dp/B09S5SR76Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41HBE22VuLL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Movado Group",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Analog Quarzuhr für Herren Kollektion MODERN MESH mit Silbernes Edelstahl-Mesh-Gliederarmband - 25200045",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 85.4,
+         "currency": "EUR",
+         "displayAmount": "85,40 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 149.0,
+          "currency": "EUR",
+          "displayAmount": "149,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 63.6,
+          "currency": "EUR",
+          "displayAmount": "63,60 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0G345Z9KX",
+    "detailPageURL": "https://www.amazon.de/dp/B0G345Z9KX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31Y1XuoW7nL._SL500_.jpg",
+       "width": 281
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Movado Group Sàrl",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Forme Damenuhr, zweifarbig | Grünes Sonnenstrahl-Zifferblatt, goldfarbenes und silberfarbenes Armband, SKU: 25100188",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 77.95,
+         "currency": "EUR",
+         "displayAmount": "77,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 129.0,
+          "currency": "EUR",
+          "displayAmount": "129,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 51.05,
+          "currency": "EUR",
+          "displayAmount": "51,05 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BWSFGQ49",
+    "detailPageURL": "https://www.amazon.de/dp/B0BWSFGQ49?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41xU16rABNL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "De'Longhi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "De'Longhi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "De'Longhi Magnifica S - Kaffeevollautomat 2 Rezepte Schwarz | Kaffeemaschine mit Manuellem Milchaufschäumer, Espresso und Cappuccino, 2-Tassen-Funktion, Tastenbedienfeld, ECAM11.112.B",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 319.0,
+         "currency": "EUR",
+         "displayAmount": "319,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 397.98,
+          "currency": "EUR",
+          "displayAmount": "397,98 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 78.98,
+          "currency": "EUR",
+          "displayAmount": "78,98 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 248.27,
+         "currency": "EUR",
+         "displayAmount": "248,27 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
