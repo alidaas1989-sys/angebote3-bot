@@ -1,638 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0828L4H1P is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0HFWGQYNF",
-    "detailPageURL": "https://www.amazon.de/dp/B0HFWGQYNF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H418FY5Y",
+    "detailPageURL": "https://www.amazon.de/dp/B0H418FY5Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41ZqrpT3zSL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "FailteKiox",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "FailteKiox",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Drohne mit Kamera 1080P für Erwachsene, Faltbare Mini-Drohne mit Kamera | 1080P Kamera, Höhenhaltemodus, Ein-Tasten-Start und -Landung, 3D-Flip, 3 einstellbare Geschwindigkeitsmodi, 2 Akkus",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-15T22:59:59Z",
-        "startTime": "2026-12-01T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 45.0,
-         "currency": "EUR",
-         "displayAmount": "45,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 58.0,
-          "currency": "EUR",
-          "displayAmount": "58,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 13.0,
-          "currency": "EUR",
-          "displayAmount": "13,00 €"
-         },
-         "percentage": 22
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GFTSGVP1",
-    "detailPageURL": "https://www.amazon.de/dp/B0GFTSGVP1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Lv0Ls1IgL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "DEERC",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "DEERC",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "DEERC GPS Drohne mit 4,5\" FPV Bildschirm, 4K Kamera, 40 Min Flugzeit | 5GHz HD-Übertragung, Bürstenloser Motor, Automatische Rückkehr, Follow-Me-Funktion, für Einsteiger/Erwachsene/Jugendliche",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-16T22:59:59Z",
-        "startTime": "2026-12-02T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 99.99,
-         "currency": "EUR",
-         "displayAmount": "99,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 159.99,
-          "currency": "EUR",
-          "displayAmount": "159,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 60.0,
-          "currency": "EUR",
-          "displayAmount": "60,00 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BPZHKY25",
-    "detailPageURL": "https://www.amazon.de/dp/B0BPZHKY25?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31AB49USXwL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cecotec",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cecotec",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cecotec Klimaanlage Mobil ForceClima 7100, 7.000 BTU, 780 W | Fernbedienung, 15-20 m², 4 Modi, Entfeuchtung 20 l/Tag, Timer 24 Std, R290-Kältemittel, Filter, Fensterkit",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 209.0,
-         "currency": "EUR",
-         "displayAmount": "209,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 279.9,
-          "currency": "EUR",
-          "displayAmount": "279,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 70.9,
-          "currency": "EUR",
-          "displayAmount": "70,90 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07FF7WWLX",
-    "detailPageURL": "https://www.amazon.de/dp/B07FF7WWLX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31dabsYyfSL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cecotec",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cecotec",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cecotec Elektrische Popcornmaschine Fun&Taste P´Corn. 1200 W | Heißluft, Popcorn in 2 Minuten fertig, Inklusive Messlöffel, Einfache Reinigung, Überhitzungsschutz",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 22.9,
-         "currency": "EUR",
-         "displayAmount": "22,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 38.59,
-          "currency": "EUR",
-          "displayAmount": "38,59 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.69,
-          "currency": "EUR",
-          "displayAmount": "15,69 €"
-         },
-         "percentage": 41
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08QVVWFPN",
-    "detailPageURL": "https://www.amazon.de/dp/B08QVVWFPN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/312mZNwbVGL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cecotec",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cecotec",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cecotec TravelControl 5000 Power Reisewaage. Keine Batterien oder Stromversorgung erforderlich, eingebauter Dynamo, Einheitenumrechnung, LED-Anzeige,maximale Tragkraft 50 kg",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.99,
-         "currency": "EUR",
-         "displayAmount": "7,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 17.99,
-          "currency": "EUR",
-          "displayAmount": "17,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
-         },
-         "percentage": 56
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DGLBW7V7",
-    "detailPageURL": "https://www.amazon.de/dp/B0DGLBW7V7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41e1y7HJ-AL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cecotec",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cecotec",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cecotec Heißluftfritteuse ohne Öl Cecofry&Grill Smokin' 6500 mit 6,5 L | 2200 W, Grillplatte, Doppelheizelement und integrierter Räucherfunktion, einstellbare Temperatur von 40–200 °C, 10 Menüs",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 55.99,
-         "currency": "EUR",
-         "displayAmount": "55,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 80.52,
-          "currency": "EUR",
-          "displayAmount": "80,52 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 24.53,
-          "currency": "EUR",
-          "displayAmount": "24,53 €"
-         },
-         "percentage": 30
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DK7DHWTJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0DK7DHWTJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41IrNq+GToL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cecotec",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cecotec",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cecotec Haarschneider mit Kabel PrecisionCare Power Blade | Drehzahl bis 5800 rpm, Edelstahlklingen mit Langer Schärfe, 5 Schnittlängeneinstellungen, Schnittlängen 1,2 mm bis 3,2 mm",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.99,
-         "currency": "EUR",
-         "displayAmount": "11,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 11.99,
-         "currency": "EUR",
-         "displayAmount": "11,99 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 21.9,
-          "currency": "EUR",
-          "displayAmount": "21,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.91,
-          "currency": "EUR",
-          "displayAmount": "9,91 €"
-         },
-         "percentage": 45
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GGBYHR6H",
-    "detailPageURL": "https://www.amazon.de/dp/B0GGBYHR6H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41hxlZSwvPL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cecotec",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cecotec",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cecotec Schmales Glätteisen mit Kabel Lisse NanoSilk Essence Champagne | Temperaturbereich 130 bis 230 °C, HeatMax-Funktion für Schnelle Aufheizung, Schmales Design für Präzises Glätten, Kompaktes",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 17.99,
-         "currency": "EUR",
-         "displayAmount": "17,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 27.9,
-          "currency": "EUR",
-          "displayAmount": "27,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.91,
-          "currency": "EUR",
-          "displayAmount": "9,91 €"
-         },
-         "percentage": 36
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07ZRQDVW7",
-    "detailPageURL": "https://www.amazon.de/dp/B07ZRQDVW7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31PFjFlSsRL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cecotec",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cecotec",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cecotec Haartrockner DC-Motor IoniCare 5200 Aura, 2300W | Gleichmäßiges Trocknen, Echte Ionen-Technologie, Großer Luftstrom, Präzisions-Düse, Diffusor-Aufsatz, Kaltkalt-Funktion",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.99,
-         "currency": "EUR",
-         "displayAmount": "14,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 26.9,
-          "currency": "EUR",
-          "displayAmount": "26,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 11.91,
-          "currency": "EUR",
-          "displayAmount": "11,91 €"
-         },
-         "percentage": 44
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HHNM96WW",
-    "detailPageURL": "https://www.amazon.de/dp/B0HHNM96WW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41x2Mgq2yrL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41WpJwb0PhL._SL500_.jpg",
        "width": 500
       }
      }
@@ -651,7 +34,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Lubluelu Waschsauger Nasssauger Polsterreiniger Gerät 600 W, 22 kPa | Tragbares Reinigungsgerät mit großem Wassertank, Selbstreinigungsfunktion und langem Schlauch für Teppiche, Sofas & Autos",
+      "displayValue": "Lubluelu Milbensauger 20 kPa, 600 W, 65.000 Schläge/min, UV-C-Licht | Matratzensauger mit Tiefenreinigung, 650 ml Doppel-Staubbehälter, entfernt bis zu 99,99% der Allergene aus Textilien",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -668,26 +51,625 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 66.49,
+         "amount": 59.99,
          "currency": "EUR",
-         "displayAmount": "66,49 €"
+         "displayAmount": "59,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 89.99,
+          "amount": 79.99,
           "currency": "EUR",
-          "displayAmount": "89,99 €"
+          "displayAmount": "79,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 23.5,
+          "amount": 20.0,
           "currency": "EUR",
-          "displayAmount": "23,50 €"
+          "displayAmount": "20,00 €"
          },
-         "percentage": 26
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H9QDC4ZS",
+    "detailPageURL": "https://www.amazon.de/dp/B0H9QDC4ZS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41m-QL+dc3L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Lubluelu",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Lubluelu",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Lubluelu Nasssauger Polsterreiniger Gerät 600W 22kPa Waschsauger Schneeweiß | Tragbares Reinigungsgerät mit großem Wassertank, Selbstreinigungsfunktion und langem Schlauch für Teppiche, Sofas & Autos",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.98,
+         "currency": "EUR",
+         "displayAmount": "59,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.99,
+          "currency": "EUR",
+          "displayAmount": "99,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 40.01,
+          "currency": "EUR",
+          "displayAmount": "40,01 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F5B56X84",
+    "detailPageURL": "https://www.amazon.de/dp/B0F5B56X84?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41zB0CL9SaL._SL500_.jpg",
+       "width": 409
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "CMF BY NOTHING",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "CMF by Nothing",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "CMF by Nothing Buds Pro 2 – Kabellose Ohrhörer mit HiFi-Sound, 50 dB Intelligente aktive Geräuschunterdrückung, 6 HD-Mikrofone und Spatial-Audio-Effekt, 2025 - Dunkelgrau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T11:10:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 36.95,
+         "currency": "EUR",
+         "displayAmount": "36,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 64.95,
+          "currency": "EUR",
+          "displayAmount": "64,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 28.0,
+          "currency": "EUR",
+          "displayAmount": "28,00 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FRMRP74D",
+    "detailPageURL": "https://www.amazon.de/dp/B0FRMRP74D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41UepOWneKL._SL500_.jpg",
+       "width": 369
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ivormentico",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Ivormentico",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "50Mins Akku Staubsauger, 50KPA Staubsauger Kabellos, 550W Akkustaubsauger | Akku Staubsauger mit 8-lagigem Filter, Kabelloser Staubsauger mit Geen LED, Staubsaugermit 1,5 L Staubbehälter, Dunkelblau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 69.99,
+         "currency": "EUR",
+         "displayAmount": "69,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 119.99,
+          "currency": "EUR",
+          "displayAmount": "119,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 50.0,
+          "currency": "EUR",
+          "displayAmount": "50,00 €"
+         },
+         "percentage": 42
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BZ5TPRBD",
+    "detailPageURL": "https://www.amazon.de/dp/B0BZ5TPRBD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 280,
+       "url": "https://m.media-amazon.com/images/I/31BYq3a0ShL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Selsey",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Selsey",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Selsey Sofa Ecksofa Eckcouch Schlafsofa Couch Mit Stauraum Schlaffunktion Pflegeleicht Polyurethanschaum L Form Links Farese Beige Cordoptik",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-04T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 849.99,
+         "currency": "EUR",
+         "displayAmount": "849,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 1409.99,
+          "currency": "EUR",
+          "displayAmount": "1.409,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 560.0,
+          "currency": "EUR",
+          "displayAmount": "560,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B000KTAVGE",
+    "detailPageURL": "https://www.amazon.de/dp/B000KTAVGE?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51A4BIW2G6L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PiCK UP!",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bahlsen GmbH & Co. KG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PiCK UP! Original (24 x 28 g), Keksriegel mit knackiger Milchschokolade zwischen zwei Keksen, der Snack für unterwegs, Thekenaufsteller mit 24 Stück",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.55,
+         "currency": "EUR",
+         "displayAmount": "9,55 €"
+        },
+        "pricePerUnit": {
+         "amount": 14.21,
+         "currency": "EUR",
+         "displayAmount": "14,21 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.76,
+          "currency": "EUR",
+          "displayAmount": "23,76 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.21,
+          "currency": "EUR",
+          "displayAmount": "14,21 €"
+         },
+         "percentage": 60
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.07,
+         "currency": "EUR",
+         "displayAmount": "9,07 €"
+        },
+        "pricePerUnit": {
+         "amount": 13.5,
+         "currency": "EUR",
+         "displayAmount": "13,50 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.76,
+          "currency": "EUR",
+          "displayAmount": "23,76 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.69,
+          "currency": "EUR",
+          "displayAmount": "14,69 €"
+         },
+         "percentage": 62
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B016UG6PWE",
+    "detailPageURL": "https://www.amazon.de/dp/B016UG6PWE?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/417zIPxqd1L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "NOCO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "NOCO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "NOCO Boost GB70 2000A Starthilfe Powerbank bis 8,0L Benzin & 6,0L Diesel | UltraSafe-Technologie: funkenfrei & Verpolungsschutz – für 12V-Kfz: Pkw, Motorrad, SUV, Boot, Transporter, Wohnmobil u.v.m.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 175.77,
+         "currency": "EUR",
+         "displayAmount": "175,77 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 250.95,
+          "currency": "EUR",
+          "displayAmount": "250,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 75.18,
+          "currency": "EUR",
+          "displayAmount": "75,18 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H2ND6MJ4",
+    "detailPageURL": "https://www.amazon.de/dp/B0H2ND6MJ4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41-FA62L1ZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "De'Longhi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "De'Longhi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "De'Longhi Magnifica Duo – Kaffeevollautomat 20 Getränke Silber | Kaffeemaschine mit LatteCrema Hot & Cool-Milchaufschäumer, Heiße & Kalte Getränke, Cold Brew, Farbdisplay, ECAM332.80.SXB",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 549.98,
+         "currency": "EUR",
+         "displayAmount": "549,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 699.99,
+          "currency": "EUR",
+          "displayAmount": "699,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 150.01,
+          "currency": "EUR",
+          "displayAmount": "150,01 €"
+         },
+         "percentage": 21
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 505.98,
+         "currency": "EUR",
+         "displayAmount": "505,98 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0G13KS4VM",
+    "detailPageURL": "https://www.amazon.de/dp/B0G13KS4VM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31DzJyyFVbL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JACK & JONES",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bestseller A/S",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JACK & JONES Jpstollie Dylan Chino",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.9,
+         "currency": "EUR",
+         "displayAmount": "12,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.99,
+          "currency": "EUR",
+          "displayAmount": "18,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.09,
+          "currency": "EUR",
+          "displayAmount": "6,09 €"
+         },
+         "percentage": 32
         }
        },
        "violatesMAP": false
