@@ -1,95 +1,15 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0GV47Q1QR is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0DJ7LFXC6 is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FG2LVDSR",
-    "detailPageURL": "https://www.amazon.de/dp/B0FG2LVDSR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GX7H78V3",
+    "detailPageURL": "https://www.amazon.de/dp/B0GX7H78V3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/313Y9zQSPzL._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Midea",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Midea",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Midea NY2009-25U Ölradiator, 2000W, 9 Rippen, Drehknopfregelung, Weiß | 3 Heizstufen, Thermostat, Kipp- & Ueberhitzungsschutz, Ultra-Leise, fuer Buero & Schlafzimmer",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 55.99,
-         "currency": "EUR",
-         "displayAmount": "55,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 69.99,
-          "currency": "EUR",
-          "displayAmount": "69,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.0,
-          "currency": "EUR",
-          "displayAmount": "14,00 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CHWK23SF",
-    "detailPageURL": "https://www.amazon.de/dp/B0CHWK23SF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31TszrNBaoL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41aYrBMUu5L._SL500_.jpg",
        "width": 500
       }
      }
@@ -97,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Midea",
+       "displayValue": "Ninja",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Midea",
+       "displayValue": "Ninja",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Midea Spülmaschine 45cm Freistehend & Unterbaufähig 10 Maßgedecke EEK C | 44 dB, Automatische Türöffnung, WLAN-fähig, Startzeitvorwahl, Hygienepflege+, Zonenwäsche, 7 Programme, Standgeschirrspüler",
+      "displayValue": "Ninja Luxe Café Mini Plus 2-in-1 Kaffeemaschine mit Auto-Milchsystem | Smarte Mini Siebträgermaschine, integ. Waage & Mahlwerk, 60 Mahlgrade & autom. Michsystem - ES351EU",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -125,79 +45,9 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 349.99,
+         "amount": 369.99,
          "currency": "EUR",
-         "displayAmount": "349,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 459.99,
-          "currency": "EUR",
-          "displayAmount": "459,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 110.0,
-          "currency": "EUR",
-          "displayAmount": "110,00 €"
-         },
-         "percentage": 24
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GMZN1YHK",
-    "detailPageURL": "https://www.amazon.de/dp/B0GMZN1YHK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41J-qHbHxdL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Midea",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Midea",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Midea Spülmaschine 45 cm Vollintegrierbar 10 Maßgedecke 42 dB Leise EEK B | Besteckschublade, Ion Dishfresh, HygieneCare+, Automatische Türöffnung, Startverzögerung, Einbau Geschirrspüler Home Connect",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 382.48,
-         "currency": "EUR",
-         "displayAmount": "382,48 €"
+         "displayAmount": "369,99 €"
         },
         "savingBasis": {
          "money": {
@@ -210,81 +60,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 117.51,
+          "amount": 130.0,
           "currency": "EUR",
-          "displayAmount": "117,51 €"
+          "displayAmount": "130,00 €"
          },
-         "percentage": 24
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GXB4644X",
-    "detailPageURL": "https://www.amazon.de/dp/B0GXB4644X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31lIbalncHL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Shark",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Shark",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Shark PowerLite Akku-Staubsauger, 40 Min. Laufzeit, Anti Hair Wrap | Einfache Reinigung auf verschiedenen Oberflächen, Aufbewahrungsclip am Saugrohr, FloorDetect-Technologie - BU1623EU",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 169.99,
-         "currency": "EUR",
-         "displayAmount": "169,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 219.99,
-          "currency": "EUR",
-          "displayAmount": "219,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 50.0,
-          "currency": "EUR",
-          "displayAmount": "50,00 €"
-         },
-         "percentage": 23
+         "percentage": 26
         }
        },
        "violatesMAP": false
@@ -293,9 +73,9 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 153.03,
+         "amount": 351.49,
          "currency": "EUR",
-         "displayAmount": "153,03 €"
+         "displayAmount": "351,49 €"
         }
        },
        "violatesMAP": false
@@ -304,13 +84,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0HB55291Z",
-    "detailPageURL": "https://www.amazon.de/dp/B0HB55291Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B075SZ61MK",
+    "detailPageURL": "https://www.amazon.de/dp/B075SZ61MK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31sZ2Y+Od2L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41xvFY23TiL._SL500_.jpg",
        "width": 500
       }
      }
@@ -318,18 +98,26 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Shark",
+       "displayValue": "Villeroy & Boch",
        "label": "Brand",
        "locale": "de_DE"
       },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Villeroy & Boch",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
       "manufacturer": {
-       "displayValue": "Shark",
+       "displayValue": "Villeroy & Boch",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Shark PowerLite Clean & Empty Pet, Akkustaubsauger, bis zu 40 Min. Laufzeit | Akku-Staubsauger, automatisch entleerende Station, einfache Reinigung auf Allen Oberflächen, HEPA-Filter, BU3623EUTPK",
+      "displayValue": "Villeroy & Boch - Vapiano Salatschalen-Set 2 teilig Weiß, Spülmaschinenfest | Mikrowellensicher, Salatteller, Servierschüsseln, Geschirr, Keramik Schalen, Salatschüsseln, Schüssel, Premium Porzellan",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -341,252 +129,36 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "startTime": "2026-12-07T08:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 249.99,
+         "amount": 17.89,
          "currency": "EUR",
-         "displayAmount": "249,99 €"
+         "displayAmount": "17,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 8.95,
+         "currency": "EUR",
+         "displayAmount": "8,95 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 319.99,
+          "amount": 29.9,
           "currency": "EUR",
-          "displayAmount": "319,99 €"
+          "displayAmount": "29,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 70.0,
+          "amount": 12.01,
           "currency": "EUR",
-          "displayAmount": "70,00 €"
+          "displayAmount": "12,01 €"
          },
-         "percentage": 22
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DWKBMSWG",
-    "detailPageURL": "https://www.amazon.de/dp/B0DWKBMSWG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41-pilBsCtL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "roborock",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "roborock",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "roborock Q10 S5+ Set Saugroboter mit Wischfunktion, 10.000 Pa Saugkraft | Dual Anti-Tangle System, Auto Lifting Mopping, ReactiveTech-Hindernisvermeidung, Ideal für Tierhaare, Teppiche (Schwarz)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 199.0,
-         "currency": "EUR",
-         "displayAmount": "199,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 359.99,
-          "currency": "EUR",
-          "displayAmount": "359,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 160.99,
-          "currency": "EUR",
-          "displayAmount": "160,99 €"
-         },
-         "percentage": 45
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FPGLMCP8",
-    "detailPageURL": "https://www.amazon.de/dp/B0FPGLMCP8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41AOPGh88GL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Shark",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Shark",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Shark Glam Multistyler & Haartrockner für glatte Haare, Wellen & Locken | Hitzekontrollierte Keramik, Gloss-Lock-Technologie, Styling-Aufsätze inkl. Silki & Glossi - HD6052SEU",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 239.99,
-         "currency": "EUR",
-         "displayAmount": "239,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 379.99,
-          "currency": "EUR",
-          "displayAmount": "379,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 140.0,
-          "currency": "EUR",
-          "displayAmount": "140,00 €"
-         },
-         "percentage": 37
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 225.59,
-         "currency": "EUR",
-         "displayAmount": "225,59 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08L6L5HP8",
-    "detailPageURL": "https://www.amazon.de/dp/B08L6L5HP8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51gFXtvfUhL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "M&A QUALITY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "M&A QUALITY",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bürstenaufsatz Akkuschrauber [6er Set] für Auto, Haushalt, Garten & mehr | Reinigungsbürste Akkuschrauber (Bürstenaufsatz Bohrmaschine) reinigt universell Auto, Felgen, Polster, Fliesen etc.",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 16.99,
-         "currency": "EUR",
-         "displayAmount": "16,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 25.99,
-          "currency": "EUR",
-          "displayAmount": "25,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.0,
-          "currency": "EUR",
-          "displayAmount": "9,00 €"
-         },
-         "percentage": 35
+         "percentage": 40
         }
        },
        "violatesMAP": false

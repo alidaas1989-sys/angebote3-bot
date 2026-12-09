@@ -1,0 +1,171 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0GX7H78V3",
+    "detailPageURL": "https://www.amazon.de/dp/B0GX7H78V3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41aYrBMUu5L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ninja",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Ninja",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ninja Luxe Café Mini Plus 2-in-1 Kaffeemaschine mit Auto-Milchsystem | Smarte Mini Siebträgermaschine, integ. Waage & Mahlwerk, 60 Mahlgrade & autom. Michsystem - ES351EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 369.99,
+         "currency": "EUR",
+         "displayAmount": "369,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 499.99,
+          "currency": "EUR",
+          "displayAmount": "499,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 130.0,
+          "currency": "EUR",
+          "displayAmount": "130,00 €"
+         },
+         "percentage": 26
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 351.49,
+         "currency": "EUR",
+         "displayAmount": "351,49 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B075SZ61MK",
+    "detailPageURL": "https://www.amazon.de/dp/B075SZ61MK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41xvFY23TiL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Villeroy & Boch",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Villeroy & Boch",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
+      "manufacturer": {
+       "displayValue": "Villeroy & Boch",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Villeroy & Boch - Vapiano Salatschalen-Set 2 teilig Weiß, Spülmaschinenfest | Mikrowellensicher, Salatteller, Servierschüsseln, Geschirr, Keramik Schalen, Salatschüsseln, Schüssel, Premium Porzellan",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T08:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.89,
+         "currency": "EUR",
+         "displayAmount": "17,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 8.95,
+         "currency": "EUR",
+         "displayAmount": "8,95 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.9,
+          "currency": "EUR",
+          "displayAmount": "29,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.01,
+          "currency": "EUR",
+          "displayAmount": "12,01 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
