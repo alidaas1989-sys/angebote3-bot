@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0HNZSMGSH",
-    "detailPageURL": "https://www.amazon.de/dp/B0HNZSMGSH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CZPNKGNP",
+    "detailPageURL": "https://www.amazon.de/dp/B0CZPNKGNP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41kcZC37tFL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/316vRIaqcdL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,335 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Lefant",
+       "displayValue": "adidas",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Lefant",
+       "displayValue": "adidas",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Lefant M280 Saugroboter mit Wischfunktion Roller Kantenreinigung, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp Hebbarer & Ausfahrbarer, Echtzeit-Selbstreinigung, Intelligente Hindernisvermeidung",
+      "displayValue": "adidas Unisex Kinder Seasonal Essentials Tiberio 3 Stripes Fleece Track Suit, pink fusion/white/clear pink, 11-12 Years",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 40,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 39.2,
+         "currency": "EUR",
+         "displayAmount": "39,20 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 70.0,
+          "currency": "EUR",
+          "displayAmount": "70,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 30.8,
+          "currency": "EUR",
+          "displayAmount": "30,80 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B005MQNX2Y",
+    "detailPageURL": "https://www.amazon.de/dp/B005MQNX2Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31eO9JFlRDL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Joop!",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Joop Homme eau de toilette 200 ml vapo.",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
+      "manufacturer": {
+       "displayValue": "Coty Beauty Germany GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Joop! Herren Eau de Toilette , orientalisch-blumig-holziger Duft, 200ml (1er Pack)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.99,
+         "currency": "EUR",
+         "displayAmount": "18,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 94.95,
+         "currency": "EUR",
+         "displayAmount": "94,95 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 28.9,
+          "currency": "EUR",
+          "displayAmount": "28,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.91,
+          "currency": "EUR",
+          "displayAmount": "9,91 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 18.99,
+         "currency": "EUR",
+         "displayAmount": "18,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 94.95,
+         "currency": "EUR",
+         "displayAmount": "94,95 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 28.9,
+          "currency": "EUR",
+          "displayAmount": "28,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.91,
+          "currency": "EUR",
+          "displayAmount": "9,91 €"
+         },
+         "percentage": 34
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01N4VHNSU",
+    "detailPageURL": "https://www.amazon.de/dp/B01N4VHNSU?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31kSP6S95qL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Joop!",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Joop Wow! eau de toilette 100 ml vapo",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
+      "manufacturer": {
+       "displayValue": "Joop",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JOOP! Wow! Eau de Toilette for him, würzig-orientalischer Herrenduft, für den authentischen Mann, 100ml",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.99,
+         "currency": "EUR",
+         "displayAmount": "22,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 229.9,
+         "currency": "EUR",
+         "displayAmount": "229,90 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.9,
+          "currency": "EUR",
+          "displayAmount": "32,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.91,
+          "currency": "EUR",
+          "displayAmount": "9,91 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 22.99,
+         "currency": "EUR",
+         "displayAmount": "22,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 229.9,
+         "currency": "EUR",
+         "displayAmount": "229,90 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.9,
+          "currency": "EUR",
+          "displayAmount": "32,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.91,
+          "currency": "EUR",
+          "displayAmount": "9,91 €"
+         },
+         "percentage": 30
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08TJ4TG91",
+    "detailPageURL": "https://www.amazon.de/dp/B08TJ4TG91?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41c3TFaEI7L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "LOOKS by Wolfgang Joop",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "LOOKS by Wolfgang Joop",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LOOKS by Wolfgang Joop Handtuch 50x100 cm blau – Frottee Tuch | 100 % Baumwolle, hochwertiges kleines Badetuch OEKO-TEX®, weiches WC-/Haarhandtuch, 550 g/m² marine, bunt, waschbar und dick",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,26 +362,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 299.99,
+         "amount": 9.49,
          "currency": "EUR",
-         "displayAmount": "299,99 €"
+         "displayAmount": "9,49 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 699.99,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "699,99 €"
+          "displayAmount": "19,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 400.0,
+          "amount": 10.5,
           "currency": "EUR",
-          "displayAmount": "400,00 €"
+          "displayAmount": "10,50 €"
          },
-         "percentage": 57
+         "percentage": 53
         }
        },
        "violatesMAP": false
@@ -73,13 +390,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B09ZGK7L14",
-    "detailPageURL": "https://www.amazon.de/dp/B09ZGK7L14?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08TJ3V5XR",
+    "detailPageURL": "https://www.amazon.de/dp/B08TJ3V5XR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/619JWO85S8L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41sapEtRO7L._SL500_.jpg",
        "width": 500
       }
      }
@@ -87,18 +404,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Livabliss",
+       "displayValue": "LOOKS by Wolfgang Joop",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Surya",
+       "displayValue": "LOOKS by Wolfgang Joop",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Livabliss Mati Ascot Vintage Teppich 160x220 cm – Grau, Blau",
+      "displayValue": "LOOKS by Wolfgang Joop Duschtuch 70x140 cm blau – 100% Baumwolle | Großes Frottee Handtuch, waschbar, OEKO-TEX® zertifiziert, luxus Bad-/Saunatuch marine, weich und hochwertig, 550g/m²",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -115,26 +432,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 63.64,
+         "amount": 18.99,
          "currency": "EUR",
-         "displayAmount": "63,64 €"
+         "displayAmount": "18,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 98.99,
+          "amount": 44.99,
           "currency": "EUR",
-          "displayAmount": "98,99 €"
+          "displayAmount": "44,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 35.35,
+          "amount": 26.0,
           "currency": "EUR",
-          "displayAmount": "35,35 €"
+          "displayAmount": "26,00 €"
          },
-         "percentage": 36
+         "percentage": 58
         }
        },
        "violatesMAP": false
@@ -143,13 +460,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B01IRD2M7A",
-    "detailPageURL": "https://www.amazon.de/dp/B01IRD2M7A?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08W55BGN2",
+    "detailPageURL": "https://www.amazon.de/dp/B08W55BGN2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51oZNMK35kL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/414Dyvg0LhL._SL500_.jpg",
        "width": 500
       }
      }
@@ -157,88 +474,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "MAKOSAS",
+       "displayValue": "LOOKS by Wolfgang Joop",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Makosas",
+       "displayValue": "LOOKS by Wolfgang Joop",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "MAKOSAS MKS XXL Teddybär Groß | 200 cm Kuschelbär | Riesen Teddy mit strapazierfähigem Reißverschluss | Großer Teddybär mit plüschigem Polyester | XXL Kuscheltier",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 79.9,
-         "currency": "EUR",
-         "displayAmount": "79,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 94.9,
-          "currency": "EUR",
-          "displayAmount": "94,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.0,
-          "currency": "EUR",
-          "displayAmount": "15,00 €"
-         },
-         "percentage": 16
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BX49FQF8",
-    "detailPageURL": "https://www.amazon.de/dp/B0BX49FQF8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41n9MvusHeL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Philips Luftreiniger Mini 600 Serie, Weiß, für Räume bis 44 m² | CADR 170m³/h, AIR+-App, HEPA NanoProtect-Filter, entfernt bis zu 99,97% Schadstoffe, ultraleise & für Allergiker (AC0650/10)",
+      "displayValue": "LOOKS BY WOLFGANG JOOP Bademantel M Pink - flauschiger Morgenmantel Damen | Saunamantel ohne Kapuze, hochwertige Baumwollmischung - Frottee Mantel Frauen Sauna, waschbar & weich, Mann, OEKO-TEX®",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -255,9 +502,9 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 64.99,
+         "amount": 39.99,
          "currency": "EUR",
-         "displayAmount": "64,99 €"
+         "displayAmount": "39,99 €"
         },
         "savingBasis": {
          "money": {
@@ -270,11 +517,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 55.0,
+          "amount": 80.0,
           "currency": "EUR",
-          "displayAmount": "55,00 €"
+          "displayAmount": "80,00 €"
          },
-         "percentage": 46
+         "percentage": 67
         }
        },
        "violatesMAP": false
@@ -283,13 +530,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0BT4SND27",
-    "detailPageURL": "https://www.amazon.de/dp/B0BT4SND27?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DKJDFKFS",
+    "detailPageURL": "https://www.amazon.de/dp/B0DKJDFKFS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/517sECCLgDL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/411dDg3Qk6L._SL500_.jpg",
        "width": 500
       }
      }
@@ -297,18 +544,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Moritz & Moritz",
+       "displayValue": "LOOKS by Wolfgang Joop",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ILP GmbH",
+       "displayValue": "Ibena",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Moritz & Moritz Palmblatt Teller eckig 20 x 20 cm - 25 Einwegteller - Alternative zu Bambusteller und Bambusgeschirr",
+      "displayValue": "LOOKS BY WOLFGANG JOOP 4X Gästehandtuch 30x50 cm Frottee – lila | 4er Set WC-Handtücher klein, 100% Baumwolle pink, flauschiges Badtuch 550g/m², OEKO-TEX® zertifiziert und waschbar",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -325,31 +572,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.99,
+         "amount": 16.99,
          "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.4,
-         "currency": "EUR",
-         "displayAmount": "0,40 € / Stück"
+         "displayAmount": "16,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.99,
+          "amount": 27.98,
           "currency": "EUR",
-          "displayAmount": "17,99 €"
+          "displayAmount": "27,98 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 8.0,
+          "amount": 10.99,
           "currency": "EUR",
-          "displayAmount": "8,00 €"
+          "displayAmount": "10,99 €"
          },
-         "percentage": 44
+         "percentage": 39
         }
        },
        "violatesMAP": false
@@ -358,32 +600,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CMTHLN1L",
-    "detailPageURL": "https://www.amazon.de/dp/B0CMTHLN1L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07VBF5TWN",
+    "detailPageURL": "https://www.amazon.de/dp/B07VBF5TWN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31MZuqpSX0L._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41HYtjpvGDL._SL500_.jpg",
+       "width": 416
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Allthemen",
+       "displayValue": "BOSS",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Allthemen",
+       "displayValue": "Hugo Boss",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Allthemen Herren Anzug Stretch 2 Teilig Herrenanzug Slim Fit Business Hochzeitsanzug für Männer Schwarz M",
+      "displayValue": "BOSS Chronograph Quarz Uhr für Herren mit Schwarzes Silikonarmband - 1513716",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -400,96 +642,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 68.99,
+         "amount": 129.97,
          "currency": "EUR",
-         "displayAmount": "68,99 €"
+         "displayAmount": "129,97 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 87.99,
+          "amount": 299.0,
           "currency": "EUR",
-          "displayAmount": "87,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 19.0,
-          "currency": "EUR",
-          "displayAmount": "19,00 €"
-         },
-         "percentage": 22
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0B156KXW3",
-    "detailPageURL": "https://www.amazon.de/dp/B0B156KXW3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31EwAY1ZMYL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "LOLANTA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "lolanta",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "LOLANTA 2-teiliges Jungen Nadelstreifen Anzug-Set, Kinder Anzug Jacke und Hose, Freizeitkleidung oder Hochzeitsfeier Outfit, Schwarz gestreift, 8-9 Jahre, 140",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 37.38,
-         "currency": "EUR",
-         "displayAmount": "37,38 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 47.98,
-          "currency": "EUR",
-          "displayAmount": "47,98 €"
+          "displayAmount": "299,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.6,
+          "amount": 169.03,
           "currency": "EUR",
-          "displayAmount": "10,60 €"
+          "displayAmount": "169,03 €"
          },
-         "percentage": 22
+         "percentage": 57
         }
        },
        "violatesMAP": false
@@ -498,32 +670,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B01MAWS86N",
-    "detailPageURL": "https://www.amazon.de/dp/B01MAWS86N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0B8V15HZM",
+    "detailPageURL": "https://www.amazon.de/dp/B0B8V15HZM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31iY8-l+QhL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31D3LIRyHJL._SL500_.jpg",
+       "width": 416
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "TRESKO",
+       "displayValue": "BOSS",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "DWD-Company GmbH & Co. KG",
+       "displayValue": "Hugo Boss",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "TRESKO® Rollhocker höhenverstellbar 10 cm Dicke Polsterung bis 150 kg | Hocker 47-60cm | Arbeitshocker Bürohocker 360° Drehbar mit Rollen | Drehhocker für Büro, Werkstatt, Kosmetik, Friseur, Praxis",
+      "displayValue": "BOSS Multi Zifferblatt Quarz Uhr für Damen Kollektion ONE mit Goldfarben Edelstahlarmband - 1502679",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -540,96 +712,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 34.67,
+         "amount": 150.39,
          "currency": "EUR",
-         "displayAmount": "34,67 €"
+         "displayAmount": "150,39 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 44.9,
+          "amount": 329.0,
           "currency": "EUR",
-          "displayAmount": "44,90 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.23,
-          "currency": "EUR",
-          "displayAmount": "10,23 €"
-         },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0C4683S9B",
-    "detailPageURL": "https://www.amazon.de/dp/B0C4683S9B?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41NF6s7V6BL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MYMIND",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "MYMIND",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "MYMIND® Kabelhalter selbstklebend 50 Stück Kabelclips Indoor & Outdoor | Vielseitiger Kabelorganisator für Schreibtisch, Lichterketten & mehr – ideal als Kabelklemme für sauberes Kabelmanagement",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.49,
-         "currency": "EUR",
-         "displayAmount": "9,49 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 14.99,
-          "currency": "EUR",
-          "displayAmount": "14,99 €"
+          "displayAmount": "329,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.5,
+          "amount": 178.61,
           "currency": "EUR",
-          "displayAmount": "5,50 €"
+          "displayAmount": "178,61 €"
          },
-         "percentage": 37
+         "percentage": 54
         }
        },
        "violatesMAP": false
@@ -638,13 +740,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B09Z7RDYV2",
-    "detailPageURL": "https://www.amazon.de/dp/B09Z7RDYV2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CFVWX219",
+    "detailPageURL": "https://www.amazon.de/dp/B0CFVWX219?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/4161tspLDJL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41wxqPqHgbL._SL500_.jpg",
        "width": 500
       }
      }
@@ -652,18 +754,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "wucgea",
+       "displayValue": "BOSS",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "wucgea",
+       "displayValue": "BOSS",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Abziehsteine Schleifstein Set für Messer - Professionell Wetzstein Körnung 400/1000 3000/8000 mit Rutschfeste Bambusbasis Flachstein Winkelführung Lederstreifen",
+      "displayValue": "BOSS Analog Quarzuhr für Herren Kollektion Candor mit Edelstahlarmband",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -674,32 +776,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-13T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 18.99,
+         "amount": 129.27,
          "currency": "EUR",
-         "displayAmount": "18,99 €"
+         "displayAmount": "129,27 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 24.99,
+          "amount": 249.0,
           "currency": "EUR",
-          "displayAmount": "24,99 €"
+          "displayAmount": "249,00 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.0,
+          "amount": 119.73,
           "currency": "EUR",
-          "displayAmount": "6,00 €"
+          "displayAmount": "119,73 €"
          },
-         "percentage": 24
+         "percentage": 48
         }
        },
        "violatesMAP": false
