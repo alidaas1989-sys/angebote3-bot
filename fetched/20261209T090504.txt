@@ -1,0 +1,571 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B09S5DYWQP is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B07PFJKF61",
+    "detailPageURL": "https://www.amazon.de/dp/B07PFJKF61?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41PZeJ+jwXL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ELIAS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ELIAS",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ELIAS Schimmel Dry – Das Original: Anti-Schimmel Heizung für Innenwände, Infrarot-Heizmodul 50 W zur Wandtrocknung, ohne Chemie, ohne Bohren, TÜV-zertifiziert, gefertigt in Österreich",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 74.9,
+         "currency": "EUR",
+         "displayAmount": "74,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 98.55,
+          "currency": "EUR",
+          "displayAmount": "98,55 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.65,
+          "currency": "EUR",
+          "displayAmount": "23,65 €"
+         },
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 74.9,
+         "currency": "EUR",
+         "displayAmount": "74,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 98.55,
+          "currency": "EUR",
+          "displayAmount": "98,55 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.65,
+          "currency": "EUR",
+          "displayAmount": "23,65 €"
+         },
+         "percentage": 24
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GXC3218L",
+    "detailPageURL": "https://www.amazon.de/dp/B0GXC3218L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31zBv4ruczL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Shark",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Shark",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Shark PowerPro Akku-Staubsauger freistehend, bis 50 Min. Laufzeit, kabellos, beutellos, für Tierhaare, Allergiker, Teppich und Hartböden, mit LED-Licht und Knickgelenk-Rohr, grau metallic, IZ382EUT",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 229.99,
+         "currency": "EUR",
+         "displayAmount": "229,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 279.99,
+          "currency": "EUR",
+          "displayAmount": "279,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 50.0,
+          "currency": "EUR",
+          "displayAmount": "50,00 €"
+         },
+         "percentage": 18
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BW13YLVK",
+    "detailPageURL": "https://www.amazon.de/dp/B0BW13YLVK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/414G3mV0NgL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "IBUFLAM",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "A. Nattermann & Cie. GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ibuflam Akut 400 mg Schmerztabletten - 3x50 Stk bei Fieber & Erkältung | Schnelle Wirkung zur Linderung von Schmerzen, Fieber & Erkältung mit Ibuprofen 400 mg",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-13T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.67,
+         "currency": "EUR",
+         "displayAmount": "18,67 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.12,
+         "currency": "EUR",
+         "displayAmount": "0,12 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 22.03,
+          "currency": "EUR",
+          "displayAmount": "22,03 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.36,
+          "currency": "EUR",
+          "displayAmount": "3,36 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-13T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 17.74,
+         "currency": "EUR",
+         "displayAmount": "17,74 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.12,
+         "currency": "EUR",
+         "displayAmount": "0,12 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 22.03,
+          "currency": "EUR",
+          "displayAmount": "22,03 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.29,
+          "currency": "EUR",
+          "displayAmount": "4,29 €"
+         },
+         "percentage": 19
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07W6Z2Y8W",
+    "detailPageURL": "https://www.amazon.de/dp/B07W6Z2Y8W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31brP6JexPL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Calvin Klein Eternity For Men Eau de Parfum 100 ml",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
+      "manufacturer": {
+       "displayValue": "Coty Beauty Germany GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein CK Eternity for Men Eau de Parfum | Ein holziger Herrenduft mit Fougère-Noten und erdigen Facetten von Salbei, Zypresse und Vetiver",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.88,
+         "currency": "EUR",
+         "displayAmount": "29,88 €"
+        },
+        "pricePerUnit": {
+         "amount": 298.8,
+         "currency": "EUR",
+         "displayAmount": "298,80 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 40.9,
+          "currency": "EUR",
+          "displayAmount": "40,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.02,
+          "currency": "EUR",
+          "displayAmount": "11,02 €"
+         },
+         "percentage": 27
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 29.88,
+         "currency": "EUR",
+         "displayAmount": "29,88 €"
+        },
+        "pricePerUnit": {
+         "amount": 298.8,
+         "currency": "EUR",
+         "displayAmount": "298,80 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 40.9,
+          "currency": "EUR",
+          "displayAmount": "40,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.02,
+          "currency": "EUR",
+          "displayAmount": "11,02 €"
+         },
+         "percentage": 27
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CRTYZG5C",
+    "detailPageURL": "https://www.amazon.de/dp/B0CRTYZG5C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31M1MpdSE9L._SL500_.jpg",
+       "width": 300
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Soundcore",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Anker",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Soundcore by Anker P30i Kabellose Ohrhörer Smarter Geräuschunterdrückung | kraftvollem Bass, 10h/45h Akku, 2-in-1-Schutzhülle und Smartphone-Halterung, IP54, Bluetooth 5.4, Transparenzmodus",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.99,
+         "currency": "EUR",
+         "displayAmount": "27,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 14.0,
+         "currency": "EUR",
+         "displayAmount": "14,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 59.99,
+          "currency": "EUR",
+          "displayAmount": "59,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 32.0,
+          "currency": "EUR",
+          "displayAmount": "32,00 €"
+         },
+         "percentage": 53
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08DJ18C85",
+    "detailPageURL": "https://www.amazon.de/dp/B08DJ18C85?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41GYJBMJZ5L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Remington",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Remington",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Remington Haartrockner Ionen [leicht, Diffusor & Stylingdüse] schwarz (2200W, Keramik-Ionen: schonendes Styling & gleichmäßige Wärmeverteilung, 3 Heiz- & 2 separate Gebläsestufen + Abkühlstufe) D3198",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.99,
+         "currency": "EUR",
+         "displayAmount": "15,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.0,
+          "currency": "EUR",
+          "displayAmount": "14,00 €"
+         },
+         "percentage": 47
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

@@ -1,15 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B09S5DYWQP is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B001O8MI2K",
-    "detailPageURL": "https://www.amazon.de/dp/B001O8MI2K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07PFJKF61",
+    "detailPageURL": "https://www.amazon.de/dp/B07PFJKF61?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31ml5OfIlmL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41PZeJ+jwXL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,10 +23,308 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "HUGO BOSS",
+       "displayValue": "ELIAS",
        "label": "Brand",
        "locale": "de_DE"
       },
+      "manufacturer": {
+       "displayValue": "ELIAS",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ELIAS Schimmel Dry – Das Original: Anti-Schimmel Heizung für Innenwände, Infrarot-Heizmodul 50 W zur Wandtrocknung, ohne Chemie, ohne Bohren, TÜV-zertifiziert, gefertigt in Österreich",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 74.9,
+         "currency": "EUR",
+         "displayAmount": "74,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 98.55,
+          "currency": "EUR",
+          "displayAmount": "98,55 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.65,
+          "currency": "EUR",
+          "displayAmount": "23,65 €"
+         },
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 74.9,
+         "currency": "EUR",
+         "displayAmount": "74,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 98.55,
+          "currency": "EUR",
+          "displayAmount": "98,55 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.65,
+          "currency": "EUR",
+          "displayAmount": "23,65 €"
+         },
+         "percentage": 24
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GXC3218L",
+    "detailPageURL": "https://www.amazon.de/dp/B0GXC3218L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31zBv4ruczL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Shark",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Shark",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Shark PowerPro Akku-Staubsauger freistehend, bis 50 Min. Laufzeit, kabellos, beutellos, für Tierhaare, Allergiker, Teppich und Hartböden, mit LED-Licht und Knickgelenk-Rohr, grau metallic, IZ382EUT",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 229.99,
+         "currency": "EUR",
+         "displayAmount": "229,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 279.99,
+          "currency": "EUR",
+          "displayAmount": "279,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 50.0,
+          "currency": "EUR",
+          "displayAmount": "50,00 €"
+         },
+         "percentage": 18
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BW13YLVK",
+    "detailPageURL": "https://www.amazon.de/dp/B0BW13YLVK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/414G3mV0NgL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "IBUFLAM",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "A. Nattermann & Cie. GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ibuflam Akut 400 mg Schmerztabletten - 3x50 Stk bei Fieber & Erkältung | Schnelle Wirkung zur Linderung von Schmerzen, Fieber & Erkältung mit Ibuprofen 400 mg",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-13T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.67,
+         "currency": "EUR",
+         "displayAmount": "18,67 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.12,
+         "currency": "EUR",
+         "displayAmount": "0,12 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 22.03,
+          "currency": "EUR",
+          "displayAmount": "22,03 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.36,
+          "currency": "EUR",
+          "displayAmount": "3,36 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-13T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 17.74,
+         "currency": "EUR",
+         "displayAmount": "17,74 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.12,
+         "currency": "EUR",
+         "displayAmount": "0,12 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 22.03,
+          "currency": "EUR",
+          "displayAmount": "22,03 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.29,
+          "currency": "EUR",
+          "displayAmount": "4,29 €"
+         },
+         "percentage": 19
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07W6Z2Y8W",
+    "detailPageURL": "https://www.amazon.de/dp/B07W6Z2Y8W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31brP6JexPL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Calvin Klein Eternity For Men Eau de Parfum 100 ml",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
       "manufacturer": {
        "displayValue": "Coty Beauty Germany GmbH",
        "label": "Manufacturer",
@@ -28,7 +332,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Boss Bottled Eau de Toilette für Männer 200ml",
+      "displayValue": "Calvin Klein CK Eternity for Men Eau de Parfum | Ein holziger Herrenduft mit Fougère-Noten und erdigen Facetten von Salbei, Zypresse und Vetiver",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,31 +349,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 46.69,
+         "amount": 29.88,
          "currency": "EUR",
-         "displayAmount": "46,69 €"
+         "displayAmount": "29,88 €"
         },
         "pricePerUnit": {
-         "amount": 233.45,
+         "amount": 298.8,
          "currency": "EUR",
-         "displayAmount": "233,45 € / l"
+         "displayAmount": "298,80 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 99.0,
+          "amount": 40.9,
           "currency": "EUR",
-          "displayAmount": "99,00 €"
+          "displayAmount": "40,90 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 52.31,
+          "amount": 11.02,
           "currency": "EUR",
-          "displayAmount": "52,31 €"
+          "displayAmount": "11,02 €"
          },
-         "percentage": 53
+         "percentage": 27
         }
        },
        "violatesMAP": false
@@ -84,47 +388,122 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 46.69,
+         "amount": 29.88,
          "currency": "EUR",
-         "displayAmount": "46,69 €"
+         "displayAmount": "29,88 €"
         },
         "pricePerUnit": {
-         "amount": 233.45,
+         "amount": 298.8,
          "currency": "EUR",
-         "displayAmount": "233,45 € / l"
+         "displayAmount": "298,80 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 99.0,
+          "amount": 40.9,
           "currency": "EUR",
-          "displayAmount": "99,00 €"
+          "displayAmount": "40,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.02,
+          "currency": "EUR",
+          "displayAmount": "11,02 €"
+         },
+         "percentage": 27
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CRTYZG5C",
+    "detailPageURL": "https://www.amazon.de/dp/B0CRTYZG5C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31M1MpdSE9L._SL500_.jpg",
+       "width": 300
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Soundcore",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Anker",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Soundcore by Anker P30i Kabellose Ohrhörer Smarter Geräuschunterdrückung | kraftvollem Bass, 10h/45h Akku, 2-in-1-Schutzhülle und Smartphone-Halterung, IP54, Bluetooth 5.4, Transparenzmodus",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.99,
+         "currency": "EUR",
+         "displayAmount": "27,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 14.0,
+         "currency": "EUR",
+         "displayAmount": "14,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 59.99,
+          "currency": "EUR",
+          "displayAmount": "59,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 52.31,
+          "amount": 32.0,
           "currency": "EUR",
-          "displayAmount": "52,31 €"
+          "displayAmount": "32,00 €"
          },
          "percentage": 53
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0DB6G12W7",
-    "detailPageURL": "https://www.amazon.de/dp/B0DB6G12W7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08DJ18C85",
+    "detailPageURL": "https://www.amazon.de/dp/B08DJ18C85?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31IA2KYhNqL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41GYJBMJZ5L._SL500_.jpg",
        "width": 500
       }
      }
@@ -132,190 +511,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "HUGO BOSS",
+       "displayValue": "Remington",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Coty Beauty Germany GmbH",
+       "displayValue": "Remington",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "BOSS Bottled Absolu Parfum Intense for Men 100 ml",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 59.01,
-         "currency": "EUR",
-         "displayAmount": "59,01 €"
-        },
-        "pricePerUnit": {
-         "amount": 590.1,
-         "currency": "EUR",
-         "displayAmount": "590,10 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 145.0,
-          "currency": "EUR",
-          "displayAmount": "145,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 85.99,
-          "currency": "EUR",
-          "displayAmount": "85,99 €"
-         },
-         "percentage": 59
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F1C881C3",
-    "detailPageURL": "https://www.amazon.de/dp/B0F1C881C3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/317bODq725L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "HUGO BOSS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Coty Beauty Germany GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Hugo Boss Bottled Beyond Eau de Parfum für Herren | Holziger Duft für Herren mit frischem Ingwer und sinnlichem Leder, strahlender Duft für Tag und Nacht.",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 80.73,
-         "currency": "EUR",
-         "displayAmount": "80,73 €"
-        },
-        "pricePerUnit": {
-         "amount": 538.2,
-         "currency": "EUR",
-         "displayAmount": "538,20 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 158.0,
-          "currency": "EUR",
-          "displayAmount": "158,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 77.27,
-          "currency": "EUR",
-          "displayAmount": "77,27 €"
-         },
-         "percentage": 49
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 80.73,
-         "currency": "EUR",
-         "displayAmount": "80,73 €"
-        },
-        "pricePerUnit": {
-         "amount": 538.2,
-         "currency": "EUR",
-         "displayAmount": "538,20 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 158.0,
-          "currency": "EUR",
-          "displayAmount": "158,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 77.27,
-          "currency": "EUR",
-          "displayAmount": "77,27 €"
-         },
-         "percentage": 49
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B084W4W6Q7",
-    "detailPageURL": "https://www.amazon.de/dp/B084W4W6Q7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41d05m6pRFL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Movado Group",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Damen 40mm Quarzuhr - Blush Sunray Zifferblatt, Edelstahl-Mesh-Armband - 1782244",
+      "displayValue": "Remington Haartrockner Ionen [leicht, Diffusor & Stylingdüse] schwarz (2200W, Keramik-Ionen: schonendes Styling & gleichmäßige Wärmeverteilung, 3 Heiz- & 2 separate Gebläsestufen + Abkühlstufe) D3198",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -326,455 +533,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 69.99,
+         "amount": 15.99,
          "currency": "EUR",
-         "displayAmount": "69,99 €"
+         "displayAmount": "15,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 92.78,
+          "amount": 29.99,
           "currency": "EUR",
-          "displayAmount": "92,78 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 22.79,
-          "currency": "EUR",
-          "displayAmount": "22,79 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08ZJJT997",
-    "detailPageURL": "https://www.amazon.de/dp/B08ZJJT997?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41AKodX2K5L._SL500_.jpg",
-       "width": 491
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "the carpet",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "the carpet",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "the carpet Relax Moderner Flauschiger Kurzflor Teppich, Anti-Rutsch Unterseite, Waschbar bis 30 Grad, Super Soft, Felloptik, Anthrazit, 80 x 150 cm",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.37,
-         "currency": "EUR",
-         "displayAmount": "12,37 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.98,
-          "currency": "EUR",
-          "displayAmount": "19,98 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.61,
-          "currency": "EUR",
-          "displayAmount": "7,61 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07PWHRSRT",
-    "detailPageURL": "https://www.amazon.de/dp/B07PWHRSRT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41j16uyppfL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "ANTONIO ROSSI",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "FM London",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "ANTONIO ROSSI Herren (12er-pack) Herren-boxer-hipster Fitted Boxer Hipsters, Schwarz, M EU",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 30.76,
-         "currency": "EUR",
-         "displayAmount": "30,76 €"
-        },
-        "pricePerUnit": {
-         "amount": 2.56,
-         "currency": "EUR",
-         "displayAmount": "2,56 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.59,
-          "currency": "EUR",
-          "displayAmount": "39,59 €"
+          "displayAmount": "29,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.83,
+          "amount": 14.0,
           "currency": "EUR",
-          "displayAmount": "8,83 €"
+          "displayAmount": "14,00 €"
          },
-         "percentage": 22
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07DP3JTQL",
-    "detailPageURL": "https://www.amazon.de/dp/B07DP3JTQL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41wZqVSLiBL._SL500_.jpg",
-       "width": 460
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Calvin Klein",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "PVH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Calvin Klein Herren 3er Pack Boxershorts Briefs Boxer Brief Stretch, Schwarz (Black W Black Wb), M",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 22.3,
-         "currency": "EUR",
-         "displayAmount": "22,30 €"
-        },
-        "pricePerUnit": {
-         "amount": 7.43,
-         "currency": "EUR",
-         "displayAmount": "7,43 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 44.9,
-          "currency": "EUR",
-          "displayAmount": "44,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 22.6,
-          "currency": "EUR",
-          "displayAmount": "22,60 €"
-         },
-         "percentage": 50
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09S5SR76Z",
-    "detailPageURL": "https://www.amazon.de/dp/B09S5SR76Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41HBE22VuLL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Calvin Klein",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Movado Group",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Calvin Klein Analog Quarzuhr für Herren Kollektion MODERN MESH mit Silbernes Edelstahl-Mesh-Gliederarmband - 25200045",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 85.4,
-         "currency": "EUR",
-         "displayAmount": "85,40 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 149.0,
-          "currency": "EUR",
-          "displayAmount": "149,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 63.6,
-          "currency": "EUR",
-          "displayAmount": "63,60 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0G345Z9KX",
-    "detailPageURL": "https://www.amazon.de/dp/B0G345Z9KX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Y1XuoW7nL._SL500_.jpg",
-       "width": 281
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Calvin Klein",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Movado Group Sàrl",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Calvin Klein Forme Damenuhr, zweifarbig | Grünes Sonnenstrahl-Zifferblatt, goldfarbenes und silberfarbenes Armband, SKU: 25100188",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 77.95,
-         "currency": "EUR",
-         "displayAmount": "77,95 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 129.0,
-          "currency": "EUR",
-          "displayAmount": "129,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 51.05,
-          "currency": "EUR",
-          "displayAmount": "51,05 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BWSFGQ49",
-    "detailPageURL": "https://www.amazon.de/dp/B0BWSFGQ49?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41xU16rABNL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "De'Longhi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "De'Longhi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "De'Longhi Magnifica S - Kaffeevollautomat 2 Rezepte Schwarz | Kaffeemaschine mit Manuellem Milchaufschäumer, Espresso und Cappuccino, 2-Tassen-Funktion, Tastenbedienfeld, ECAM11.112.B",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 319.0,
-         "currency": "EUR",
-         "displayAmount": "319,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 397.98,
-          "currency": "EUR",
-          "displayAmount": "397,98 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 78.98,
-          "currency": "EUR",
-          "displayAmount": "78,98 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 248.27,
-         "currency": "EUR",
-         "displayAmount": "248,27 €"
+         "percentage": 47
         }
        },
        "violatesMAP": false
