@@ -3,19 +3,19 @@ HTTP 200
  "errors": [
   {
    "code": "ItemNotAccessible",
-   "message": "The ItemId B09533GQL2 is not accessible through the Product Advertising API."
+   "message": "The ItemId B07D1RJBVQ is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0GKP368V8",
-    "detailPageURL": "https://www.amazon.de/dp/B0GKP368V8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09S5NCT1F",
+    "detailPageURL": "https://www.amazon.de/dp/B09S5NCT1F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41O3T+m0dVL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41c5T0dwDEL._SL500_.jpg",
        "width": 385
       }
      }
@@ -23,18 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Briyat",
+       "displayValue": "Calvin Klein",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Briyat",
+       "displayValue": "Movado Group",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Briyat Unterhosen Damen Niedrige Taille Tanga Sexy Panties Bikini Mehrpack | Unterhose Baumwoll für Frau,Women Underwear,Bequem Panties Multipack,Low Waist Schlüpfer Stretch,5er Pack",
+      "displayValue": "Calvin Klein Analog Quarzuhr für Herren Kollektion MODERN MESH mit Schwarzes Lederarmband - 25200050",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -42,81 +42,35 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 5.99,
-         "currency": "EUR",
-         "displayAmount": "5,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 1.2,
-         "currency": "EUR",
-         "displayAmount": "1,20 € / Stück"
-        }
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0G6CC2DYS",
-    "detailPageURL": "https://www.amazon.de/dp/B0G6CC2DYS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41V80hebGrL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Briyat",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Briyat",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Briyat Sneaker Socken Damen Gepolstert 6 Paar Mehrfarbig 39-42 | Weiche Baumwolle, Atmungsaktiv, Gepolsterter Anti Blasen Komfort, Für Laufen Fitness und Alltag",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 3.99,
+         "amount": 66.85,
          "currency": "EUR",
-         "displayAmount": "3,99 €"
+         "displayAmount": "66,85 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 4.99,
+          "amount": 129.0,
           "currency": "EUR",
-          "displayAmount": "4,99 €"
+          "displayAmount": "129,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 1.0,
+          "amount": 62.15,
           "currency": "EUR",
-          "displayAmount": "1,00 €"
+          "displayAmount": "62,15 €"
          },
-         "percentage": 20
+         "percentage": 48
         }
        },
        "violatesMAP": false
@@ -125,13 +79,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0BLP5TYWG",
-    "detailPageURL": "https://www.amazon.de/dp/B0BLP5TYWG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0G48MXPKJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0G48MXPKJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/412BqL1sewL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/314R6rSOABL._SL500_.jpg",
        "width": 500
       }
      }
@@ -139,18 +93,253 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Panasonic",
+       "displayValue": "Calvin Klein",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Panasonic",
+       "displayValue": "Coty Beauty Germany GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Panasonic ES-EY30 Nass/Trockenepilierer Damen, Dual Disc mit 60 Pinzetten, 90° schwenkbarer Kopf, 3 Geschwindigkeiten & LED-Licht, 30 Min. Betrieb, kabellos, Haarentferner.",
+      "displayValue": "Calvin Klein CK One Night Essence Parfum Intense 50ml | Ein ambrierter, moschusartiger Unisex-Duft mit Iris, Kardamom, Patschuli, Wildleder und Sandelholz, intensiver Abendduft.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 44.95,
+         "currency": "EUR",
+         "displayAmount": "44,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 449.5,
+         "currency": "EUR",
+         "displayAmount": "449,50 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 73.0,
+          "currency": "EUR",
+          "displayAmount": "73,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 28.05,
+          "currency": "EUR",
+          "displayAmount": "28,05 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 44.95,
+         "currency": "EUR",
+         "displayAmount": "44,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 449.5,
+         "currency": "EUR",
+         "displayAmount": "449,50 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 73.0,
+          "currency": "EUR",
+          "displayAmount": "73,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 28.05,
+          "currency": "EUR",
+          "displayAmount": "28,05 €"
+         },
+         "percentage": 38
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09DFVYQ69",
+    "detailPageURL": "https://www.amazon.de/dp/B09DFVYQ69?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41uINNc+uIL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Calvin Klein",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
+      "manufacturer": {
+       "displayValue": "Calvin Klein",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Basic Wool No Fold Beanie Tawny Port",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.97,
+         "currency": "EUR",
+         "displayAmount": "11,97 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B084G8WZFS",
+    "detailPageURL": "https://www.amazon.de/dp/B084G8WZFS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31P5QzDU01L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Calvin Klein Everyone Eau De Toilette 50 ml Vapo",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
+      "manufacturer": {
+       "displayValue": "Coty Beauty Germany GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein CK EVERYONE Eau de Toilette",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.95,
+         "currency": "EUR",
+         "displayAmount": "19,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 399.0,
+         "currency": "EUR",
+         "displayAmount": "399,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 46.0,
+          "currency": "EUR",
+          "displayAmount": "46,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 26.05,
+          "currency": "EUR",
+          "displayAmount": "26,05 €"
+         },
+         "percentage": 57
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08WMTXJVF",
+    "detailPageURL": "https://www.amazon.de/dp/B08WMTXJVF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41cGMfVOwyL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BaByliss",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BaByliss",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BaByliss Straight And Curl Brilliance Glätteisen – Titanplatten, Anti-Frizz Ionen-Technologie, schnelles Aufheizen in 15 Sekunden, Locken und Glätten, 5 Temperaturstufen bis 235°C, ST482E",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -167,26 +356,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 59.99,
+         "amount": 49.9,
          "currency": "EUR",
-         "displayAmount": "59,99 €"
+         "displayAmount": "49,90 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 89.0,
+          "amount": 99.9,
           "currency": "EUR",
-          "displayAmount": "89,00 €"
+          "displayAmount": "99,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 29.01,
+          "amount": 50.0,
           "currency": "EUR",
-          "displayAmount": "29,01 €"
+          "displayAmount": "50,00 €"
          },
-         "percentage": 33
+         "percentage": 50
         }
        },
        "violatesMAP": false
@@ -195,13 +384,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B079DYY19L",
-    "detailPageURL": "https://www.amazon.de/dp/B079DYY19L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0076LK1V4",
+    "detailPageURL": "https://www.amazon.de/dp/B0076LK1V4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41R93ViVWhL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41k4v22eCYL._SL500_.jpg",
        "width": 500
       }
      }
@@ -209,18 +398,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Nilfisk",
+       "displayValue": "Remington",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Nilfisk",
+       "displayValue": "Remington",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Nilfisk One Staubsauger mit HEPA-Filter (WB10P05A-HB15) | 750 W,Mini-Bodenstaubsauger mit Beutel für Hartböden, Teppiche und Polster, kompakt und leistungsstark, für kleine Haushalte",
+      "displayValue": "Remington Lockenstab Pro Soft Curl CI6325, 25 mm, antistatische Keramik-Turmalin-Beschichtung, schwarz/creme | 1er Pack",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -228,35 +417,29 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 89.99,
+         "amount": 24.99,
          "currency": "EUR",
-         "displayAmount": "89,99 €"
+         "displayAmount": "24,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 135.89,
+          "amount": 46.99,
           "currency": "EUR",
-          "displayAmount": "135,89 €"
+          "displayAmount": "46,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 45.9,
+          "amount": 22.0,
           "currency": "EUR",
-          "displayAmount": "45,90 €"
+          "displayAmount": "22,00 €"
          },
-         "percentage": 34
+         "percentage": 47
         }
        },
        "violatesMAP": false
@@ -265,13 +448,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0B1DBB1NJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0B1DBB1NJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H69KX8HW",
+    "detailPageURL": "https://www.amazon.de/dp/B0H69KX8HW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41wRSBjxQ0L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41nMWETbzfL._SL500_.jpg",
        "width": 500
       }
      }
@@ -279,273 +462,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "SMALLRIG",
+       "displayValue": "SEKOsamrt",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "SMALLRIG",
+       "displayValue": "SEKOsamrt",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "SMALLRIG 71\" Faltbares Aluminium Kamera Stativ Einbeinstativ | 360°Kugelkopf Abnehmbar & Schnellwechselplatte, mit Smartphone Klemme, Nutzlast 15kg 33lb, 71in/180cm - 3935",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 52.73,
-         "currency": "EUR",
-         "displayAmount": "52,73 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 79.99,
-          "currency": "EUR",
-          "displayAmount": "79,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 27.26,
-          "currency": "EUR",
-          "displayAmount": "27,26 €"
-         },
-         "percentage": 34
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HNKL4W38",
-    "detailPageURL": "https://www.amazon.de/dp/B0HNKL4W38?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41n0iNcC9ZL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Needit",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Needit",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Needit Drive One 3 Verkehrsassistent | 3 Monate Akku | Blitzer.de Partner | Wiederaufladbar | Für Apple CarPlay & Android Auto | Hochwertige LED & Audio-Warnungen | Kein ABO erforderlich",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-07T13:15:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 39.99,
-         "currency": "EUR",
-         "displayAmount": "39,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.95,
-          "currency": "EUR",
-          "displayAmount": "49,95 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.96,
-          "currency": "EUR",
-          "displayAmount": "9,96 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0G1VYHNRB",
-    "detailPageURL": "https://www.amazon.de/dp/B0G1VYHNRB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41WVu0vBYoL._SL500_.jpg",
-       "width": 338
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bloom Naturals Beauty Supplements",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Supplement Hub GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Calcium Magnesium hochdosiert – 180 Kapseln – 800 mg & 404 mg pro Tag | Calcium & Magnesium Komplex –vegan, abgefüllt in Deutschland, laborgeprüft",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 8.49,
-         "currency": "EUR",
-         "displayAmount": "8,49 €"
-        },
-        "pricePerUnit": {
-         "amount": 49.65,
-         "currency": "EUR",
-         "displayAmount": "49,65 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 13.99,
-          "currency": "EUR",
-          "displayAmount": "13,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.5,
-          "currency": "EUR",
-          "displayAmount": "5,50 €"
-         },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 7.64,
-         "currency": "EUR",
-         "displayAmount": "7,64 €"
-        },
-        "pricePerUnit": {
-         "amount": 44.68,
-         "currency": "EUR",
-         "displayAmount": "44,68 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 13.99,
-          "currency": "EUR",
-          "displayAmount": "13,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.35,
-          "currency": "EUR",
-          "displayAmount": "6,35 €"
-         },
-         "percentage": 45
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08T7JY5JM",
-    "detailPageURL": "https://www.amazon.de/dp/B08T7JY5JM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41TVcAhE63L._SL500_.jpg",
-       "width": 337
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "CHAOREN",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "CHAOREN",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "CHAOREN Gürtel Herren, Automatik Ledergürtel Herren 35mm ohne Löcher, Anthrazit/Schwarz, Taille 90-100cm (Gesamtlänge 115cm)",
+      "displayValue": "Drohne mit Kamera 4K, Fernbedienung mit LCD-Display, Bürstenlosem Motor Drone, Hindernisvermeidung, Zusammenklappbarer RC Mini Quadcopter Drohnen für Erwachsene Anfänger, Unter 250G Geschenk",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -562,26 +490,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 10.44,
+         "amount": 59.99,
          "currency": "EUR",
-         "displayAmount": "10,44 €"
+         "displayAmount": "59,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 14.99,
+          "amount": 179.89,
           "currency": "EUR",
-          "displayAmount": "14,99 €"
+          "displayAmount": "179,89 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.55,
+          "amount": 119.9,
           "currency": "EUR",
-          "displayAmount": "4,55 €"
+          "displayAmount": "119,90 €"
          },
-         "percentage": 30
+         "percentage": 67
         }
        },
        "violatesMAP": false
@@ -590,13 +518,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H1MRN6CF",
-    "detailPageURL": "https://www.amazon.de/dp/B0H1MRN6CF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FQ5VKV59",
+    "detailPageURL": "https://www.amazon.de/dp/B0FQ5VKV59?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41WD4RmYUhL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41my70CEm+L._SL500_.jpg",
        "width": 500
       }
      }
@@ -604,18 +532,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Vexilar",
+       "displayValue": "karuisrc",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Vexilar",
+       "displayValue": "karuisrc",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Vexilar V14 Pro Akku Staubsauger Kabellos 60KPA/500W/60Min | Akku Staubsauger mit Grünes Licht, 2.1kg Ultraleicht, Selbststehend, 6-Stufen-Filtration für Teppiche, Tierhaare, Hartböden",
+      "displayValue": "GPS-Drohne mit EIS 4K Kamera für Erwachsene, 4,5\" FPV-Bildschirm, < 249g | 5GHz-Übertragung, 90° Elektrisch Objektiv, Faltbar, Bürstenloser Motor, Automatische Rückkehr, Follow Me,Drohnen für Anfänger",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -626,43 +554,102 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-16T22:59:59Z",
-        "startTime": "2026-12-02T23:00:00Z"
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 99.99,
+         "amount": 109.99,
          "currency": "EUR",
-         "displayAmount": "99,99 €"
+         "displayAmount": "109,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 139.99,
+          "amount": 199.99,
           "currency": "EUR",
-          "displayAmount": "139,99 €"
+          "displayAmount": "199,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 40.0,
+          "amount": 90.0,
           "currency": "EUR",
-          "displayAmount": "40,00 €"
+          "displayAmount": "90,00 €"
          },
-         "percentage": 29
+         "percentage": 45
         }
        },
        "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HDRZZGVJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0HDRZZGVJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41+9e4UBt0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "karuisrc",
+       "label": "Brand",
+       "locale": "de_DE"
       },
+      "manufacturer": {
+       "displayValue": "karuisrc",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "GPS Drohne mit 4K Kamera für Erwachsene, 4,5\" HD Bildschirm Fernbedienung | 4,5'' FPV Bildschirm, 5GHz Übertragung Faltbare Drohne Automatischer Rückkehrfunktion Follow Me Gestensteuerung, Unter 249g",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
       {
-       "isBuyBoxWinner": false,
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 84.1,
+         "amount": 113.99,
          "currency": "EUR",
-         "displayAmount": "84,10 €"
+         "displayAmount": "113,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 239.99,
+          "currency": "EUR",
+          "displayAmount": "239,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 126.0,
+          "currency": "EUR",
+          "displayAmount": "126,00 €"
+         },
+         "percentage": 53
         }
        },
        "violatesMAP": false
