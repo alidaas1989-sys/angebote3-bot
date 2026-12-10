@@ -1,225 +1,33 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0FLNTY6FW is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0F7LJTRDZ is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0H26RB46K is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0FNVXMK6R is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FLP6C3W4",
-    "detailPageURL": "https://www.amazon.de/dp/B0FLP6C3W4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GCNPZV9S",
+    "detailPageURL": "https://www.amazon.de/dp/B0GCNPZV9S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31W5vesZT4L._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JMIERR",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "JMIERR",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JMIERR Herren 2 Pcs Sweatsuit Outfits Hoodie Sweatpants Set,Beige M | Textur Sweatshirt & Joggers, Fall Sportanzug, Elastische Manschettiert Hoodie Sweatpants",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 27.57,
-         "currency": "EUR",
-         "displayAmount": "27,57 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.88,
-          "currency": "EUR",
-          "displayAmount": "39,88 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.31,
-          "currency": "EUR",
-          "displayAmount": "12,31 €"
-         },
-         "percentage": 31
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FLPGDF4Q",
-    "detailPageURL": "https://www.amazon.de/dp/B0FLPGDF4Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/316Ks7aAhQL._SL500_.jpg",
-       "width": 366
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JMIERR",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "JMIERR",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JMIERR Herren 2 Pcs Sweatsuit Outfits Hoodie Sweatpants Set,Grau M | Textur Sweatshirt & Joggers, Fall Sportanzug, Elastische Manschettiert Hoodie Sweatpants",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 27.57,
-         "currency": "EUR",
-         "displayAmount": "27,57 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.88,
-          "currency": "EUR",
-          "displayAmount": "39,88 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.31,
-          "currency": "EUR",
-          "displayAmount": "12,31 €"
-         },
-         "percentage": 31
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H5Q3F119",
-    "detailPageURL": "https://www.amazon.de/dp/B0H5Q3F119?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41hZoK4yAVL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JMIERR",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "JMIERR",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JMIERR Jogginganzug Herren mit 1/4-Knöpfe Zopfmuster Marineblau L | 2-teiliger Tracksuit,Sportanzug,Trainingsanzug Herren Set,pullover mit Jogginghose,freizeit,Streatwear,outdoor",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 27.42,
-         "currency": "EUR",
-         "displayAmount": "27,42 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 52.98,
-          "currency": "EUR",
-          "displayAmount": "52,98 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 25.56,
-          "currency": "EUR",
-          "displayAmount": "25,56 €"
-         },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BR877WYQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0BR877WYQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41n+SBgUF5L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41YoZCRhjdL._SL500_.jpg",
        "width": 500
       }
      }
@@ -227,18 +35,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "ion8",
+       "displayValue": "Xiaomi",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Ion8",
+       "displayValue": "Xiaomi",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "ion8 Auslaufsichere Trinkflasche, 500ml (18oz), Koalas | Leicht zu Öffnen, Sicherer Verschluss, Spülmaschinengeeignet, Hygienischer Klappdeckel, Tragegriff, Passt in Getränkehalter",
+      "displayValue": "Xiaomi Pad 8 Tablet 11.2 Zoll, 8+128GB Speicher, Grau | Snapdragon® 8s Gen 4, 3.2K 144Hz Display, HyperAI, 3 Jahre Garantie",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -246,247 +54,7 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-10T09:00:00Z"
-       },
        "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 10.7,
-         "currency": "EUR",
-         "displayAmount": "10,70 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 15.99,
-          "currency": "EUR",
-          "displayAmount": "15,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.29,
-          "currency": "EUR",
-          "displayAmount": "5,29 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DVC7C3WV",
-    "detailPageURL": "https://www.amazon.de/dp/B0DVC7C3WV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41SbqFOCcfL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Forte",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Forte Möbel",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Forte Ginger Kleiderschrank 200, moderner Schrank mit 4 Türen und vielen Einlegeböden, Dreh-/Schwebetüren, Holzwerkstoff, Artisan Eiche/Weiß, 200,1 cm breit, 190,5 cm hoch, 61,6 cm tief",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 308.99,
-         "currency": "EUR",
-         "displayAmount": "308,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 379.99,
-          "currency": "EUR",
-          "displayAmount": "379,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 71.0,
-          "currency": "EUR",
-          "displayAmount": "71,00 €"
-         },
-         "percentage": 19
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F3351CSQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0F3351CSQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41kIhPDSlzL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "24MOVE",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "24MOVE",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "24MOVE® Einkaufstrolley Vehlo klappbar mit 55L inkl. Kühlfach, Faltbarer 3in1 Trolley - Sackkarre und Tasche, bis 40kg belastbar, rot",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 29.95,
-         "currency": "EUR",
-         "displayAmount": "29,95 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 44.99,
-          "currency": "EUR",
-          "displayAmount": "44,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.04,
-          "currency": "EUR",
-          "displayAmount": "15,04 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CHK3JCQF",
-    "detailPageURL": "https://www.amazon.de/dp/B0CHK3JCQF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51aIqxRYabL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "TRESKO",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "DWD-Company GmbH & Co. KG",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "TRESKO® 4200 Watt Gasheizung inkl. Gasdruckregler Gasschlauch + Abdeckung | Gasheizer Gasofen Gasheizofen mit 3 Stufen | Infrarot Gasheizgerät Heizstrahler für Innenräume | Gasflaschen bis 15 Kg",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 74.9,
-         "currency": "EUR",
-         "displayAmount": "74,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 99.79,
-          "currency": "EUR",
-          "displayAmount": "99,79 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 24.89,
-          "currency": "EUR",
-          "displayAmount": "24,89 €"
-         },
-         "percentage": 25
-        }
-       },
        "violatesMAP": false
       }
      ]
