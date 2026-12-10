@@ -1,40 +1,34 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0H26RB46K is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0HDD11YZL",
-    "detailPageURL": "https://www.amazon.de/dp/B0HDD11YZL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B082QJZRCP",
+    "detailPageURL": "https://www.amazon.de/dp/B082QJZRCP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Nzj3vniiL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/51XH69Mta8L._SL500_.jpg",
+       "width": 309
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PHILIPS",
+       "displayValue": "MELPURA",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Philips",
+       "displayValue": "ecotrade GmbH, Chodowieckistr. 17A, 10405 Berlin",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Philips OneBlade Intimate für Frauen, Rasieren und Trimmen mit extra Hautschutz für den Intimbereich (neu und verbessert) Modell QP1930/34",
+      "displayValue": "MELPURA Manuka Honig MGO 400+ 500g aus Neuseeland | mit zertifiziertem, natürlichem Methylglyoxal-Gehalt – Laborgeprüft, verifizierte Herkunft, fairer Handel direkt vom Erzeuger",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -51,65 +45,105 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 29.99,
+         "amount": 39.9,
          "currency": "EUR",
-         "displayAmount": "29,99 €"
+         "displayAmount": "39,90 €"
         },
         "pricePerUnit": {
-         "amount": 29.99,
+         "amount": 79.8,
          "currency": "EUR",
-         "displayAmount": "29,99 € / Stück"
+         "displayAmount": "79,80 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 44.99,
+          "amount": 49.9,
           "currency": "EUR",
-          "displayAmount": "44,99 €"
+          "displayAmount": "49,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 15.0,
+          "amount": 10.0,
           "currency": "EUR",
-          "displayAmount": "15,00 €"
+          "displayAmount": "10,00 €"
          },
-         "percentage": 33
+         "percentage": 20
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 37.9,
+         "currency": "EUR",
+         "displayAmount": "37,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 75.8,
+         "currency": "EUR",
+         "displayAmount": "75,80 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.9,
+          "currency": "EUR",
+          "displayAmount": "49,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.0,
+          "currency": "EUR",
+          "displayAmount": "12,00 €"
+         },
+         "percentage": 24
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B07QNKLCYW",
-    "detailPageURL": "https://www.amazon.de/dp/B07QNKLCYW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B078H4FKWL",
+    "detailPageURL": "https://www.amazon.de/dp/B078H4FKWL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31+JUOGRc9L._SL500_.jpg",
-       "width": 400
+       "url": "https://m.media-amazon.com/images/I/31lpGOQqKtL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "JAKO",
+       "displayValue": "roba",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "JAKO",
+       "displayValue": "ROBA Baumann GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "JAKO Unisex Trainingsanzug Polyester Classico, Schwarz, L",
+      "displayValue": "roba Sitzverkleinerer, Hochstuhleinlage 'Indibär', 2-teiliges Sitzkissen für Treppenhochstühle",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -120,316 +154,30 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "percentClaimed": 11,
+        "endTime": "2026-12-22T22:59:59Z",
         "startTime": "2026-12-08T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 37.08,
+         "amount": 11.39,
          "currency": "EUR",
-         "displayAmount": "37,08 €"
+         "displayAmount": "11,39 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 67.98,
+          "amount": 19.9,
           "currency": "EUR",
-          "displayAmount": "67,98 €"
+          "displayAmount": "19,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 30.9,
+          "amount": 8.51,
           "currency": "EUR",
-          "displayAmount": "30,90 €"
-         },
-         "percentage": 45
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F9YDX2DZ",
-    "detailPageURL": "https://www.amazon.de/dp/B0F9YDX2DZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41MjbN4+9-L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "LONGYI",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "LONGYI",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Digitalkamera 5K 75 MP mit WiFi,18X Digital Zoom HD,Inklusive 32GB SD Karte | Kompaktkamera mit Autofokus und Bildstabilisierung,Ideal für Vlogging,1450-mAh,Fotoapparat für Jugendliche,Anfänger",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 79.99,
-         "currency": "EUR",
-         "displayAmount": "79,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 109.99,
-          "currency": "EUR",
-          "displayAmount": "109,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 30.0,
-          "currency": "EUR",
-          "displayAmount": "30,00 €"
-         },
-         "percentage": 27
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DK7DHWTJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0DK7DHWTJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41IrNq+GToL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cecotec",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cecotec",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cecotec Haarschneider mit Kabel PrecisionCare Power Blade | Drehzahl bis 5800 rpm, Edelstahlklingen mit Langer Schärfe, 5 Schnittlängeneinstellungen, Schnittlängen 1,2 mm bis 3,2 mm",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.99,
-         "currency": "EUR",
-         "displayAmount": "11,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 11.99,
-         "currency": "EUR",
-         "displayAmount": "11,99 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 21.9,
-          "currency": "EUR",
-          "displayAmount": "21,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.91,
-          "currency": "EUR",
-          "displayAmount": "9,91 €"
-         },
-         "percentage": 45
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B06XKH669M",
-    "detailPageURL": "https://www.amazon.de/dp/B06XKH669M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41XjXlaG2QL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "HOMCOM",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "MH Handel GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "HOMCOM Elektro Kindermotorrad 6V Elektromotorrad mit Kasten für Kinder 3-8 | Licht Musik Kinder Motorrad elektrisch Kinderfahrzeug Dreirad Rosa+Gelb",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 80.66,
-         "currency": "EUR",
-         "displayAmount": "80,66 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 112.9,
-          "currency": "EUR",
-          "displayAmount": "112,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 32.24,
-          "currency": "EUR",
-          "displayAmount": "32,24 €"
-         },
-         "percentage": 29
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FMRW68TM",
-    "detailPageURL": "https://www.amazon.de/dp/B0FMRW68TM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41TFIAjqv+L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "FlyFrost",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "FlyFrost",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Digitalkamera für Kinder, 44MP 1080P, 16X Zoom, 32GB Kompaktkamera, Schwarz | Kompakte Kamera mit Akku, 20 Filtern, Aufhelllicht, Selbstauslöser und Webcam-Modus für Kinder, Jugendliche und Einsteiger",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-15T22:59:59Z",
-        "startTime": "2026-12-01T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 39.99,
-         "currency": "EUR",
-         "displayAmount": "39,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 69.99,
-          "currency": "EUR",
-          "displayAmount": "69,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 30.0,
-          "currency": "EUR",
-          "displayAmount": "30,00 €"
+          "displayAmount": "8,51 €"
          },
          "percentage": 43
         }
@@ -440,13 +188,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H4HBPMPR",
-    "detailPageURL": "https://www.amazon.de/dp/B0H4HBPMPR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07B8J65BZ",
+    "detailPageURL": "https://www.amazon.de/dp/B07B8J65BZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/418STJC57YL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/312D0rg-u7L._SL500_.jpg",
        "width": 500
       }
      }
@@ -454,18 +202,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Xiaomi",
+       "displayValue": "Vibratissimo",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Xiaomi",
+       "displayValue": "Amor Gummiwaren GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Xiaomi REDMI Note 17, Smartphone 6+256 GB, Sky Teal, 7700 mAh Akku | 50MP Kamera, 45W HyperCharge, 6,99\" FHD+ GOLED-Display, Xiaomi HyperOS 3, Staub- und Spritzwasserschutz nach IP65",
+      "displayValue": "Vibratissimo Play Gel Warming 250 ml | Gleitmittel wärmend | Lubricant Gel für Toys & Latexkondome geeignet",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -482,127 +230,86 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 229.9,
+         "amount": 7.99,
          "currency": "EUR",
-         "displayAmount": "229,90 €"
+         "displayAmount": "7,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 31.96,
+         "currency": "EUR",
+         "displayAmount": "31,96 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 299.9,
+          "amount": 12.95,
           "currency": "EUR",
-          "displayAmount": "299,90 €"
+          "displayAmount": "12,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 70.0,
+          "amount": 4.96,
           "currency": "EUR",
-          "displayAmount": "70,00 €"
+          "displayAmount": "4,96 €"
          },
-         "percentage": 23
+         "percentage": 38
         }
        },
        "violatesMAP": false
       },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 223.0,
-         "currency": "EUR",
-         "displayAmount": "223,00 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07D4RV4M9",
-    "detailPageURL": "https://www.amazon.de/dp/B07D4RV4M9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41jmNLNXNmL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MjAMjAM",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "MjAMjAM Petfood GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "MjAMjAM - Premium Nassfutter für Katzen - Quetschie - zarte Ente & Geflügel an leckeren Möhrchen, 12er Pack (12 x 125 g), getreidefrei mit extra viel Fleisch",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
       {
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
-       "isBuyBoxWinner": true,
+       "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 10.86,
+         "amount": 7.19,
          "currency": "EUR",
-         "displayAmount": "10,86 €"
+         "displayAmount": "7,19 €"
         },
         "pricePerUnit": {
-         "amount": 7.24,
+         "amount": 28.76,
          "currency": "EUR",
-         "displayAmount": "7,24 € / kg"
+         "displayAmount": "28,76 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 21.48,
+          "amount": 12.95,
           "currency": "EUR",
-          "displayAmount": "21,48 €"
+          "displayAmount": "12,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.62,
+          "amount": 5.76,
           "currency": "EUR",
-          "displayAmount": "10,62 €"
+          "displayAmount": "5,76 €"
          },
-         "percentage": 49
+         "percentage": 44
         }
        },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0H6ZG4J3R",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6ZG4J3R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09GYM3RHR",
+    "detailPageURL": "https://www.amazon.de/dp/B09GYM3RHR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41pKi3BGY5L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/21GYy9noZrL._SL500_.jpg",
        "width": 375
       }
      }
@@ -610,18 +317,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "YERIOK",
+       "displayValue": "hummel",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "YERIOK",
+       "displayValue": "hummel",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "YERIOK 8er Pack Mädchen Leggings Baumwolle Weich Atmungsaktiv für Kinder | 95% Baumwolle,10-12 Jahre, Weich Atmungsaktiv Dehnbar, Elastische Lange Sport Yoga Hosen,Multi Pack,Farbenfroh，Waschfest",
+      "displayValue": "hummel Kids Actus Recycled Sneaker, Blue, Size 34",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -632,39 +339,419 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-19T22:59:59Z",
-        "startTime": "2026-12-05T23:00:00Z"
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 35,
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.99,
+         "amount": 22.1,
          "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 1.25,
-         "currency": "EUR",
-         "displayAmount": "1,25 € / Stück"
+         "displayAmount": "22,10 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 26.99,
+          "amount": 39.95,
           "currency": "EUR",
-          "displayAmount": "26,99 €"
+          "displayAmount": "39,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.85,
+          "currency": "EUR",
+          "displayAmount": "17,85 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H712TT2V",
+    "detailPageURL": "https://www.amazon.de/dp/B0H712TT2V?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41KHWO41aUL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "REDMI 17 5G, Smartphone 4+128 GB, Blau, 7500mAh Akku, 45W Laden | Snapdragon® 4 Gen 5 mit 5G, Langlebiges Corning® Gorilla® Glass 7i, Immersives 6,9\"-Display, 50-MP-KI-Dual-Kamerasystem",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 189.9,
+         "currency": "EUR",
+         "displayAmount": "189,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 229.9,
+          "currency": "EUR",
+          "displayAmount": "229,90 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 17.0,
+          "amount": 40.0,
           "currency": "EUR",
-          "displayAmount": "17,00 €"
+          "displayAmount": "40,00 €"
          },
-         "percentage": 63
+         "percentage": 17
         }
        },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C28CD3BR",
+    "detailPageURL": "https://www.amazon.de/dp/B0C28CD3BR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/310C7EBRSOL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "CHiQ",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "changhong",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "CHiQ Gefrierschrank Wechselbarer Türanschlag, 145L, 4-Sterne-Gefrieren | 54 cm B, 55 cm T | Wechselbarer Türanschlag | 4x Gefrierschubladen | Leise | 182 kWh/Jahr | Gefrierschrank Schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 244.14,
+         "currency": "EUR",
+         "displayAmount": "244,14 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 289.99,
+          "currency": "EUR",
+          "displayAmount": "289,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 45.85,
+          "currency": "EUR",
+          "displayAmount": "45,85 €"
+         },
+         "percentage": 16
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6XXDCHW",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6XXDCHW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41eC7SspF-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi POCO X8, Smartphone 12+256 GB, Weiß, 8340mAh Akku, 67W Laden | 6,83\"-1,5K-AMOLED-Display, Snapdragon® 6s Gen 4, 50-MP-Kamera mit OIS, Sonnenlicht-Display mit 3.500 Nits, Xiaomi HyperOS 3",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 309.9,
+         "currency": "EUR",
+         "displayAmount": "309,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 449.9,
+          "currency": "EUR",
+          "displayAmount": "449,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 140.0,
+          "currency": "EUR",
+          "displayAmount": "140,00 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GQ3FLTL5",
+    "detailPageURL": "https://www.amazon.de/dp/B0GQ3FLTL5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41fVx2450xL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "XIAOMI Smart Band 10 Pro, Fitness-Armband, Silber | 1,74 AMOLED, Schlafalgorithmus, 21 Tage Akku, Android/iOS, 150+ Sport, 5ATM",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.99,
+         "currency": "EUR",
+         "displayAmount": "59,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 84.99,
+          "currency": "EUR",
+          "displayAmount": "84,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 25.0,
+          "currency": "EUR",
+          "displayAmount": "25,00 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GYNLCGCQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0GYNLCGCQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/418I1M1TtiL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi Mijia 4 Pro Akku Staubsauger, 27kPa/280AW, Bis zu 90 Min | Doppeltes Anti-Tangle-System, Wechselakku, H14-HEPA-Filter, Flexibles Saugrohr, vielseitige Aufsätze, Display",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 249.99,
+         "currency": "EUR",
+         "displayAmount": "249,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 389.99,
+          "currency": "EUR",
+          "displayAmount": "389,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 140.0,
+          "currency": "EUR",
+          "displayAmount": "140,00 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GCNPZV9S",
+    "detailPageURL": "https://www.amazon.de/dp/B0GCNPZV9S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41YoZCRhjdL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi Pad 8 Tablet 11.2 Zoll, 8+128GB Speicher, Grau | Snapdragon® 8s Gen 4, 3.2K 144Hz Display, HyperAI, 3 Jahre Garantie",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
        "violatesMAP": false
       }
      ]
