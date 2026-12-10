@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B09671LH9M",
-    "detailPageURL": "https://www.amazon.de/dp/B09671LH9M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09FMVCXNM",
+    "detailPageURL": "https://www.amazon.de/dp/B09FMVCXNM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41zex46ge5L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41QFR5RMWdL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Tuiste",
+       "displayValue": "Lomadox",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Tuiste",
+       "displayValue": "Lomadox",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Tuiste Handtücher Set Anthrazit Grau | Handtuch Set 8 Teilig | 2X Badetücher Set, 4X Handtücher, 2X Gästetücher | Weich und Saugstark | Farbe : Anthrazit Grau",
+      "displayValue": "Lomadox Badezimmer Set 7-TLG in Hochglanz weiß mit Wotan Eiche Nb. LUTON-56 mit LED-Spiegelschrank, B/H/T ca. 180/200/46 cm",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,548 +39,313 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-13T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 23.99,
+         "amount": 858.56,
          "currency": "EUR",
-         "displayAmount": "23,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 3.0,
-         "currency": "EUR",
-         "displayAmount": "3,00 € / Stück"
+         "displayAmount": "858,56 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.99,
+          "amount": 1143.99,
           "currency": "EUR",
-          "displayAmount": "29,99 €"
+          "displayAmount": "1.143,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 285.43,
+          "currency": "EUR",
+          "displayAmount": "285,43 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B008MXO0EE",
+    "detailPageURL": "https://www.amazon.de/dp/B008MXO0EE?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51yUnPWOWVL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Armani Exchange",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Fossil Group",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Armani Exchange Watch For Men, Quarz-Multifunktionswerk und 44mm Gehäusegröße mit Edelstahlarmband",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T14:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 84.99,
+         "currency": "EUR",
+         "displayAmount": "84,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 199.0,
+          "currency": "EUR",
+          "displayAmount": "199,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 114.01,
+          "currency": "EUR",
+          "displayAmount": "114,01 €"
+         },
+         "percentage": 57
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B077MPNRFP",
+    "detailPageURL": "https://www.amazon.de/dp/B077MPNRFP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31S+52wsDCL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PUMA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Puma",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Puma ST RUNNER V2 NL Unisex Sneaker , Schwarz, 36 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 18,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.1,
+         "currency": "EUR",
+         "displayAmount": "27,10 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 54.95,
+          "currency": "EUR",
+          "displayAmount": "54,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 27.85,
+          "currency": "EUR",
+          "displayAmount": "27,85 €"
+         },
+         "percentage": 51
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07C81KDGQ",
+    "detailPageURL": "https://www.amazon.de/dp/B07C81KDGQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/3182sqVvk+L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PUMA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Puma",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PUMA Unisex Icra Trainer SD Shoes, Peacoat-Puma White, 39 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 25,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 23.0,
+         "currency": "EUR",
+         "displayAmount": "23,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 54.95,
+          "currency": "EUR",
+          "displayAmount": "54,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 31.95,
+          "currency": "EUR",
+          "displayAmount": "31,95 €"
+         },
+         "percentage": 58
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01H4CW4BY",
+    "detailPageURL": "https://www.amazon.de/dp/B01H4CW4BY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 333,
+       "url": "https://m.media-amazon.com/images/I/41+K1jUB8yL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PUMA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Puma",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PUMA Herren Tazon 6 FM Low-Top Trainer, Puma Black-Puma Silver, 48.5 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 36,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 25.5,
+         "currency": "EUR",
+         "displayAmount": "25,50 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 37.99,
+          "currency": "EUR",
+          "displayAmount": "37,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 6.0,
+          "amount": 12.49,
           "currency": "EUR",
-          "displayAmount": "6,00 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 20.99,
-         "currency": "EUR",
-         "displayAmount": "20,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 2.62,
-         "currency": "EUR",
-         "displayAmount": "2,62 € / Stück"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09ZGB2NS4",
-    "detailPageURL": "https://www.amazon.de/dp/B09ZGB2NS4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51lvA52yzML._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Livabliss",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Surya",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Livabliss Moga Mayfair Vintage Teppich 160x220 cm – Grau, Blau",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 67.99,
-         "currency": "EUR",
-         "displayAmount": "67,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 98.99,
-          "currency": "EUR",
-          "displayAmount": "98,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 31.0,
-          "currency": "EUR",
-          "displayAmount": "31,00 €"
-         },
-         "percentage": 31
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09ZGK7L14",
-    "detailPageURL": "https://www.amazon.de/dp/B09ZGK7L14?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/619JWO85S8L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Livabliss",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Surya",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Livabliss Mati Ascot Vintage Teppich 160x220 cm – Grau, Blau",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 63.64,
-         "currency": "EUR",
-         "displayAmount": "63,64 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 98.99,
-          "currency": "EUR",
-          "displayAmount": "98,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 35.35,
-          "currency": "EUR",
-          "displayAmount": "35,35 €"
-         },
-         "percentage": 36
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BWKCHGMQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0BWKCHGMQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51rJxJ2xzIL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Livabliss",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Surya",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Livabliss Helsinki Teppich 160x220 cm - Marmoroptik Taupe Grau Kurzflor",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 74.89,
-         "currency": "EUR",
-         "displayAmount": "74,89 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 103.99,
-          "currency": "EUR",
-          "displayAmount": "103,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 29.1,
-          "currency": "EUR",
-          "displayAmount": "29,10 €"
-         },
-         "percentage": 28
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GTPFY6FZ",
-    "detailPageURL": "https://www.amazon.de/dp/B0GTPFY6FZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51pr4ZrjUyL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PureCozy",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "PureCozy",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "PureCozy Beige Vintage Teppich Wohnzimmer 240x300cm Waschbar | Waschbarer Teppich, Weich rutschfest, Kurzflor im Retro, für wohnzimmerteppich Schlafzimmer Esszimmer, Groß Teppich",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "percentClaimed": 66,
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 92.99,
-         "currency": "EUR",
-         "displayAmount": "92,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 149.99,
-          "currency": "EUR",
-          "displayAmount": "149,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 57.0,
-          "currency": "EUR",
-          "displayAmount": "57,00 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09ZGJN6WW",
-    "detailPageURL": "https://www.amazon.de/dp/B09ZGJN6WW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51WTyKpDh4L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Livabliss",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Surya",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Livabliss London Vintage Teppich 160x220 cm – Grau, Blau",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 60.32,
-         "currency": "EUR",
-         "displayAmount": "60,32 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 98.99,
-          "currency": "EUR",
-          "displayAmount": "98,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 38.67,
-          "currency": "EUR",
-          "displayAmount": "38,67 €"
-         },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GFM8N1DK",
-    "detailPageURL": "https://www.amazon.de/dp/B0GFM8N1DK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51YYKGrk8EL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "BYBSRLL",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Shenzhen Boyi Technology Co Ltd.",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "BYBSRLL Vintage Teppich Wohnzimmer 120x180 cm - Weicher, Waschbarer & Rutschfester Kurzflor Teppiche, Orient Teppich Gegend für Esszimmer, Schlafzimmer, Kinderzimmer und Homeoffice, Alt-Cremegrau",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "percentClaimed": 5,
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 34.99,
-         "currency": "EUR",
-         "displayAmount": "34,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 16.2,
-         "currency": "EUR",
-         "displayAmount": "16,20 € / Quadratmeter"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.99,
-          "currency": "EUR",
-          "displayAmount": "49,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.0,
-          "currency": "EUR",
-          "displayAmount": "15,00 €"
-         },
-         "percentage": 30
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GGZN2BQ8",
-    "detailPageURL": "https://www.amazon.de/dp/B0GGZN2BQ8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41iJzk7yXOL._SL500_.jpg",
-       "width": 400
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "TANYO",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "TANYO",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "TANYO 4-in-1 Tragbarer Akku Handstaubsauger mit 12KPa Saugkraft, für Auto | 45000 U/min, 2 Modi, 3x2500mAh, 30 Minuten, LED-Beleuchtung, Doppel-HEPA-Filter, Tierhaare/Teppich/Büro/Küche",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-15T22:59:59Z",
-        "startTime": "2026-12-01T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.99,
-         "currency": "EUR",
-         "displayAmount": "19,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 29.99,
-          "currency": "EUR",
-          "displayAmount": "29,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
+          "displayAmount": "12,49 €"
          },
          "percentage": 33
         }
@@ -591,102 +356,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B076CPNS9D",
-    "detailPageURL": "https://www.amazon.de/dp/B076CPNS9D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DMFQQHPD",
+    "detailPageURL": "https://www.amazon.de/dp/B0DMFQQHPD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41+UKj0zODL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31CvD+EziHL._SL500_.jpg",
+       "width": 385
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Dyson",
+       "displayValue": "adidas",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Dyson",
+       "displayValue": "Adidas",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Dyson Big Ball™ Parquet 2 Bodenstaubsauger – Spezialdüse für Parkettböden, Violett",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-16T22:59:59Z",
-        "startTime": "2026-12-01T16:40:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 249.0,
-         "currency": "EUR",
-         "displayAmount": "249,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 399.0,
-          "currency": "EUR",
-          "displayAmount": "399,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 150.0,
-          "currency": "EUR",
-          "displayAmount": "150,00 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B00YSBV7FO",
-    "detailPageURL": "https://www.amazon.de/dp/B00YSBV7FO?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31wG3qb6miL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Forte",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Forte",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Forte Alice Springs Schuhschrank 100 110, moderner Flurschrank mit 6 Türen und 15 Einlegeböden, Holzwerkstoff, Artisan Eiche Holzdekor, 109,2 cm breit x 191,9 cm hoch x 34,9 cm tief",
+      "displayValue": "adidas Herren Trunk (3 Pack) - Active Flex Cotton - Boxershorts | Bequeme Unterwäsche",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -698,31 +393,303 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "percentClaimed": 0,
+        "startTime": "2026-12-09T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 194.99,
+         "amount": 18.61,
          "currency": "EUR",
-         "displayAmount": "194,99 €"
+         "displayAmount": "18,61 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 304.0,
+          "amount": 34.95,
           "currency": "EUR",
-          "displayAmount": "304,00 €"
+          "displayAmount": "34,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 109.01,
+          "amount": 16.34,
           "currency": "EUR",
-          "displayAmount": "109,01 €"
+          "displayAmount": "16,34 €"
          },
-         "percentage": 36
+         "percentage": 47
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F3JM41LX",
+    "detailPageURL": "https://www.amazon.de/dp/B0F3JM41LX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31rfe5J-yoL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Herren Entrada 26 Stadium Coat, Black/White, L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 60.16,
+         "currency": "EUR",
+         "displayAmount": "60,16 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 100.0,
+          "currency": "EUR",
+          "displayAmount": "100,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 39.84,
+          "currency": "EUR",
+          "displayAmount": "39,84 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0B31PHLGZ",
+    "detailPageURL": "https://www.amazon.de/dp/B0B31PHLGZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21qbm8fnKFL._SL500_.jpg",
+       "width": 346
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "MainApps",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
+      "manufacturer": {
+       "displayValue": "Adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Unisex Kinder Grand Court Lifestyle Tennis Lace-Up Shoes, Cloud White / Core Black / Core Black, 28 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 24.99,
+         "currency": "EUR",
+         "displayAmount": "24,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 40.0,
+          "currency": "EUR",
+          "displayAmount": "40,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.01,
+          "currency": "EUR",
+          "displayAmount": "15,01 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F1WZ3QRM",
+    "detailPageURL": "https://www.amazon.de/dp/B0F1WZ3QRM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21mZpF+97DL._SL500_.jpg",
+       "width": 346
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Damen Vl Court Bold Shoes, Blush Pink/Off White/Gum 3, 39 1/3 EU | Farbenfroh, bequem und nachhaltig – Adidas Plateau Sneaker für Damen.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 39.9,
+         "currency": "EUR",
+         "displayAmount": "39,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 80.0,
+          "currency": "EUR",
+          "displayAmount": "80,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 40.1,
+          "currency": "EUR",
+          "displayAmount": "40,10 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DN25F8ZS",
+    "detailPageURL": "https://www.amazon.de/dp/B0DN25F8ZS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31XHSJUN30L._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Herren Ergonomic Tank Top (2PK) - Active Flex Cotton Ergonomic | Bequeme Unterwäsche",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 8,
+        "startTime": "2026-12-09T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 20.35,
+         "currency": "EUR",
+         "displayAmount": "20,35 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 36.95,
+          "currency": "EUR",
+          "displayAmount": "36,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.6,
+          "currency": "EUR",
+          "displayAmount": "16,60 €"
+         },
+         "percentage": 45
         }
        },
        "violatesMAP": false
