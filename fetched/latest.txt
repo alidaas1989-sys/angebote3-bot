@@ -1,15 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0H26RB46K is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0GCMRN111",
-    "detailPageURL": "https://www.amazon.de/dp/B0GCMRN111?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HDD11YZL",
+    "detailPageURL": "https://www.amazon.de/dp/B0HDD11YZL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41fSvmd-cZL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41Nzj3vniiL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +23,309 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "VASAGLE",
+       "displayValue": "PHILIPS",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "VASAGLE",
+       "displayValue": "Philips",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "VASAGLE Kinderregal, Spielzeugaufbewahrung mit Rollen, 30,2x102x60 cm | Aufbewahrungsschrank, Spielzeugschrank, Kinderzimmer, Salbeigrün, Helan Kollektion LHS380CE01",
+      "displayValue": "Philips OneBlade Intimate für Frauen, Rasieren und Trimmen mit extra Hautschutz für den Intimbereich (neu und verbessert) Modell QP1930/34",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.99,
+         "currency": "EUR",
+         "displayAmount": "29,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 29.99,
+         "currency": "EUR",
+         "displayAmount": "29,99 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07QNKLCYW",
+    "detailPageURL": "https://www.amazon.de/dp/B07QNKLCYW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31+JUOGRc9L._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JAKO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "JAKO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JAKO Unisex Trainingsanzug Polyester Classico, Schwarz, L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 11,
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 37.08,
+         "currency": "EUR",
+         "displayAmount": "37,08 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 67.98,
+          "currency": "EUR",
+          "displayAmount": "67,98 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 30.9,
+          "currency": "EUR",
+          "displayAmount": "30,90 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F9YDX2DZ",
+    "detailPageURL": "https://www.amazon.de/dp/B0F9YDX2DZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41MjbN4+9-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "LONGYI",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "LONGYI",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Digitalkamera 5K 75 MP mit WiFi,18X Digital Zoom HD,Inklusive 32GB SD Karte | Kompaktkamera mit Autofokus und Bildstabilisierung,Ideal für Vlogging,1450-mAh,Fotoapparat für Jugendliche,Anfänger",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 79.99,
+         "currency": "EUR",
+         "displayAmount": "79,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 109.99,
+          "currency": "EUR",
+          "displayAmount": "109,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 30.0,
+          "currency": "EUR",
+          "displayAmount": "30,00 €"
+         },
+         "percentage": 27
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DK7DHWTJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0DK7DHWTJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41IrNq+GToL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cecotec",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cecotec",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cecotec Haarschneider mit Kabel PrecisionCare Power Blade | Drehzahl bis 5800 rpm, Edelstahlklingen mit Langer Schärfe, 5 Schnittlängeneinstellungen, Schnittlängen 1,2 mm bis 3,2 mm",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.99,
+         "currency": "EUR",
+         "displayAmount": "11,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 11.99,
+         "currency": "EUR",
+         "displayAmount": "11,99 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.9,
+          "currency": "EUR",
+          "displayAmount": "21,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.91,
+          "currency": "EUR",
+          "displayAmount": "9,91 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B06XKH669M",
+    "detailPageURL": "https://www.amazon.de/dp/B06XKH669M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41XjXlaG2QL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HOMCOM",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "MH Handel GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HOMCOM Elektro Kindermotorrad 6V Elektromotorrad mit Kasten für Kinder 3-8 | Licht Musik Kinder Motorrad elektrisch Kinderfahrzeug Dreirad Rosa+Gelb",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,26 +342,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 71.99,
+         "amount": 80.66,
          "currency": "EUR",
-         "displayAmount": "71,99 €"
+         "displayAmount": "80,66 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 89.99,
+          "amount": 112.9,
           "currency": "EUR",
-          "displayAmount": "89,99 €"
+          "displayAmount": "112,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 18.0,
+          "amount": 32.24,
           "currency": "EUR",
-          "displayAmount": "18,00 €"
+          "displayAmount": "32,24 €"
          },
-         "percentage": 20
+         "percentage": 29
         }
        },
        "violatesMAP": false
@@ -73,13 +370,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FS6CGJHK",
-    "detailPageURL": "https://www.amazon.de/dp/B0FS6CGJHK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FMRW68TM",
+    "detailPageURL": "https://www.amazon.de/dp/B0FMRW68TM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Jc4Ad7TJL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41TFIAjqv+L._SL500_.jpg",
        "width": 500
       }
      }
@@ -87,18 +384,88 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "waipu.tv",
+       "displayValue": "FlyFrost",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "waipu.tv",
+       "displayValue": "FlyFrost",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "waipu.tv Gutschein - per E-Mail",
+      "displayValue": "Digitalkamera für Kinder, 44MP 1080P, 16X Zoom, 32GB Kompaktkamera, Schwarz | Kompakte Kamera mit Akku, 20 Filtern, Aufhelllicht, Selbstauslöser und Webcam-Modus für Kinder, Jugendliche und Einsteiger",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 39.99,
+         "currency": "EUR",
+         "displayAmount": "39,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.99,
+          "currency": "EUR",
+          "displayAmount": "69,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 30.0,
+          "currency": "EUR",
+          "displayAmount": "30,00 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H4HBPMPR",
+    "detailPageURL": "https://www.amazon.de/dp/B0H4HBPMPR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/418STJC57YL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi REDMI Note 17, Smartphone 6+256 GB, Sky Teal, 7700 mAh Akku | 50MP Kamera, 45W HyperCharge, 6,99\" FHD+ GOLED-Display, Xiaomi HyperOS 3, Staub- und Spritzwasserschutz nach IP65",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -110,101 +477,42 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-09T10:15:00Z"
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 75.0,
+         "amount": 229.9,
          "currency": "EUR",
-         "displayAmount": "75,00 €"
+         "displayAmount": "229,90 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 149.99,
+          "amount": 299.9,
           "currency": "EUR",
-          "displayAmount": "149,99 €"
+          "displayAmount": "299,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 74.99,
+          "amount": 70.0,
           "currency": "EUR",
-          "displayAmount": "74,99 €"
+          "displayAmount": "70,00 €"
          },
-         "percentage": 50
+         "percentage": 23
         }
        },
        "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GSH6FCBN",
-    "detailPageURL": "https://www.amazon.de/dp/B0GSH6FCBN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31h1p-LTT0L._SL500_.jpg",
-       "width": 313
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Amazon",
-       "label": "Brand",
-       "locale": "de_DE"
       },
-      "manufacturer": {
-       "displayValue": "Amazon",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Amazon Fire TV Stick 4K (neueste Generation), einfaches 4K-Streaming, neue Fire TV-Fernbedienung, alle Apps an einem Ort, Free- und Live-TV, Sendungen schneller finden mit Alexa+",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-29T08:00:00Z",
-        "startTime": "2026-12-09T08:00:00Z"
-       },
-       "isBuyBoxWinner": true,
+       "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 29.99,
+         "amount": 223.0,
          "currency": "EUR",
-         "displayAmount": "29,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 74.99,
-          "currency": "EUR",
-          "displayAmount": "74,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 45.0,
-          "currency": "EUR",
-          "displayAmount": "45,00 €"
-         },
-         "percentage": 60
+         "displayAmount": "223,00 €"
         }
        },
        "violatesMAP": false
@@ -213,13 +521,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GKV9HLB9",
-    "detailPageURL": "https://www.amazon.de/dp/B0GKV9HLB9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07D4RV4M9",
+    "detailPageURL": "https://www.amazon.de/dp/B07D4RV4M9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51RRjU-7NXL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41jmNLNXNmL._SL500_.jpg",
        "width": 500
       }
      }
@@ -227,18 +535,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Ariel",
+       "displayValue": "MjAMjAM",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Procter & Gamble",
+       "displayValue": "MjAMjAM Petfood GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Ariel Pods Color+ Waschmittel, 100 Wäschen | Mit Fleck-Weg-Power ab der 1. Wäsche und starker Reinigung auch in kaltem Wasser.",
+      "displayValue": "MjAMjAM - Premium Nassfutter für Katzen - Quetschie - zarte Ente & Geflügel an leckeren Möhrchen, 12er Pack (12 x 125 g), getreidefrei mit extra viel Fleisch",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -255,208 +563,65 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 22.41,
+         "amount": 10.86,
          "currency": "EUR",
-         "displayAmount": "22,41 €"
+         "displayAmount": "10,86 €"
         },
         "pricePerUnit": {
-         "amount": 0.22,
+         "amount": 7.24,
          "currency": "EUR",
-         "displayAmount": "0,22 € / Stück"
+         "displayAmount": "7,24 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 32.99,
+          "amount": 21.48,
           "currency": "EUR",
-          "displayAmount": "32,99 €"
+          "displayAmount": "21,48 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.58,
+          "amount": 10.62,
           "currency": "EUR",
-          "displayAmount": "10,58 €"
+          "displayAmount": "10,62 €"
          },
-         "percentage": 32
+         "percentage": 49
         }
        },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 21.29,
-         "currency": "EUR",
-         "displayAmount": "21,29 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.21,
-         "currency": "EUR",
-         "displayAmount": "0,21 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 32.99,
-          "currency": "EUR",
-          "displayAmount": "32,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 11.7,
-          "currency": "EUR",
-          "displayAmount": "11,70 €"
-         },
-         "percentage": 35
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0GKVF3L7M",
-    "detailPageURL": "https://www.amazon.de/dp/B0GKVF3L7M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H6ZG4J3R",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6ZG4J3R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41bWJgy0p6L._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41pKi3BGY5L._SL500_.jpg",
+       "width": 375
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Ariel",
+       "displayValue": "YERIOK",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Procter & Gamble",
+       "displayValue": "YERIOK",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Ariel Pods Color+ Waschmittel, 82 Wäschen | Mit Fleck-Weg-Power ab der 1. Wäsche und starker Reinigung auch in kaltem Wasser.",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 18.86,
-         "currency": "EUR",
-         "displayAmount": "18,86 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.23,
-         "currency": "EUR",
-         "displayAmount": "0,23 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 29.99,
-          "currency": "EUR",
-          "displayAmount": "29,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 11.13,
-          "currency": "EUR",
-          "displayAmount": "11,13 €"
-         },
-         "percentage": 37
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 17.92,
-         "currency": "EUR",
-         "displayAmount": "17,92 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.22,
-         "currency": "EUR",
-         "displayAmount": "0,22 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 29.99,
-          "currency": "EUR",
-          "displayAmount": "29,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.07,
-          "currency": "EUR",
-          "displayAmount": "12,07 €"
-         },
-         "percentage": 40
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GJLGTS1C",
-    "detailPageURL": "https://www.amazon.de/dp/B0GJLGTS1C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51S0+kNxFcL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PENGBU RC",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Esun",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "3 IN 1 Amphibienfahrzeug Ferngesteuert, Wasserdicht Ferngesteuertes Auto | 360°Drehung & Licht, RC Amphibienfahrzeug mit Wasserpistole, 2 Akku 90MIN Spielzeit, Ferngesteuertes Auto ab 6 7 8 9 10 Jahre",
+      "displayValue": "YERIOK 8er Pack Mädchen Leggings Baumwolle Weich Atmungsaktiv für Kinder | 95% Baumwolle,10-12 Jahre, Weich Atmungsaktiv Dehnbar, Elastische Lange Sport Yoga Hosen,Multi Pack,Farbenfroh，Waschfest",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -467,330 +632,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
+        "endTime": "2026-12-19T22:59:59Z",
+        "startTime": "2026-12-05T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 26.59,
+         "amount": 9.99,
          "currency": "EUR",
-         "displayAmount": "26,59 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.99,
-          "currency": "EUR",
-          "displayAmount": "49,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 23.4,
-          "currency": "EUR",
-          "displayAmount": "23,40 €"
-         },
-         "percentage": 47
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FBRH59S9",
-    "detailPageURL": "https://www.amazon.de/dp/B0FBRH59S9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51N6+G9EuIL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Sillbird",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Sillbird",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Sillbird 3-in-1 Roboter Bausatz mit Fernsteuerung 468 Teilen | Programmierbares Spielzeug für Kinder ab 8 Jahren, STEM Lernspielzeug, Baukasten Geschenk zum Geburtstag",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-16T22:59:59Z",
-        "startTime": "2026-12-02T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 29.99,
-         "currency": "EUR",
-         "displayAmount": "29,99 €"
+         "displayAmount": "9,99 €"
         },
         "pricePerUnit": {
-         "amount": 0.06,
+         "amount": 1.25,
          "currency": "EUR",
-         "displayAmount": "0,06 € / Stück"
+         "displayAmount": "1,25 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 49.99,
+          "amount": 26.99,
           "currency": "EUR",
-          "displayAmount": "49,99 €"
+          "displayAmount": "26,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 20.0,
+          "amount": 17.0,
           "currency": "EUR",
-          "displayAmount": "20,00 €"
+          "displayAmount": "17,00 €"
          },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HCSMC2M3",
-    "detailPageURL": "https://www.amazon.de/dp/B0HCSMC2M3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51cFLD8GgCL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PENGBU RC",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Esun",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Monstertruck Ferngesteuert mit Doppelschale, Licht-Reifen, Stunt und Musik | Ferngesteuerter Monstertruck mit 360°Drehung & Aufrecht Gehen, 100MIN Spielzeit, 2.4GHz Monstertruck ab 3 4 5 6 7 Jahre Junge",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 33.99,
-         "currency": "EUR",
-         "displayAmount": "33,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.99,
-          "currency": "EUR",
-          "displayAmount": "49,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 16.0,
-          "currency": "EUR",
-          "displayAmount": "16,00 €"
-         },
-         "percentage": 32
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B075SZ61MK",
-    "detailPageURL": "https://www.amazon.de/dp/B075SZ61MK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41xvFY23TiL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Villeroy & Boch",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "contributors": [
-       {
-        "locale": "de_DE",
-        "name": "Villeroy & Boch",
-        "role": "Designer",
-        "roleType": "designer"
-       }
-      ],
-      "manufacturer": {
-       "displayValue": "Villeroy & Boch",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Villeroy & Boch - Vapiano Salatschalen-Set 2 teilig Weiß, Spülmaschinenfest | Mikrowellensicher, Salatteller, Servierschüsseln, Geschirr, Keramik Schalen, Salatschüsseln, Schüssel, Premium Porzellan",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-07T08:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 17.89,
-         "currency": "EUR",
-         "displayAmount": "17,89 €"
-        },
-        "pricePerUnit": {
-         "amount": 8.95,
-         "currency": "EUR",
-         "displayAmount": "8,95 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 29.9,
-          "currency": "EUR",
-          "displayAmount": "29,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.01,
-          "currency": "EUR",
-          "displayAmount": "12,01 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B084ZP8F57",
-    "detailPageURL": "https://www.amazon.de/dp/B084ZP8F57?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41eYgMO6YAL._SL500_.jpg",
-       "width": 432
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "CASARIA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Casaria",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "CASARIA® Stehtisch Klappbar 110cm Hoch Rund Ø 60cm Outdoor Marmor Holz Stabil Garten Bistrotisch Bartisch Biertisch Partytisch Klapptisch Tisch Weiß",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 34.8,
-         "currency": "EUR",
-         "displayAmount": "34,80 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 44.8,
-          "currency": "EUR",
-          "displayAmount": "44,80 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
-         },
-         "percentage": 22
+         "percentage": 63
         }
        },
        "violatesMAP": false
