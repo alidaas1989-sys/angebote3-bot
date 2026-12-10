@@ -1,0 +1,803 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0GCMRN111",
+    "detailPageURL": "https://www.amazon.de/dp/B0GCMRN111?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41fSvmd-cZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "VASAGLE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "VASAGLE",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "VASAGLE Kinderregal, Spielzeugaufbewahrung mit Rollen, 30,2x102x60 cm | Aufbewahrungsschrank, Spielzeugschrank, Kinderzimmer, Salbeigrün, Helan Kollektion LHS380CE01",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 71.99,
+         "currency": "EUR",
+         "displayAmount": "71,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 89.99,
+          "currency": "EUR",
+          "displayAmount": "89,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 18.0,
+          "currency": "EUR",
+          "displayAmount": "18,00 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FS6CGJHK",
+    "detailPageURL": "https://www.amazon.de/dp/B0FS6CGJHK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31Jc4Ad7TJL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "waipu.tv",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "waipu.tv",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "waipu.tv Gutschein - per E-Mail",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-09T10:15:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 75.0,
+         "currency": "EUR",
+         "displayAmount": "75,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 149.99,
+          "currency": "EUR",
+          "displayAmount": "149,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 74.99,
+          "currency": "EUR",
+          "displayAmount": "74,99 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GSH6FCBN",
+    "detailPageURL": "https://www.amazon.de/dp/B0GSH6FCBN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31h1p-LTT0L._SL500_.jpg",
+       "width": 313
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Amazon",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Amazon",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Amazon Fire TV Stick 4K (neueste Generation), einfaches 4K-Streaming, neue Fire TV-Fernbedienung, alle Apps an einem Ort, Free- und Live-TV, Sendungen schneller finden mit Alexa+",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-29T08:00:00Z",
+        "startTime": "2026-12-09T08:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.99,
+         "currency": "EUR",
+         "displayAmount": "29,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 74.99,
+          "currency": "EUR",
+          "displayAmount": "74,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 45.0,
+          "currency": "EUR",
+          "displayAmount": "45,00 €"
+         },
+         "percentage": 60
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GKV9HLB9",
+    "detailPageURL": "https://www.amazon.de/dp/B0GKV9HLB9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51RRjU-7NXL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ariel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Procter & Gamble",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ariel Pods Color+ Waschmittel, 100 Wäschen | Mit Fleck-Weg-Power ab der 1. Wäsche und starker Reinigung auch in kaltem Wasser.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.41,
+         "currency": "EUR",
+         "displayAmount": "22,41 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.22,
+         "currency": "EUR",
+         "displayAmount": "0,22 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.58,
+          "currency": "EUR",
+          "displayAmount": "10,58 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 21.29,
+         "currency": "EUR",
+         "displayAmount": "21,29 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.21,
+         "currency": "EUR",
+         "displayAmount": "0,21 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.7,
+          "currency": "EUR",
+          "displayAmount": "11,70 €"
+         },
+         "percentage": 35
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GKVF3L7M",
+    "detailPageURL": "https://www.amazon.de/dp/B0GKVF3L7M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41bWJgy0p6L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ariel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Procter & Gamble",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ariel Pods Color+ Waschmittel, 82 Wäschen | Mit Fleck-Weg-Power ab der 1. Wäsche und starker Reinigung auch in kaltem Wasser.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.86,
+         "currency": "EUR",
+         "displayAmount": "18,86 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.23,
+         "currency": "EUR",
+         "displayAmount": "0,23 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.13,
+          "currency": "EUR",
+          "displayAmount": "11,13 €"
+         },
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 17.92,
+         "currency": "EUR",
+         "displayAmount": "17,92 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.22,
+         "currency": "EUR",
+         "displayAmount": "0,22 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.07,
+          "currency": "EUR",
+          "displayAmount": "12,07 €"
+         },
+         "percentage": 40
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GJLGTS1C",
+    "detailPageURL": "https://www.amazon.de/dp/B0GJLGTS1C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51S0+kNxFcL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PENGBU RC",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Esun",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "3 IN 1 Amphibienfahrzeug Ferngesteuert, Wasserdicht Ferngesteuertes Auto | 360°Drehung & Licht, RC Amphibienfahrzeug mit Wasserpistole, 2 Akku 90MIN Spielzeit, Ferngesteuertes Auto ab 6 7 8 9 10 Jahre",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.59,
+         "currency": "EUR",
+         "displayAmount": "26,59 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.4,
+          "currency": "EUR",
+          "displayAmount": "23,40 €"
+         },
+         "percentage": 47
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FBRH59S9",
+    "detailPageURL": "https://www.amazon.de/dp/B0FBRH59S9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51N6+G9EuIL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Sillbird",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Sillbird",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Sillbird 3-in-1 Roboter Bausatz mit Fernsteuerung 468 Teilen | Programmierbares Spielzeug für Kinder ab 8 Jahren, STEM Lernspielzeug, Baukasten Geschenk zum Geburtstag",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-16T22:59:59Z",
+        "startTime": "2026-12-02T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.99,
+         "currency": "EUR",
+         "displayAmount": "29,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.06,
+         "currency": "EUR",
+         "displayAmount": "0,06 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HCSMC2M3",
+    "detailPageURL": "https://www.amazon.de/dp/B0HCSMC2M3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51cFLD8GgCL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PENGBU RC",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Esun",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Monstertruck Ferngesteuert mit Doppelschale, Licht-Reifen, Stunt und Musik | Ferngesteuerter Monstertruck mit 360°Drehung & Aufrecht Gehen, 100MIN Spielzeit, 2.4GHz Monstertruck ab 3 4 5 6 7 Jahre Junge",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 33.99,
+         "currency": "EUR",
+         "displayAmount": "33,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.0,
+          "currency": "EUR",
+          "displayAmount": "16,00 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B075SZ61MK",
+    "detailPageURL": "https://www.amazon.de/dp/B075SZ61MK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41xvFY23TiL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Villeroy & Boch",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Villeroy & Boch",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
+      "manufacturer": {
+       "displayValue": "Villeroy & Boch",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Villeroy & Boch - Vapiano Salatschalen-Set 2 teilig Weiß, Spülmaschinenfest | Mikrowellensicher, Salatteller, Servierschüsseln, Geschirr, Keramik Schalen, Salatschüsseln, Schüssel, Premium Porzellan",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T08:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.89,
+         "currency": "EUR",
+         "displayAmount": "17,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 8.95,
+         "currency": "EUR",
+         "displayAmount": "8,95 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.9,
+          "currency": "EUR",
+          "displayAmount": "29,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.01,
+          "currency": "EUR",
+          "displayAmount": "12,01 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B084ZP8F57",
+    "detailPageURL": "https://www.amazon.de/dp/B084ZP8F57?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41eYgMO6YAL._SL500_.jpg",
+       "width": 432
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "CASARIA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Casaria",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "CASARIA® Stehtisch Klappbar 110cm Hoch Rund Ø 60cm Outdoor Marmor Holz Stabil Garten Bistrotisch Bartisch Biertisch Partytisch Klapptisch Tisch Weiß",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 34.8,
+         "currency": "EUR",
+         "displayAmount": "34,80 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.8,
+          "currency": "EUR",
+          "displayAmount": "44,80 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
