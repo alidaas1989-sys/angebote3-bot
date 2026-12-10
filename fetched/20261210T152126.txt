@@ -1,0 +1,744 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0F7LJTRDZ is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0G5N98LBK",
+    "detailPageURL": "https://www.amazon.de/dp/B0G5N98LBK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31NTytGijOL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi Redmi Buds 8 Pro, In-Ear Kopfhörer, ANC, Schwarz | 55dB ANC, Dreifach-Treiber, Hi-Res HiFi, Dolby Audio, 33h+, BT 5.4, IP54",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.99,
+         "currency": "EUR",
+         "displayAmount": "59,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 75.99,
+          "currency": "EUR",
+          "displayAmount": "75,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.0,
+          "currency": "EUR",
+          "displayAmount": "16,00 €"
+         },
+         "percentage": 21
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 54.95,
+         "currency": "EUR",
+         "displayAmount": "54,95 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DFC1QXJC",
+    "detailPageURL": "https://www.amazon.de/dp/B0DFC1QXJC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/4160mpekSYL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PAUDIN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Paudin",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PAUDIN Messerblock Set, Messerset 7-teilige, Messerset mit Messerblock, Scharfes Küchenmesser Set mit Holzblock, Profi Messer Set mit Kochmesser Brotmesser aus Hochwertigem Edelstahl und ABS Griff",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 44.99,
+         "currency": "EUR",
+         "displayAmount": "44,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 6.43,
+         "currency": "EUR",
+         "displayAmount": "6,43 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 89.99,
+          "currency": "EUR",
+          "displayAmount": "89,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 45.0,
+          "currency": "EUR",
+          "displayAmount": "45,00 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07SPS653K",
+    "detailPageURL": "https://www.amazon.de/dp/B07SPS653K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 494,
+       "url": "https://m.media-amazon.com/images/I/4199Zf+rG5L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Monzana",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Monzana",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Monzana Kofferset Hartschale 4-TLG mit Beautycase Rosegold | mit Schloss, Organizer, Kofferwaage Gurt, Gel-Griffe, Zwillingsrollen, Trolley, Reisekoffer, Hartschale, Koffer, M-L-XL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 99.95,
+         "currency": "EUR",
+         "displayAmount": "99,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 149.95,
+          "currency": "EUR",
+          "displayAmount": "149,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 50.0,
+          "currency": "EUR",
+          "displayAmount": "50,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09CLMZJRK",
+    "detailPageURL": "https://www.amazon.de/dp/B09CLMZJRK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31y3O8EYk9L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "lavera",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Laverana GmbH & Co. KG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "lavera Hyaluron Liquid Foundation Natural Ivory 01 30 ml | vegane Naturkosmetik, ebenmäßiger Teint & natürliches Finish, leichte Textur",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.84,
+         "currency": "EUR",
+         "displayAmount": "9,84 €"
+        },
+        "pricePerUnit": {
+         "amount": 328.0,
+         "currency": "EUR",
+         "displayAmount": "328,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.19,
+          "currency": "EUR",
+          "displayAmount": "13,19 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.35,
+          "currency": "EUR",
+          "displayAmount": "3,35 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.35,
+         "currency": "EUR",
+         "displayAmount": "9,35 €"
+        },
+        "pricePerUnit": {
+         "amount": 311.67,
+         "currency": "EUR",
+         "displayAmount": "311,67 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.19,
+          "currency": "EUR",
+          "displayAmount": "13,19 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.84,
+          "currency": "EUR",
+          "displayAmount": "3,84 €"
+         },
+         "percentage": 29
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C3VXFWMG",
+    "detailPageURL": "https://www.amazon.de/dp/B0C3VXFWMG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/61sHHmnM6nL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BAMBUA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BAMBUA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BAMBUA Hornhautentferner - [100% Anti-Hornhaut Effekt] Hornhaut Entfernen Fuß - Zur Fußpflege für schöne Füße - Effektives Nano Glas - Professionelle Pediküre - Premium Bimsstein Fußpflege (Schwarz)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.99,
+          "currency": "EUR",
+          "displayAmount": "12,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.5,
+          "currency": "EUR",
+          "displayAmount": "3,50 €"
+         },
+         "percentage": 27
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.99,
+          "currency": "EUR",
+          "displayAmount": "12,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.5,
+          "currency": "EUR",
+          "displayAmount": "3,50 €"
+         },
+         "percentage": 27
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6ZLTGF3",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6ZLTGF3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31NzsKIArrL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "YERIOK",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "YERIOK",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "YERIOK 4er Pack Mädchen Schlaghose Leggings Mädchenhosen Baumwolle für Alltag Tanz Set B 7-8 Jahre",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.5,
+         "currency": "EUR",
+         "displayAmount": "2,50 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.0,
+          "currency": "EUR",
+          "displayAmount": "23,00 €"
+         },
+         "percentage": 70
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F2MR4ZYG",
+    "detailPageURL": "https://www.amazon.de/dp/B0F2MR4ZYG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 495,
+       "url": "https://m.media-amazon.com/images/I/41fEAuLdKTL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Sky Trails",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PLAYMOBIL",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Sky Trails | Starter Kit | Konstruktionsspielzeug für fantasievolle Strecken & Abenteuer | Baue Deine eigene Welt Kinder ab 7 Jahren | 71969",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 15,
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 28.95,
+         "currency": "EUR",
+         "displayAmount": "28,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.99,
+          "currency": "EUR",
+          "displayAmount": "79,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 51.04,
+          "currency": "EUR",
+          "displayAmount": "51,04 €"
+         },
+         "percentage": 64
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07SVH7D2T",
+    "detailPageURL": "https://www.amazon.de/dp/B07SVH7D2T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51UVp2jObxL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HUDORA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "HUDORA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HUDORA Inline Skates Comfort - Inliner für Kinder & Jugendliche in versch. Größen - Roller Skates bis zu 6 Größen in Weite & Länge verstellbar - atmungsaktive Freizeit Inline Skates",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 20,
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 48.31,
+         "currency": "EUR",
+         "displayAmount": "48,31 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.95,
+          "currency": "EUR",
+          "displayAmount": "99,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 51.64,
+          "currency": "EUR",
+          "displayAmount": "51,64 €"
+         },
+         "percentage": 52
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09YMXHBPP",
+    "detailPageURL": "https://www.amazon.de/dp/B09YMXHBPP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51on31ZhJ1L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tuiste",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tuiste",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tuiste Handtücher Set Rosa |%100 Baumwolle Handtuch Set 8 Teilig | 2X Badetücher (70x140), 4X Handtücher (50x90), 2X Gästetücher (30x50) | Weich und Saugstark | Farbe : Rosa",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-13T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 21.49,
+         "currency": "EUR",
+         "displayAmount": "21,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 43.99,
+          "currency": "EUR",
+          "displayAmount": "43,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 22.5,
+          "currency": "EUR",
+          "displayAmount": "22,50 €"
+         },
+         "percentage": 51
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

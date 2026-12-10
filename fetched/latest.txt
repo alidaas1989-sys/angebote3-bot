@@ -1,386 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0F7LJTRDZ is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B082QJZRCP",
-    "detailPageURL": "https://www.amazon.de/dp/B082QJZRCP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0G5N98LBK",
+    "detailPageURL": "https://www.amazon.de/dp/B0G5N98LBK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51XH69Mta8L._SL500_.jpg",
-       "width": 309
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MELPURA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "ecotrade GmbH, Chodowieckistr. 17A, 10405 Berlin",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "MELPURA Manuka Honig MGO 400+ 500g aus Neuseeland | mit zertifiziertem, natürlichem Methylglyoxal-Gehalt – Laborgeprüft, verifizierte Herkunft, fairer Handel direkt vom Erzeuger",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 39.9,
-         "currency": "EUR",
-         "displayAmount": "39,90 €"
-        },
-        "pricePerUnit": {
-         "amount": 79.8,
-         "currency": "EUR",
-         "displayAmount": "79,80 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.9,
-          "currency": "EUR",
-          "displayAmount": "49,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 37.9,
-         "currency": "EUR",
-         "displayAmount": "37,90 €"
-        },
-        "pricePerUnit": {
-         "amount": 75.8,
-         "currency": "EUR",
-         "displayAmount": "75,80 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.9,
-          "currency": "EUR",
-          "displayAmount": "49,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.0,
-          "currency": "EUR",
-          "displayAmount": "12,00 €"
-         },
-         "percentage": 24
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B078H4FKWL",
-    "detailPageURL": "https://www.amazon.de/dp/B078H4FKWL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31lpGOQqKtL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "roba",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "ROBA Baumann GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "roba Sitzverkleinerer, Hochstuhleinlage 'Indibär', 2-teiliges Sitzkissen für Treppenhochstühle",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.39,
-         "currency": "EUR",
-         "displayAmount": "11,39 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.9,
-          "currency": "EUR",
-          "displayAmount": "19,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.51,
-          "currency": "EUR",
-          "displayAmount": "8,51 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07B8J65BZ",
-    "detailPageURL": "https://www.amazon.de/dp/B07B8J65BZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/312D0rg-u7L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Vibratissimo",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Amor Gummiwaren GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Vibratissimo Play Gel Warming 250 ml | Gleitmittel wärmend | Lubricant Gel für Toys & Latexkondome geeignet",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.99,
-         "currency": "EUR",
-         "displayAmount": "7,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 31.96,
-         "currency": "EUR",
-         "displayAmount": "31,96 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 12.95,
-          "currency": "EUR",
-          "displayAmount": "12,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.96,
-          "currency": "EUR",
-          "displayAmount": "4,96 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 7.19,
-         "currency": "EUR",
-         "displayAmount": "7,19 €"
-        },
-        "pricePerUnit": {
-         "amount": 28.76,
-         "currency": "EUR",
-         "displayAmount": "28,76 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 12.95,
-          "currency": "EUR",
-          "displayAmount": "12,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.76,
-          "currency": "EUR",
-          "displayAmount": "5,76 €"
-         },
-         "percentage": 44
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09GYM3RHR",
-    "detailPageURL": "https://www.amazon.de/dp/B09GYM3RHR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21GYy9noZrL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "hummel",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "hummel",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "hummel Kids Actus Recycled Sneaker, Blue, Size 34",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-12T23:00:00Z",
-        "percentClaimed": 35,
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 22.1,
-         "currency": "EUR",
-         "displayAmount": "22,10 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.95,
-          "currency": "EUR",
-          "displayAmount": "39,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 17.85,
-          "currency": "EUR",
-          "displayAmount": "17,85 €"
-         },
-         "percentage": 45
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H712TT2V",
-    "detailPageURL": "https://www.amazon.de/dp/B0H712TT2V?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41KHWO41aUL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31NTytGijOL._SL500_.jpg",
        "width": 500
       }
      }
@@ -399,217 +34,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "REDMI 17 5G, Smartphone 4+128 GB, Blau, 7500mAh Akku, 45W Laden | Snapdragon® 4 Gen 5 mit 5G, Langlebiges Corning® Gorilla® Glass 7i, Immersives 6,9\"-Display, 50-MP-KI-Dual-Kamerasystem",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 189.9,
-         "currency": "EUR",
-         "displayAmount": "189,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 229.9,
-          "currency": "EUR",
-          "displayAmount": "229,90 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 40.0,
-          "currency": "EUR",
-          "displayAmount": "40,00 €"
-         },
-         "percentage": 17
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0C28CD3BR",
-    "detailPageURL": "https://www.amazon.de/dp/B0C28CD3BR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/310C7EBRSOL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "CHiQ",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "changhong",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "CHiQ Gefrierschrank Wechselbarer Türanschlag, 145L, 4-Sterne-Gefrieren | 54 cm B, 55 cm T | Wechselbarer Türanschlag | 4x Gefrierschubladen | Leise | 182 kWh/Jahr | Gefrierschrank Schwarz",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 244.14,
-         "currency": "EUR",
-         "displayAmount": "244,14 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 289.99,
-          "currency": "EUR",
-          "displayAmount": "289,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 45.85,
-          "currency": "EUR",
-          "displayAmount": "45,85 €"
-         },
-         "percentage": 16
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H6XXDCHW",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6XXDCHW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41eC7SspF-L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Xiaomi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Xiaomi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Xiaomi POCO X8, Smartphone 12+256 GB, Weiß, 8340mAh Akku, 67W Laden | 6,83\"-1,5K-AMOLED-Display, Snapdragon® 6s Gen 4, 50-MP-Kamera mit OIS, Sonnenlicht-Display mit 3.500 Nits, Xiaomi HyperOS 3",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 309.9,
-         "currency": "EUR",
-         "displayAmount": "309,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 449.9,
-          "currency": "EUR",
-          "displayAmount": "449,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 140.0,
-          "currency": "EUR",
-          "displayAmount": "140,00 €"
-         },
-         "percentage": 31
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GQ3FLTL5",
-    "detailPageURL": "https://www.amazon.de/dp/B0GQ3FLTL5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41fVx2450xL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Xiaomi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Xiaomi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "XIAOMI Smart Band 10 Pro, Fitness-Armband, Silber | 1,74 AMOLED, Schlafalgorithmus, 21 Tage Akku, Android/iOS, 150+ Sport, 5ATM",
+      "displayValue": "Xiaomi Redmi Buds 8 Pro, In-Ear Kopfhörer, ANC, Schwarz | 55dB ANC, Dreifach-Treiber, Hi-Res HiFi, Dolby Audio, 33h+, BT 5.4, IP54",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -626,20 +51,31 @@ HTTP 200
         },
         "savingBasis": {
          "money": {
-          "amount": 84.99,
+          "amount": 75.99,
           "currency": "EUR",
-          "displayAmount": "84,99 €"
+          "displayAmount": "75,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 25.0,
+          "amount": 16.0,
           "currency": "EUR",
-          "displayAmount": "25,00 €"
+          "displayAmount": "16,00 €"
          },
-         "percentage": 29
+         "percentage": 21
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 54.95,
+         "currency": "EUR",
+         "displayAmount": "54,95 €"
         }
        },
        "violatesMAP": false
@@ -648,13 +84,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GYNLCGCQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0GYNLCGCQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DFC1QXJC",
+    "detailPageURL": "https://www.amazon.de/dp/B0DFC1QXJC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/418I1M1TtiL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/4160mpekSYL._SL500_.jpg",
        "width": 500
       }
      }
@@ -662,18 +98,93 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Xiaomi",
+       "displayValue": "PAUDIN",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Xiaomi",
+       "displayValue": "Paudin",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Xiaomi Mijia 4 Pro Akku Staubsauger, 27kPa/280AW, Bis zu 90 Min | Doppeltes Anti-Tangle-System, Wechselakku, H14-HEPA-Filter, Flexibles Saugrohr, vielseitige Aufsätze, Display",
+      "displayValue": "PAUDIN Messerblock Set, Messerset 7-teilige, Messerset mit Messerblock, Scharfes Küchenmesser Set mit Holzblock, Profi Messer Set mit Kochmesser Brotmesser aus Hochwertigem Edelstahl und ABS Griff",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 44.99,
+         "currency": "EUR",
+         "displayAmount": "44,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 6.43,
+         "currency": "EUR",
+         "displayAmount": "6,43 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 89.99,
+          "currency": "EUR",
+          "displayAmount": "89,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 45.0,
+          "currency": "EUR",
+          "displayAmount": "45,00 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07SPS653K",
+    "detailPageURL": "https://www.amazon.de/dp/B07SPS653K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 494,
+       "url": "https://m.media-amazon.com/images/I/4199Zf+rG5L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Monzana",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Monzana",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Monzana Kofferset Hartschale 4-TLG mit Beautycase Rosegold | mit Schloss, Organizer, Kofferwaage Gurt, Gel-Griffe, Zwillingsrollen, Trolley, Reisekoffer, Hartschale, Koffer, M-L-XL",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -690,26 +201,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 249.99,
+         "amount": 99.95,
          "currency": "EUR",
-         "displayAmount": "249,99 €"
+         "displayAmount": "99,95 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 389.99,
+          "amount": 149.95,
           "currency": "EUR",
-          "displayAmount": "389,99 €"
+          "displayAmount": "149,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 140.0,
+          "amount": 50.0,
           "currency": "EUR",
-          "displayAmount": "140,00 €"
+          "displayAmount": "50,00 €"
          },
-         "percentage": 36
+         "percentage": 33
         }
        },
        "violatesMAP": false
@@ -718,13 +229,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GCNPZV9S",
-    "detailPageURL": "https://www.amazon.de/dp/B0GCNPZV9S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09CLMZJRK",
+    "detailPageURL": "https://www.amazon.de/dp/B09CLMZJRK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41YoZCRhjdL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31y3O8EYk9L._SL500_.jpg",
        "width": 500
       }
      }
@@ -732,18 +243,248 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Xiaomi",
+       "displayValue": "lavera",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Xiaomi",
+       "displayValue": "Laverana GmbH & Co. KG",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Xiaomi Pad 8 Tablet 11.2 Zoll, 8+128GB Speicher, Grau | Snapdragon® 8s Gen 4, 3.2K 144Hz Display, HyperAI, 3 Jahre Garantie",
+      "displayValue": "lavera Hyaluron Liquid Foundation Natural Ivory 01 30 ml | vegane Naturkosmetik, ebenmäßiger Teint & natürliches Finish, leichte Textur",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.84,
+         "currency": "EUR",
+         "displayAmount": "9,84 €"
+        },
+        "pricePerUnit": {
+         "amount": 328.0,
+         "currency": "EUR",
+         "displayAmount": "328,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.19,
+          "currency": "EUR",
+          "displayAmount": "13,19 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.35,
+          "currency": "EUR",
+          "displayAmount": "3,35 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.35,
+         "currency": "EUR",
+         "displayAmount": "9,35 €"
+        },
+        "pricePerUnit": {
+         "amount": 311.67,
+         "currency": "EUR",
+         "displayAmount": "311,67 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.19,
+          "currency": "EUR",
+          "displayAmount": "13,19 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.84,
+          "currency": "EUR",
+          "displayAmount": "3,84 €"
+         },
+         "percentage": 29
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C3VXFWMG",
+    "detailPageURL": "https://www.amazon.de/dp/B0C3VXFWMG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/61sHHmnM6nL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BAMBUA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BAMBUA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BAMBUA Hornhautentferner - [100% Anti-Hornhaut Effekt] Hornhaut Entfernen Fuß - Zur Fußpflege für schöne Füße - Effektives Nano Glas - Professionelle Pediküre - Premium Bimsstein Fußpflege (Schwarz)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.99,
+          "currency": "EUR",
+          "displayAmount": "12,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.5,
+          "currency": "EUR",
+          "displayAmount": "3,50 €"
+         },
+         "percentage": 27
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.99,
+          "currency": "EUR",
+          "displayAmount": "12,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.5,
+          "currency": "EUR",
+          "displayAmount": "3,50 €"
+         },
+         "percentage": 27
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6ZLTGF3",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6ZLTGF3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31NzsKIArrL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "YERIOK",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "YERIOK",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "YERIOK 4er Pack Mädchen Schlaghose Leggings Mädchenhosen Baumwolle für Alltag Tanz Set B 7-8 Jahre",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -752,6 +493,247 @@ HTTP 200
      "listings": [
       {
        "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.5,
+         "currency": "EUR",
+         "displayAmount": "2,50 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.0,
+          "currency": "EUR",
+          "displayAmount": "23,00 €"
+         },
+         "percentage": 70
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F2MR4ZYG",
+    "detailPageURL": "https://www.amazon.de/dp/B0F2MR4ZYG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 495,
+       "url": "https://m.media-amazon.com/images/I/41fEAuLdKTL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Sky Trails",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PLAYMOBIL",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Sky Trails | Starter Kit | Konstruktionsspielzeug für fantasievolle Strecken & Abenteuer | Baue Deine eigene Welt Kinder ab 7 Jahren | 71969",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 15,
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 28.95,
+         "currency": "EUR",
+         "displayAmount": "28,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.99,
+          "currency": "EUR",
+          "displayAmount": "79,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 51.04,
+          "currency": "EUR",
+          "displayAmount": "51,04 €"
+         },
+         "percentage": 64
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07SVH7D2T",
+    "detailPageURL": "https://www.amazon.de/dp/B07SVH7D2T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51UVp2jObxL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HUDORA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "HUDORA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HUDORA Inline Skates Comfort - Inliner für Kinder & Jugendliche in versch. Größen - Roller Skates bis zu 6 Größen in Weite & Länge verstellbar - atmungsaktive Freizeit Inline Skates",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 20,
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 48.31,
+         "currency": "EUR",
+         "displayAmount": "48,31 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.95,
+          "currency": "EUR",
+          "displayAmount": "99,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 51.64,
+          "currency": "EUR",
+          "displayAmount": "51,64 €"
+         },
+         "percentage": 52
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09YMXHBPP",
+    "detailPageURL": "https://www.amazon.de/dp/B09YMXHBPP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51on31ZhJ1L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tuiste",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tuiste",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tuiste Handtücher Set Rosa |%100 Baumwolle Handtuch Set 8 Teilig | 2X Badetücher (70x140), 4X Handtücher (50x90), 2X Gästetücher (30x50) | Weich und Saugstark | Farbe : Rosa",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-13T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 21.49,
+         "currency": "EUR",
+         "displayAmount": "21,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 43.99,
+          "currency": "EUR",
+          "displayAmount": "43,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 22.5,
+          "currency": "EUR",
+          "displayAmount": "22,50 €"
+         },
+         "percentage": 51
+        }
+       },
        "violatesMAP": false
       }
      ]
