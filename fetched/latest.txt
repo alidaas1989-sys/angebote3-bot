@@ -8,85 +8,17 @@ HTTP 200
   {
    "code": "ItemNotAccessible",
    "message": "The ItemId B08G8K22L9 is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B008TLGIA8 is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0FCRWPSGR is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
-  "items": [
-   {
-    "asin": "B0CRZ3KLF6",
-    "detailPageURL": "https://www.amazon.de/dp/B0CRZ3KLF6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31cP9BW-AGL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "YouShow",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "YouShow",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "YouShow Boxershorts Herren 6er Pack Baumwolle Unterhosen Männer Stretch | 95% Baumwolle, weich und hautfreundlich, elastischer Bund, kein Hochrollen am Bein, etikettloses Design",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.99,
-         "currency": "EUR",
-         "displayAmount": "14,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 2.5,
-         "currency": "EUR",
-         "displayAmount": "2,50 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 47.99,
-          "currency": "EUR",
-          "displayAmount": "47,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 33.0,
-          "currency": "EUR",
-          "displayAmount": "33,00 €"
-         },
-         "percentage": 69
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   }
-  ]
+  "items": []
  }
 }
