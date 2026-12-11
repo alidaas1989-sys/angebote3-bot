@@ -3,19 +3,19 @@ HTTP 200
  "errors": [
   {
    "code": "ItemNotAccessible",
-   "message": "The ItemId B008TLGIA8 is not accessible through the Product Advertising API."
+   "message": "The ItemId B0FCRWPSGR is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B008WK1R7U",
-    "detailPageURL": "https://www.amazon.de/dp/B008WK1R7U?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HJBR1W49",
+    "detailPageURL": "https://www.amazon.de/dp/B0HJBR1W49?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31fPQojaesL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41i5MZZZyoL._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,18 +23,88 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bosch",
+       "displayValue": "AOKBON",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bosch",
+       "displayValue": "AOKBON",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Bosch Handrührgerät, 2 Rührbesen, 2 Knethaken, Edelstahl, spülmaschinenfest, Pürierstab, Mixbecher, 5 Stufen plus Turbostufe, 450 W, weiß, ErgoMixx MFQ36440",
+      "displayValue": "Stabmixer Set 6 in 1 1200W Elektrischer Pürierstab Edelstahl Hand Blender | Turbo-Taste, mehrstufige Geschwindigkeitsregelung. Inkl. Lebensmittelhacker, Schneebesen, 600ml-Becher. Ideal für Babynahrung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.39,
+         "currency": "EUR",
+         "displayAmount": "26,39 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.6,
+          "currency": "EUR",
+          "displayAmount": "6,60 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07QRS5VPR",
+    "detailPageURL": "https://www.amazon.de/dp/B07QRS5VPR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51XYpUtBPKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "APPS2Car",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Wiiki-Tech",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "APPS2Car Handyhalterung Auto, 360° Saugnapf Windschutzscheibe & Armaturenbrett Handy Halter für Auto, Universale KFZ Handy Halterung PKW Kompatibel mit iPhone, Samsung & Anderen Smartphones (4.7-6.8\")",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -51,24 +121,349 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 32.99,
+         "amount": 9.99,
          "currency": "EUR",
-         "displayAmount": "32,99 €"
+         "displayAmount": "9,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 49.99,
+          "amount": 12.99,
           "currency": "EUR",
-          "displayAmount": "49,99 €"
+          "displayAmount": "12,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.0,
+          "currency": "EUR",
+          "displayAmount": "3,00 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B005A3XAEA",
+    "detailPageURL": "https://www.amazon.de/dp/B005A3XAEA?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/413NKnqwQ6L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ARKA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ARKA Biotechnologie GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Starterbakterien Aquarium 473 ml - Nite-Out II für Neustart Wasserwechsel | für schnellen Fischbesatz, gegen Ammonium und Nitrit, nach Wasserbehandlungsmitteln, Einfahrphase, Süß- und Meerwasser",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.9,
+          "currency": "EUR",
+          "displayAmount": "16,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 17.0,
+          "amount": 7.41,
           "currency": "EUR",
-          "displayAmount": "17,00 €"
+          "displayAmount": "7,41 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 8.54,
+         "currency": "EUR",
+         "displayAmount": "8,54 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.9,
+          "currency": "EUR",
+          "displayAmount": "16,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.36,
+          "currency": "EUR",
+          "displayAmount": "8,36 €"
+         },
+         "percentage": 49
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C1ZMGKQF",
+    "detailPageURL": "https://www.amazon.de/dp/B0C1ZMGKQF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/411kNNN6QQL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "AYAT PERFUMES",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "AYAT PERFUMES",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ayat Perfumes Jumrah Eau de Parfum 100 ml – Unisex Parfum für Damen und Herren – Orientalischer Würziger und Süßer Duft aus Dubai – Zimt, Datteln, Praline, Vanille und Myrrhe",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.75,
+         "currency": "EUR",
+         "displayAmount": "18,75 €"
+        },
+        "pricePerUnit": {
+         "amount": 187.5,
+         "currency": "EUR",
+         "displayAmount": "187,50 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.5,
+          "currency": "EUR",
+          "displayAmount": "24,50 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.75,
+          "currency": "EUR",
+          "displayAmount": "5,75 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6WRZD93",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6WRZD93?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51ofqTIPx-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "AZDYJL",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "SHANTOU CHENGHAI ZHENCHENG PLASTIC TOYS FACTORY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ferngesteuertes Auto ab 3 4 5 6 7 8 9+ Jahren,1:16 RC Scorpion Auto,25KM/H | Motorengeräusche und Rauch,höhere Geschwindigkeit nach der Transformation,Spielzeug Geschenke ab 3 4 5 6 7 8 9 10+ Jahren",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.94,
+         "currency": "EUR",
+         "displayAmount": "19,94 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 26.99,
+          "currency": "EUR",
+          "displayAmount": "26,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.05,
+          "currency": "EUR",
+          "displayAmount": "7,05 €"
+         },
+         "percentage": 26
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07HGMZMB1",
+    "detailPageURL": "https://www.amazon.de/dp/B07HGMZMB1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41RMmhJ8MwL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Aigostar",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Aigostar",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Aigostar Ionen Föhn 2400W, Profi-Haartrockner mit Diffusor für Locken | Schnelles Trocknen, Kaltluft-Taste, Überhitzungsschutz, 3 Heizstufen & 2 Gebläsestufen, für Zuhause & Styling",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.56,
+         "currency": "EUR",
+         "displayAmount": "18,56 €"
+        },
+        "pricePerUnit": {
+         "amount": 18.56,
+         "currency": "EUR",
+         "displayAmount": "18,56 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.99,
+          "currency": "EUR",
+          "displayAmount": "27,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.43,
+          "currency": "EUR",
+          "displayAmount": "9,43 €"
          },
          "percentage": 34
         }
@@ -79,13 +474,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B00YSBV7FO",
-    "detailPageURL": "https://www.amazon.de/dp/B00YSBV7FO?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08Y8X5PSV",
+    "detailPageURL": "https://www.amazon.de/dp/B08Y8X5PSV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31wG3qb6miL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51sImifxLvL._SL500_.jpg",
        "width": 500
       }
      }
@@ -93,18 +488,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Forte",
+       "displayValue": "Air Wick",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Forte",
+       "displayValue": "RB Hygiene Home Deutschland GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Forte Alice Springs Schuhschrank 100 110, moderner Flurschrank mit 6 Türen und 15 Einlegeböden, Holzwerkstoff, Artisan Eiche Holzdekor, 109,2 cm breit x 191,9 cm hoch x 34,9 cm tief",
+      "displayValue": "Air Wick Duftstecker – Starter Set mit 3x Nachfüller – Raumduft Sommervergnügen Flieder – 1x Gerät und 3 x 20 ml Öl",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -115,32 +510,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 194.99,
+         "amount": 9.74,
          "currency": "EUR",
-         "displayAmount": "194,99 €"
+         "displayAmount": "9,74 €"
+        },
+        "pricePerUnit": {
+         "amount": 170.88,
+         "currency": "EUR",
+         "displayAmount": "170,88 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 304.0,
+          "amount": 12.99,
           "currency": "EUR",
-          "displayAmount": "304,00 €"
+          "displayAmount": "12,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 109.01,
+          "amount": 3.25,
           "currency": "EUR",
-          "displayAmount": "109,01 €"
+          "displayAmount": "3,25 €"
          },
-         "percentage": 36
+         "percentage": 25
         }
        },
        "violatesMAP": false
@@ -149,13 +549,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0DCG2F6VJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0DCG2F6VJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08NWSH1YX",
+    "detailPageURL": "https://www.amazon.de/dp/B08NWSH1YX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/414ufXWhzeL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41XJDFa+VBL._SL500_.jpg",
        "width": 500
       }
      }
@@ -163,18 +563,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bosch",
+       "displayValue": "Aisprts",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bosch",
+       "displayValue": "Aisprts",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Bosch Staubsauger mit Beutel, Serie 8, 700W, BGL8XPER, Blau | Ideal für Allergiker, Hygiene-Filter, XXL-Polsterdüse, XXL-Fugendüse, langes Kabel, 10 Jahre Motorgarantie, leise",
+      "displayValue": "Aisprts Stuhlhussen 4er Set Stretch Stuhlhussen für Esszimmerstühle, Abnehmbarer Waschbarer Stühle Schutz Dekoration Stuhlbezug für Haus, Küche, Hotel, Restaurant, Bankett, Hochzeit, Party",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -185,166 +585,20 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 189.0,
+         "amount": 11.87,
          "currency": "EUR",
-         "displayAmount": "189,00 €"
+         "displayAmount": "11,87 €"
         },
-        "savingBasis": {
-         "money": {
-          "amount": 349.0,
-          "currency": "EUR",
-          "displayAmount": "349,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 160.0,
-          "currency": "EUR",
-          "displayAmount": "160,00 €"
-         },
-         "percentage": 46
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 175.77,
+        "pricePerUnit": {
+         "amount": 2.97,
          "currency": "EUR",
-         "displayAmount": "175,77 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F45BLD1H",
-    "detailPageURL": "https://www.amazon.de/dp/B0F45BLD1H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41GcaoKbGzL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Xiaomi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "XIAOMI",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Xiaomi TV F Pro 75 (190 cm), 4K UHD QLED, Smart TV, Fire OS8, HDR10+, MEMC | Triple Tuner DVB-C/S/S2/T/T2, 60Hz with 120Hz Game Boost Mode, Voice Control with Alexa, 2GB + 32GB",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 469.0,
-         "currency": "EUR",
-         "displayAmount": "469,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 549.0,
-          "currency": "EUR",
-          "displayAmount": "549,00 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 80.0,
-          "currency": "EUR",
-          "displayAmount": "80,00 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FD34T1NB",
-    "detailPageURL": "https://www.amazon.de/dp/B0FD34T1NB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51JcXM+G7vL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "A-LuGei",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "A-LuGei",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "A-LuGei 【𝟮𝟴 𝗦𝘁ü𝗰𝗸𝗲】 Schubladen Make up Organizer für Schreibtisch | 【𝗠𝗶𝗹𝗶𝘁ä𝗿𝗾𝘂𝗮𝗹𝗶𝘁ä𝘁】 Organizer Badezimmer Organizer Ordnungssystem Einsetzbar für Kosmetik, Küchen, Makeup, Büro",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-19T22:59:59Z",
-        "startTime": "2026-12-05T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.85,
-         "currency": "EUR",
-         "displayAmount": "12,85 €"
+         "displayAmount": "2,97 € / Stück"
         },
         "savingBasis": {
          "money": {
@@ -357,11 +611,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 7.14,
+          "amount": 8.12,
           "currency": "EUR",
-          "displayAmount": "7,14 €"
+          "displayAmount": "8,12 €"
          },
-         "percentage": 36
+         "percentage": 41
         }
        },
        "violatesMAP": false
@@ -370,13 +624,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FKB96TPK",
-    "detailPageURL": "https://www.amazon.de/dp/B0FKB96TPK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H45BNTWY",
+    "detailPageURL": "https://www.amazon.de/dp/B0H45BNTWY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/415iTwdaPHL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41z2qYm+-iL._SL500_.jpg",
        "width": 500
       }
      }
@@ -384,18 +638,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "AAOBOSI",
+       "displayValue": "Akitas",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "AAOBOSI",
+       "displayValue": "Akitas",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "AAOBOSI 3-in-1 Fleischwolf Elektrisch [2800W max] für Hausgebrauch | Mit Wurstfüller & Kubbe-Kit – 3 Edelstahlscheiben + 2 Klingen für frisches Hack & vielseitige Hausmannskost",
+      "displayValue": "Akitas V9 3-in-1 Akku-Staubsauger für Hartböden und Teppiche | LED-Display, Anti-Haarverwicklungs-Bodendüse, 1-Liter-Staubbehälter mit Entleerung per Knopfdruck, Wandhalterung zum Laden",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -406,21 +660,21 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
+        "endTime": "2026-12-20T22:45:00Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 69.99,
+         "amount": 75.99,
          "currency": "EUR",
-         "displayAmount": "69,99 €"
+         "displayAmount": "75,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 93.99,
+          "amount": 99.99,
           "currency": "EUR",
-          "displayAmount": "93,99 €"
+          "displayAmount": "99,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
@@ -431,217 +685,7 @@ HTTP 200
           "currency": "EUR",
           "displayAmount": "24,00 €"
          },
-         "percentage": 26
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09C35M97K",
-    "detailPageURL": "https://www.amazon.de/dp/B09C35M97K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51osohw+1gL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "AOEH",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "AOEH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "AOEH Lange Wandleuchte Villa Wandleuchte Schwarze Wasserdicht Ip65 Aluminium Acryl Außen LED Wandleuchte für Gärten, Terrassen,Schlafzimmer Wohnzimmer Innen wandleuchte,30cm/12w,Warm light",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.99,
-         "currency": "EUR",
-         "displayAmount": "19,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 42.99,
-          "currency": "EUR",
-          "displayAmount": "42,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 23.0,
-          "currency": "EUR",
-          "displayAmount": "23,00 €"
-         },
-         "percentage": 54
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09C36G3SQ",
-    "detailPageURL": "https://www.amazon.de/dp/B09C36G3SQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41gAyUxIQNL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "AOEH",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "AOEH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Lange Villa Wandleuchte Schwarz Wasserdicht IP65 Aluminium Acryl Außen LED für Gärten, Terrassen, Schlafzimmer, Wohnzimmer Innen, 80cm/25w, Warm Light",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 45.99,
-         "currency": "EUR",
-         "displayAmount": "45,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 79.99,
-          "currency": "EUR",
-          "displayAmount": "79,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 34.0,
-          "currency": "EUR",
-          "displayAmount": "34,00 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09GK2BYQX",
-    "detailPageURL": "https://www.amazon.de/dp/B09GK2BYQX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51Z4OVpoPTL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "AOEH",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "AOEH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "AOEH LED Kinder Deckenlampe Stern Mond Deckenleuchte Für Kinder Acryl Lampenschirm Stufenloses Dimmen mit Fernbedienung Ultradünn 6Cm Schlafzimmer Decke Kindergarten Beleuchtung-D40cm,40W,Blau",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 45.05,
-         "currency": "EUR",
-         "displayAmount": "45,05 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 69.99,
-          "currency": "EUR",
-          "displayAmount": "69,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 24.94,
-          "currency": "EUR",
-          "displayAmount": "24,94 €"
-         },
-         "percentage": 36
+         "percentage": 24
         }
        },
        "violatesMAP": false
