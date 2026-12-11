@@ -3,13 +3,78 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0F5Q6D34Z",
-    "detailPageURL": "https://www.amazon.de/dp/B0F5Q6D34Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09Z9G7YWX",
+    "detailPageURL": "https://www.amazon.de/dp/B09Z9G7YWX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31ia+iVm1+L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51eRsJIIJ8L._SL500_.jpg",
+       "width": 356
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JACKETOWN",
+       "label": "Brand",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JACKETOWN Jungen Sweatjacke Gefüttert Kinder Hoodie Sweatshirt Kapuzenpullover Fleecejacke mit Kapuze Langarm Warme Winterjacke Classic Pullover mit Reißverschluss(Schwarz Grau-XL)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.54,
+         "currency": "EUR",
+         "displayAmount": "19,54 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 38.39,
+          "currency": "EUR",
+          "displayAmount": "38,39 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 18.85,
+          "currency": "EUR",
+          "displayAmount": "18,85 €"
+         },
+         "percentage": 49
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GY6HX61F",
+    "detailPageURL": "https://www.amazon.de/dp/B0GY6HX61F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51c3v6emZsL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,135 +82,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Amazon Essentials",
+       "displayValue": "Mishansha",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Amazon Essentials",
+       "displayValue": "Mishansha",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Amazon Essentials Unterhemd Herren Slim Fit Unterhemden mit Rundhalsausschnitt, 6er Pack, Schwarz/Grau Heide, M",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "percentClaimed": 5,
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.86,
-         "currency": "EUR",
-         "displayAmount": "12,86 €"
-        },
-        "pricePerUnit": {
-         "amount": 2.14,
-         "currency": "EUR",
-         "displayAmount": "2,14 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 15.14,
-          "currency": "EUR",
-          "displayAmount": "15,14 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 2.28,
-          "currency": "EUR",
-          "displayAmount": "2,28 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "percentClaimed": 5,
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 12.22,
-         "currency": "EUR",
-         "displayAmount": "12,22 €"
-        },
-        "pricePerUnit": {
-         "amount": 2.04,
-         "currency": "EUR",
-         "displayAmount": "2,04 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 15.14,
-          "currency": "EUR",
-          "displayAmount": "15,14 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 2.92,
-          "currency": "EUR",
-          "displayAmount": "2,92 €"
-         },
-         "percentage": 19
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CFDXGPK3",
-    "detailPageURL": "https://www.amazon.de/dp/B0CFDXGPK3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51p3zDhRYZL._SL500_.jpg",
-       "width": 400
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "FURTALK",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "FURTALK",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "FURTALK Scarf Winterschal Damen Warm Kariert Tuch mit Fransen - Beige | 200x65 XXL Schal Damen Winter, Anti-Pilling, Kuschelschal & Kratzfrei, Weihnachtsgeschenke, Nikolaus Geschenke für Frauen",
+      "displayValue": "Mishansha Damen Winterstiefel Warm Gefüttert Stiefel Helles Camel 38 EU",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -159,405 +107,6 @@ HTTP 200
         "endTime": "2026-12-20T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.99,
-         "currency": "EUR",
-         "displayAmount": "12,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 18.99,
-          "currency": "EUR",
-          "displayAmount": "18,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.0,
-          "currency": "EUR",
-          "displayAmount": "6,00 €"
-         },
-         "percentage": 32
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B085H17MMS",
-    "detailPageURL": "https://www.amazon.de/dp/B085H17MMS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31qMFEyXBhL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JACK & JONES",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bestseller A/S",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JACK & JONES JPSTMARCO JJDAVE 2PK MP NOOS",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 29.99,
-         "currency": "EUR",
-         "displayAmount": "29,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 15.0,
-         "currency": "EUR",
-         "displayAmount": "15,00 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 54.99,
-          "currency": "EUR",
-          "displayAmount": "54,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 25.0,
-          "currency": "EUR",
-          "displayAmount": "25,00 €"
-         },
-         "percentage": 45
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0C36M2FN2",
-    "detailPageURL": "https://www.amazon.de/dp/B0C36M2FN2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/3140PA2q8uL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JACK & JONES",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bestseller A/S",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Jprblaparker Shirt L/S Noos",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.69,
-         "currency": "EUR",
-         "displayAmount": "9,69 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.99,
-          "currency": "EUR",
-          "displayAmount": "49,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 40.3,
-          "currency": "EUR",
-          "displayAmount": "40,30 €"
-         },
-         "percentage": 81
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CQM3RCZB",
-    "detailPageURL": "https://www.amazon.de/dp/B0CQM3RCZB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21SrGLY-J5L._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JACK & JONES",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bestseller A/S",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JACK & JONES Jjejaxon Jersey Trouser",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.73,
-         "currency": "EUR",
-         "displayAmount": "7,73 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.99,
-          "currency": "EUR",
-          "displayAmount": "39,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 32.26,
-          "currency": "EUR",
-          "displayAmount": "32,26 €"
-         },
-         "percentage": 81
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FV8YFF9W",
-    "detailPageURL": "https://www.amazon.de/dp/B0FV8YFF9W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/218QpladAqL._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JACK & JONES",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bestseller A/S",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JACK & JONES Jorriviera Tee Ss Cn 3Pk Mp FST Jnr",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.34,
-         "currency": "EUR",
-         "displayAmount": "9,34 €"
-        },
-        "pricePerUnit": {
-         "amount": 3.11,
-         "currency": "EUR",
-         "displayAmount": "3,11 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 10.12,
-          "currency": "EUR",
-          "displayAmount": "10,12 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 0.78,
-          "currency": "EUR",
-          "displayAmount": "0,78 €"
-         },
-         "percentage": 8
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08QW8RJ21",
-    "detailPageURL": "https://www.amazon.de/dp/B08QW8RJ21?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Wkd9IAQML._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JACK & JONES",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bestseller A/S",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JACK & JONES Herren JJENOA Tee SS Crew Neck 5PK MP T-Shirt, Detail:2 White-1 Black-1 Navy-1Forest, S",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 18.0,
-         "currency": "EUR",
-         "displayAmount": "18,00 €"
-        },
-        "pricePerUnit": {
-         "amount": 3.6,
-         "currency": "EUR",
-         "displayAmount": "3,60 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 59.99,
-          "currency": "EUR",
-          "displayAmount": "59,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 41.99,
-          "currency": "EUR",
-          "displayAmount": "41,99 €"
-         },
-         "percentage": 70
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07YZRGP9L",
-    "detailPageURL": "https://www.amazon.de/dp/B07YZRGP9L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31XeG40z6AL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JACK & JONES",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Jack & Jones NOS",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JACK & JONES Herren Jjiliam Jjoriginal Agi 004 Noos Skinny Jeans, Blue Denim, 33W / 34L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
        "isBuyBoxWinner": true,
        "price": {
         "money": {
@@ -567,18 +116,438 @@ HTTP 200
         },
         "savingBasis": {
          "money": {
-          "amount": 39.99,
+          "amount": 29.99,
           "currency": "EUR",
-          "displayAmount": "39,99 €"
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01AGKZPOO",
+    "detailPageURL": "https://www.amazon.de/dp/B01AGKZPOO?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51ouLetZM-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Arebos",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Arebos Gmbh",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Arebos Dampfentsafter Edelstahl Induktion | 7,5 L Fruchtkorb mit Glasdeckel | für alle Herdarten geeignet auch Induktion | Induktionsdampfentsafter",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 37.91,
+         "currency": "EUR",
+         "displayAmount": "37,91 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.9,
+          "currency": "EUR",
+          "displayAmount": "49,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 20.0,
+          "amount": 11.99,
           "currency": "EUR",
-          "displayAmount": "20,00 €"
+          "displayAmount": "11,99 €"
+         },
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H4MDJ4JR",
+    "detailPageURL": "https://www.amazon.de/dp/B0H4MDJ4JR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31ynzRRaAlL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ateroll",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Ateroll",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ateroll Akku Staubsauger Kabellos, 75KPA/650W/70Min, Selbststehend, 1,2L | Cordless Vacuum Cleaner with Display, Anti-Tangle Brush, self-Standing, 12-Layer Filtration",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 69.99,
+         "currency": "EUR",
+         "displayAmount": "69,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 103.8,
+          "currency": "EUR",
+          "displayAmount": "103,80 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 33.81,
+          "currency": "EUR",
+          "displayAmount": "33,81 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BMMBJHDH",
+    "detailPageURL": "https://www.amazon.de/dp/B0BMMBJHDH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/61pcAxV6FAL._SL500_.jpg",
+       "width": 333
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BEIBYE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BEIBYE",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BEIBYE Zwillingsrollen 2066 Hartschale Trolley Koffer Reisekoffer Gepäck M-L-XL-Set (Dunkelgreen, M)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 28.41,
+         "currency": "EUR",
+         "displayAmount": "28,41 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.9,
+          "currency": "EUR",
+          "displayAmount": "39,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.49,
+          "currency": "EUR",
+          "displayAmount": "11,49 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CFVWX219",
+    "detailPageURL": "https://www.amazon.de/dp/B0CFVWX219?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41wxqPqHgbL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BOSS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BOSS",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BOSS Analog Quarzuhr für Herren Kollektion Candor mit Edelstahlarmband",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 129.27,
+         "currency": "EUR",
+         "displayAmount": "129,27 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 249.0,
+          "currency": "EUR",
+          "displayAmount": "249,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 119.73,
+          "currency": "EUR",
+          "displayAmount": "119,73 €"
+         },
+         "percentage": 48
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B088Q65R1M",
+    "detailPageURL": "https://www.amazon.de/dp/B088Q65R1M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/319LGTIhWVL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BRA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Isogona",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BRA Allure | 6-Liter-Schnellkochtopf, Edelstahl 18/10 | 2 Kochprogrammen und Öffnungssperrsystem, alle Herdarten geeignet",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 50.89,
+         "currency": "EUR",
+         "displayAmount": "50,89 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 75.99,
+          "currency": "EUR",
+          "displayAmount": "75,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 25.1,
+          "currency": "EUR",
+          "displayAmount": "25,10 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B092TNMFYB",
+    "detailPageURL": "https://www.amazon.de/dp/B092TNMFYB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31tfwZ-SfyL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Belkin",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Belkin Components",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Belkin BoostCharge 10000mAh Power Bank mit USB C und USB A Ports – Blau | 10K Powerbank, bis zu 3 Geräte Laden (1x USB-C, 2x USB-A), 15W Akkupack, LED-Anzeige, Hergestellt mit Recyceltem Kunststoff",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
          },
          "percentage": 50
         }
@@ -589,77 +558,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FWKTPRLW",
-    "detailPageURL": "https://www.amazon.de/dp/B0FWKTPRLW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FP24D5ZN",
+    "detailPageURL": "https://www.amazon.de/dp/B0FP24D5ZN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31rdd8J232L._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JACK & JONES",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bestseller A/S",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JACK & JONES Jjearchive Twill Overshirt Ls Noos",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 22.02,
-         "currency": "EUR",
-         "displayAmount": "22,02 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.99,
-          "currency": "EUR",
-          "displayAmount": "39,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 17.97,
-          "currency": "EUR",
-          "displayAmount": "17,97 €"
-         },
-         "percentage": 45
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BBMPBXBY",
-    "detailPageURL": "https://www.amazon.de/dp/B0BBMPBXBY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 435,
-       "url": "https://m.media-amazon.com/images/I/313-pc0MljL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/512FFb6pKvL._SL500_.jpg",
        "width": 500
       }
      }
@@ -667,18 +572,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Oxmox",
+       "displayValue": "Bestier",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "oxmox",
+       "displayValue": "Bestier",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Oxmox Leder Geldbörse Leather RFID Protect Querscheinbörse Lizard Embossed Black schwarz",
+      "displayValue": "Bestier TV-Schrank für 65-Zoll-Fernseher, Gaming-LED-Entertainment-Center mit glänzendem, geriffeltem Standfuß für PS5, Xbox und TV-Konsole mit verstellbaren Glasböden, Eiche Natur",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -695,28 +600,143 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.77,
+         "amount": 75.99,
          "currency": "EUR",
-         "displayAmount": "12,77 €"
+         "displayAmount": "75,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.77,
+          "amount": 109.99,
           "currency": "EUR",
-          "displayAmount": "29,77 €"
+          "displayAmount": "109,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 17.0,
+          "amount": 34.0,
           "currency": "EUR",
-          "displayAmount": "17,00 €"
+          "displayAmount": "34,00 €"
          },
-         "percentage": 57
+         "percentage": 31
         }
        },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F1MV2X5K",
+    "detailPageURL": "https://www.amazon.de/dp/B0F1MV2X5K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41V6VneQUgL._SL500_.jpg",
+       "width": 338
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bloom Naturals Beauty Supplements",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Supplement Hub GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vitamin D3 K2 hochdosiert – 120 Tabletten – 5000 IE D3 + 200 µg K2 | 99,7+% All-Trans K2-MK7 – abgefüllt in Deutschland, laborgeprüft",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.45,
+         "currency": "EUR",
+         "displayAmount": "8,45 €"
+        },
+        "pricePerUnit": {
+         "amount": 352.08,
+         "currency": "EUR",
+         "displayAmount": "352,08 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.95,
+          "currency": "EUR",
+          "displayAmount": "12,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.5,
+          "currency": "EUR",
+          "displayAmount": "4,50 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 7.6,
+         "currency": "EUR",
+         "displayAmount": "7,60 €"
+        },
+        "pricePerUnit": {
+         "amount": 316.67,
+         "currency": "EUR",
+         "displayAmount": "316,67 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.95,
+          "currency": "EUR",
+          "displayAmount": "12,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.35,
+          "currency": "EUR",
+          "displayAmount": "5,35 €"
+         },
+         "percentage": 41
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
