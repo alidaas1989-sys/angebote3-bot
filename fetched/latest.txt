@@ -1,15 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B008TLGIA8 is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0F5GV7BSQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0F5GV7BSQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B008WK1R7U",
+    "detailPageURL": "https://www.amazon.de/dp/B008WK1R7U?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41bTEQE4FgL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31fPQojaesL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PHILIPS",
+       "displayValue": "Bosch",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Philips",
+       "displayValue": "Bosch",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Philips Epilierer Series 2000, kabelgebundener Epilierer, Haarentfernungsgerät, Modell BRE229/00, Schwarz",
+      "displayValue": "Bosch Handrührgerät, 2 Rührbesen, 2 Knethaken, Edelstahl, spülmaschinenfest, Pürierstab, Mixbecher, 5 Stufen plus Turbostufe, 450 W, weiß, ErgoMixx MFQ36440",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,165 +45,15 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 24.99,
+         "amount": 32.99,
          "currency": "EUR",
-         "displayAmount": "24,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 29.99,
-          "currency": "EUR",
-          "displayAmount": "29,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.0,
-          "currency": "EUR",
-          "displayAmount": "5,00 €"
-         },
-         "percentage": 17
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BWFNBJ7C",
-    "detailPageURL": "https://www.amazon.de/dp/B0BWFNBJ7C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41iA3Bz-r6L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips Consumer Lifestyle B.V.",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Philips Avent Natural Response Babyflasche mit 260 ml mit Saugern für mittleren Nahrungsfluss (Durchflussrate 3), 3er-Pack, SCY903/03",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 13.99,
-         "currency": "EUR",
-         "displayAmount": "13,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 4.66,
-         "currency": "EUR",
-         "displayAmount": "4,66 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 26.99,
-          "currency": "EUR",
-          "displayAmount": "26,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 13.0,
-          "currency": "EUR",
-          "displayAmount": "13,00 €"
-         },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BWFLPZ5G",
-    "detailPageURL": "https://www.amazon.de/dp/B0BWFLPZ5G?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41aQtvIA5OL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips Consumer Lifestyle B.V.",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Philips AVENT Babyflaschen Natural Response, Geschenkset für Neugeborene – 4 Babyflaschen, ultra soft Schnuller und Flaschenbürste, Babys von 0–12 Monaten und älter (Modell SCD838/11)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 24.99,
-         "currency": "EUR",
-         "displayAmount": "24,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 24.99,
-         "currency": "EUR",
-         "displayAmount": "24,99 € / Stück"
+         "displayAmount": "32,99 €"
         },
         "savingBasis": {
          "money": {
@@ -210,11 +66,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 25.0,
+          "amount": 17.0,
           "currency": "EUR",
-          "displayAmount": "25,00 €"
+          "displayAmount": "17,00 €"
          },
-         "percentage": 50
+         "percentage": 34
         }
        },
        "violatesMAP": false
@@ -223,13 +79,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CHMPJB3Y",
-    "detailPageURL": "https://www.amazon.de/dp/B0CHMPJB3Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B00YSBV7FO",
+    "detailPageURL": "https://www.amazon.de/dp/B00YSBV7FO?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51RTj4iTloL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31wG3qb6miL._SL500_.jpg",
        "width": 500
       }
      }
@@ -237,18 +93,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PHILIPS",
+       "displayValue": "Forte",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Philips Consumer Lifestyle B.V.",
+       "displayValue": "Forte",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "PHILIPS Shaver Series 3000 – Elektrischer Rasierer für Herren: Nass- & Trockenrasur, mit SkinProtect-Technologie, in Anthrazit, mit ausklappbarem Bartschneider, kabellos (S3145/00)",
+      "displayValue": "Forte Alice Springs Schuhschrank 100 110, moderner Flurschrank mit 6 Türen und 15 Einlegeböden, Holzwerkstoff, Artisan Eiche Holzdekor, 109,2 cm breit x 191,9 cm hoch x 34,9 cm tief",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -259,32 +115,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 49.99,
+         "amount": 194.99,
          "currency": "EUR",
-         "displayAmount": "49,99 €"
+         "displayAmount": "194,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 69.99,
+          "amount": 304.0,
           "currency": "EUR",
-          "displayAmount": "69,99 €"
+          "displayAmount": "304,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 20.0,
+          "amount": 109.01,
           "currency": "EUR",
-          "displayAmount": "20,00 €"
+          "displayAmount": "109,01 €"
          },
-         "percentage": 29
+         "percentage": 36
         }
        },
        "violatesMAP": false
@@ -293,13 +149,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FHQT4B6M",
-    "detailPageURL": "https://www.amazon.de/dp/B0FHQT4B6M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DCG2F6VJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0DCG2F6VJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41j5xPeadUL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/414ufXWhzeL._SL500_.jpg",
        "width": 500
       }
      }
@@ -307,18 +163,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Russell Hobbs",
+       "displayValue": "Bosch",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Russell Hobbs Deutschland GmbH",
+       "displayValue": "Bosch",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Russell Hobbs Stabmixer 3-in-1, Rot, 600 ml, Mit Mixbecher, 27142-56 | Vielseitiger Küchenhelfer, 2 Geschwindigkeitsstufen Plus Impulsfunktion, Abnehmbarer Edelstahlaufsatz",
+      "displayValue": "Bosch Staubsauger mit Beutel, Serie 8, 700W, BGL8XPER, Blau | Ideal für Allergiker, Hygiene-Filter, XXL-Polsterdüse, XXL-Fugendüse, langes Kabel, 10 Jahre Motorgarantie, leise",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -335,96 +191,37 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 20.99,
+         "amount": 189.0,
          "currency": "EUR",
-         "displayAmount": "20,99 €"
+         "displayAmount": "189,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.99,
+          "amount": 349.0,
           "currency": "EUR",
-          "displayAmount": "39,99 €"
+          "displayAmount": "349,00 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 19.0,
+          "amount": 160.0,
           "currency": "EUR",
-          "displayAmount": "19,00 €"
+          "displayAmount": "160,00 €"
          },
-         "percentage": 48
+         "percentage": 46
         }
        },
        "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FK28L18S",
-    "detailPageURL": "https://www.amazon.de/dp/B0FK28L18S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51WJta6QcGL._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Litherday",
-       "label": "Brand",
-       "locale": "de_DE"
       },
-      "manufacturer": {
-       "displayValue": "Litherday",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Litherday Weihnachtspullover Herren Lustig Winter Weihnachtspulli Langarm | Rundhals Warmer Strickpullover für Weihnachten,Ugly Christmas Sweater mit Schneeflocken und Elchmuster",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
+       "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 9.99,
+         "amount": 175.77,
          "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 18.99,
-          "currency": "EUR",
-          "displayAmount": "18,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.0,
-          "currency": "EUR",
-          "displayAmount": "9,00 €"
-         },
-         "percentage": 47
+         "displayAmount": "175,77 €"
         }
        },
        "violatesMAP": false
@@ -433,13 +230,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H8858CMW",
-    "detailPageURL": "https://www.amazon.de/dp/B0H8858CMW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F45BLD1H",
+    "detailPageURL": "https://www.amazon.de/dp/B0F45BLD1H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41tpZSg1u6L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41GcaoKbGzL._SL500_.jpg",
        "width": 500
       }
      }
@@ -447,18 +244,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Crewhpo",
+       "displayValue": "Xiaomi",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Crewhpo",
+       "displayValue": "XIAOMI",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Crewhpo Herren Wollsocken Mittelhoch Gestreift für Herbst Winter 3 Paar | Gestreifte Wollsocken, Mittelhoher Schaft, Wärmendes Tragegefühl, Gerippte Struktur, für Herbst Winter, 3 Paar",
+      "displayValue": "Xiaomi TV F Pro 75 (190 cm), 4K UHD QLED, Smart TV, Fire OS8, HDR10+, MEMC | Triple Tuner DVB-C/S/S2/T/T2, 60Hz with 120Hz Game Boost Mode, Voice Control with Alexa, 2GB + 32GB",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -475,31 +272,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 5.99,
+         "amount": 469.0,
          "currency": "EUR",
-         "displayAmount": "5,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 2.0,
-         "currency": "EUR",
-         "displayAmount": "2,00 € / Stück"
+         "displayAmount": "469,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 9.99,
+          "amount": 549.0,
           "currency": "EUR",
-          "displayAmount": "9,99 €"
+          "displayAmount": "549,00 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 4.0,
+          "amount": 80.0,
           "currency": "EUR",
-          "displayAmount": "4,00 €"
+          "displayAmount": "80,00 €"
          },
-         "percentage": 40
+         "percentage": 15
         }
        },
        "violatesMAP": false
@@ -508,32 +300,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0HGLF444F",
-    "detailPageURL": "https://www.amazon.de/dp/B0HGLF444F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FD34T1NB",
+    "detailPageURL": "https://www.amazon.de/dp/B0FD34T1NB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41vLBZuhu9L._SL500_.jpg",
-       "width": 385
+       "url": "https://m.media-amazon.com/images/I/51JcXM+G7vL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bresdk",
+       "displayValue": "A-LuGei",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bresdk",
+       "displayValue": "A-LuGei",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Bresdk Norweger Pullover Damen Strickpullover Rundhals Langarm Weihnachten | Winterpullover Damen mit Fair Isle Muster Raglanärmeln geradem Schnitt Rippbündchen für Herbst Alltag und Weihnachtsfeier",
+      "displayValue": "A-LuGei 【𝟮𝟴 𝗦𝘁ü𝗰𝗸𝗲】 Schubladen Make up Organizer für Schreibtisch | 【𝗠𝗶𝗹𝗶𝘁ä𝗿𝗾𝘂𝗮𝗹𝗶𝘁ä𝘁】 Organizer Badezimmer Organizer Ordnungssystem Einsetzbar für Kosmetik, Küchen, Makeup, Büro",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -544,15 +336,15 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-19T22:59:59Z",
+        "startTime": "2026-12-05T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.99,
+         "amount": 12.85,
          "currency": "EUR",
-         "displayAmount": "9,99 €"
+         "displayAmount": "12,85 €"
         },
         "savingBasis": {
          "money": {
@@ -560,16 +352,16 @@ HTTP 200
           "currency": "EUR",
           "displayAmount": "19,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.0,
+          "amount": 7.14,
           "currency": "EUR",
-          "displayAmount": "10,00 €"
+          "displayAmount": "7,14 €"
          },
-         "percentage": 50
+         "percentage": 36
         }
        },
        "violatesMAP": false
@@ -578,13 +370,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GZ39C1C9",
-    "detailPageURL": "https://www.amazon.de/dp/B0GZ39C1C9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FKB96TPK",
+    "detailPageURL": "https://www.amazon.de/dp/B0FKB96TPK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41fQoTtwDFL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/415iTwdaPHL._SL500_.jpg",
        "width": 500
       }
      }
@@ -592,18 +384,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "iScooter",
+       "displayValue": "AAOBOSI",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "X Future GmbH",
+       "displayValue": "AAOBOSI",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "iScooter E Scooter mit Straßenzulassung für Erwachsene mit 16 * 3 Zoll Fat Winterreifen, 80km Reichweite ABE Faltbarer Elektroroller, Herausnehmbarer Akku, Stoßdämpfung, 150 kg Tragkraft",
+      "displayValue": "AAOBOSI 3-in-1 Fleischwolf Elektrisch [2800W max] für Hausgebrauch | Mit Wurstfüller & Kubbe-Kit – 3 Edelstahlscheiben + 2 Klingen für frisches Hack & vielseitige Hausmannskost",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -620,118 +412,236 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 499.99,
+         "amount": 69.99,
          "currency": "EUR",
-         "displayAmount": "499,99 €"
+         "displayAmount": "69,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 769.99,
+          "amount": 93.99,
           "currency": "EUR",
-          "displayAmount": "769,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 270.0,
-          "currency": "EUR",
-          "displayAmount": "270,00 €"
-         },
-         "percentage": 35
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 474.81,
-         "currency": "EUR",
-         "displayAmount": "474,81 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GTLD7MK2",
-    "detailPageURL": "https://www.amazon.de/dp/B0GTLD7MK2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/317rksWDg0L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "iScooter",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Shenzhen Xincheng Times Technology Co.,Ltd",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "iScooter Kinder E Scooter von 6-10 Jahren, 3 Einstellbare Hohe & bunten 7-farbigen Lichtern,10 Pfund Licht Leicht Kinder E Roller, 2 Geschwindigkeitsmodi (10/15 km/h), 40Min Fahrzeit bis zu 10km",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 106.67,
-         "currency": "EUR",
-         "displayAmount": "106,67 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 125.49,
-          "currency": "EUR",
-          "displayAmount": "125,49 €"
+          "displayAmount": "93,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 18.82,
+          "amount": 24.0,
           "currency": "EUR",
-          "displayAmount": "18,82 €"
+          "displayAmount": "24,00 €"
          },
-         "percentage": 15
+         "percentage": 26
         }
        },
        "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09C35M97K",
+    "detailPageURL": "https://www.amazon.de/dp/B09C35M97K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51osohw+1gL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "AOEH",
+       "label": "Brand",
+       "locale": "de_DE"
       },
+      "manufacturer": {
+       "displayValue": "AOEH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "AOEH Lange Wandleuchte Villa Wandleuchte Schwarze Wasserdicht Ip65 Aluminium Acryl Außen LED Wandleuchte für Gärten, Terrassen,Schlafzimmer Wohnzimmer Innen wandleuchte,30cm/12w,Warm light",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
       {
-       "isBuyBoxWinner": false,
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 100.27,
+         "amount": 19.99,
          "currency": "EUR",
-         "displayAmount": "100,27 €"
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 42.99,
+          "currency": "EUR",
+          "displayAmount": "42,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.0,
+          "currency": "EUR",
+          "displayAmount": "23,00 €"
+         },
+         "percentage": 54
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09C36G3SQ",
+    "detailPageURL": "https://www.amazon.de/dp/B09C36G3SQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41gAyUxIQNL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "AOEH",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "AOEH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Lange Villa Wandleuchte Schwarz Wasserdicht IP65 Aluminium Acryl Außen LED für Gärten, Terrassen, Schlafzimmer, Wohnzimmer Innen, 80cm/25w, Warm Light",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 45.99,
+         "currency": "EUR",
+         "displayAmount": "45,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.99,
+          "currency": "EUR",
+          "displayAmount": "79,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 34.0,
+          "currency": "EUR",
+          "displayAmount": "34,00 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09GK2BYQX",
+    "detailPageURL": "https://www.amazon.de/dp/B09GK2BYQX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51Z4OVpoPTL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "AOEH",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "AOEH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "AOEH LED Kinder Deckenlampe Stern Mond Deckenleuchte Für Kinder Acryl Lampenschirm Stufenloses Dimmen mit Fernbedienung Ultradünn 6Cm Schlafzimmer Decke Kindergarten Beleuchtung-D40cm,40W,Blau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 45.05,
+         "currency": "EUR",
+         "displayAmount": "45,05 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.99,
+          "currency": "EUR",
+          "displayAmount": "69,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 24.94,
+          "currency": "EUR",
+          "displayAmount": "24,94 €"
+         },
+         "percentage": 36
         }
        },
        "violatesMAP": false
