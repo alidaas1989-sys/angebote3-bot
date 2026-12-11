@@ -1,33 +1,15 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0FLNTY6FW is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0F7LJTRDZ is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0H26RB46K is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0FNVXMK6R is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0GCNPZV9S",
-    "detailPageURL": "https://www.amazon.de/dp/B0GCNPZV9S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BSXBJ39X",
+    "detailPageURL": "https://www.amazon.de/dp/B0BSXBJ39X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41YoZCRhjdL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51uKM4yTRnL._SL500_.jpg",
        "width": 500
       }
      }
@@ -35,18 +17,629 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Xiaomi",
+       "displayValue": "Ravensburger",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Xiaomi",
+       "displayValue": "Ravensburger Verlag GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Xiaomi Pad 8 Tablet 11.2 Zoll, 8+128GB Speicher, Grau | Snapdragon® 8s Gen 4, 3.2K 144Hz Display, HyperAI, 3 Jahre Garantie",
+      "displayValue": "Ravensburger GraviTrax PRO Starter-Set Drop'n'Roll - Kugelbahn ab 8 Jahre | Murmelbahn ab 8 Jahre, 182 Bauteile, 7 Kugeln, Konstruktionsspielzeug, Alleine bespielbar, Geschenk für Kinder",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 43,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 74.99,
+         "currency": "EUR",
+         "displayAmount": "74,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 119.1,
+          "currency": "EUR",
+          "displayAmount": "119,10 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 44.11,
+          "currency": "EUR",
+          "displayAmount": "44,11 €"
+         },
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08ZJHFW2D",
+    "detailPageURL": "https://www.amazon.de/dp/B08ZJHFW2D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41iAvff6jOL._SL500_.jpg",
+       "width": 491
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "the carpet",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "the carpet",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "the carpet Relax Moderner Flauschiger Kurzflor Teppich, Anti-Rutsch Unterseite, Waschbar bis 30 Grad, Super Soft, Felloptik, Creme, 60 x 110 cm",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.98,
+         "currency": "EUR",
+         "displayAmount": "9,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 14.98,
+          "currency": "EUR",
+          "displayAmount": "14,98 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.0,
+          "currency": "EUR",
+          "displayAmount": "5,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BNDJKQW8",
+    "detailPageURL": "https://www.amazon.de/dp/B0BNDJKQW8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41MfHq2UyML._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Gofunly",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Gofunly",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Gofunly Kinderkamera Digitalkamera mit 2,0-Zoll-Bildschirm & Karte | 1080P HD Kinder Kamera mit Selfie, Spielzeug für 3 bis 12 Jahre Jungen Mädchen, Geburtstagsgeschenk und Weihnachten",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.98,
+         "currency": "EUR",
+         "displayAmount": "22,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 33.99,
+          "currency": "EUR",
+          "displayAmount": "33,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.01,
+          "currency": "EUR",
+          "displayAmount": "11,01 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C4L87397",
+    "detailPageURL": "https://www.amazon.de/dp/B0C4L87397?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41+YTEVmt0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BEDSURE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bedshe",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BEDSURE Kuscheldecke Flauschig - Wolldecke & Fleecedecke, Sofadecke, Weiche Warme Grobe Korddecke für Zimmer Deko, Wohn- & Kuscheldecken, Tagesdecke, Dunkelgrau, 150 x 200 cm",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.05,
+         "currency": "EUR",
+         "displayAmount": "18,05 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.99,
+          "currency": "EUR",
+          "displayAmount": "27,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.94,
+          "currency": "EUR",
+          "displayAmount": "9,94 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H8Q4NC8J",
+    "detailPageURL": "https://www.amazon.de/dp/B0H8Q4NC8J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41cCAfJUgdL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Quekuane",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Quekuane",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Laufband für Zuhause Walking Pad Klappbar - Home Schreibtisch Laufpad Faltbares Foldable Treadmill Leise Klappbares Laufbänder Mini Kleines Under Desk Office Running Machine Klappbare Treadmills 6km/h",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "PRIME_EXCLUSIVE",
+        "badge": "Begrenzt auf Prime",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 89.99,
+         "currency": "EUR",
+         "displayAmount": "89,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 179.99,
+          "currency": "EUR",
+          "displayAmount": "179,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 90.0,
+          "currency": "EUR",
+          "displayAmount": "90,00 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 149.0,
+         "currency": "EUR",
+         "displayAmount": "149,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 179.99,
+          "currency": "EUR",
+          "displayAmount": "179,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 30.99,
+          "currency": "EUR",
+          "displayAmount": "30,99 €"
+         },
+         "percentage": 17
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F2NPNXVP",
+    "detailPageURL": "https://www.amazon.de/dp/B0F2NPNXVP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 333,
+       "url": "https://m.media-amazon.com/images/I/31-bvdHLXYL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Canon",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Canon",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Canon EOS R50 V– Vlog-Kamera (Gehäuse) kompatibel RF-Objektiven | Content Creator Equipment für Vlogging & Reisen | Bluetooth-fähig",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-10T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 459.0,
+         "currency": "EUR",
+         "displayAmount": "459,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 759.0,
+          "currency": "EUR",
+          "displayAmount": "759,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 300.0,
+          "currency": "EUR",
+          "displayAmount": "300,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H2F7BD9S",
+    "detailPageURL": "https://www.amazon.de/dp/B0H2F7BD9S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Qm02cVbPL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PHILIPS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Philips",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Philips Lumea 9900 Pro IPL-Haarentfernungsgerät - Genieße jahrelang ein Gefühl seidig glatter Haut wie aus dem Salon¹, Anwendung zu Hause, 4 Aufsätze: Körper, Gesicht, Bikinizone, Achseln, BRC343/00",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 529.99,
+         "currency": "EUR",
+         "displayAmount": "529,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 799.99,
+          "currency": "EUR",
+          "displayAmount": "799,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 270.0,
+          "currency": "EUR",
+          "displayAmount": "270,00 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 524.69,
+         "currency": "EUR",
+         "displayAmount": "524,69 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0D45QGV1H",
+    "detailPageURL": "https://www.amazon.de/dp/B0D45QGV1H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41zfwZQmmnL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PHILIPS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Philips Consumer Lifestyle B.V.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Philips Lumea IPL 9900 Series - IPL Geräte Haarentfernung für jahrelang seidig-glatte Haut* mit 4 Aufsätzen für Körper & Gesicht, kabellos, Alternative zur Laser-Haarentfernung (BRI951/00)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 359.99,
+         "currency": "EUR",
+         "displayAmount": "359,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 649.99,
+          "currency": "EUR",
+          "displayAmount": "649,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 290.0,
+          "currency": "EUR",
+          "displayAmount": "290,00 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 356.39,
+         "currency": "EUR",
+         "displayAmount": "356,39 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FBH7YK3Y",
+    "detailPageURL": "https://www.amazon.de/dp/B0FBH7YK3Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/319P+KVlAwL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PHILIPS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "TP Vision",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PHILIPS TAQ2000BK ohraufliegende True Wireless Multipoint-Bluetooth-Ohrhörer mit Ohrmanschette - 28 Stunden Spielzeit, Kompaktes Lade-Case, Klare Anrufe, für Arbeitsweg und Sport - Schwarz",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -55,6 +648,111 @@ HTTP 200
      "listings": [
       {
        "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 30.79,
+         "currency": "EUR",
+         "displayAmount": "30,79 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.99,
+          "currency": "EUR",
+          "displayAmount": "39,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.2,
+          "currency": "EUR",
+          "displayAmount": "9,20 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DXLBZF4Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0DXLBZF4Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/4177kRFp5gL._SL500_.jpg",
+       "width": 495
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PHILIPS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Philips Consumer Lifestyle B.V.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen, 3x Trimmaufsätze (1/3/5 mm), 2x Körperaufsätze, Nass- & Trockenrasur für Gesicht & Körper (QP2824/31)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 31.99,
+         "currency": "EUR",
+         "displayAmount": "31,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 59.99,
+          "currency": "EUR",
+          "displayAmount": "59,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 28.0,
+          "currency": "EUR",
+          "displayAmount": "28,00 €"
+         },
+         "percentage": 47
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 23.53,
+         "currency": "EUR",
+         "displayAmount": "23,53 €"
+        }
+       },
        "violatesMAP": false
       }
      ]
