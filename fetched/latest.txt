@@ -3,634 +3,19 @@ HTTP 200
  "errors": [
   {
    "code": "ItemNotAccessible",
-   "message": "The ItemId B0FCRWPSGR is not accessible through the Product Advertising API."
+   "message": "The ItemId B08617BXR4 is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0HJBR1W49",
-    "detailPageURL": "https://www.amazon.de/dp/B0HJBR1W49?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FDQBJTZY",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDQBJTZY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41i5MZZZyoL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "AOKBON",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "AOKBON",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Stabmixer Set 6 in 1 1200W Elektrischer Pürierstab Edelstahl Hand Blender | Turbo-Taste, mehrstufige Geschwindigkeitsregelung. Inkl. Lebensmittelhacker, Schneebesen, 600ml-Becher. Ideal für Babynahrung",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 26.39,
-         "currency": "EUR",
-         "displayAmount": "26,39 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 32.99,
-          "currency": "EUR",
-          "displayAmount": "32,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.6,
-          "currency": "EUR",
-          "displayAmount": "6,60 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07QRS5VPR",
-    "detailPageURL": "https://www.amazon.de/dp/B07QRS5VPR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51XYpUtBPKL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "APPS2Car",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Wiiki-Tech",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "APPS2Car Handyhalterung Auto, 360° Saugnapf Windschutzscheibe & Armaturenbrett Handy Halter für Auto, Universale KFZ Handy Halterung PKW Kompatibel mit iPhone, Samsung & Anderen Smartphones (4.7-6.8\")",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.99,
-         "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 12.99,
-          "currency": "EUR",
-          "displayAmount": "12,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.0,
-          "currency": "EUR",
-          "displayAmount": "3,00 €"
-         },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B005A3XAEA",
-    "detailPageURL": "https://www.amazon.de/dp/B005A3XAEA?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/413NKnqwQ6L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "ARKA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "ARKA Biotechnologie GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Starterbakterien Aquarium 473 ml - Nite-Out II für Neustart Wasserwechsel | für schnellen Fischbesatz, gegen Ammonium und Nitrit, nach Wasserbehandlungsmitteln, Einfahrphase, Süß- und Meerwasser",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.49,
-         "currency": "EUR",
-         "displayAmount": "9,49 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 16.9,
-          "currency": "EUR",
-          "displayAmount": "16,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.41,
-          "currency": "EUR",
-          "displayAmount": "7,41 €"
-         },
-         "percentage": 44
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 8.54,
-         "currency": "EUR",
-         "displayAmount": "8,54 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 16.9,
-          "currency": "EUR",
-          "displayAmount": "16,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.36,
-          "currency": "EUR",
-          "displayAmount": "8,36 €"
-         },
-         "percentage": 49
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0C1ZMGKQF",
-    "detailPageURL": "https://www.amazon.de/dp/B0C1ZMGKQF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/411kNNN6QQL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "AYAT PERFUMES",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "AYAT PERFUMES",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Ayat Perfumes Jumrah Eau de Parfum 100 ml – Unisex Parfum für Damen und Herren – Orientalischer Würziger und Süßer Duft aus Dubai – Zimt, Datteln, Praline, Vanille und Myrrhe",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 18.75,
-         "currency": "EUR",
-         "displayAmount": "18,75 €"
-        },
-        "pricePerUnit": {
-         "amount": 187.5,
-         "currency": "EUR",
-         "displayAmount": "187,50 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 24.5,
-          "currency": "EUR",
-          "displayAmount": "24,50 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.75,
-          "currency": "EUR",
-          "displayAmount": "5,75 €"
-         },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H6WRZD93",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6WRZD93?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51ofqTIPx-L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "AZDYJL",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "SHANTOU CHENGHAI ZHENCHENG PLASTIC TOYS FACTORY",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Ferngesteuertes Auto ab 3 4 5 6 7 8 9+ Jahren,1:16 RC Scorpion Auto,25KM/H | Motorengeräusche und Rauch,höhere Geschwindigkeit nach der Transformation,Spielzeug Geschenke ab 3 4 5 6 7 8 9 10+ Jahren",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.94,
-         "currency": "EUR",
-         "displayAmount": "19,94 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 26.99,
-          "currency": "EUR",
-          "displayAmount": "26,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.05,
-          "currency": "EUR",
-          "displayAmount": "7,05 €"
-         },
-         "percentage": 26
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07HGMZMB1",
-    "detailPageURL": "https://www.amazon.de/dp/B07HGMZMB1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41RMmhJ8MwL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Aigostar",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Aigostar",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Aigostar Ionen Föhn 2400W, Profi-Haartrockner mit Diffusor für Locken | Schnelles Trocknen, Kaltluft-Taste, Überhitzungsschutz, 3 Heizstufen & 2 Gebläsestufen, für Zuhause & Styling",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 18.56,
-         "currency": "EUR",
-         "displayAmount": "18,56 €"
-        },
-        "pricePerUnit": {
-         "amount": 18.56,
-         "currency": "EUR",
-         "displayAmount": "18,56 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 27.99,
-          "currency": "EUR",
-          "displayAmount": "27,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.43,
-          "currency": "EUR",
-          "displayAmount": "9,43 €"
-         },
-         "percentage": 34
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08Y8X5PSV",
-    "detailPageURL": "https://www.amazon.de/dp/B08Y8X5PSV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51sImifxLvL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Air Wick",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "RB Hygiene Home Deutschland GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Air Wick Duftstecker – Starter Set mit 3x Nachfüller – Raumduft Sommervergnügen Flieder – 1x Gerät und 3 x 20 ml Öl",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.74,
-         "currency": "EUR",
-         "displayAmount": "9,74 €"
-        },
-        "pricePerUnit": {
-         "amount": 170.88,
-         "currency": "EUR",
-         "displayAmount": "170,88 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 12.99,
-          "currency": "EUR",
-          "displayAmount": "12,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.25,
-          "currency": "EUR",
-          "displayAmount": "3,25 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08NWSH1YX",
-    "detailPageURL": "https://www.amazon.de/dp/B08NWSH1YX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41XJDFa+VBL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Aisprts",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Aisprts",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Aisprts Stuhlhussen 4er Set Stretch Stuhlhussen für Esszimmerstühle, Abnehmbarer Waschbarer Stühle Schutz Dekoration Stuhlbezug für Haus, Küche, Hotel, Restaurant, Bankett, Hochzeit, Party",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-15T22:59:59Z",
-        "startTime": "2026-12-01T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.87,
-         "currency": "EUR",
-         "displayAmount": "11,87 €"
-        },
-        "pricePerUnit": {
-         "amount": 2.97,
-         "currency": "EUR",
-         "displayAmount": "2,97 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.12,
-          "currency": "EUR",
-          "displayAmount": "8,12 €"
-         },
-         "percentage": 41
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H45BNTWY",
-    "detailPageURL": "https://www.amazon.de/dp/B0H45BNTWY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41z2qYm+-iL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41fhBBOiLeL._SL500_.jpg",
        "width": 500
       }
      }
@@ -649,7 +34,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Akitas V9 3-in-1 Akku-Staubsauger für Hartböden und Teppiche | LED-Display, Anti-Haarverwicklungs-Bodendüse, 1-Liter-Staubbehälter mit Entleerung per Knopfdruck, Wandhalterung zum Laden",
+      "displayValue": "Akitas C5 Bodenstaubsauger mit Beutel, 850W Starke Saugleistung, 9m Aktionsradius, HEPA-Filter für Allergiker & Haustiere, Wessel-Werk Bodendüse, inkl. 3 Zubehörteile, kompakt & leicht",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -666,26 +51,636 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 75.99,
+         "amount": 47.49,
          "currency": "EUR",
-         "displayAmount": "75,99 €"
+         "displayAmount": "47,49 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 99.99,
+          "amount": 55.99,
           "currency": "EUR",
-          "displayAmount": "99,99 €"
+          "displayAmount": "55,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 24.0,
+          "amount": 8.5,
           "currency": "EUR",
-          "displayAmount": "24,00 €"
+          "displayAmount": "8,50 €"
          },
-         "percentage": 24
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0D63L3NJ3",
+    "detailPageURL": "https://www.amazon.de/dp/B0D63L3NJ3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41rd4UCAzyL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Allegra",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "A. Nattermann & Cie. GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Allegra 6x2 Stk Allergie Tabletten Schmelztabletten mit Bilastin | Allergietabletten als Schmelztabletten bei Heuschnupfen, Hausstaub- und Tierhaarallergie. Macht nicht müder* und wirkt 24 Std",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-13T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.44,
+         "currency": "EUR",
+         "displayAmount": "9,44 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.79,
+         "currency": "EUR",
+         "displayAmount": "0,79 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 14.64,
+          "currency": "EUR",
+          "displayAmount": "14,64 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.2,
+          "currency": "EUR",
+          "displayAmount": "5,20 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-13T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.44,
+         "currency": "EUR",
+         "displayAmount": "9,44 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.79,
+         "currency": "EUR",
+         "displayAmount": "0,79 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 14.64,
+          "currency": "EUR",
+          "displayAmount": "14,64 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.2,
+          "currency": "EUR",
+          "displayAmount": "5,20 €"
+         },
+         "percentage": 36
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08X4LMQJ2",
+    "detailPageURL": "https://www.amazon.de/dp/B08X4LMQJ2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41ZPJQSK60L._SL500_.jpg",
+       "width": 416
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HUGO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Movado Group",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HUGO Analog Quarzuhr für Herren mit Schwarzes Edelstahlarmband - 1530187",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 75.99,
+         "currency": "EUR",
+         "displayAmount": "75,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 159.0,
+          "currency": "EUR",
+          "displayAmount": "159,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 83.01,
+          "currency": "EUR",
+          "displayAmount": "83,01 €"
+         },
+         "percentage": 52
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08X4PBWS7",
+    "detailPageURL": "https://www.amazon.de/dp/B08X4PBWS7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41K28-lBFrL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Movado Group",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Multi Zifferblatt Quarz Uhr für Herren mit Silbernes Edelstahlarmband - 1791835",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 91.99,
+         "currency": "EUR",
+         "displayAmount": "91,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 189.0,
+          "currency": "EUR",
+          "displayAmount": "189,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 97.01,
+          "currency": "EUR",
+          "displayAmount": "97,01 €"
+         },
+         "percentage": 51
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FG96F9XK",
+    "detailPageURL": "https://www.amazon.de/dp/B0FG96F9XK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41eftnwoQGL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Amazon Essentials",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Amazon Essentials",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Amazon Essentials Herren Pullover aus Baumwollmischung, Karamell Heide, M",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 60,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 5.8,
+         "currency": "EUR",
+         "displayAmount": "5,80 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 6.83,
+          "currency": "EUR",
+          "displayAmount": "6,83 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 1.03,
+          "currency": "EUR",
+          "displayAmount": "1,03 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FG9H6CXR",
+    "detailPageURL": "https://www.amazon.de/dp/B0FG9H6CXR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/513QSO8XalL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Amazon Essentials",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Amazon Essentials",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Amazon Essentials Herren Relaxed-Fit Pullover mit Rundhalsausschnitt aus Mohairimitat, Dunkelgrau Meliert, M",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 6.33,
+         "currency": "EUR",
+         "displayAmount": "6,33 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 9.69,
+          "currency": "EUR",
+          "displayAmount": "9,69 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.36,
+          "currency": "EUR",
+          "displayAmount": "3,36 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FL6BCB61",
+    "detailPageURL": "https://www.amazon.de/dp/B0FL6BCB61?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31M2qTVNawL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Amazon Essentials",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Amazon Essentials",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Amazon Essentials Herren Sportlicher Relaxed-Fit-Hoodie, Hellbeige, L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 4,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.07,
+         "currency": "EUR",
+         "displayAmount": "9,07 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 11.8,
+          "currency": "EUR",
+          "displayAmount": "11,80 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.73,
+          "currency": "EUR",
+          "displayAmount": "2,73 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B079PJWGV3",
+    "detailPageURL": "https://www.amazon.de/dp/B079PJWGV3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41nEf68ylqL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Amazon Essentials",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Amazon Essentials",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Amazon Essentials Herren Teddy Jacke Sherpa-Futter mit Hoodie, Dunkelgrau Meliert, M",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 3,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.29,
+         "currency": "EUR",
+         "displayAmount": "8,29 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 9.76,
+          "currency": "EUR",
+          "displayAmount": "9,76 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 1.47,
+          "currency": "EUR",
+          "displayAmount": "1,47 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B015PKNJMU",
+    "detailPageURL": "https://www.amazon.de/dp/B015PKNJMU?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31py97uIFdL._SL500_.jpg",
+       "width": 346
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Mister Tee",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mister Tee",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Mister Tee Herren Kapuzenpullover Pray Hoody, Black, M, MT275-00007-0046",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-12T23:00:00Z",
+        "percentClaimed": 45,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.9,
+         "currency": "EUR",
+         "displayAmount": "11,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.9,
+          "currency": "EUR",
+          "displayAmount": "39,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 28.0,
+          "currency": "EUR",
+          "displayAmount": "28,00 €"
+         },
+         "percentage": 70
         }
        },
        "violatesMAP": false
