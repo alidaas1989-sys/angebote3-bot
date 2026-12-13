@@ -1,15 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B003CJT12O is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B06XKW3FLY",
-    "detailPageURL": "https://www.amazon.de/dp/B06XKW3FLY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0D929RVFX",
+    "detailPageURL": "https://www.amazon.de/dp/B0D929RVFX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Zpb1v9R0L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31ufKXyMkfL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Emsa",
+       "displayValue": "OSRAM",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Emsa",
+       "displayValue": "LEDVANCE",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Emsa 518126 Kids Tritan Trinkflasche, Fassungsvermögen: 0,4 Liter, 100% sicher/praktisch/hygienisch/dicht, cleverer Trinkverschluss, robust, Design: Horse, Pferd",
+      "displayValue": "Osram LED-Lampe Classic A 60 Filament Energy Efficiency Class A, Warmweiß, 1 Stück",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -40,31 +46,31 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-07T08:00:00Z"
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 6.39,
+         "amount": 9.9,
          "currency": "EUR",
-         "displayAmount": "6,39 €"
+         "displayAmount": "9,90 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 10.99,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "10,99 €"
+          "displayAmount": "19,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.6,
+          "amount": 10.09,
           "currency": "EUR",
-          "displayAmount": "4,60 €"
+          "displayAmount": "10,09 €"
          },
-         "percentage": 42
+         "percentage": 50
         }
        },
        "violatesMAP": false
@@ -73,13 +79,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B00VE3I2UW",
-    "detailPageURL": "https://www.amazon.de/dp/B00VE3I2UW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B004P1CXFU",
+    "detailPageURL": "https://www.amazon.de/dp/B004P1CXFU?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21Zvfx7VbYL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41xgjI8NV7L._SL500_.jpg",
        "width": 500
       }
      }
@@ -87,18 +93,425 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Emsa",
+       "displayValue": "Rayher",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Groupe SEB",
+       "displayValue": "Rayher Hobby",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "EMSA Travel Mug, Grande Thermobecher, 0,50 L Fassungsvermögen, Doppelwandige Vakuumisolierung, 6 Stunden Heiß, 12 Stunden Kalt, 360° Trinken, Soft-Touch Silikonhülle, Edelstahl, Black, 515615",
+      "displayValue": "Rayher 38238000 Strukturpaste, fein, Dose 500g",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-19T23:00:00Z",
+        "percentClaimed": 57,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 19.98,
+         "currency": "EUR",
+         "displayAmount": "19,98 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.99,
+          "currency": "EUR",
+          "displayAmount": "13,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.0,
+          "currency": "EUR",
+          "displayAmount": "4,00 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-19T23:00:00Z",
+        "percentClaimed": 57,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 19.98,
+         "currency": "EUR",
+         "displayAmount": "19,98 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.99,
+          "currency": "EUR",
+          "displayAmount": "13,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.0,
+          "currency": "EUR",
+          "displayAmount": "4,00 €"
+         },
+         "percentage": 29
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0B7NGDK7J",
+    "detailPageURL": "https://www.amazon.de/dp/B0B7NGDK7J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41fT4KEWKKL._SL500_.jpg",
+       "width": 485
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "XINDUM",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "XINDUM",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "XINDUM Rauchmelder 10 Jahre Batterie Eigenständiges 3er Set | TÜV Rheinland Zertifiziert EN14604 Rauchmelder, Mini Fotoelektronischer Feuermelder mit Stumm-Funktion, 85 dB lauter Alarm,",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.99,
+         "currency": "EUR",
+         "displayAmount": "22,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 7.66,
+         "currency": "EUR",
+         "displayAmount": "7,66 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 38.0,
+          "currency": "EUR",
+          "displayAmount": "38,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.01,
+          "currency": "EUR",
+          "displayAmount": "15,01 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BBMPBXBY",
+    "detailPageURL": "https://www.amazon.de/dp/B0BBMPBXBY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 435,
+       "url": "https://m.media-amazon.com/images/I/313-pc0MljL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Oxmox",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "oxmox",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Oxmox Leder Geldbörse Leather RFID Protect Querscheinbörse Lizard Embossed Black schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.77,
+         "currency": "EUR",
+         "displayAmount": "12,77 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.77,
+          "currency": "EUR",
+          "displayAmount": "29,77 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.0,
+          "currency": "EUR",
+          "displayAmount": "17,00 €"
+         },
+         "percentage": 57
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B086JY7QRM",
+    "detailPageURL": "https://www.amazon.de/dp/B086JY7QRM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51Guj6-SlGL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "LYVANAS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Lyvanas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LYVANAS Duschkopf mit Schlauch und Halterung - TESTSIEGER Duschbrause Set | Brausekopf für Dusche & Badewanne in extra gross (Ø15cm) - Wellness Regendusche mit 5 Strahlarten (Premium Set 2026)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:45:00Z",
+        "startTime": "2026-12-08T10:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 24.99,
+         "currency": "EUR",
+         "displayAmount": "24,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.98,
+          "currency": "EUR",
+          "displayAmount": "34,98 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.99,
+          "currency": "EUR",
+          "displayAmount": "9,99 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07Q2CFPGH",
+    "detailPageURL": "https://www.amazon.de/dp/B07Q2CFPGH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41BTRiADV0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "accentra",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Accentra",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Accentra Wellness Badeset BOTANIC SPA im Seegraskörbchen mit , 4-teilig | Wellnesskörbchen als Überraschung mit Duschgel, Bodylotion, Badezusatz und Netzschwamm, dekorativ verpackt zum Verschenken",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.79,
+         "currency": "EUR",
+         "displayAmount": "12,79 €"
+        },
+        "pricePerUnit": {
+         "amount": 12.79,
+         "currency": "EUR",
+         "displayAmount": "12,79 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.95,
+          "currency": "EUR",
+          "displayAmount": "18,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.16,
+          "currency": "EUR",
+          "displayAmount": "6,16 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H26SBKX4",
+    "detailPageURL": "https://www.amazon.de/dp/B0H26SBKX4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41tZQ8HfXXL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi TV FX Mini LED 55\" QD Mini LED Smart TV, 4K UHD, Fire TV, HDR10+, 2026",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -110,31 +523,171 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-07T08:00:00Z"
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 16.99,
+         "amount": 399.0,
          "currency": "EUR",
-         "displayAmount": "16,99 €"
+         "displayAmount": "399,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 30.99,
+          "amount": 499.0,
           "currency": "EUR",
-          "displayAmount": "30,99 €"
+          "displayAmount": "499,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 14.0,
+          "amount": 100.0,
           "currency": "EUR",
-          "displayAmount": "14,00 €"
+          "displayAmount": "100,00 €"
          },
-         "percentage": 45
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09CH3JZL3",
+    "detailPageURL": "https://www.amazon.de/dp/B09CH3JZL3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31ffNJQP1vL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "SIMIYA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "SIMIYA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "SIMIYA Damen Thermounterwäsche Set Innenfleece Ultraleicht Winter 1er 2er | Warme Thermounterwäsche langes Oberteil U Ausschnitt Skiunterwäsche(Schwarz,M)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.24,
+         "currency": "EUR",
+         "displayAmount": "14,24 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.75,
+          "currency": "EUR",
+          "displayAmount": "15,75 €"
+         },
+         "percentage": 53
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B073WC3GNN",
+    "detailPageURL": "https://www.amazon.de/dp/B073WC3GNN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41RQ8DiaZ5L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roba",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roba Baumann GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roba Puppenhochstuhl 'Scarlett', für Puppen & Babypuppen, weiß lackiert, 1 Stück (1er Pack)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.79,
+         "currency": "EUR",
+         "displayAmount": "29,79 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.9,
+          "currency": "EUR",
+          "displayAmount": "44,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.11,
+          "currency": "EUR",
+          "displayAmount": "15,11 €"
+         },
+         "percentage": 34
         }
        },
        "violatesMAP": false
