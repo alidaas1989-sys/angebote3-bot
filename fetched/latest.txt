@@ -3,38 +3,230 @@ HTTP 200
  "errors": [
   {
    "code": "ItemNotAccessible",
-   "message": "The ItemId B003CJT12O is not accessible through the Product Advertising API."
+   "message": "The ItemId B0CZV11FX4 is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0D929RVFX",
-    "detailPageURL": "https://www.amazon.de/dp/B0D929RVFX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DN292JVP",
+    "detailPageURL": "https://www.amazon.de/dp/B0DN292JVP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31ufKXyMkfL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31MRXo076WL._SL500_.jpg",
+       "width": 385
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "OSRAM",
+       "displayValue": "Only & Sons",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "LEDVANCE",
+       "displayValue": "ONLY & SONS",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Osram LED-Lampe Classic A 60 Filament Energy Efficiency Class A, Warmweiß, 1 Stück",
+      "displayValue": "ONLY & SONS Male Mantel ONSHALL Mantel",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.39,
+         "currency": "EUR",
+         "displayAmount": "10,39 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 39.6,
+          "currency": "EUR",
+          "displayAmount": "39,60 €"
+         },
+         "percentage": 79
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BHXLCQTQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0BHXLCQTQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31CxUwg9+ZL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JACK & JONES",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bestseller A/S",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JACK & JONES Jcobasic Softshell Hood Noos",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.08,
+         "currency": "EUR",
+         "displayAmount": "19,08 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 59.99,
+          "currency": "EUR",
+          "displayAmount": "59,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 40.91,
+          "currency": "EUR",
+          "displayAmount": "40,91 €"
+         },
+         "percentage": 68
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FWKSXLY6",
+    "detailPageURL": "https://www.amazon.de/dp/B0FWKSXLY6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41+EeZED4dL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JACK & JONES",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bestseller A/S",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JACK & JONES Jjekingsley Light Puffer Hood Noos",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 21.95,
+         "currency": "EUR",
+         "displayAmount": "21,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 28.04,
+          "currency": "EUR",
+          "displayAmount": "28,04 €"
+         },
+         "percentage": 56
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6JFFFQ5",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6JFFFQ5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/314SFCMFiaL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HEEKPEK",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "heekpek",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "heekpek Herren Lang Winterjacke Fleece Wende-Parka Wasserabweisend | Winterjacke Herren mit Kapuze Warme Fleece Zwei-Seiten-Tragbar, Taschen, Outdoor Wintermantel",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -51,288 +243,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.9,
+         "amount": 32.99,
          "currency": "EUR",
-         "displayAmount": "9,90 €"
+         "displayAmount": "32,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 39.99,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.09,
-          "currency": "EUR",
-          "displayAmount": "10,09 €"
-         },
-         "percentage": 50
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B004P1CXFU",
-    "detailPageURL": "https://www.amazon.de/dp/B004P1CXFU?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41xgjI8NV7L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Rayher",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Rayher Hobby",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Rayher 38238000 Strukturpaste, fein, Dose 500g",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-19T23:00:00Z",
-        "percentClaimed": 57,
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.99,
-         "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 19.98,
-         "currency": "EUR",
-         "displayAmount": "19,98 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 13.99,
-          "currency": "EUR",
-          "displayAmount": "13,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.0,
-          "currency": "EUR",
-          "displayAmount": "4,00 €"
-         },
-         "percentage": 29
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-19T23:00:00Z",
-        "percentClaimed": 57,
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 9.99,
-         "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 19.98,
-         "currency": "EUR",
-         "displayAmount": "19,98 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 13.99,
-          "currency": "EUR",
-          "displayAmount": "13,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.0,
-          "currency": "EUR",
-          "displayAmount": "4,00 €"
-         },
-         "percentage": 29
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0B7NGDK7J",
-    "detailPageURL": "https://www.amazon.de/dp/B0B7NGDK7J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41fT4KEWKKL._SL500_.jpg",
-       "width": 485
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "XINDUM",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "XINDUM",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "XINDUM Rauchmelder 10 Jahre Batterie Eigenständiges 3er Set | TÜV Rheinland Zertifiziert EN14604 Rauchmelder, Mini Fotoelektronischer Feuermelder mit Stumm-Funktion, 85 dB lauter Alarm,",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-15T22:59:59Z",
-        "startTime": "2026-12-01T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 22.99,
-         "currency": "EUR",
-         "displayAmount": "22,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 7.66,
-         "currency": "EUR",
-         "displayAmount": "7,66 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 38.0,
-          "currency": "EUR",
-          "displayAmount": "38,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.01,
-          "currency": "EUR",
-          "displayAmount": "15,01 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BBMPBXBY",
-    "detailPageURL": "https://www.amazon.de/dp/B0BBMPBXBY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 435,
-       "url": "https://m.media-amazon.com/images/I/313-pc0MljL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Oxmox",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "oxmox",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Oxmox Leder Geldbörse Leather RFID Protect Querscheinbörse Lizard Embossed Black schwarz",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.77,
-         "currency": "EUR",
-         "displayAmount": "12,77 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 29.77,
-          "currency": "EUR",
-          "displayAmount": "29,77 €"
+          "displayAmount": "39,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 17.0,
+          "amount": 7.0,
           "currency": "EUR",
-          "displayAmount": "17,00 €"
+          "displayAmount": "7,00 €"
          },
-         "percentage": 57
+         "percentage": 18
         }
        },
        "violatesMAP": false
@@ -341,177 +271,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B086JY7QRM",
-    "detailPageURL": "https://www.amazon.de/dp/B086JY7QRM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H94WCGMT",
+    "detailPageURL": "https://www.amazon.de/dp/B0H94WCGMT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51Guj6-SlGL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41-c+DD4AmL._SL500_.jpg",
+       "width": 421
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "LYVANAS",
+       "displayValue": "ZITY",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Lyvanas",
+       "displayValue": "ZITY",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "LYVANAS Duschkopf mit Schlauch und Halterung - TESTSIEGER Duschbrause Set | Brausekopf für Dusche & Badewanne in extra gross (Ø15cm) - Wellness Regendusche mit 5 Strahlarten (Premium Set 2026)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:45:00Z",
-        "startTime": "2026-12-08T10:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 24.99,
-         "currency": "EUR",
-         "displayAmount": "24,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.98,
-          "currency": "EUR",
-          "displayAmount": "34,98 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.99,
-          "currency": "EUR",
-          "displayAmount": "9,99 €"
-         },
-         "percentage": 29
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07Q2CFPGH",
-    "detailPageURL": "https://www.amazon.de/dp/B07Q2CFPGH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41BTRiADV0L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "accentra",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Accentra",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Accentra Wellness Badeset BOTANIC SPA im Seegraskörbchen mit , 4-teilig | Wellnesskörbchen als Überraschung mit Duschgel, Bodylotion, Badezusatz und Netzschwamm, dekorativ verpackt zum Verschenken",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.79,
-         "currency": "EUR",
-         "displayAmount": "12,79 €"
-        },
-        "pricePerUnit": {
-         "amount": 12.79,
-         "currency": "EUR",
-         "displayAmount": "12,79 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 18.95,
-          "currency": "EUR",
-          "displayAmount": "18,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.16,
-          "currency": "EUR",
-          "displayAmount": "6,16 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H26SBKX4",
-    "detailPageURL": "https://www.amazon.de/dp/B0H26SBKX4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41tZQ8HfXXL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Xiaomi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Xiaomi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Xiaomi TV FX Mini LED 55\" QD Mini LED Smart TV, 4K UHD, Fire TV, HDR10+, 2026",
+      "displayValue": "ZITY Herren Winterjacke mit abnehmbare Kapuze Winddicht Outdoor Jacke | Wasserabweisende Warm Gefüttert Fleecejacke Mit Taschen Für Winter Herbst Alltag",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -528,26 +313,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 399.0,
+         "amount": 40.79,
          "currency": "EUR",
-         "displayAmount": "399,00 €"
+         "displayAmount": "40,79 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 499.0,
+          "amount": 63.99,
           "currency": "EUR",
-          "displayAmount": "499,00 €"
+          "displayAmount": "63,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 100.0,
+          "amount": 23.2,
           "currency": "EUR",
-          "displayAmount": "100,00 €"
+          "displayAmount": "23,20 €"
          },
-         "percentage": 20
+         "percentage": 36
         }
        },
        "violatesMAP": false
@@ -556,13 +341,223 @@ HTTP 200
     }
    },
    {
-    "asin": "B09CH3JZL3",
-    "detailPageURL": "https://www.amazon.de/dp/B09CH3JZL3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H8RLPBGD",
+    "detailPageURL": "https://www.amazon.de/dp/B0H8RLPBGD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31ffNJQP1vL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41FRFr7-obL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xnova",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xnova",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xnova Herren Winterjacke Quilted Steppjacke Warm Parka Outdoor(Schwarz,L) | Mittellang Jacke Winddicht & Wasserabweisende mit Reißverschluss, Verstellbarer Kordelzug, Abnehmbar Kapuze, Gerader Schnitt",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-19T22:59:59Z",
+        "startTime": "2026-12-12T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 46.74,
+         "currency": "EUR",
+         "displayAmount": "46,74 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 54.99,
+          "currency": "EUR",
+          "displayAmount": "54,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.25,
+          "currency": "EUR",
+          "displayAmount": "8,25 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H82K96LD",
+    "detailPageURL": "https://www.amazon.de/dp/B0H82K96LD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31zJJ+8wu7L._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Voqeen",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Voqeen",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Voqeen Winterjacke Herren Lang Warm Wintermantel mit Dicke Gefüttert Parka | Thermo Steppjacke mit Kapuze Warme Outdoor Winter Jacke Wasserabweisend Mantel für Männer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 37.63,
+         "currency": "EUR",
+         "displayAmount": "37,63 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 59.99,
+          "currency": "EUR",
+          "displayAmount": "59,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 22.36,
+          "currency": "EUR",
+          "displayAmount": "22,36 €"
+         },
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H98MVY53",
+    "detailPageURL": "https://www.amazon.de/dp/B0H98MVY53?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31o9GfbpASL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Autsel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "JIN PAI FU ZHUANG YOU XIAN GONG SI",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Autsel Herren Skijacke Winter Wasserdicht Winddicht Warm Fleece Outdoor | Mantel Sturmkapuze & Thermofutter Atmungsaktive Winterbekleidung für Wintersport und Schneewetter Marineblau L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 47.49,
+         "currency": "EUR",
+         "displayAmount": "47,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 81.99,
+          "currency": "EUR",
+          "displayAmount": "81,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 34.5,
+          "currency": "EUR",
+          "displayAmount": "34,50 €"
+         },
+         "percentage": 42
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09LHFNTGS",
+    "detailPageURL": "https://www.amazon.de/dp/B09LHFNTGS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41d4W7AlF6L._SL500_.jpg",
        "width": 500
       }
      }
@@ -570,18 +565,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "SIMIYA",
+       "displayValue": "KEFITEVD",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "SIMIYA",
+       "displayValue": "FEIXUN",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "SIMIYA Damen Thermounterwäsche Set Innenfleece Ultraleicht Winter 1er 2er | Warme Thermounterwäsche langes Oberteil U Ausschnitt Skiunterwäsche(Schwarz,M)",
+      "displayValue": "KEFITEVD Winterjacke Herren Cargo Fleece Sherpa Warme Trucker Jacken | Baumwolle, Sherpa Gefüttert, Warm, Umlegekragen, 5 Taschen, Knopfleiste, für Alltag und Arbeit, Klassisches Schwarz XL",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -598,96 +593,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.24,
+         "amount": 39.98,
          "currency": "EUR",
-         "displayAmount": "14,24 €"
+         "displayAmount": "39,98 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.99,
+          "amount": 76.98,
           "currency": "EUR",
-          "displayAmount": "29,99 €"
+          "displayAmount": "76,98 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 15.75,
+          "amount": 37.0,
           "currency": "EUR",
-          "displayAmount": "15,75 €"
+          "displayAmount": "37,00 €"
          },
-         "percentage": 53
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B073WC3GNN",
-    "detailPageURL": "https://www.amazon.de/dp/B073WC3GNN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41RQ8DiaZ5L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "roba",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "roba Baumann GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "roba Puppenhochstuhl 'Scarlett', für Puppen & Babypuppen, weiß lackiert, 1 Stück (1er Pack)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 29.79,
-         "currency": "EUR",
-         "displayAmount": "29,79 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 44.9,
-          "currency": "EUR",
-          "displayAmount": "44,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.11,
-          "currency": "EUR",
-          "displayAmount": "15,11 €"
-         },
-         "percentage": 34
+         "percentage": 48
         }
        },
        "violatesMAP": false
