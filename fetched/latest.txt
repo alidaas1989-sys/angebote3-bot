@@ -3,19 +3,19 @@ HTTP 200
  "errors": [
   {
    "code": "ItemNotAccessible",
-   "message": "The ItemId B0FCRWPSGR is not accessible through the Product Advertising API."
+   "message": "The ItemId B06XXZ9SY7 is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0HNMZHTV4",
-    "detailPageURL": "https://www.amazon.de/dp/B0HNMZHTV4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GLYLVMW1",
+    "detailPageURL": "https://www.amazon.de/dp/B0GLYLVMW1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51XVJSLNAxL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31hxupVYx3L._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,88 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Waitbird",
+       "displayValue": "dreame",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Waitbird",
+       "displayValue": "Dreame",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Waitbird Dampfreiniger für Zuhause, Polstermöbelreiniger, 5 Bar, 160°C | 21 ZubehörteileM, Zwei Dampfmodi, Beseitigt 99,9% Bakterien, Chemikalienfrei für Küche, Bad, Fenster & Boden",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 109.99,
-         "currency": "EUR",
-         "displayAmount": "109,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 210.0,
-          "currency": "EUR",
-          "displayAmount": "210,00 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 100.01,
-          "currency": "EUR",
-          "displayAmount": "100,01 €"
-         },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B075RCPZ3P",
-    "detailPageURL": "https://www.amazon.de/dp/B075RCPZ3P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31cmzmEFs2L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "gloryfeel",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "gloryfeel",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Multivitamin Tabletten - alle A-Z Nährstoffe im Komplex - Vorrat +14 Monate | 450 leicht zu schluckende Tabletten - wertvolle Mineralstoffe - Immun-Support* - Laborgeprüft & in Deutschland entwickelt",
+      "displayValue": "DREAME PortFresh Tragbarer Mixer, Abnehmbares Motorgehäuse, Schnellladen, | 880 ml BPA-freier Mixbecher (500 ml Mixkapazität), 5 voreingestellte Funktionen, Selbstreinigungsmodus,Spülmaschinenfest,Weiß",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -121,31 +51,566 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 10.99,
+         "amount": 49.0,
          "currency": "EUR",
-         "displayAmount": "10,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 38.97,
-         "currency": "EUR",
-         "displayAmount": "38,97 € / kg"
+         "displayAmount": "49,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 21.99,
+          "amount": 69.0,
           "currency": "EUR",
-          "displayAmount": "21,99 €"
+          "displayAmount": "69,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DJ3284BS",
+    "detailPageURL": "https://www.amazon.de/dp/B0DJ3284BS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31ECgSwvaXL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Saros 10R Saugroboter mit Wischfunktion&angebbarem Wischmopp | 22.000 Pa, 7,98cm Ultra-Slim Design, StarSight System 2.0, Zero-Tangle System, Intelligente Sprach und App-Steuerung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 548.99,
+         "currency": "EUR",
+         "displayAmount": "548,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 1449.99,
+          "currency": "EUR",
+          "displayAmount": "1.449,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 11.0,
+          "amount": 901.0,
           "currency": "EUR",
-          "displayAmount": "11,00 €"
+          "displayAmount": "901,00 €"
          },
-         "percentage": 50
+         "percentage": 62
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GXG2RLQP",
+    "detailPageURL": "https://www.amazon.de/dp/B0GXG2RLQP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31J3ZNDdmnL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bissell",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bissell",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BISSELL CrossWave Reach Plus Staubsauger mit Wischfunktion, kabellos, 4498N | Reinigt komplett flachliegend, Heißluft-Trocknungsstation, ZeroGap, verhedderungsfrei, gezielte Hochdruckreinigung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-11-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 199.99,
+         "currency": "EUR",
+         "displayAmount": "199,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 279.99,
+          "currency": "EUR",
+          "displayAmount": "279,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 80.0,
+          "currency": "EUR",
+          "displayAmount": "80,00 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F6CWS4ZN",
+    "detailPageURL": "https://www.amazon.de/dp/B0F6CWS4ZN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41x82-OLnPL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bissell",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BISSELL",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BISSELL SpotClean Mini Tragbarer Teppichreiniger mit Kabel 41491 | Polsterreiniger optimal für schnelle Reinigungen, kompakt & leicht, mobil für Auto, Boot, Sofa & mehr",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-17T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 79.99,
+         "currency": "EUR",
+         "displayAmount": "79,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.99,
+          "currency": "EUR",
+          "displayAmount": "99,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07LBFJDQW",
+    "detailPageURL": "https://www.amazon.de/dp/B07LBFJDQW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31drpiU0EoL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Reolink",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Reolink",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Reolink 4K PoE Überwachungskamera Aussen Set, 8CH 2TB NVR, kabelgebunden | Videoüberwachung mit 4X 8MP PoE IP Kamera für 24/7 Aufnahme Innen Outdoor, Personen- und Fahrzeugerkennung, IP67, RLK8-800B4",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 524.99,
+         "currency": "EUR",
+         "displayAmount": "524,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 699.99,
+          "currency": "EUR",
+          "displayAmount": "699,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 175.0,
+          "currency": "EUR",
+          "displayAmount": "175,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CFY7R1GX",
+    "detailPageURL": "https://www.amazon.de/dp/B0CFY7R1GX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51r+R88w4-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PHILIPS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Philips Consumer Lifestyle B.V.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Philips Shaver 5000 – Elektrischer Rasierer für Herren: Nass- und Trockenrasur in Metallic-Blau mit Präzisionstrimmer & weicher Transporttasche (Modell S5465/18)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.99,
+         "currency": "EUR",
+         "displayAmount": "59,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 89.99,
+          "currency": "EUR",
+          "displayAmount": "89,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 30.0,
+          "currency": "EUR",
+          "displayAmount": "30,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FMRJHLHJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0FMRJHLHJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41RiDkpmOsL._SL500_.jpg",
+       "width": 352
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BIHOPHAR Honig",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FÜRSTEN-REFORM Dr. med. Hans Plümer Nachf. GmbH & Co. KG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BIHOPHAR Manuka-Honig MGO 100+, 250g",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.09,
+         "currency": "EUR",
+         "displayAmount": "7,09 €"
+        },
+        "pricePerUnit": {
+         "amount": 28.36,
+         "currency": "EUR",
+         "displayAmount": "28,36 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 9.99,
+          "currency": "EUR",
+          "displayAmount": "9,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.9,
+          "currency": "EUR",
+          "displayAmount": "2,90 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 6.74,
+         "currency": "EUR",
+         "displayAmount": "6,74 €"
+        },
+        "pricePerUnit": {
+         "amount": 26.96,
+         "currency": "EUR",
+         "displayAmount": "26,96 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 9.99,
+          "currency": "EUR",
+          "displayAmount": "9,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.25,
+          "currency": "EUR",
+          "displayAmount": "3,25 €"
+         },
+         "percentage": 33
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F59S9JX7",
+    "detailPageURL": "https://www.amazon.de/dp/B0F59S9JX7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41d08+Xdw9L._SL500_.jpg",
+       "width": 351
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bloom Naturals Beauty Supplements",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Supplement Hub GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vitamin B Komplex hochdosiert – 365 Tabletten - 100% Tagesbedarf | Mit 8 B-Vitaminen (B1, B2, B3, B5, B6, B7, B9, B12) Cholin & Myo-Inositol – vegan, abgefüllt in Deutschland, laborgeprüft",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.41,
+         "currency": "EUR",
+         "displayAmount": "8,41 €"
+        },
+        "pricePerUnit": {
+         "amount": 92.42,
+         "currency": "EUR",
+         "displayAmount": "92,42 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.95,
+          "currency": "EUR",
+          "displayAmount": "12,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.54,
+          "currency": "EUR",
+          "displayAmount": "4,54 €"
+         },
+         "percentage": 35
         }
        },
        "violatesMAP": false
@@ -160,31 +625,31 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 9.89,
+         "amount": 7.57,
          "currency": "EUR",
-         "displayAmount": "9,89 €"
+         "displayAmount": "7,57 €"
         },
         "pricePerUnit": {
-         "amount": 35.07,
+         "amount": 83.19,
          "currency": "EUR",
-         "displayAmount": "35,07 € / kg"
+         "displayAmount": "83,19 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 21.99,
+          "amount": 12.95,
           "currency": "EUR",
-          "displayAmount": "21,99 €"
+          "displayAmount": "12,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 12.1,
+          "amount": 5.38,
           "currency": "EUR",
-          "displayAmount": "12,10 €"
+          "displayAmount": "5,38 €"
          },
-         "percentage": 55
+         "percentage": 42
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -194,13 +659,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0BR5LY1X6",
-    "detailPageURL": "https://www.amazon.de/dp/B0BR5LY1X6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0078KRLKC",
+    "detailPageURL": "https://www.amazon.de/dp/B0078KRLKC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41H4bqJL+0L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41tcbP-XsXL._SL500_.jpg",
        "width": 500
       }
      }
@@ -208,88 +673,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Lamicall",
+       "displayValue": "Multi-Gyn",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Lamicall",
+       "displayValue": "Multi-Gyn",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Lamicall Handyhalterung Auto, Handy Autohalterung Lüftung Handyhalter Auto | [2026 Federclip] Universal 360 Grad Vent KFZ Halterung für iPhone 18/17/16/15/14/13 Pro Max Duo, Samsung 4-7 Zoll Smartphone",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-13T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.95,
-         "currency": "EUR",
-         "displayAmount": "11,95 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 15.99,
-          "currency": "EUR",
-          "displayAmount": "15,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.04,
-          "currency": "EUR",
-          "displayAmount": "4,04 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CRYLR8J3",
-    "detailPageURL": "https://www.amazon.de/dp/B0CRYLR8J3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31cP9BW-AGL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "YouShow",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "YouShow",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "YouShow Boxershorts Herren 6er Pack Baumwolle Unterhosen Männer Stretch | 95% Baumwolle, weich und hautfreundlich, elastischer Bund, kein Hochrollen am Bein, etikettloses Design",
+      "displayValue": "Multi-Gyn FloraPlus mit Milchsäure bei Scheidenpilzsymptomen, 5 Einzeldosen | Vaginalgel, je 5ml, lindert Brennen, Juckreiz und Irritationen innerhalb von 10 Minuten*, mit Präbiotika und 2QR-Komplex",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -300,287 +695,41 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.99,
+         "amount": 9.95,
          "currency": "EUR",
-         "displayAmount": "14,99 €"
+         "displayAmount": "9,95 €"
         },
         "pricePerUnit": {
-         "amount": 2.5,
+         "amount": 9.95,
          "currency": "EUR",
-         "displayAmount": "2,50 € / Stück"
+         "displayAmount": "9,95 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 47.99,
+          "amount": 17.99,
           "currency": "EUR",
-          "displayAmount": "47,99 €"
+          "displayAmount": "17,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 33.0,
+          "amount": 8.04,
           "currency": "EUR",
-          "displayAmount": "33,00 €"
+          "displayAmount": "8,04 €"
          },
-         "percentage": 69
+         "percentage": 45
         }
        },
        "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DFY9T3M2",
-    "detailPageURL": "https://www.amazon.de/dp/B0DFY9T3M2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/415mEAGUm-L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "AAOBOSI",
-       "label": "Brand",
-       "locale": "de_DE"
       },
-      "manufacturer": {
-       "displayValue": "AAOBOSI",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "AAOBOSI 4-in-1 Fleischwolf Elektrisch [2800W max] für Hausgebrauch | Mit Schneideaufsatz, Wurstfüller & Kubbe-Kit – 3 Edelstahlscheiben + 2 Klingen für frisches Hack & vielseitige Hausmannskost",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 81.59,
-         "currency": "EUR",
-         "displayAmount": "81,59 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 105.99,
-          "currency": "EUR",
-          "displayAmount": "105,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 24.4,
-          "currency": "EUR",
-          "displayAmount": "24,40 €"
-         },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BPPDXWYM",
-    "detailPageURL": "https://www.amazon.de/dp/B0BPPDXWYM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51KAlCDly7L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "ARNSSIEN",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Yuemei Technology",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "ARNSSIEN Digitalkamera für Kinderkamera,180°FlipKinderkamera mit 2,4\"IPS | 1080P videokamera & Selfie Kamera,Musik & Spiele,TF Karte.Für 3-12 Jahre Jungen Mädchen Festival Geburtstag Geschenk,X101",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-13T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 27.07,
-         "currency": "EUR",
-         "displayAmount": "27,07 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.9,
-          "currency": "EUR",
-          "displayAmount": "39,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.83,
-          "currency": "EUR",
-          "displayAmount": "12,83 €"
-         },
-         "percentage": 32
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H8S3D6SS",
-    "detailPageURL": "https://www.amazon.de/dp/B0H8S3D6SS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/410D-oaShOL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Akitas",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Akitas",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Akitas V8 3in1 Akku Staubsauger Kabellos Hand und Vertikal Leicht 22,2 V 150 W Wiederaufladbarer Lithium-Akku für Böden, Teppiche, Tierhaare",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:45:00Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 59.49,
-         "currency": "EUR",
-         "displayAmount": "59,49 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 69.99,
-          "currency": "EUR",
-          "displayAmount": "69,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.5,
-          "currency": "EUR",
-          "displayAmount": "10,50 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B01M5EYJM2",
-    "detailPageURL": "https://www.amazon.de/dp/B01M5EYJM2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 459,
-       "url": "https://m.media-amazon.com/images/I/31LgI9ATwZL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Alvi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Alvi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Alvi Reisebettmatratze Uni Grau - Grau 60x120 | Für Kinder und Babys, waschbar, leicht und praktisch mit süßen Motiven, ideal für Urlaub und Reisen",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
       {
        "dealDetails": {
         "accessType": "ALL",
@@ -588,101 +737,37 @@ HTTP 200
         "endTime": "2026-12-20T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
-       "isBuyBoxWinner": true,
+       "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 27.93,
+         "amount": 9.45,
          "currency": "EUR",
-         "displayAmount": "27,93 €"
+         "displayAmount": "9,45 €"
+        },
+        "pricePerUnit": {
+         "amount": 9.45,
+         "currency": "EUR",
+         "displayAmount": "9,45 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.9,
+          "amount": 17.99,
           "currency": "EUR",
-          "displayAmount": "39,90 €"
+          "displayAmount": "17,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 11.97,
+          "amount": 8.54,
           "currency": "EUR",
-          "displayAmount": "11,97 €"
+          "displayAmount": "8,54 €"
          },
-         "percentage": 30
+         "percentage": 47
         }
        },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07DWYX3KZ",
-    "detailPageURL": "https://www.amazon.de/dp/B07DWYX3KZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/414E1KmJH4L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Arebos",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Arebos Gmbh",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Arebos Schwerlastregal | 180x75x45 cm | 875 kg Tragkraft | Silber | Regal | Regale, Metall, Kellerregal, Metallregal, Lagerregal, Standregal, Steckregal, Abstellraum, Regalsystem, Lastenregal",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 26.51,
-         "currency": "EUR",
-         "displayAmount": "26,51 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.9,
-          "currency": "EUR",
-          "displayAmount": "34,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.39,
-          "currency": "EUR",
-          "displayAmount": "8,39 €"
-         },
-         "percentage": 24
-        }
-       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
