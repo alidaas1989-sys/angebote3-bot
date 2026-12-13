@@ -3,38 +3,38 @@ HTTP 200
  "errors": [
   {
    "code": "ItemNotAccessible",
-   "message": "The ItemId B0CZV11FX4 is not accessible through the Product Advertising API."
+   "message": "The ItemId B003CJT12O is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0DN292JVP",
-    "detailPageURL": "https://www.amazon.de/dp/B0DN292JVP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07DX18JHC",
+    "detailPageURL": "https://www.amazon.de/dp/B07DX18JHC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31MRXo076WL._SL500_.jpg",
-       "width": 385
+       "url": "https://m.media-amazon.com/images/I/41HgxAsFG4L._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Only & Sons",
+       "displayValue": "Monzana",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ONLY & SONS",
+       "displayValue": "Monzana",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "ONLY & SONS Male Mantel ONSHALL Mantel",
+      "displayValue": "MONZANA 9in1 XXL Heißluftfritteuse LED Touch Display Timer Schwarz 6.5l | Airfryer, Heißluftofen, Fritteuse, 200 °C, Rezeptheft, Einfache Bedienung und Reinigung, Komponenten Spülmaschinengeeignet",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -42,12 +42,18 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-13T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 10.39,
+         "amount": 39.99,
          "currency": "EUR",
-         "displayAmount": "10,39 €"
+         "displayAmount": "39,99 €"
         },
         "savingBasis": {
          "money": {
@@ -55,16 +61,16 @@ HTTP 200
           "currency": "EUR",
           "displayAmount": "49,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 39.6,
+          "amount": 10.0,
           "currency": "EUR",
-          "displayAmount": "39,60 €"
+          "displayAmount": "10,00 €"
          },
-         "percentage": 79
+         "percentage": 20
         }
        },
        "violatesMAP": false
@@ -73,14 +79,14 @@ HTTP 200
     }
    },
    {
-    "asin": "B0BHXLCQTQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0BHXLCQTQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DLWMN19F",
+    "detailPageURL": "https://www.amazon.de/dp/B0DLWMN19F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31CxUwg9+ZL._SL500_.jpg",
-       "width": 385
+       "url": "https://m.media-amazon.com/images/I/31k8kAl9jML._SL500_.jpg",
+       "width": 375
       }
      }
     },
@@ -92,13 +98,13 @@ HTTP 200
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bestseller A/S",
+       "displayValue": "JACK & JONES",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "JACK & JONES Jcobasic Softshell Hood Noos",
+      "displayValue": "JACK & JONES Jeans Herren Stretch Slim Fit JJIGLENN Jeanshose Hose Denim, Länge:34L, Farbe:Black (CB 146), Weite:34W",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -106,12 +112,18 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.08,
+         "amount": 33.99,
          "currency": "EUR",
-         "displayAmount": "19,08 €"
+         "displayAmount": "33,99 €"
         },
         "savingBasis": {
          "money": {
@@ -124,11 +136,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 40.91,
+          "amount": 26.0,
           "currency": "EUR",
-          "displayAmount": "40,91 €"
+          "displayAmount": "26,00 €"
          },
-         "percentage": 68
+         "percentage": 43
         }
        },
        "violatesMAP": false
@@ -137,32 +149,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FWKSXLY6",
-    "detailPageURL": "https://www.amazon.de/dp/B0FWKSXLY6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0B3F2LMZJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0B3F2LMZJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41+EeZED4dL._SL500_.jpg",
-       "width": 385
+       "url": "https://m.media-amazon.com/images/I/41JPcmvlksL._SL500_.jpg",
+       "width": 441
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "JACK & JONES",
+       "displayValue": "LOBENSWERK",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bestseller A/S",
+       "displayValue": "LOBENSWERK",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "JACK & JONES Jjekingsley Light Puffer Hood Noos",
+      "displayValue": "LOBENSWERK Siphon Waschbecken mit hochwertiger Aluminium Mutter - G 1 1/4” x 32mm ausziehbar 320-890mm - Flexibler Ablaufschlauch für das Badezimmer - 100% Wasserdicht",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -170,29 +182,35 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 21.95,
+         "amount": 9.95,
          "currency": "EUR",
-         "displayAmount": "21,95 €"
+         "displayAmount": "9,95 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 49.99,
+          "amount": 15.95,
           "currency": "EUR",
-          "displayAmount": "49,99 €"
+          "displayAmount": "15,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 28.04,
+          "amount": 6.0,
           "currency": "EUR",
-          "displayAmount": "28,04 €"
+          "displayAmount": "6,00 €"
          },
-         "percentage": 56
+         "percentage": 38
         }
        },
        "violatesMAP": false
@@ -201,32 +219,40 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H6JFFFQ5",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6JFFFQ5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07PK2BWGS",
+    "detailPageURL": "https://www.amazon.de/dp/B07PK2BWGS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/314SFCMFiaL._SL500_.jpg",
-       "width": 385
+       "height": 333,
+       "url": "https://m.media-amazon.com/images/I/31AJRAvX0EL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "HEEKPEK",
+       "displayValue": "Hape",
        "label": "Brand",
        "locale": "de_DE"
       },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Toynamics Europe GmbH",
+        "role": "Herausgeber",
+        "roleType": "editor"
+       }
+      ],
       "manufacturer": {
-       "displayValue": "heekpek",
+       "displayValue": "Hape",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "heekpek Herren Lang Winterjacke Fleece Wende-Parka Wasserabweisend | Winterjacke Herren mit Kapuze Warme Fleece Zwei-Seiten-Tragbar, Taschen, Outdoor Wintermantel",
+      "displayValue": "Hape Eisenbahnwelt Berg und Tunnelset - mit Licht und Sound, Eisenbahn Zubehör, Bahn-Set mit Tunnel, Berg, Schienen & Fahrzeugen, Spielzeug Eisenbahn, Montessori-Spiel, für Kinder ab 3 Jahren",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -243,94 +269,24 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 32.99,
+         "amount": 16.1,
          "currency": "EUR",
-         "displayAmount": "32,99 €"
+         "displayAmount": "16,10 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.99,
+          "amount": 24.99,
           "currency": "EUR",
-          "displayAmount": "39,99 €"
+          "displayAmount": "24,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.0,
+          "amount": 8.89,
           "currency": "EUR",
-          "displayAmount": "7,00 €"
-         },
-         "percentage": 18
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H94WCGMT",
-    "detailPageURL": "https://www.amazon.de/dp/B0H94WCGMT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41-c+DD4AmL._SL500_.jpg",
-       "width": 421
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "ZITY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "ZITY",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "ZITY Herren Winterjacke mit abnehmbare Kapuze Winddicht Outdoor Jacke | Wasserabweisende Warm Gefüttert Fleecejacke Mit Taschen Für Winter Herbst Alltag",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 40.79,
-         "currency": "EUR",
-         "displayAmount": "40,79 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 63.99,
-          "currency": "EUR",
-          "displayAmount": "63,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 23.2,
-          "currency": "EUR",
-          "displayAmount": "23,20 €"
+          "displayAmount": "8,89 €"
          },
          "percentage": 36
         }
@@ -341,32 +297,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H8RLPBGD",
-    "detailPageURL": "https://www.amazon.de/dp/B0H8RLPBGD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0C58LC623",
+    "detailPageURL": "https://www.amazon.de/dp/B0C58LC623?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41FRFr7-obL._SL500_.jpg",
-       "width": 385
+       "url": "https://m.media-amazon.com/images/I/31JEL4gBFZL._SL500_.jpg",
+       "width": 375
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Xnova",
+       "displayValue": "ONLY",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Xnova",
+       "displayValue": "Bestseller A/S",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Xnova Herren Winterjacke Quilted Steppjacke Warm Parka Outdoor(Schwarz,L) | Mittellang Jacke Winddicht & Wasserabweisende mit Reißverschluss, Verstellbarer Kordelzug, Abnehmbar Kapuze, Gerader Schnitt",
+      "displayValue": "ONLY ONLAUGUSTA Life Short Coat OTW",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -374,18 +330,148 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-19T22:59:59Z",
-        "startTime": "2026-12-12T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 46.74,
+         "amount": 38.94,
          "currency": "EUR",
-         "displayAmount": "46,74 €"
+         "displayAmount": "38,94 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 59.99,
+          "currency": "EUR",
+          "displayAmount": "59,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 21.05,
+          "currency": "EUR",
+          "displayAmount": "21,05 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09C1XVKS4",
+    "detailPageURL": "https://www.amazon.de/dp/B09C1XVKS4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31QexBuaYgL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "VERO MODA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bestseller A/S",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "VERO MODA Female Strickjacke VMLEA Strickjacke | Knitted Cardigan",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.99,
+          "currency": "EUR",
+          "displayAmount": "24,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08B61758D",
+    "detailPageURL": "https://www.amazon.de/dp/B08B61758D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31oOtK75vmL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ONLY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Only",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
+      "manufacturer": {
+       "displayValue": "Bestseller A/S",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ONLY ONLDOLLY Short Puffer Jacket OTW NOOS",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 25.27,
+         "currency": "EUR",
+         "displayAmount": "25,27 €"
         },
         "savingBasis": {
          "money": {
@@ -398,11 +484,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 8.25,
+          "amount": 29.72,
           "currency": "EUR",
-          "displayAmount": "8,25 €"
+          "displayAmount": "29,72 €"
          },
-         "percentage": 15
+         "percentage": 54
         }
        },
        "violatesMAP": false
@@ -411,32 +497,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H82K96LD",
-    "detailPageURL": "https://www.amazon.de/dp/B0H82K96LD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H71QL66Z",
+    "detailPageURL": "https://www.amazon.de/dp/B0H71QL66Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31zJJ+8wu7L._SL500_.jpg",
-       "width": 385
+       "url": "https://m.media-amazon.com/images/I/31Gzl40GecL._SL500_.jpg",
+       "width": 375
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Voqeen",
+       "displayValue": "Novastellara",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Voqeen",
+       "displayValue": "HKYX",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Voqeen Winterjacke Herren Lang Warm Wintermantel mit Dicke Gefüttert Parka | Thermo Steppjacke mit Kapuze Warme Outdoor Winter Jacke Wasserabweisend Mantel für Männer",
+      "displayValue": "Fleecejacke Damen Teddyjacke Halbzip Stehkragen Winterjacke Damen-Jacken | Teddy Jacke Damen Fleece Pullover Flauschig Kuscheljacke für Winter Alltag, Reisen, Outdoor, Wandern und Freizeit",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -447,32 +533,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 37.63,
+         "amount": 9.99,
          "currency": "EUR",
-         "displayAmount": "37,63 €"
+         "displayAmount": "9,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 59.99,
+          "amount": 14.99,
           "currency": "EUR",
-          "displayAmount": "59,99 €"
+          "displayAmount": "14,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 22.36,
+          "amount": 5.0,
           "currency": "EUR",
-          "displayAmount": "22,36 €"
+          "displayAmount": "5,00 €"
          },
-         "percentage": 37
+         "percentage": 33
         }
        },
        "violatesMAP": false
@@ -481,83 +567,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H98MVY53",
-    "detailPageURL": "https://www.amazon.de/dp/B0H98MVY53?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CZPPNYDQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0CZPPNYDQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31o9GfbpASL._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Autsel",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "JIN PAI FU ZHUANG YOU XIAN GONG SI",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Autsel Herren Skijacke Winter Wasserdicht Winddicht Warm Fleece Outdoor | Mantel Sturmkapuze & Thermofutter Atmungsaktive Winterbekleidung für Wintersport und Schneewetter Marineblau L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 47.49,
-         "currency": "EUR",
-         "displayAmount": "47,49 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 81.99,
-          "currency": "EUR",
-          "displayAmount": "81,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 34.5,
-          "currency": "EUR",
-          "displayAmount": "34,50 €"
-         },
-         "percentage": 42
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09LHFNTGS",
-    "detailPageURL": "https://www.amazon.de/dp/B09LHFNTGS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41d4W7AlF6L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31FCdZuA8YL._SL500_.jpg",
        "width": 500
       }
      }
@@ -565,18 +581,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "KEFITEVD",
+       "displayValue": "adidas",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "FEIXUN",
+       "displayValue": "adidas",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "KEFITEVD Winterjacke Herren Cargo Fleece Sherpa Warme Trucker Jacken | Baumwolle, Sherpa Gefüttert, Warm, Umlegekragen, 5 Taschen, Knopfleiste, für Alltag und Arbeit, Klassisches Schwarz XL",
+      "displayValue": "adidas Damen Essentials 3-Stripes Track Suit, Black, L | Pflegeleicht | Schnelltrocknend | Feuchtigkeitsregulierend | Elastisch | 100% recyceltes Polyester | lange Hose",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -584,35 +600,29 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 39.98,
+         "amount": 35.95,
          "currency": "EUR",
-         "displayAmount": "39,98 €"
+         "displayAmount": "35,95 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 76.98,
+          "amount": 70.0,
           "currency": "EUR",
-          "displayAmount": "76,98 €"
+          "displayAmount": "70,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 37.0,
+          "amount": 34.05,
           "currency": "EUR",
-          "displayAmount": "37,00 €"
+          "displayAmount": "34,05 €"
          },
-         "percentage": 48
+         "percentage": 49
         }
        },
        "violatesMAP": false
