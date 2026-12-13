@@ -1,0 +1,693 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0FCRWPSGR is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0HNMZHTV4",
+    "detailPageURL": "https://www.amazon.de/dp/B0HNMZHTV4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51XVJSLNAxL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Waitbird",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Waitbird",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Waitbird Dampfreiniger für Zuhause, Polstermöbelreiniger, 5 Bar, 160°C | 21 ZubehörteileM, Zwei Dampfmodi, Beseitigt 99,9% Bakterien, Chemikalienfrei für Küche, Bad, Fenster & Boden",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 109.99,
+         "currency": "EUR",
+         "displayAmount": "109,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 210.0,
+          "currency": "EUR",
+          "displayAmount": "210,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 100.01,
+          "currency": "EUR",
+          "displayAmount": "100,01 €"
+         },
+         "percentage": 48
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B075RCPZ3P",
+    "detailPageURL": "https://www.amazon.de/dp/B075RCPZ3P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31cmzmEFs2L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "gloryfeel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "gloryfeel",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Multivitamin Tabletten - alle A-Z Nährstoffe im Komplex - Vorrat +14 Monate | 450 leicht zu schluckende Tabletten - wertvolle Mineralstoffe - Immun-Support* - Laborgeprüft & in Deutschland entwickelt",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.99,
+         "currency": "EUR",
+         "displayAmount": "10,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 38.97,
+         "currency": "EUR",
+         "displayAmount": "38,97 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.99,
+          "currency": "EUR",
+          "displayAmount": "21,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.0,
+          "currency": "EUR",
+          "displayAmount": "11,00 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.89,
+         "currency": "EUR",
+         "displayAmount": "9,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 35.07,
+         "currency": "EUR",
+         "displayAmount": "35,07 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.99,
+          "currency": "EUR",
+          "displayAmount": "21,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.1,
+          "currency": "EUR",
+          "displayAmount": "12,10 €"
+         },
+         "percentage": 55
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BR5LY1X6",
+    "detailPageURL": "https://www.amazon.de/dp/B0BR5LY1X6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41H4bqJL+0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Lamicall",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Lamicall",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Lamicall Handyhalterung Auto, Handy Autohalterung Lüftung Handyhalter Auto | [2026 Federclip] Universal 360 Grad Vent KFZ Halterung für iPhone 18/17/16/15/14/13 Pro Max Duo, Samsung 4-7 Zoll Smartphone",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-13T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.95,
+         "currency": "EUR",
+         "displayAmount": "11,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 15.99,
+          "currency": "EUR",
+          "displayAmount": "15,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.04,
+          "currency": "EUR",
+          "displayAmount": "4,04 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CRYLR8J3",
+    "detailPageURL": "https://www.amazon.de/dp/B0CRYLR8J3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31cP9BW-AGL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "YouShow",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "YouShow",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "YouShow Boxershorts Herren 6er Pack Baumwolle Unterhosen Männer Stretch | 95% Baumwolle, weich und hautfreundlich, elastischer Bund, kein Hochrollen am Bein, etikettloses Design",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.5,
+         "currency": "EUR",
+         "displayAmount": "2,50 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 47.99,
+          "currency": "EUR",
+          "displayAmount": "47,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 33.0,
+          "currency": "EUR",
+          "displayAmount": "33,00 €"
+         },
+         "percentage": 69
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DFY9T3M2",
+    "detailPageURL": "https://www.amazon.de/dp/B0DFY9T3M2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/415mEAGUm-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "AAOBOSI",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "AAOBOSI",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "AAOBOSI 4-in-1 Fleischwolf Elektrisch [2800W max] für Hausgebrauch | Mit Schneideaufsatz, Wurstfüller & Kubbe-Kit – 3 Edelstahlscheiben + 2 Klingen für frisches Hack & vielseitige Hausmannskost",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 81.59,
+         "currency": "EUR",
+         "displayAmount": "81,59 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 105.99,
+          "currency": "EUR",
+          "displayAmount": "105,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 24.4,
+          "currency": "EUR",
+          "displayAmount": "24,40 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BPPDXWYM",
+    "detailPageURL": "https://www.amazon.de/dp/B0BPPDXWYM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51KAlCDly7L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ARNSSIEN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Yuemei Technology",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ARNSSIEN Digitalkamera für Kinderkamera,180°FlipKinderkamera mit 2,4\"IPS | 1080P videokamera & Selfie Kamera,Musik & Spiele,TF Karte.Für 3-12 Jahre Jungen Mädchen Festival Geburtstag Geschenk,X101",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-13T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.07,
+         "currency": "EUR",
+         "displayAmount": "27,07 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.9,
+          "currency": "EUR",
+          "displayAmount": "39,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.83,
+          "currency": "EUR",
+          "displayAmount": "12,83 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H8S3D6SS",
+    "detailPageURL": "https://www.amazon.de/dp/B0H8S3D6SS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/410D-oaShOL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Akitas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Akitas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Akitas V8 3in1 Akku Staubsauger Kabellos Hand und Vertikal Leicht 22,2 V 150 W Wiederaufladbarer Lithium-Akku für Böden, Teppiche, Tierhaare",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:45:00Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.49,
+         "currency": "EUR",
+         "displayAmount": "59,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.99,
+          "currency": "EUR",
+          "displayAmount": "69,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.5,
+          "currency": "EUR",
+          "displayAmount": "10,50 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01M5EYJM2",
+    "detailPageURL": "https://www.amazon.de/dp/B01M5EYJM2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 459,
+       "url": "https://m.media-amazon.com/images/I/31LgI9ATwZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Alvi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Alvi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Alvi Reisebettmatratze Uni Grau - Grau 60x120 | Für Kinder und Babys, waschbar, leicht und praktisch mit süßen Motiven, ideal für Urlaub und Reisen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.93,
+         "currency": "EUR",
+         "displayAmount": "27,93 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.9,
+          "currency": "EUR",
+          "displayAmount": "39,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.97,
+          "currency": "EUR",
+          "displayAmount": "11,97 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07DWYX3KZ",
+    "detailPageURL": "https://www.amazon.de/dp/B07DWYX3KZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/414E1KmJH4L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Arebos",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Arebos Gmbh",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Arebos Schwerlastregal | 180x75x45 cm | 875 kg Tragkraft | Silber | Regal | Regale, Metall, Kellerregal, Metallregal, Lagerregal, Standregal, Steckregal, Abstellraum, Regalsystem, Lastenregal",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.51,
+         "currency": "EUR",
+         "displayAmount": "26,51 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.9,
+          "currency": "EUR",
+          "displayAmount": "34,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.39,
+          "currency": "EUR",
+          "displayAmount": "8,39 €"
+         },
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
