@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B089RY7JG9",
-    "detailPageURL": "https://www.amazon.de/dp/B089RY7JG9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09S5DNY5C",
+    "detailPageURL": "https://www.amazon.de/dp/B09S5DNY5C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/316I3KKqKjL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41-W498Sk1L._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Von Dutch",
+       "displayValue": "Calvin Klein",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Von Dutch",
+       "displayValue": "Movado Group",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Von Dutch Hoodie Herren SLIMAN, Mit Reißverschluss, Beige BE (L) | Herren, Erwachsene, Sweatshirt Mit Reißverschluss, Mit Kapuze, Fütterung: Fleece, Tasche, 320 GSM, Langarm, Streetwear",
+      "displayValue": "Calvin Klein Analog Quarzuhr Für Männer und Frauen Kollektion Iconic MESH - 35MM mit Goldfarben Edelstahl-Mesh-Gliederarmband - 25200034",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,96 +39,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-30T22:59:59Z",
-        "startTime": "2026-12-02T17:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 17.9,
+         "amount": 88.86,
          "currency": "EUR",
-         "displayAmount": "17,90 €"
+         "displayAmount": "88,86 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 54.99,
+          "amount": 169.0,
           "currency": "EUR",
-          "displayAmount": "54,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 37.09,
-          "currency": "EUR",
-          "displayAmount": "37,09 €"
-         },
-         "percentage": 67
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H36VSMTS",
-    "detailPageURL": "https://www.amazon.de/dp/B0H36VSMTS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Lo3k3w1mL._SL500_.jpg",
-       "width": 373
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MAGCOMSEN",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "MAGCOMSEN",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "MAGCOMSEN Thermo Hoodie Herren Kapuzenpullover Winter Pullover | Thermo Hoodie Herren Winter,Gefütterter Kapuzenpullover,Baumwolle Pullover,Warm Hoodie,Schwarz M",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.99,
-         "currency": "EUR",
-         "displayAmount": "14,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 50.98,
-          "currency": "EUR",
-          "displayAmount": "50,98 €"
+          "displayAmount": "169,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 35.99,
+          "amount": 80.14,
           "currency": "EUR",
-          "displayAmount": "35,99 €"
+          "displayAmount": "80,14 €"
          },
-         "percentage": 71
+         "percentage": 47
         }
        },
        "violatesMAP": false
@@ -137,13 +73,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CZ7J9XPB",
-    "detailPageURL": "https://www.amazon.de/dp/B0CZ7J9XPB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09XR6F8ZN",
+    "detailPageURL": "https://www.amazon.de/dp/B09XR6F8ZN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41VUsFkClkL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41aA+M-L+ZL._SL500_.jpg",
        "width": 500
       }
      }
@@ -151,342 +87,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "adidas",
+       "displayValue": "MY.SIZE",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "adidas",
+       "displayValue": "R&S Consumer goods",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "adidas Herren Squadra 25 Training Performance Sweatshirt, Team Power Red 2/White, XL Extra Tall",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 10.77,
-         "currency": "EUR",
-         "displayAmount": "10,77 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0G137W4X7",
-    "detailPageURL": "https://www.amazon.de/dp/B0G137W4X7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31wzcLo3P9L._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JACK & JONES",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bestseller A/S",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JACK & JONES Jjcleveland Sweat Hood Sn | Regular Fit, Langarm, Casual, Bei max. 40°C waschen",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.72,
-         "currency": "EUR",
-         "displayAmount": "12,72 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.99,
-          "currency": "EUR",
-          "displayAmount": "39,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 27.27,
-          "currency": "EUR",
-          "displayAmount": "27,27 €"
-         },
-         "percentage": 68
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B079P6P16K",
-    "detailPageURL": "https://www.amazon.de/dp/B079P6P16K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41nEf68ylqL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Amazon Essentials",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Amazon Essentials",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Amazon Essentials Herren Teddy Jacke Sherpa-Futter mit Hoodie, Dunkelgrau Meliert, L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "percentClaimed": 70,
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 10.24,
-         "currency": "EUR",
-         "displayAmount": "10,24 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 12.06,
-          "currency": "EUR",
-          "displayAmount": "12,06 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 1.82,
-          "currency": "EUR",
-          "displayAmount": "1,82 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F79XQRYX",
-    "detailPageURL": "https://www.amazon.de/dp/B0F79XQRYX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31CL+sy9LrL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Amazon Essentials",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Amazon Essentials",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Amazon Essentials Herren Sportjacke, Sportliche, Weiche, Leichte Funktions-Trainingsjacke mit Reißverschluss fürs Fitnessstudio, Marineblau Space-dye, L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "percentClaimed": 38,
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 6.97,
-         "currency": "EUR",
-         "displayAmount": "6,97 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 9.32,
-          "currency": "EUR",
-          "displayAmount": "9,32 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 2.35,
-          "currency": "EUR",
-          "displayAmount": "2,35 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CP5S2S4X",
-    "detailPageURL": "https://www.amazon.de/dp/B0CP5S2S4X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31I+knaBafL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Amazon Essentials",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "AMAZON ESSENTIALS",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Amazon Essentials Herren Oversize-Kapuzensweatshirt mit Viertel-Reißverschluss, Schwarz, XL",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "percentClaimed": 9,
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.65,
-         "currency": "EUR",
-         "displayAmount": "9,65 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 18.54,
-          "currency": "EUR",
-          "displayAmount": "18,54 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.89,
-          "currency": "EUR",
-          "displayAmount": "8,89 €"
-         },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F1953SXT",
-    "detailPageURL": "https://www.amazon.de/dp/B0F1953SXT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41GgCDMSMaL._SL500_.jpg",
-       "width": 411
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MÖLLER'S",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Mollers",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Moller’s ® | Lebertran Kapseln | Omega-3-Fettsäuren DHA & EPA, Enthält Vitamin A, D & E, Unterstützt Immunsystem, Herzfunktion, Gehirnfunktion & Sehkraft | 160 Stück",
+      "displayValue": "MY.SIZE Lube Me Premium Gleitgel Vegan 100 ml | Gleitmittel ohne tierische Inhaltsstoffe | Lubricant Gel für Toys & Latexkondome geeignet",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -503,31 +115,106 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 13.9,
+         "amount": 5.99,
          "currency": "EUR",
-         "displayAmount": "13,90 €"
+         "displayAmount": "5,99 €"
         },
         "pricePerUnit": {
-         "amount": 86.88,
+         "amount": 59.9,
          "currency": "EUR",
-         "displayAmount": "86,88 € / kg"
+         "displayAmount": "59,90 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.9,
+          "amount": 9.99,
           "currency": "EUR",
-          "displayAmount": "19,90 €"
+          "displayAmount": "9,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 6.0,
+          "amount": 4.0,
           "currency": "EUR",
-          "displayAmount": "6,00 €"
+          "displayAmount": "4,00 €"
          },
-         "percentage": 30
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01N19H7MT",
+    "detailPageURL": "https://www.amazon.de/dp/B01N19H7MT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41XAwXCgunL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "RAUCH",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Rauch Fruchtsäfte GmbH & Co",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Rauch Culinary Zitronensaft 100 % aus Konzentrat, 6er Vorratspack (6 x 1 l)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.99,
+         "currency": "EUR",
+         "displayAmount": "11,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.0,
+         "currency": "EUR",
+         "displayAmount": "2,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.94,
+          "currency": "EUR",
+          "displayAmount": "17,94 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.95,
+          "currency": "EUR",
+          "displayAmount": "5,95 €"
+         },
+         "percentage": 33
         }
        },
        "violatesMAP": false
@@ -536,37 +223,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 12.51,
+         "amount": 10.79,
          "currency": "EUR",
-         "displayAmount": "12,51 €"
+         "displayAmount": "10,79 €"
         },
         "pricePerUnit": {
-         "amount": 78.19,
+         "amount": 1.8,
          "currency": "EUR",
-         "displayAmount": "78,19 € / kg"
+         "displayAmount": "1,80 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.9,
+          "amount": 17.94,
           "currency": "EUR",
-          "displayAmount": "19,90 €"
+          "displayAmount": "17,94 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.39,
+          "amount": 7.15,
           "currency": "EUR",
-          "displayAmount": "7,39 €"
+          "displayAmount": "7,15 €"
          },
-         "percentage": 37
+         "percentage": 40
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -576,13 +263,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GD21LQFJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0GD21LQFJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GVRD5946",
+    "detailPageURL": "https://www.amazon.de/dp/B0GVRD5946?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41UKEYlF9QL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41mKVH-NonL._SL500_.jpg",
        "width": 500
       }
      }
@@ -590,18 +277,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "MOVA",
+       "displayValue": "Proscenic",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Mova",
+       "displayValue": "Proscenic",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "MOVA LiDAX Ultra 1600 Mähroboter ohne Begrenzungskabel, 3D-LiDAR&KI Vision | Empf. 1600 m², mit 4G-Modul, ohne RTK, automatische Kartenerstellung, 5 cm Kantenschnitt, U-förmige Wegeplanung, per App",
+      "displayValue": "Akku Staubsauger Kabellos 55KPa/650W/70Min für Tierhaare/Teppiche/Hartböden | Proscenic Akku Staubsauger Kabellos mit Display, Anti-Tangle, Selbststehend, Grünes Licht, Teleskoprohr",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -618,37 +305,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 799.0,
+         "amount": 113.98,
          "currency": "EUR",
-         "displayAmount": "799,00 €"
+         "displayAmount": "113,98 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 1499.0,
+          "amount": 159.99,
           "currency": "EUR",
-          "displayAmount": "1.499,00 €"
+          "displayAmount": "159,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 700.0,
+          "amount": 46.01,
           "currency": "EUR",
-          "displayAmount": "700,00 €"
+          "displayAmount": "46,01 €"
          },
-         "percentage": 47
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 791.01,
-         "currency": "EUR",
-         "displayAmount": "791,01 €"
+         "percentage": 29
         }
        },
        "violatesMAP": false
@@ -657,13 +333,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B071YM2NV9",
-    "detailPageURL": "https://www.amazon.de/dp/B071YM2NV9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B086X1FMZ9",
+    "detailPageURL": "https://www.amazon.de/dp/B086X1FMZ9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41giKYNEB0L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31yaZZDKdUL._SL500_.jpg",
        "width": 500
       }
      }
@@ -671,18 +347,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "CUBIDI",
+       "displayValue": "FM London",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Pentra GmbH",
+       "displayValue": "FM London",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "CUBIDI® Original Zauberwürfel 3x3 Typ Los Angeles - Speed Cube | Für Anfänger und Fortgeschrittene - Kleine Weihnachtsgeschenke für Kinder ab 6 Jahren",
+      "displayValue": "FM London 8er-Pack Boxershorts Jungen, Hipster-Unterhosen, Ganztägig Frisch | Weiche Kinderunterwäsche mit eng anliegender Passform und elastischem Bund, dehnbar und bequem für jeden Tag",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -699,26 +375,101 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.49,
+         "amount": 15.53,
          "currency": "EUR",
-         "displayAmount": "9,49 €"
+         "displayAmount": "15,53 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.94,
+         "currency": "EUR",
+         "displayAmount": "1,94 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 13.99,
+          "amount": 20.99,
           "currency": "EUR",
-          "displayAmount": "13,99 €"
+          "displayAmount": "20,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.5,
+          "amount": 5.46,
           "currency": "EUR",
-          "displayAmount": "4,50 €"
+          "displayAmount": "5,46 €"
          },
-         "percentage": 32
+         "percentage": 26
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0867YJ97B",
+    "detailPageURL": "https://www.amazon.de/dp/B0867YJ97B?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 464,
+       "url": "https://m.media-amazon.com/images/I/513VQtHHgwL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "KESSER",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "KESSER",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "KESSER® 3tlg. Hartschalenkofferset Hartschalenkoffer Reisekoffer Set Reisekofferset Trolley Koffer 4 Rollen ABS-Hartschale Teleskopgriff Inkl. Kofferwaage + Gepäckanhänger Rollkoffer Schloss, M-L-XL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 83.8,
+         "currency": "EUR",
+         "displayAmount": "83,80 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.8,
+          "currency": "EUR",
+          "displayAmount": "99,80 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.0,
+          "currency": "EUR",
+          "displayAmount": "16,00 €"
+         },
+         "percentage": 16
         }
        },
        "violatesMAP": false
