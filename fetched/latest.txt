@@ -1,104 +1,34 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0CZV11FX4 is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0CZP7S4X4",
-    "detailPageURL": "https://www.amazon.de/dp/B0CZP7S4X4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B002X3GHIG",
+    "detailPageURL": "https://www.amazon.de/dp/B002X3GHIG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31JLGTcKrKL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41e+NJeNycL._SL500_.jpg",
+       "width": 353
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "adidas",
+       "displayValue": "Oregon",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "adidas",
+       "displayValue": "Oregon Tool",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "adidas Damen Essentials Linear Full Zip French Terry Hoodie Sweatshirt, Black/White, L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 24.63,
-         "currency": "EUR",
-         "displayAmount": "24,63 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 55.0,
-          "currency": "EUR",
-          "displayAmount": "55,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 30.37,
-          "currency": "EUR",
-          "displayAmount": "30,37 €"
-         },
-         "percentage": 55
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DCGHK9MB",
-    "detailPageURL": "https://www.amazon.de/dp/B0DCGHK9MB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21wVJ4W0-1L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "BODY TONES tan it your way",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "ABR Distribution",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "BODY TONES Selbstbräuner Mousse für Körper & Gesicht - Self Tanning Schaum, ohne Flecken, Selbstbräuner helle Haut, Self Tan für Express Bräune",
+      "displayValue": "Oregon Öl für Sägeketten und Führungsschienen, 5-Liter-Flasche, O10-4936, Viskosität ISO VG 100, 100 mm²/s bei 40°C",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -115,31 +45,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 17.0,
+         "amount": 17.95,
          "currency": "EUR",
-         "displayAmount": "17,00 €"
+         "displayAmount": "17,95 €"
         },
         "pricePerUnit": {
-         "amount": 109.68,
+         "amount": 3.59,
          "currency": "EUR",
-         "displayAmount": "109,68 € / l"
+         "displayAmount": "3,59 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 36.0,
+          "amount": 25.99,
           "currency": "EUR",
-          "displayAmount": "36,00 €"
+          "displayAmount": "25,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 19.0,
+          "amount": 8.04,
           "currency": "EUR",
-          "displayAmount": "19,00 €"
+          "displayAmount": "8,04 €"
          },
-         "percentage": 53
+         "percentage": 31
         }
        },
        "violatesMAP": false
@@ -154,31 +84,31 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 15.3,
+         "amount": 17.05,
          "currency": "EUR",
-         "displayAmount": "15,30 €"
+         "displayAmount": "17,05 €"
         },
         "pricePerUnit": {
-         "amount": 98.71,
+         "amount": 3.41,
          "currency": "EUR",
-         "displayAmount": "98,71 € / l"
+         "displayAmount": "3,41 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 36.0,
+          "amount": 25.99,
           "currency": "EUR",
-          "displayAmount": "36,00 €"
+          "displayAmount": "25,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 20.7,
+          "amount": 8.94,
           "currency": "EUR",
-          "displayAmount": "20,70 €"
+          "displayAmount": "8,94 €"
          },
-         "percentage": 58
+         "percentage": 34
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -188,13 +118,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0DT6NDW4L",
-    "detailPageURL": "https://www.amazon.de/dp/B0DT6NDW4L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CFY7R1GX",
+    "detailPageURL": "https://www.amazon.de/dp/B0CFY7R1GX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41xejU-WaJL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51r+R88w4-L._SL500_.jpg",
        "width": 500
       }
      }
@@ -213,7 +143,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Philips elektrischer Rasierer i9000 Prestige, Nass- und Trockenrasierer für Herren mit integriertem Trimmer, grau-silber, Drucksensor, Reinigungsstation, Ladestation und Reiseetui (XP9205/30)",
+      "displayValue": "Philips Shaver 5000 – Elektrischer Rasierer für Herren: Nass- und Trockenrasur in Metallic-Blau mit Präzisionstrimmer & weicher Transporttasche (Modell S5465/18)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -230,507 +160,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 209.99,
+         "amount": 59.99,
          "currency": "EUR",
-         "displayAmount": "209,99 €"
+         "displayAmount": "59,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 399.99,
+          "amount": 89.99,
           "currency": "EUR",
-          "displayAmount": "399,99 €"
+          "displayAmount": "89,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 190.0,
+          "amount": 30.0,
           "currency": "EUR",
-          "displayAmount": "190,00 €"
-         },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CHMPJB3Y",
-    "detailPageURL": "https://www.amazon.de/dp/B0CHMPJB3Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51RTj4iTloL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips Consumer Lifestyle B.V.",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "PHILIPS Shaver Series 3000 – Elektrischer Rasierer für Herren: Nass- & Trockenrasur, mit SkinProtect-Technologie, in Anthrazit, mit ausklappbarem Bartschneider, kabellos (S3145/00)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 49.99,
-         "currency": "EUR",
-         "displayAmount": "49,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 69.99,
-          "currency": "EUR",
-          "displayAmount": "69,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 20.0,
-          "currency": "EUR",
-          "displayAmount": "20,00 €"
-         },
-         "percentage": 29
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FFGQ7L2T",
-    "detailPageURL": "https://www.amazon.de/dp/B0FFGQ7L2T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31DiTELl5RL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "roborock",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "roborock",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "roborock Qrevo Curv 2 Pro Saugroboter mit Wischfunktion&Hebarem Wischmopp | 25.000 Pa HyperForce Saugkraft, Dual Anti-Tangle-System, 100°C Heißwasser-Moppwäsche, Reactive Al-Hinderniserkennung (Weiß)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 599.0,
-         "currency": "EUR",
-         "displayAmount": "599,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 799.0,
-          "currency": "EUR",
-          "displayAmount": "799,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 200.0,
-          "currency": "EUR",
-          "displayAmount": "200,00 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0D45QGV1H",
-    "detailPageURL": "https://www.amazon.de/dp/B0D45QGV1H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41zfwZQmmnL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips Consumer Lifestyle B.V.",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Philips Lumea IPL 9900 Series - IPL Geräte Haarentfernung für jahrelang seidig-glatte Haut* mit 4 Aufsätzen für Körper & Gesicht, kabellos, Alternative zur Laser-Haarentfernung (BRI951/00)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 359.99,
-         "currency": "EUR",
-         "displayAmount": "359,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 649.99,
-          "currency": "EUR",
-          "displayAmount": "649,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 290.0,
-          "currency": "EUR",
-          "displayAmount": "290,00 €"
-         },
-         "percentage": 45
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 356.39,
-         "currency": "EUR",
-         "displayAmount": "356,39 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07H43SZRL",
-    "detailPageURL": "https://www.amazon.de/dp/B07H43SZRL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31dGYx0I4TL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "lavera",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Laverana GmbH & Co. KG",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "lavera Neutral Akutcreme Hautpflege 75ml Mikrosilber & Nachtkerze | vegane Naturkosmetik, Sofortige Hilfe bei Hautirritationen, geeignet für Neurodermitis, medizinische Hautpflege",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 10.5,
-         "currency": "EUR",
-         "displayAmount": "10,50 €"
-        },
-        "pricePerUnit": {
-         "amount": 140.0,
-         "currency": "EUR",
-         "displayAmount": "140,00 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 14.89,
-          "currency": "EUR",
-          "displayAmount": "14,89 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.39,
-          "currency": "EUR",
-          "displayAmount": "4,39 €"
-         },
-         "percentage": 29
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 9.97,
-         "currency": "EUR",
-         "displayAmount": "9,97 €"
-        },
-        "pricePerUnit": {
-         "amount": 132.93,
-         "currency": "EUR",
-         "displayAmount": "132,93 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 14.89,
-          "currency": "EUR",
-          "displayAmount": "14,89 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.92,
-          "currency": "EUR",
-          "displayAmount": "4,92 €"
+          "displayAmount": "30,00 €"
          },
          "percentage": 33
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07FGG4J2N",
-    "detailPageURL": "https://www.amazon.de/dp/B07FGG4J2N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/415-F-t+HLL._SL500_.jpg",
-       "width": 333
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "FLOWZOOM",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "FLOWZOOM",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "FLOWZOOM AIR Reise-Nackenkissen für Flugzeug, aufblasbar, grau, Größe L | Mit Kapuze, 5 Positionen, einstellbare Festigkeit, waschbarer Bezug, Ohrstöpsel, leicht 260 g, für Reisen mit Flug, Auto, Bus",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 23.99,
-         "currency": "EUR",
-         "displayAmount": "23,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 35.95,
-          "currency": "EUR",
-          "displayAmount": "35,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 11.96,
-          "currency": "EUR",
-          "displayAmount": "11,96 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BWFLPZ5G",
-    "detailPageURL": "https://www.amazon.de/dp/B0BWFLPZ5G?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41aQtvIA5OL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips Consumer Lifestyle B.V.",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Philips AVENT Babyflaschen Natural Response, Geschenkset für Neugeborene – 4 Babyflaschen, ultra soft Schnuller und Flaschenbürste, Babys von 0–12 Monaten und älter (Modell SCD838/11)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 24.99,
-         "currency": "EUR",
-         "displayAmount": "24,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 24.99,
-         "currency": "EUR",
-         "displayAmount": "24,99 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.99,
-          "currency": "EUR",
-          "displayAmount": "49,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 25.0,
-          "currency": "EUR",
-          "displayAmount": "25,00 €"
-         },
-         "percentage": 50
         }
        },
        "violatesMAP": false
