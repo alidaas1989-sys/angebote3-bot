@@ -1,0 +1,233 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B01MDO45HY",
+    "detailPageURL": "https://www.amazon.de/dp/B01MDO45HY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41reYt66wdL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Wahl",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Wahl",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Wahl Reise-Rasierer, kompakter, wiederaufladbarer Folienrasierer für Herren | Flexibler Scherkopf, 45 Min. Akkulaufzeit, angenehme Präzisionsrasur, ideal für unterwegs, inkl. Aufbewahrungsetui.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.99,
+         "currency": "EUR",
+         "displayAmount": "12,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.51,
+          "currency": "EUR",
+          "displayAmount": "19,51 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.52,
+          "currency": "EUR",
+          "displayAmount": "6,52 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C8TJPXN6",
+    "detailPageURL": "https://www.amazon.de/dp/B0C8TJPXN6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41xKk073EwL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "accentra",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Accentra",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Accentra Geschenkset OLIVE in Geschenkbox, 4-teilig | Körperpflege Geschenkset mit Duschgel, Bodylotion und Körperbutter, liebevoll zusammengestellt für Wellnessmomente zuhause",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.49,
+         "currency": "EUR",
+         "displayAmount": "11,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 11.49,
+         "currency": "EUR",
+         "displayAmount": "11,49 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 14.95,
+          "currency": "EUR",
+          "displayAmount": "14,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.46,
+          "currency": "EUR",
+          "displayAmount": "3,46 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0D45QGV1H",
+    "detailPageURL": "https://www.amazon.de/dp/B0D45QGV1H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41zfwZQmmnL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PHILIPS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Philips Consumer Lifestyle B.V.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Philips Lumea IPL 9900 Series - IPL Geräte Haarentfernung für jahrelang seidig-glatte Haut* mit 4 Aufsätzen für Körper & Gesicht, kabellos, Alternative zur Laser-Haarentfernung (BRI951/00)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 359.99,
+         "currency": "EUR",
+         "displayAmount": "359,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 649.99,
+          "currency": "EUR",
+          "displayAmount": "649,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 290.0,
+          "currency": "EUR",
+          "displayAmount": "290,00 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 350.15,
+         "currency": "EUR",
+         "displayAmount": "350,15 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
