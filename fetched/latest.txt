@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0F3BDBWK2",
-    "detailPageURL": "https://www.amazon.de/dp/B0F3BDBWK2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B00F992RIK",
+    "detailPageURL": "https://www.amazon.de/dp/B00F992RIK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21YQ-WEWenL._SL500_.jpg",
-       "width": 313
+       "url": "https://m.media-amazon.com/images/I/410d3-BOUVL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Blink",
+       "displayValue": "COLOUR ME",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Immedia",
+       "displayValue": "Milton-Lloyd Ltd",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Blink Mini 2K+ (neueste Generation), Sicherheitskamera mit Netzstecker für zuhause, 2K-Videoauflösung, 4-fach-Zoom, Nachtsicht in Farbe, 1 Kamera",
+      "displayValue": "COLOUR ME Oud Parfum für Männer. 90ml Eau de Parfum, Luxusduft - Herren Aftershave, langanhaltender Duft von Milton-Lloyd",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,32 +39,269 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-29T08:00:00Z",
-        "startTime": "2026-12-11T08:00:00Z"
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.99,
+         "amount": 13.35,
          "currency": "EUR",
-         "displayAmount": "19,99 €"
+         "displayAmount": "13,35 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.15,
+         "currency": "EUR",
+         "displayAmount": "0,15 € / Meter"
         },
         "savingBasis": {
          "money": {
-          "amount": 44.99,
+          "amount": 17.09,
           "currency": "EUR",
-          "displayAmount": "44,99 €"
+          "displayAmount": "17,09 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 25.0,
+          "amount": 3.74,
           "currency": "EUR",
-          "displayAmount": "25,00 €"
+          "displayAmount": "3,74 €"
          },
-         "percentage": 56
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 12.01,
+         "currency": "EUR",
+         "displayAmount": "12,01 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.13,
+         "currency": "EUR",
+         "displayAmount": "0,13 € / Meter"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.09,
+          "currency": "EUR",
+          "displayAmount": "17,09 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.08,
+          "currency": "EUR",
+          "displayAmount": "5,08 €"
+         },
+         "percentage": 30
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09T6WQN7D",
+    "detailPageURL": "https://www.amazon.de/dp/B09T6WQN7D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51DRKpd5xxL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Engelsrufer",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ENGELSRUFER",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Engelsrufer Adore You Eau de Parfum 100ml",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "percentClaimed": 29,
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.78,
+         "currency": "EUR",
+         "displayAmount": "18,78 €"
+        },
+        "pricePerUnit": {
+         "amount": 187.8,
+         "currency": "EUR",
+         "displayAmount": "187,80 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.99,
+          "currency": "EUR",
+          "displayAmount": "34,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.21,
+          "currency": "EUR",
+          "displayAmount": "16,21 €"
+         },
+         "percentage": 46
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "percentClaimed": 29,
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 18.78,
+         "currency": "EUR",
+         "displayAmount": "18,78 €"
+        },
+        "pricePerUnit": {
+         "amount": 187.8,
+         "currency": "EUR",
+         "displayAmount": "187,80 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.99,
+          "currency": "EUR",
+          "displayAmount": "34,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.21,
+          "currency": "EUR",
+          "displayAmount": "16,21 €"
+         },
+         "percentage": 46
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07Q2CFPGH",
+    "detailPageURL": "https://www.amazon.de/dp/B07Q2CFPGH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41BTRiADV0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "accentra",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Accentra",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Accentra Wellness Badeset BOTANIC SPA im Seegraskörbchen mit , 4-teilig | Wellnesskörbchen als Überraschung mit Duschgel, Bodylotion, Badezusatz und Netzschwamm, dekorativ verpackt zum Verschenken",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.79,
+         "currency": "EUR",
+         "displayAmount": "12,79 €"
+        },
+        "pricePerUnit": {
+         "amount": 12.79,
+         "currency": "EUR",
+         "displayAmount": "12,79 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.95,
+          "currency": "EUR",
+          "displayAmount": "18,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.16,
+          "currency": "EUR",
+          "displayAmount": "6,16 €"
+         },
+         "percentage": 33
         }
        },
        "violatesMAP": false
@@ -73,13 +310,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B09JVNZVH3",
-    "detailPageURL": "https://www.amazon.de/dp/B09JVNZVH3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07ZRQDVW7",
+    "detailPageURL": "https://www.amazon.de/dp/B07ZRQDVW7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31DhIrlORFL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31PFjFlSsRL._SL500_.jpg",
        "width": 500
       }
      }
@@ -87,18 +324,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Beauty of Joseon",
+       "displayValue": "Cecotec",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Korea Kolmar Co., Ltd.",
+       "displayValue": "Cecotec",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Beauty of Joseon Relief Sun Rice SPF Sonnencreme | Tägliche koreanische Hautpflege und feuchtigkeitsspendender koreanischer Sonnenschutz, leicht, nicht klebrig und mit weniger Weißeln, 50 ml",
+      "displayValue": "Cecotec Haartrockner DC-Motor IoniCare 5200 Aura, 2300W | Gleichmäßiges Trocknen, Echte Ionen-Technologie, Großer Luftstrom, Präzisions-Düse, Diffusor-Aufsatz, Kaltkalt-Funktion",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -109,35 +346,105 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:45:00Z",
-        "startTime": "2026-12-12T23:00:00Z"
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.89,
+         "amount": 14.99,
          "currency": "EUR",
-         "displayAmount": "9,89 €"
-        },
-        "pricePerUnit": {
-         "amount": 143.33,
-         "currency": "EUR",
-         "displayAmount": "143,33 € / kg"
+         "displayAmount": "14,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 18.0,
+          "amount": 26.9,
           "currency": "EUR",
-          "displayAmount": "18,00 €"
+          "displayAmount": "26,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.11,
+          "amount": 11.91,
           "currency": "EUR",
-          "displayAmount": "8,11 €"
+          "displayAmount": "11,91 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DK7DHWTJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0DK7DHWTJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41IrNq+GToL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cecotec",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cecotec",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cecotec Haarschneider mit Kabel PrecisionCare Power Blade | Drehzahl bis 5800 rpm, Edelstahlklingen mit Langer Schärfe, 5 Schnittlängeneinstellungen, Schnittlängen 1,2 mm bis 3,2 mm",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.99,
+         "currency": "EUR",
+         "displayAmount": "11,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 11.99,
+         "currency": "EUR",
+         "displayAmount": "11,99 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.9,
+          "currency": "EUR",
+          "displayAmount": "21,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.91,
+          "currency": "EUR",
+          "displayAmount": "9,91 €"
          },
          "percentage": 45
         }
@@ -148,13 +455,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0F67H8GLG",
-    "detailPageURL": "https://www.amazon.de/dp/B0F67H8GLG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0B18RNMDZ",
+    "detailPageURL": "https://www.amazon.de/dp/B0B18RNMDZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51hiqJBdW3L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31x49p6oJPL._SL500_.jpg",
        "width": 500
       }
      }
@@ -162,303 +469,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Spin Master Games",
+       "displayValue": "Wella Professionals",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Spin Master",
+       "displayValue": "Wella Professionals",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Spin Master Games Hedbanz Wer bin ich? Ratespiel, ab 6 Jahren | 69 Bildkarten | 6 Stirnbänder | Gegen die Sanduhr | Fördert Kommunikation und logisches Denken | Familienspiel",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-14T08:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 13.99,
-         "currency": "EUR",
-         "displayAmount": "13,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.0,
-          "currency": "EUR",
-          "displayAmount": "6,00 €"
-         },
-         "percentage": 30
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0B2VQ462Z",
-    "detailPageURL": "https://www.amazon.de/dp/B0B2VQ462Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21yi6R2bxfL._SL500_.jpg",
-       "width": 400
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Anker",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Anker",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Anker 30W USB C Ladegerät, GaN 511 Nano 3, PIQ 3.0 PPS Schnellladegerät | Netzteil USB C für iPhone 18/17/16/15 (inkl. Pro/Air), Galaxy, Pixel 4/3, iPad, ohne Kabel",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.97,
-         "currency": "EUR",
-         "displayAmount": "12,97 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.02,
-          "currency": "EUR",
-          "displayAmount": "7,02 €"
-         },
-         "percentage": 35
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B003UFDSPQ",
-    "detailPageURL": "https://www.amazon.de/dp/B003UFDSPQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41tL7AX4hWL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Terra Creta",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Terra Creta S.A.",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Terra Creta g.U. Extra natives Olivenöl aus Kreta - 5 Liter Kanister | Kaltgepresstes Olivenöl mit fruchtigem Aroma der Koroneiki Oliven - 1. Güteklasse - Traditionelle Herstellung in Kolymvari",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 47.43,
-         "currency": "EUR",
-         "displayAmount": "47,43 €"
-        },
-        "pricePerUnit": {
-         "amount": 9.49,
-         "currency": "EUR",
-         "displayAmount": "9,49 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 55.8,
-          "currency": "EUR",
-          "displayAmount": "55,80 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.37,
-          "currency": "EUR",
-          "displayAmount": "8,37 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07HPJLZB2",
-    "detailPageURL": "https://www.amazon.de/dp/B07HPJLZB2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/312cNMqU+NL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bosch",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bosch",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bosch Kaffeemühle TSM6A011W, Edelstahl-Schlagmesser, Sicherheitsfunktion, 180 W, 75g Bohnenbehälter, elektrisch, weiß",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.99,
-         "currency": "EUR",
-         "displayAmount": "12,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 27.99,
-          "currency": "EUR",
-          "displayAmount": "27,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.0,
-          "currency": "EUR",
-          "displayAmount": "15,00 €"
-         },
-         "percentage": 54
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BWFNBJ7C",
-    "detailPageURL": "https://www.amazon.de/dp/B0BWFNBJ7C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41iA3Bz-r6L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips Consumer Lifestyle B.V.",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Philips Avent Natural Response Babyflasche mit 260 ml mit Saugern für mittleren Nahrungsfluss (Durchflussrate 3), 3er-Pack, SCY903/03",
+      "displayValue": "Wella Professionals SHINEFINITY GLAZE – 09/81 Cool Platinum Opal (60ml) | Haarschonende Tönung, demi-permanent, pH-neutral & ohne Ammoniak, vegan - Für natürlichen Glanz bis zu 20 Haarwäschen",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -475,46 +497,86 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 13.99,
+         "amount": 5.9,
          "currency": "EUR",
-         "displayAmount": "13,99 €"
+         "displayAmount": "5,90 €"
         },
         "pricePerUnit": {
-         "amount": 4.66,
+         "amount": 98.33,
          "currency": "EUR",
-         "displayAmount": "4,66 € / Stück"
+         "displayAmount": "98,33 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 26.99,
+          "amount": 9.83,
           "currency": "EUR",
-          "displayAmount": "26,99 €"
+          "displayAmount": "9,83 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 13.0,
+          "amount": 3.93,
           "currency": "EUR",
-          "displayAmount": "13,00 €"
+          "displayAmount": "3,93 €"
          },
-         "percentage": 48
+         "percentage": 40
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 5.9,
+         "currency": "EUR",
+         "displayAmount": "5,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 98.33,
+         "currency": "EUR",
+         "displayAmount": "98,33 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 9.83,
+          "currency": "EUR",
+          "displayAmount": "9,83 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.93,
+          "currency": "EUR",
+          "displayAmount": "3,93 €"
+         },
+         "percentage": 40
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0GX9ZMQZ8",
-    "detailPageURL": "https://www.amazon.de/dp/B0GX9ZMQZ8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0084Y974E",
+    "detailPageURL": "https://www.amazon.de/dp/B0084Y974E?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41mfJeb9oQL._SL500_.jpg",
+       "height": 400,
+       "url": "https://m.media-amazon.com/images/I/41-lOeisM+L._SL500_.jpg",
        "width": 500
       }
      }
@@ -522,88 +584,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "HOVERAir",
+       "displayValue": "Wahl",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Shenzhen Zero Zero Infinity Technology Co., Ltd.",
+       "displayValue": "Wahl",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "HOVERAir AQUA Flugkamera, IP67 Wasserdichte Follow-Me Drohne, Land&Sea Set | Schwimmt auf Wasser, Turtle-Flip Autostart. RTK-Tracking, 34mph, 4K HDR & 10+ Modi. Für Wassersport & Abenteuer",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 1274.0,
-         "currency": "EUR",
-         "displayAmount": "1.274,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 1699.0,
-          "currency": "EUR",
-          "displayAmount": "1.699,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 425.0,
-          "currency": "EUR",
-          "displayAmount": "425,00 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DXLBZF4Q",
-    "detailPageURL": "https://www.amazon.de/dp/B0DXLBZF4Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/4177kRFp5gL._SL500_.jpg",
-       "width": 495
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips Consumer Lifestyle B.V.",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "PHILIPS OneBlade 360 Face & Body - elektrischer Rasierer, Trimmer & Bodygroomer, 3x 360 Klingen, 3x Trimmaufsätze (1/3/5 mm), 2x Körperaufsätze, Nass- & Trockenrasur für Gesicht & Körper (QP2824/31)",
+      "displayValue": "Wahl Home Pro Herren-Haarschneidemaschine mit Kabel und Aufbewahrungskoffer | Komplettes Schneideset, präzisionsgeschliffene Klinge, leistungsstarker Motor, einstellbarer Konushebel, 8 Aufsteckkämme",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -620,37 +612,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 31.99,
+         "amount": 16.99,
          "currency": "EUR",
-         "displayAmount": "31,99 €"
+         "displayAmount": "16,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 59.99,
+          "amount": 24.57,
           "currency": "EUR",
-          "displayAmount": "59,99 €"
+          "displayAmount": "24,57 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 28.0,
+          "amount": 7.58,
           "currency": "EUR",
-          "displayAmount": "28,00 €"
+          "displayAmount": "7,58 €"
          },
-         "percentage": 47
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 21.98,
-         "currency": "EUR",
-         "displayAmount": "21,98 €"
+         "percentage": 31
         }
        },
        "violatesMAP": false
@@ -659,13 +640,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GSVZ3JF1",
-    "detailPageURL": "https://www.amazon.de/dp/B0GSVZ3JF1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B00ANBKK4C",
+    "detailPageURL": "https://www.amazon.de/dp/B00ANBKK4C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41GyRB-AkvL._SL500_.jpg",
+       "height": 400,
+       "url": "https://m.media-amazon.com/images/I/41W8njQQDgL._SL500_.jpg",
        "width": 500
       }
      }
@@ -673,18 +654,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "ShadowRealmTech",
+       "displayValue": "Wahl",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ShadowRealmTech",
+       "displayValue": "Wahl",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Parfüm Herren Parfum Geschenke Männer Perfume Men Vatertagsgeschenk Mann | 50ml Lustige Papa Geschenk Ehemann Partner Geburtstagsgeschenk, Pheromone Parfum Weihnachtsgeschenke",
+      "displayValue": "Wahl Haircut & Beard Haarschneider mit/ohne Kabel, Präzisionsklinge | Leistungsstarker Motor, Klinge aus Edelstahl, schlankes Design, 10 Aufsteckkämme, wiederaufladbar, 60-Min Laufzeit",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -694,38 +675,178 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 6.98,
+         "amount": 24.99,
          "currency": "EUR",
-         "displayAmount": "6,98 €"
-        },
-        "pricePerUnit": {
-         "amount": 139.6,
-         "currency": "EUR",
-         "displayAmount": "139,60 € / l"
+         "displayAmount": "24,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 9.99,
+          "amount": 35.7,
           "currency": "EUR",
-          "displayAmount": "9,99 €"
+          "displayAmount": "35,70 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.01,
+          "amount": 10.71,
           "currency": "EUR",
-          "displayAmount": "3,01 €"
+          "displayAmount": "10,71 €"
          },
          "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0792W7HLD",
+    "detailPageURL": "https://www.amazon.de/dp/B0792W7HLD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51E51BRaZ2L._SL500_.jpg",
+       "width": 433
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Wahl",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Wahl Clipper Ningbo Limited",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Wahl Home Pro Haarschneidemaschine mit Kabel und einstellbarem Taper-Hebel | Komplettes Schneideset, präzisionsgeschliffene Klinge, leistungsstarker Motor, Mindestschneidelänge 1 mm, 8 Aufsteckkämme",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.99,
+         "currency": "EUR",
+         "displayAmount": "16,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.57,
+          "currency": "EUR",
+          "displayAmount": "24,57 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.58,
+          "currency": "EUR",
+          "displayAmount": "7,58 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DYNQ393Y",
+    "detailPageURL": "https://www.amazon.de/dp/B0DYNQ393Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31HiUYtDj6L._SL500_.jpg",
+       "width": 494
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "COSRX",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "COSRX",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "COSRX Ceramide Feuchtigkeitscreme mit 7 Ceramiden, 200-Stunden hydration | gesichtscreme mit Hyaluronsäure & Panthenol, für alle Hauttypen, langanhaltende Feuchtigkeit, 80ml, Korean Skincare",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.49,
+         "currency": "EUR",
+         "displayAmount": "13,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 168.63,
+         "currency": "EUR",
+         "displayAmount": "168,63 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.0,
+          "currency": "EUR",
+          "displayAmount": "23,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.51,
+          "currency": "EUR",
+          "displayAmount": "9,51 €"
+         },
+         "percentage": 41
         }
        },
        "violatesMAP": false
@@ -733,38 +854,38 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 6.98,
+         "amount": 13.49,
          "currency": "EUR",
-         "displayAmount": "6,98 €"
+         "displayAmount": "13,49 €"
         },
         "pricePerUnit": {
-         "amount": 139.6,
+         "amount": 168.63,
          "currency": "EUR",
-         "displayAmount": "139,60 € / l"
+         "displayAmount": "168,63 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 9.99,
+          "amount": 23.0,
           "currency": "EUR",
-          "displayAmount": "9,99 €"
+          "displayAmount": "23,00 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.01,
+          "amount": 9.51,
           "currency": "EUR",
-          "displayAmount": "3,01 €"
+          "displayAmount": "9,51 €"
          },
-         "percentage": 30
+         "percentage": 41
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
