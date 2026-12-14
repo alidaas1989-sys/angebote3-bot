@@ -1,0 +1,733 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B09KNBMCCZ",
+    "detailPageURL": "https://www.amazon.de/dp/B09KNBMCCZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41ml+l9eJlL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "yuwell",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Jiangsu Yuyue Medical Equipment & Supply Co., Ltd",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "yuwell Oberarm-Blutdruckmessgerät große Manschette für 22-45 cm Oberarm, Digitaler Blutdruckmessgerät zur Genauen Blutdruck- und Pulsmessung mit Speicherfunktion und Arrhythmie-Erkennung (YE660D)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.69,
+         "currency": "EUR",
+         "displayAmount": "18,69 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.99,
+          "currency": "EUR",
+          "displayAmount": "21,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.3,
+          "currency": "EUR",
+          "displayAmount": "3,30 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H1PNH5R9",
+    "detailPageURL": "https://www.amazon.de/dp/B0H1PNH5R9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51pwoXITPFL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Posture",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Posture",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Posture Blutdruckmessgerät Oberarm mit Großem LED-Display, mit Sprachausgabe und Manschettensitzkontrolle, Breite Manschette (22-42 cm), Automatisches Digitales Blutdruckmessgerät, 2x99 Speicher",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-17T22:59:59Z",
+        "startTime": "2026-12-03T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 25.49,
+         "currency": "EUR",
+         "displayAmount": "25,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 25.49,
+         "currency": "EUR",
+         "displayAmount": "25,49 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 36.99,
+          "currency": "EUR",
+          "displayAmount": "36,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.5,
+          "currency": "EUR",
+          "displayAmount": "11,50 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B00IYE0I5Q",
+    "detailPageURL": "https://www.amazon.de/dp/B00IYE0I5Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41iho3XfOAL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "tectake",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "TecTake GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "tectake® Massageliege 3 Zonen, Massagetisch, Massageliege klappbar, höhenverstellbare Aluminium Massageliege, Massagebett tragbar inkl. Zubehör, Alu-Kopfstütze, Armlehne und Tragetasche - schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 87.99,
+         "currency": "EUR",
+         "displayAmount": "87,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 103.79,
+          "currency": "EUR",
+          "displayAmount": "103,79 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.8,
+          "currency": "EUR",
+          "displayAmount": "15,80 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B013BBU6BC",
+    "detailPageURL": "https://www.amazon.de/dp/B013BBU6BC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41PO9qANXAL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HOMCOM",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "MH Handel GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HOMCOM Relaxsessel mit Hocker, Massagefunktion, Drehbar, Schwarz | Drehbarer Fernsehsessel, Massagesessel, Fernbedienung, Seitentasche, Ruhesessel, aus Kunstleder, für Wohnzimmer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 204.9,
+         "currency": "EUR",
+         "displayAmount": "204,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 102.45,
+         "currency": "EUR",
+         "displayAmount": "102,45 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 252.9,
+          "currency": "EUR",
+          "displayAmount": "252,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 48.0,
+          "currency": "EUR",
+          "displayAmount": "48,00 €"
+         },
+         "percentage": 19
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DQWWHXH1",
+    "detailPageURL": "https://www.amazon.de/dp/B0DQWWHXH1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41swPwDOPpL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Braun",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Procter & Gamble",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Braun Haarschneider Series 7, Haarschneidemaschine Herren, HC7590, Grau | Kabelloser Haartrimmer mit 17 Längen, Trimmer mit 50 Min. Akku, Wasserdicht, Inkl. 5 Zubehörteile Und Ultrascharfer Klinge",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 41.99,
+         "currency": "EUR",
+         "displayAmount": "41,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.99,
+          "currency": "EUR",
+          "displayAmount": "99,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 58.0,
+          "currency": "EUR",
+          "displayAmount": "58,00 €"
+         },
+         "percentage": 58
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07YZWRC8F",
+    "detailPageURL": "https://www.amazon.de/dp/B07YZWRC8F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41mf61EjQAL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Braun",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "De'Longhi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Braun MultiQuick 7 - Stabmixer mit SplashControl-Technologie, ActiveBlade System, Präzise Geschwindigkeitsregelung, 500 ml Zerkleinerer, Schneebesen, 600 mL Becher, 1000W, Schwarz (MQ7035X)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 64.79,
+         "currency": "EUR",
+         "displayAmount": "64,79 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 88.9,
+          "currency": "EUR",
+          "displayAmount": "88,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 24.11,
+          "currency": "EUR",
+          "displayAmount": "24,11 €"
+         },
+         "percentage": 27
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0D3RHK5NF",
+    "detailPageURL": "https://www.amazon.de/dp/B0D3RHK5NF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31MUxC73kRL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Braun",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "De'Longhi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Braun QuickStyle 7 - Dampfglätter 35g/min 1600W, Schwarz | FastSteam-Technologie, Aufheizzeit 35s, Dual FreeGlide 3D-Technologie, Abnehmbarer Tank 250ml, Kabel 3m, GS7077BK",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 49.99,
+         "currency": "EUR",
+         "displayAmount": "49,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 84.9,
+          "currency": "EUR",
+          "displayAmount": "84,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 34.91,
+          "currency": "EUR",
+          "displayAmount": "34,91 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 46.58,
+         "currency": "EUR",
+         "displayAmount": "46,58 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DQWHNRH6",
+    "detailPageURL": "https://www.amazon.de/dp/B0DQWHNRH6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41qR3AU8IAL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Braun",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Procter & Gamble",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Braun Multigroom All-in-One Series 3, 8-in-1 Trimmer, AIO3545, Schwarz | Barttrimmer, Haarschneider, Haarschneidemaschine für Gesicht Und Kopf, 14 Längen, 50 Min. Akku",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 24.99,
+         "currency": "EUR",
+         "displayAmount": "24,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08WPRCV9Z",
+    "detailPageURL": "https://www.amazon.de/dp/B08WPRCV9Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41W-RIcH5ZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Braun",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Helen of Troy",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Braun Pulsoximeter 1 | Präzises Blutsauerstoffmessgerät | Hause zu verwenden | Für Patienten mit COPD, Lungenentzündung, Schlafapnoe | Ideal für Sportler | YK-81CEU, Verpackungsdesign kann variieren",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GHY1K1SW",
+    "detailPageURL": "https://www.amazon.de/dp/B0GHY1K1SW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41v-6aAWjML._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Gillette",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Procter & Gamble",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Gillette Fusion One Hybrid Rasierer Herren Elektrisch, Schwarz | Barttrimmer, Körperrasierer, Bodygroom, Powered von Braun, Wasserdichter Trimmer, Inkl. 3 Kammaufsätze Und 2 Körperkamme",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.99,
+         "currency": "EUR",
+         "displayAmount": "29,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 29.99,
+         "currency": "EUR",
+         "displayAmount": "29,99 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
