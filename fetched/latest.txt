@@ -3,88 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0H2B59LHM",
-    "detailPageURL": "https://www.amazon.de/dp/B0H2B59LHM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08GHD3JWQ",
+    "detailPageURL": "https://www.amazon.de/dp/B08GHD3JWQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51z-lg-zP+L._SL500_.jpg",
-       "width": 357
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Persil",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Henkel KG aA",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Persil Professional Color Waschpulver Großpackung (130WL) Waschmittel | Vollwaschmittel Pulver für tiefenreine Wäsche und eine hygeinisch frische Maschine auch bei Kalt- und Kurzprogramm ab 20°C",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-07T22:59:59Z",
-        "startTime": "2026-12-08T10:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 25.16,
-         "currency": "EUR",
-         "displayAmount": "25,16 €"
-        },
-        "pricePerUnit": {
-         "amount": 3.52,
-         "currency": "EUR",
-         "displayAmount": "3,52 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.49,
-          "currency": "EUR",
-          "displayAmount": "39,49 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.33,
-          "currency": "EUR",
-          "displayAmount": "14,33 €"
-         },
-         "percentage": 36
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BX49FQF8",
-    "detailPageURL": "https://www.amazon.de/dp/B0BX49FQF8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41n9MvusHeL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31incJovIVL._SL500_.jpg",
        "width": 500
       }
      }
@@ -92,303 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PHILIPS",
+       "displayValue": "Tefal",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Philips",
+       "displayValue": "Tefal by Jamie Oliver",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Philips Luftreiniger Mini 600 Serie, Weiß, für Räume bis 44 m² | CADR 170m³/h, AIR+-App, HEPA NanoProtect-Filter, entfernt bis zu 99,97% Schadstoffe, ultraleise & für Allergiker (AC0650/10)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 64.99,
-         "currency": "EUR",
-         "displayAmount": "64,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 119.99,
-          "currency": "EUR",
-          "displayAmount": "119,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 55.0,
-          "currency": "EUR",
-          "displayAmount": "55,00 €"
-         },
-         "percentage": 46
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0D9Y31H13",
-    "detailPageURL": "https://www.amazon.de/dp/B0D9Y31H13?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41d39KmdAjL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Philips Dampfbügeleisen 2000 Serie, Grau, 2000 W | 25 g/min Dauerdampf, 110 g Dampfstoß, Keramik Bügelsohle, 250 ml Wassertank (DST2020/80)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 26.99,
-         "currency": "EUR",
-         "displayAmount": "26,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.99,
-          "currency": "EUR",
-          "displayAmount": "34,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.0,
-          "currency": "EUR",
-          "displayAmount": "8,00 €"
-         },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B084PMMS2H",
-    "detailPageURL": "https://www.amazon.de/dp/B084PMMS2H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Px1Brv2FL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips Consumer Lifestyle B.V.",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Philips Avent Schneller Premium-Fläschchenwärmer, mit intelligenter Temperaturregelung, Wasserbadtechnologie, automatischer Abschaltung, Modell SCF358/00",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 29.99,
-         "currency": "EUR",
-         "displayAmount": "29,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 29.99,
-         "currency": "EUR",
-         "displayAmount": "29,99 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 59.99,
-          "currency": "EUR",
-          "displayAmount": "59,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 30.0,
-          "currency": "EUR",
-          "displayAmount": "30,00 €"
-         },
-         "percentage": 50
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08CY3HC5R",
-    "detailPageURL": "https://www.amazon.de/dp/B08CY3HC5R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31CYOkMy0uL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Philips Beutelloser Staubsauger 2000 Serie, 850W, Blau | 8,8 m Aktionsradius, Mehrzweckdüse, Super-Clean-Luftfilter, 1,3 L Tankvolumen (XB2125/09)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 79.79,
-         "currency": "EUR",
-         "displayAmount": "79,79 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 99.99,
-          "currency": "EUR",
-          "displayAmount": "99,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 20.2,
-          "currency": "EUR",
-          "displayAmount": "20,20 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BSXDLXC4",
-    "detailPageURL": "https://www.amazon.de/dp/B0BSXDLXC4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/419sMg5nHlL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "BRITA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "BRITA SE",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "BRITA Wasserfilter-Kanne MAXTRA Marella, 3x Pure Performance Kartusche | Blau (2,4l) kühlschrankgeeignete Kanne mit Filterwechselanzeige, Klappdeckel, reduziert PFAS, Kalk, Metalle & mehr",
+      "displayValue": "Tefal Jamie Oliver Cook's Direct On Pfannenset 24/28 cm, Bratpfanne Induktion, Antihaft, backofenfest, für alle Herdarten geeignet, genieteter Griff, E304S244",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -405,96 +45,37 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 21.41,
+         "amount": 59.99,
          "currency": "EUR",
-         "displayAmount": "21,41 €"
+         "displayAmount": "59,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 31.39,
+          "amount": 99.99,
           "currency": "EUR",
-          "displayAmount": "31,39 €"
+          "displayAmount": "99,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 9.98,
+          "amount": 40.0,
           "currency": "EUR",
-          "displayAmount": "9,98 €"
+          "displayAmount": "40,00 €"
          },
-         "percentage": 32
+         "percentage": 40
         }
        },
        "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07FMM2W12",
-    "detailPageURL": "https://www.amazon.de/dp/B07FMM2W12?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41A6dJOLXXL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "AVENT",
-       "label": "Brand",
-       "locale": "de_DE"
       },
-      "manufacturer": {
-       "displayValue": "Philips GmbH - Baby (VSS/FO)",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Philips AVENT DECT-Audio-Babyphone, Gegensprechfunktion, störungsfrei, 330 Meter Reichweite, 24 Stunden Akkulaufzeit, Smart ECO-Modus, Nachtlicht, SCD503/26",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
+       "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 45.98,
+         "amount": 56.99,
          "currency": "EUR",
-         "displayAmount": "45,98 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 69.99,
-          "currency": "EUR",
-          "displayAmount": "69,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 24.01,
-          "currency": "EUR",
-          "displayAmount": "24,01 €"
-         },
-         "percentage": 34
+         "displayAmount": "56,99 €"
         }
        },
        "violatesMAP": false
@@ -503,107 +84,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0HDD11YZL",
-    "detailPageURL": "https://www.amazon.de/dp/B0HDD11YZL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09DLHJB4H",
+    "detailPageURL": "https://www.amazon.de/dp/B09DLHJB4H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Nzj3vniiL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41mIKLFat9L._SL500_.jpg",
+       "width": 485
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PHILIPS",
+       "displayValue": "Tefal",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Philips",
+       "displayValue": "Tefal",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Philips OneBlade Intimate für Frauen, Rasieren und Trimmen mit extra Hautschutz für den Intimbereich (neu und verbessert) Modell QP1930/34",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 29.99,
-         "currency": "EUR",
-         "displayAmount": "29,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 29.99,
-         "currency": "EUR",
-         "displayAmount": "29,99 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 44.99,
-          "currency": "EUR",
-          "displayAmount": "44,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.0,
-          "currency": "EUR",
-          "displayAmount": "15,00 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GX7H78V3",
-    "detailPageURL": "https://www.amazon.de/dp/B0GX7H78V3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41aYrBMUu5L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Ninja",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Ninja",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Ninja Luxe Café Mini Plus 2-in-1 Kaffeemaschine mit Auto-Milchsystem | Smarte Mini Siebträgermaschine, integ. Waage & Mahlwerk, 60 Mahlgrade & autom. Michsystem - ES351EU",
+      "displayValue": "Tefal Vita Zwei-Schlitz-Toaster, 7 Bräunungsstufen, Stopp-Taste | zentriert die Brotscheiben, Hebefunktion, Auftauen und Erwärmen, herausnehmbare Krümelschublade, Schwarz, TT1A2810",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -620,9 +126,566 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 369.99,
+         "amount": 29.99,
          "currency": "EUR",
-         "displayAmount": "369,99 €"
+         "displayAmount": "29,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 62.34,
+          "currency": "EUR",
+          "displayAmount": "62,34 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 32.35,
+          "currency": "EUR",
+          "displayAmount": "32,35 €"
+         },
+         "percentage": 52
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 24.61,
+         "currency": "EUR",
+         "displayAmount": "24,61 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H367Z9TQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0H367Z9TQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41MGl+wUJSL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tefal",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tefal",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tefal Ingenio Comfort Max 20-teiliges Keramik Kochgeschirr-Set | abnehmbarer Griff, platzsparend und stapelbar, Induktion, Thermo-Signal, einfache Reinigung, Edelstahl, L885SK44",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T08:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 149.99,
+         "currency": "EUR",
+         "displayAmount": "149,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 219.0,
+          "currency": "EUR",
+          "displayAmount": "219,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 69.01,
+          "currency": "EUR",
+          "displayAmount": "69,01 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 142.33,
+         "currency": "EUR",
+         "displayAmount": "142,33 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BWNFZ56K",
+    "detailPageURL": "https://www.amazon.de/dp/B0BWNFZ56K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31gbSJ8WLfL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tefal",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tefal",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tefal Pure Pop Dampfbürste, 1300 W, 70 ml Wassertank, entfernt bis zu 99,99% der Viren/Bakterien/Keime, schnelles Aufheizen, 20 g/Min kontinuierliche Dampfabgabe, Steamer, petrolgrün/schwarz, DT2024",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.99,
+         "currency": "EUR",
+         "displayAmount": "29,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.69,
+          "currency": "EUR",
+          "displayAmount": "44,69 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.7,
+          "currency": "EUR",
+          "displayAmount": "14,70 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HFW17XHN",
+    "detailPageURL": "https://www.amazon.de/dp/B0HFW17XHN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41qQzsAzY7L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Fretta",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "China",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Fretta Entsafter,Slow Juicer mit 108MM Breite und Größere Fütterungsröhre,Füllvolumen für ganze Gemüse und Obst,BPA-frei Tritan-Material Entsafter,Einfacher Installation,200W",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.99,
+         "currency": "EUR",
+         "displayAmount": "59,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 159.99,
+          "currency": "EUR",
+          "displayAmount": "159,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 100.0,
+          "currency": "EUR",
+          "displayAmount": "100,00 €"
+         },
+         "percentage": 63
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0173HEQQQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0173HEQQQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41-aUH5T15L._SL500_.jpg",
+       "width": 393
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "demirdental",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "demirdental kompatibel für Philips Sonicare",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "8er demirdental Ersatzbürsten passend für Philips Sonicare, Medium, Weiß | Aufsätze & Aufsteckbürsten entsprechend HX6018 Bürstenköpfen, schadstoffgeprüft & BPA-frei, inkl. Schutzkappen & Farbringen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.65,
+         "currency": "EUR",
+         "displayAmount": "18,65 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.33,
+         "currency": "EUR",
+         "displayAmount": "2,33 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.95,
+          "currency": "EUR",
+          "displayAmount": "29,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.3,
+          "currency": "EUR",
+          "displayAmount": "11,30 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 16.78,
+         "currency": "EUR",
+         "displayAmount": "16,78 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.1,
+         "currency": "EUR",
+         "displayAmount": "2,10 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.95,
+          "currency": "EUR",
+          "displayAmount": "29,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.17,
+          "currency": "EUR",
+          "displayAmount": "13,17 €"
+         },
+         "percentage": 44
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BBMPBXBY",
+    "detailPageURL": "https://www.amazon.de/dp/B0BBMPBXBY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 435,
+       "url": "https://m.media-amazon.com/images/I/313-pc0MljL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Oxmox",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "oxmox",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Oxmox Leder Geldbörse Leather RFID Protect Querscheinbörse Lizard Embossed Black schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.77,
+         "currency": "EUR",
+         "displayAmount": "12,77 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.77,
+          "currency": "EUR",
+          "displayAmount": "29,77 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.0,
+          "currency": "EUR",
+          "displayAmount": "17,00 €"
+         },
+         "percentage": 57
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BPZYN3B2",
+    "detailPageURL": "https://www.amazon.de/dp/B0BPZYN3B2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41lmoTb-PZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cecotec",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cecotec",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cecotec Elektrischer Grill Rock'Ngrill 1300 Wood B. Leistung von 1300W, schwarzes Design, Rockstone-Beschichtung, rutschfeste Basis, schwebende Platte, Leuchtanzeige, Holzgriff, Vielseitigkeit.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.9,
+         "currency": "EUR",
+         "displayAmount": "26,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 38.69,
+          "currency": "EUR",
+          "displayAmount": "38,69 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.79,
+          "currency": "EUR",
+          "displayAmount": "11,79 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GVTQ7751",
+    "detailPageURL": "https://www.amazon.de/dp/B0GVTQ7751?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/410Ecc1ScOL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Shark",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Shark",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Shark Detect Speed Clean & Empty Pet Pro Akku-Staubsauger, Salbeigrau | Reverse Clean, bis 60 Min., selbstentleerende Ladestation, Tierhaaraufsatz - IA3243EUT",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 330.99,
+         "currency": "EUR",
+         "displayAmount": "330,99 €"
         },
         "savingBasis": {
          "money": {
@@ -635,11 +698,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 130.0,
+          "amount": 169.0,
           "currency": "EUR",
-          "displayAmount": "130,00 €"
+          "displayAmount": "169,00 €"
          },
-         "percentage": 26
+         "percentage": 34
         }
        },
        "violatesMAP": false
@@ -648,9 +711,9 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 351.49,
+         "amount": 314.44,
          "currency": "EUR",
-         "displayAmount": "351,49 €"
+         "displayAmount": "314,44 €"
         }
        },
        "violatesMAP": false
@@ -659,13 +722,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GV1BDYGQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0GV1BDYGQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09RK5LNJ2",
+    "detailPageURL": "https://www.amazon.de/dp/B09RK5LNJ2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41vWtOE41WL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41U1yG6WrEL._SL500_.jpg",
        "width": 500
       }
      }
@@ -673,18 +736,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Ninja",
+       "displayValue": "ABSINA",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Ninja",
+       "displayValue": "ABSINA",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Ninja UltraCrush Mixer, 1,9 l, 3 Geschwindigkeitsstufen, Schwarz | Manueller Impulsmodus, Fassungsvermögen für Flüssigkeiten, für Smoothies, Dips, Soßen und mehr - BP201EU",
+      "displayValue": "ABSINA Roller & Motorrad Batterieladegerät vollautomatisch mit 800mA | AGM Ladegerät 6V & 12V Blei Batterie bis 26Ah / 12,8V Lithium bis 15Ah - Ladegerät Motorradbatterie mit 3,4m Kabel",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -701,37 +764,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 79.99,
+         "amount": 24.99,
          "currency": "EUR",
-         "displayAmount": "79,99 €"
+         "displayAmount": "24,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 119.99,
+          "amount": 29.99,
           "currency": "EUR",
-          "displayAmount": "119,99 €"
+          "displayAmount": "29,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 40.0,
+          "amount": 5.0,
           "currency": "EUR",
-          "displayAmount": "40,00 €"
+          "displayAmount": "5,00 €"
          },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 74.39,
-         "currency": "EUR",
-         "displayAmount": "74,39 €"
+         "percentage": 17
         }
        },
        "violatesMAP": false
