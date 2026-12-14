@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0D3QHQPS9",
-    "detailPageURL": "https://www.amazon.de/dp/B0D3QHQPS9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07PWHRSRT",
+    "detailPageURL": "https://www.amazon.de/dp/B07PWHRSRT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51R-ooP8KsL._SL500_.jpg",
-       "width": 386
+       "url": "https://m.media-amazon.com/images/I/41j16uyppfL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "COOFANDY",
+       "displayValue": "ANTONIO ROSSI",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "COOFANDY",
+       "displayValue": "FM London",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "COOFANDY Herren Strickpullover V-Ausschnitt Warm Slim Fit Pullover Klassischer Winterpullover Männer Weiß XL",
+      "displayValue": "ANTONIO ROSSI Herren (12er-pack) Herren-boxer-hipster Fitted Boxer Hipsters, Schwarz, M EU",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -38,35 +38,859 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-14T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.99,
+         "amount": 30.76,
          "currency": "EUR",
-         "displayAmount": "14,99 €"
+         "displayAmount": "30,76 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.56,
+         "currency": "EUR",
+         "displayAmount": "2,56 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 39.59,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "39,59 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.83,
+          "currency": "EUR",
+          "displayAmount": "8,83 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H2ND6MJ4",
+    "detailPageURL": "https://www.amazon.de/dp/B0H2ND6MJ4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41-FA62L1ZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "De'Longhi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "De'Longhi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "De'Longhi Magnifica Duo – Kaffeevollautomat 20 Getränke Silber | Kaffeemaschine mit LatteCrema Hot & Cool-Milchaufschäumer, Heiße & Kalte Getränke, Cold Brew, Farbdisplay, ECAM332.80.SXB",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 549.98,
+         "currency": "EUR",
+         "displayAmount": "549,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 699.99,
+          "currency": "EUR",
+          "displayAmount": "699,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 150.01,
+          "currency": "EUR",
+          "displayAmount": "150,01 €"
+         },
+         "percentage": 21
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 511.48,
+         "currency": "EUR",
+         "displayAmount": "511,48 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DT6PZD5L",
+    "detailPageURL": "https://www.amazon.de/dp/B0DT6PZD5L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51QA0gKs-wL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PHILIPS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Philips Consumer Lifestyle B.V.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Philips elektrischer Rasierer i9000 Prestige Ultra, Nass- und Trockenrasierer für Herren, chrom, Druck- und Bewegungssensor, Trimmeraufsatz, Reinigungsstation, Ladestation und Reiseetui (XP9404/31)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 269.99,
+         "currency": "EUR",
+         "displayAmount": "269,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 499.99,
+          "currency": "EUR",
+          "displayAmount": "499,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 230.0,
+          "currency": "EUR",
+          "displayAmount": "230,00 €"
+         },
+         "percentage": 46
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 247.49,
+         "currency": "EUR",
+         "displayAmount": "247,49 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BTZ9BPPL",
+    "detailPageURL": "https://www.amazon.de/dp/B0BTZ9BPPL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/412a6pQssyL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "De'Longhi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "De'Longhi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "De'Longhi Eletta Explore - Kaffeevollautomat 50+ Rezepte Cold Brew | Kaffeemaschine mit LatteCrema Hot & Cool-Aufschäumer, Heiß- & Kaltgetränke, Bean Adapt Technology, Farbdisplay, ECAM452.67.G",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 799.0,
+         "currency": "EUR",
+         "displayAmount": "799,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 949.99,
+          "currency": "EUR",
+          "displayAmount": "949,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 5.0,
+          "amount": 150.99,
           "currency": "EUR",
-          "displayAmount": "5,00 €"
+          "displayAmount": "150,99 €"
          },
-         "percentage": 25
+         "percentage": 16
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 716.11,
+         "currency": "EUR",
+         "displayAmount": "716,11 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GHN39ZGJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0GHN39ZGJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31DM19qY2PL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Qrevo S Pro Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigung, Anti-Tangle System, Hindernisvermeidung, All-in-One Dock (Weiß)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 329.99,
+         "currency": "EUR",
+         "displayAmount": "329,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 589.99,
+          "currency": "EUR",
+          "displayAmount": "589,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 260.0,
+          "currency": "EUR",
+          "displayAmount": "260,00 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FHXBVXMX",
+    "detailPageURL": "https://www.amazon.de/dp/B0FHXBVXMX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21vXIeyoovL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "DAVIDOFF",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Coty Beauty Germany GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Davidoff Cool Water Eau de Toilette für Herren | Ikonischer Fougère-Duft mit Koriander, Minze, Lavendel und Amber, frischer Duft mit maritimer Energie.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.77,
+         "currency": "EUR",
+         "displayAmount": "26,77 €"
+        },
+        "pricePerUnit": {
+         "amount": 214.16,
+         "currency": "EUR",
+         "displayAmount": "214,16 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 33.95,
+          "currency": "EUR",
+          "displayAmount": "33,95 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.18,
+          "currency": "EUR",
+          "displayAmount": "7,18 €"
+         },
+         "percentage": 21
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 26.77,
+         "currency": "EUR",
+         "displayAmount": "26,77 €"
+        },
+        "pricePerUnit": {
+         "amount": 214.16,
+         "currency": "EUR",
+         "displayAmount": "214,16 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 33.95,
+          "currency": "EUR",
+          "displayAmount": "33,95 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.18,
+          "currency": "EUR",
+          "displayAmount": "7,18 €"
+         },
+         "percentage": 21
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GZZ96X7N",
+    "detailPageURL": "https://www.amazon.de/dp/B0GZZ96X7N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31D8SNs2odL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Qrevo 2 Pro Set Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Dual Anti-Tangle-System, Automatisches Entfernen des Mopps, 75°C Heißwasser-Moppwäsche, FlexiArm-Kantenwischsystem (Weiß)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 399.99,
+         "currency": "EUR",
+         "displayAmount": "399,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 699.99,
+          "currency": "EUR",
+          "displayAmount": "699,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 300.0,
+          "currency": "EUR",
+          "displayAmount": "300,00 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GKV9HLB9",
+    "detailPageURL": "https://www.amazon.de/dp/B0GKV9HLB9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51RRjU-7NXL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ariel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Procter & Gamble",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ariel Pods Color+ Waschmittel, 100 Wäschen | Mit Fleck-Weg-Power ab der 1. Wäsche und starker Reinigung auch in kaltem Wasser.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.41,
+         "currency": "EUR",
+         "displayAmount": "22,41 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.22,
+         "currency": "EUR",
+         "displayAmount": "0,22 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.58,
+          "currency": "EUR",
+          "displayAmount": "10,58 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 21.29,
+         "currency": "EUR",
+         "displayAmount": "21,29 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.21,
+         "currency": "EUR",
+         "displayAmount": "0,21 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.7,
+          "currency": "EUR",
+          "displayAmount": "11,70 €"
+         },
+         "percentage": 35
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GKVF3L7M",
+    "detailPageURL": "https://www.amazon.de/dp/B0GKVF3L7M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41bWJgy0p6L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ariel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Procter & Gamble",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ariel Pods Color+ Waschmittel, 82 Wäschen | Mit Fleck-Weg-Power ab der 1. Wäsche und starker Reinigung auch in kaltem Wasser.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.99,
+         "currency": "EUR",
+         "displayAmount": "22,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.28,
+         "currency": "EUR",
+         "displayAmount": "0,28 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.0,
+          "currency": "EUR",
+          "displayAmount": "7,00 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 21.84,
+         "currency": "EUR",
+         "displayAmount": "21,84 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.27,
+         "currency": "EUR",
+         "displayAmount": "0,27 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.15,
+          "currency": "EUR",
+          "displayAmount": "8,15 €"
+         },
+         "percentage": 27
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B000C230QM",
+    "detailPageURL": "https://www.amazon.de/dp/B000C230QM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31MhOlVlHsL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Jennifer Lopez",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Jennifer Lopez",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Jennifer Lopez Miami Glow Eau de Toilette, Spray, 100 ml, feiner Duft eines zugelassenen Fachhändlers",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.9,
+         "currency": "EUR",
+         "displayAmount": "19,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 199.0,
+         "currency": "EUR",
+         "displayAmount": "199,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.97,
+          "currency": "EUR",
+          "displayAmount": "24,97 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.07,
+          "currency": "EUR",
+          "displayAmount": "5,07 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 19.9,
+         "currency": "EUR",
+         "displayAmount": "19,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 199.0,
+         "currency": "EUR",
+         "displayAmount": "199,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.97,
+          "currency": "EUR",
+          "displayAmount": "24,97 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.07,
+          "currency": "EUR",
+          "displayAmount": "5,07 €"
+         },
+         "percentage": 20
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
