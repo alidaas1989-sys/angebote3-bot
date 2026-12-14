@@ -1,0 +1,110 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0D96K7TQY",
+    "detailPageURL": "https://www.amazon.de/dp/B0D96K7TQY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41qhYHQhmZL._SL500_.jpg",
+       "width": 340
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bloom Naturals Beauty Supplements",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Supplement Hub GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Grasgefüttertes Collagen Pulver – 1,5 kg (1500g) Peptide Typ 1 & 3 | Kollagenhydrolysat, geschmackslos – abgefüllt in Deutschland, laborgeprüft",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 38.24,
+         "currency": "EUR",
+         "displayAmount": "38,24 €"
+        },
+        "pricePerUnit": {
+         "amount": 25.49,
+         "currency": "EUR",
+         "displayAmount": "25,49 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.75,
+          "currency": "EUR",
+          "displayAmount": "11,75 €"
+         },
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 34.42,
+         "currency": "EUR",
+         "displayAmount": "34,42 €"
+        },
+        "pricePerUnit": {
+         "amount": 22.95,
+         "currency": "EUR",
+         "displayAmount": "22,95 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.57,
+          "currency": "EUR",
+          "displayAmount": "15,57 €"
+         },
+         "percentage": 31
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
