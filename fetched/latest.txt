@@ -1,15 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0BL898WJZ is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B01MDO45HY",
-    "detailPageURL": "https://www.amazon.de/dp/B01MDO45HY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0D66RLZHZ",
+    "detailPageURL": "https://www.amazon.de/dp/B0D66RLZHZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41reYt66wdL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41RArrEVoYL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Wahl",
+       "displayValue": "COSRX",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Wahl",
+       "displayValue": "COSRX",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Wahl Reise-Rasierer, kompakter, wiederaufladbarer Folienrasierer für Herren | Flexibler Scherkopf, 45 Min. Akkulaufzeit, angenehme Präzisionsrasur, ideal für unterwegs, inkl. Aufbewahrungsetui.",
+      "displayValue": "COSRX Niacinamide 15% Peptide Booster Set - Amazon Exclusive - Korean Skin Care Set, Gift Sets, Stocking Stuffers for Women, Niacinamide Serum, Face Serum",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,188 +45,217 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.99,
+         "amount": 27.2,
          "currency": "EUR",
-         "displayAmount": "12,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.51,
-          "currency": "EUR",
-          "displayAmount": "19,51 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.52,
-          "currency": "EUR",
-          "displayAmount": "6,52 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0C8TJPXN6",
-    "detailPageURL": "https://www.amazon.de/dp/B0C8TJPXN6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41xKk073EwL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "accentra",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Accentra",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Accentra Geschenkset OLIVE in Geschenkbox, 4-teilig | Körperpflege Geschenkset mit Duschgel, Bodylotion und Körperbutter, liebevoll zusammengestellt für Wellnessmomente zuhause",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.49,
-         "currency": "EUR",
-         "displayAmount": "11,49 €"
+         "displayAmount": "27,20 €"
         },
         "pricePerUnit": {
-         "amount": 11.49,
+         "amount": 181.33,
          "currency": "EUR",
-         "displayAmount": "11,49 € / Stück"
+         "displayAmount": "181,33 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 14.95,
+          "amount": 34.99,
           "currency": "EUR",
-          "displayAmount": "14,95 €"
+          "displayAmount": "34,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.46,
+          "amount": 7.79,
           "currency": "EUR",
-          "displayAmount": "3,46 €"
+          "displayAmount": "7,79 €"
          },
-         "percentage": 23
+         "percentage": 22
         }
        },
        "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0D45QGV1H",
-    "detailPageURL": "https://www.amazon.de/dp/B0D45QGV1H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41zfwZQmmnL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
       },
-      "manufacturer": {
-       "displayValue": "Philips Consumer Lifestyle B.V.",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Philips Lumea IPL 9900 Series - IPL Geräte Haarentfernung für jahrelang seidig-glatte Haut* mit 4 Aufsätzen für Körper & Gesicht, kabellos, Alternative zur Laser-Haarentfernung (BRI951/00)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
       {
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 359.99,
-         "currency": "EUR",
-         "displayAmount": "359,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 649.99,
-          "currency": "EUR",
-          "displayAmount": "649,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 290.0,
-          "currency": "EUR",
-          "displayAmount": "290,00 €"
-         },
-         "percentage": 45
-        }
-       },
-       "violatesMAP": false
-      },
-      {
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 350.15,
+         "amount": 27.2,
          "currency": "EUR",
-         "displayAmount": "350,15 €"
+         "displayAmount": "27,20 €"
+        },
+        "pricePerUnit": {
+         "amount": 181.33,
+         "currency": "EUR",
+         "displayAmount": "181,33 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.99,
+          "currency": "EUR",
+          "displayAmount": "34,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.79,
+          "currency": "EUR",
+          "displayAmount": "7,79 €"
+         },
+         "percentage": 22
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BDM7SC6P",
+    "detailPageURL": "https://www.amazon.de/dp/B0BDM7SC6P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41JdbIXTeVL._SL500_.jpg",
+       "width": 408
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "XPLORA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "XPLORA Technologies Limited",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "XPLORA X6 Pro Telefon Uhr für Kinder (eSIM Variante) 4G - GPS, SOS, Anrufe | Anrufe, Nachrichten, Schulmodus, SOS, GPS, Kamera, Schrittzähler - inkl kostenlosem Tarif-Vertrag für 3 Mon. (SCHWARZ)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 199.0,
+         "currency": "EUR",
+         "displayAmount": "199,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 249.0,
+          "currency": "EUR",
+          "displayAmount": "249,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 50.0,
+          "currency": "EUR",
+          "displayAmount": "50,00 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HDSQTBP9",
+    "detailPageURL": "https://www.amazon.de/dp/B0HDSQTBP9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31j4LZoh0pL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock F25 GT Neo Nass Trockensauger, 20.000 Pa, 180° Lay-Flat | 38 Min Laufzeit, Staubsauger mit Wischfunktion, Beidseitige Kantenreinigung, Anti-Tangle Wischsauger Kabellos für Tierhaare",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 199.0,
+         "currency": "EUR",
+         "displayAmount": "199,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 249.0,
+          "currency": "EUR",
+          "displayAmount": "249,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 50.0,
+          "currency": "EUR",
+          "displayAmount": "50,00 €"
+         },
+         "percentage": 20
         }
        },
        "violatesMAP": false
