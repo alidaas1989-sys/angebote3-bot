@@ -3,19 +3,19 @@ HTTP 200
  "errors": [
   {
    "code": "ItemNotAccessible",
-   "message": "The ItemId B0BL898WJZ is not accessible through the Product Advertising API."
+   "message": "The ItemId B0DW4BBKWR is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0D66RLZHZ",
-    "detailPageURL": "https://www.amazon.de/dp/B0D66RLZHZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HK7P7PHH",
+    "detailPageURL": "https://www.amazon.de/dp/B0HK7P7PHH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41RArrEVoYL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31BrWclDalL._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,18 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "COSRX",
+       "displayValue": "StreamSafe",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "COSRX",
+       "displayValue": "Streamsafe",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "COSRX Niacinamide 15% Peptide Booster Set - Amazon Exclusive - Korean Skin Care Set, Gift Sets, Stocking Stuffers for Women, Niacinamide Serum, Face Serum",
+      "displayValue": "Kapuzenjacke Herren, Sweatjacke Zip Hoodie Herren mit Kapuze, Blau | Herbstjacke Herren Jacken Hoodie Herren Reißverschluss für Sport Freizeit Arbeit Streetwear",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -42,114 +42,180 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 27.2,
+         "amount": 14.99,
          "currency": "EUR",
-         "displayAmount": "27,20 €"
-        },
-        "pricePerUnit": {
-         "amount": 181.33,
-         "currency": "EUR",
-         "displayAmount": "181,33 € / l"
+         "displayAmount": "14,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 34.99,
+          "amount": 24.99,
           "currency": "EUR",
-          "displayAmount": "34,99 €"
+          "displayAmount": "24,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.79,
+          "amount": 10.0,
           "currency": "EUR",
-          "displayAmount": "7,79 €"
+          "displayAmount": "10,00 €"
          },
-         "percentage": 22
+         "percentage": 40
         }
        },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 27.2,
-         "currency": "EUR",
-         "displayAmount": "27,20 €"
-        },
-        "pricePerUnit": {
-         "amount": 181.33,
-         "currency": "EUR",
-         "displayAmount": "181,33 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.99,
-          "currency": "EUR",
-          "displayAmount": "34,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.79,
-          "currency": "EUR",
-          "displayAmount": "7,79 €"
-         },
-         "percentage": 22
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0BDM7SC6P",
-    "detailPageURL": "https://www.amazon.de/dp/B0BDM7SC6P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DQLD41CC",
+    "detailPageURL": "https://www.amazon.de/dp/B0DQLD41CC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41JdbIXTeVL._SL500_.jpg",
-       "width": 408
+       "url": "https://m.media-amazon.com/images/I/31u83vuXs-L._SL500_.jpg",
+       "width": 385
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "XPLORA",
+       "displayValue": "JACK & JONES",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "XPLORA Technologies Limited",
+       "displayValue": "Bestseller A/S",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "XPLORA X6 Pro Telefon Uhr für Kinder (eSIM Variante) 4G - GPS, SOS, Anrufe | Anrufe, Nachrichten, Schulmodus, SOS, GPS, Kamera, Schrittzähler - inkl kostenlosem Tarif-Vertrag für 3 Mon. (SCHWARZ)",
+      "displayValue": "JACK & JONES Jcounion Minimal Print Sweat Hood",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.93,
+         "currency": "EUR",
+         "displayAmount": "13,93 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H1QH7SJJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0H1QH7SJJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/4179oR-l3gL._SL500_.jpg",
+       "width": 386
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "COOFANDY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "COOFANDY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "COOFANDY Half Zip Pullover Herren Rollkragenpullover Pulli Streifen2 M | Herren Pullover mit Reissverschluss,Rollkragenpulli,Business Pullover,Winterpullover,Stehkragen,Turtleneck,Casual Business",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.99,
+         "currency": "EUR",
+         "displayAmount": "13,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FJ8PTY84",
+    "detailPageURL": "https://www.amazon.de/dp/B0FJ8PTY84?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/415Tn0It7XL._SL500_.jpg",
+       "width": 386
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "COOFANDY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "COOFANDY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "COOFANDY Pullover Herren Viertel Zip Langarm Winter Business Arbeitspullover Casual Reguler Fit Rollkragenpullover Basic Troyer Warm Pulli Schwarz-A XL",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -166,26 +232,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 199.0,
+         "amount": 12.74,
          "currency": "EUR",
-         "displayAmount": "199,00 €"
+         "displayAmount": "12,74 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 249.0,
+          "amount": 14.99,
           "currency": "EUR",
-          "displayAmount": "249,00 €"
+          "displayAmount": "14,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 50.0,
+          "amount": 2.25,
           "currency": "EUR",
-          "displayAmount": "50,00 €"
+          "displayAmount": "2,25 €"
          },
-         "percentage": 20
+         "percentage": 15
         }
        },
        "violatesMAP": false
@@ -194,13 +260,82 @@ HTTP 200
     }
    },
    {
-    "asin": "B0HDSQTBP9",
-    "detailPageURL": "https://www.amazon.de/dp/B0HDSQTBP9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09PNTVLLK",
+    "detailPageURL": "https://www.amazon.de/dp/B09PNTVLLK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31j4LZoh0pL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/21XKxqC1uwL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "NAME IT",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bestseller A/S",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "NAME IT Unisex Nknviggo 2p Slim Rollneck O Noos Langarmshirt, White Alyssum/Pack:Black, 158-164 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.0,
+         "currency": "EUR",
+         "displayAmount": "15,00 €"
+        },
+        "pricePerUnit": {
+         "amount": 7.5,
+         "currency": "EUR",
+         "displayAmount": "7,50 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 22.99,
+          "currency": "EUR",
+          "displayAmount": "22,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.99,
+          "currency": "EUR",
+          "displayAmount": "7,99 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0G4ZN1X3V",
+    "detailPageURL": "https://www.amazon.de/dp/B0G4ZN1X3V?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41dQk0vLsPL._SL500_.jpg",
        "width": 500
       }
      }
@@ -208,18 +343,72 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "roborock",
+       "displayValue": "BGHTYYP",
        "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "roborock",
-       "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "roborock F25 GT Neo Nass Trockensauger, 20.000 Pa, 180° Lay-Flat | 38 Min Laufzeit, Staubsauger mit Wischfunktion, Beidseitige Kantenreinigung, Anti-Tangle Wischsauger Kabellos für Tierhaare",
+      "displayValue": "BGHTYYP Herren Pullover mit Viertelreißverschluss und Tasche Schwarz-XL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.99,
+         "currency": "EUR",
+         "displayAmount": "11,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.99,
+          "currency": "EUR",
+          "displayAmount": "17,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FG72MV87",
+    "detailPageURL": "https://www.amazon.de/dp/B0FG72MV87?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41jY0GlIL2L._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Sykooria",
+       "label": "Brand",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Sykooria Troyer Herren Half Zip Strickpullover Stehkragen Graublau XL | V-Ausschnitt oder Half Zip, Langarm, Feinstrick, Stehkragen, Herbst Winter, Business Büro Freizeit und Alltag",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -230,32 +419,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-01T23:00:00Z"
+        "endTime": "2026-12-20T22:45:00Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 199.0,
+         "amount": 12.74,
          "currency": "EUR",
-         "displayAmount": "199,00 €"
+         "displayAmount": "12,74 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 249.0,
+          "amount": 14.99,
           "currency": "EUR",
-          "displayAmount": "249,00 €"
+          "displayAmount": "14,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 50.0,
+          "amount": 2.25,
           "currency": "EUR",
-          "displayAmount": "50,00 €"
+          "displayAmount": "2,25 €"
          },
-         "percentage": 20
+         "percentage": 15
         }
        },
        "violatesMAP": false
@@ -264,32 +453,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0D96K7TQY",
-    "detailPageURL": "https://www.amazon.de/dp/B0D96K7TQY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FPCKF2SX",
+    "detailPageURL": "https://www.amazon.de/dp/B0FPCKF2SX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41qhYHQhmZL._SL500_.jpg",
-       "width": 340
+       "url": "https://m.media-amazon.com/images/I/415BTcXdHEL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bloom Naturals Beauty Supplements",
+       "displayValue": "Misfuso",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Supplement Hub GmbH",
+       "displayValue": "Misfuso",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Grasgefüttertes Collagen Pulver – 1,5 kg (1500g) Peptide Typ 1 & 3 | Kollagenhydrolysat, geschmackslos – abgefüllt in Deutschland, laborgeprüft",
+      "displayValue": "Misfuso Pullover Herren Hoodie Sweatjacke Langarm Farbblock Sweatshirt mit Kapuze Casual Jacke Longsleeve Kapuzenpullover Sweater Classic Farbabstimmung Hoody mit Tasche-Weinrot-M",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -300,99 +489,60 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 38.24,
+         "amount": 14.99,
          "currency": "EUR",
-         "displayAmount": "38,24 €"
-        },
-        "pricePerUnit": {
-         "amount": 25.49,
-         "currency": "EUR",
-         "displayAmount": "25,49 € / kg"
+         "displayAmount": "14,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 49.99,
+          "amount": 22.99,
           "currency": "EUR",
-          "displayAmount": "49,99 €"
+          "displayAmount": "22,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 11.75,
+          "amount": 8.0,
           "currency": "EUR",
-          "displayAmount": "11,75 €"
+          "displayAmount": "8,00 €"
          },
-         "percentage": 24
+         "percentage": 35
         }
        },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 34.42,
-         "currency": "EUR",
-         "displayAmount": "34,42 €"
-        },
-        "pricePerUnit": {
-         "amount": 22.95,
-         "currency": "EUR",
-         "displayAmount": "22,95 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.99,
-          "currency": "EUR",
-          "displayAmount": "49,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.57,
-          "currency": "EUR",
-          "displayAmount": "15,57 €"
-         },
-         "percentage": 31
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0F1N2V6NY",
-    "detailPageURL": "https://www.amazon.de/dp/B0F1N2V6NY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08617BXYM",
+    "detailPageURL": "https://www.amazon.de/dp/B08617BXYM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41hV1AAQvAL._SL500_.jpg",
-       "width": 338
+       "url": "https://m.media-amazon.com/images/I/312lm1KNHrL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bloom Naturals Beauty Supplements",
+       "displayValue": "Amazon Essentials",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Supplement Hub GmbH",
+       "displayValue": "Amazon Essentials",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Omega 3 hochdosiert – 400 Kapseln – 2000 mg Fischöl pro Tag | EPA 360 mg & DHA 240 mg pro Tagesportion – abgefüllt in Deutschland, laborgeprüft",
+      "displayValue": "Amazon Essentials Herren Rollkragenpullover aus Baumwolle mit weichem Griff, Gebrochenes Weiß, L",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -404,78 +554,34 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "percentClaimed": 41,
+        "startTime": "2026-12-09T14:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.47,
+         "amount": 12.82,
          "currency": "EUR",
-         "displayAmount": "19,47 €"
-        },
-        "pricePerUnit": {
-         "amount": 36.19,
-         "currency": "EUR",
-         "displayAmount": "36,19 € / kg"
+         "displayAmount": "12,82 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 27.99,
+          "amount": 22.7,
           "currency": "EUR",
-          "displayAmount": "27,99 €"
+          "displayAmount": "22,70 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 8.52,
+          "amount": 9.88,
           "currency": "EUR",
-          "displayAmount": "8,52 €"
+          "displayAmount": "9,88 €"
          },
-         "percentage": 30
+         "percentage": 44
         }
        },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 17.52,
-         "currency": "EUR",
-         "displayAmount": "17,52 €"
-        },
-        "pricePerUnit": {
-         "amount": 32.57,
-         "currency": "EUR",
-         "displayAmount": "32,57 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 27.99,
-          "currency": "EUR",
-          "displayAmount": "27,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.47,
-          "currency": "EUR",
-          "displayAmount": "10,47 €"
-         },
-         "percentage": 37
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
