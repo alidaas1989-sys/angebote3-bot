@@ -1,0 +1,77 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0D3QHQPS9",
+    "detailPageURL": "https://www.amazon.de/dp/B0D3QHQPS9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51R-ooP8KsL._SL500_.jpg",
+       "width": 386
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "COOFANDY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "COOFANDY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "COOFANDY Herren Strickpullover V-Ausschnitt Warm Slim Fit Pullover Klassischer Winterpullover Männer Weiß XL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-14T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.0,
+          "currency": "EUR",
+          "displayAmount": "5,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
