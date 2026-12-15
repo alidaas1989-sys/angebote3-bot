@@ -1,15 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0FPFJNM1L is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0F4DVWGWK",
-    "detailPageURL": "https://www.amazon.de/dp/B0F4DVWGWK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0B155Q95X",
+    "detailPageURL": "https://www.amazon.de/dp/B0B155Q95X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31yQSybx+sL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31NAdoyAKIL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,89 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "adidas",
+       "displayValue": "Fossil",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "adidas",
+       "displayValue": "Fossil Group",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "adidas Unisex Tiro Duffle Bag Large Duffel_Bag, Black/White, One Size",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-26T23:00:00Z",
-        "percentClaimed": 85,
-        "startTime": "2026-12-13T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 22.49,
-         "currency": "EUR",
-         "displayAmount": "22,49 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 45.0,
-          "currency": "EUR",
-          "displayAmount": "45,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 22.51,
-          "currency": "EUR",
-          "displayAmount": "22,51 €"
-         },
-         "percentage": 50
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H7QRGZKK",
-    "detailPageURL": "https://www.amazon.de/dp/B0H7QRGZKK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 494,
-       "url": "https://m.media-amazon.com/images/I/41IEBjIyjEL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "TK Gruppe Timo Klingler",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "TK Gruppe GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "5X Ø 8 cm Kunststoff Kugeln Acryl Kugel Weihnachten - Glasklar Transparent mit Öse für Weihnachten zum Aufhängen - aus Acryl Weihnachtskugel & Kunststoffkugel als Baumschmuck",
+      "displayValue": "Fossil Damenuhr Raquel, Quarzwerk, 23mm GoldEdelstahlgehäuse mit Edelstahlarmband, ES5220",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -111,112 +46,32 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "percentClaimed": 10,
+        "startTime": "2026-12-14T19:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 5.0,
+         "amount": 98.92,
          "currency": "EUR",
-         "displayAmount": "5,00 €"
+         "displayAmount": "98,92 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 9.99,
+          "amount": 179.0,
           "currency": "EUR",
-          "displayAmount": "9,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.99,
-          "currency": "EUR",
-          "displayAmount": "4,99 €"
-         },
-         "percentage": 50
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B013DQF1DI",
-    "detailPageURL": "https://www.amazon.de/dp/B013DQF1DI?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41PT9OQ3qKL._SL500_.jpg",
-       "width": 451
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bosch",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bosch",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bosch Kompakt-Küchenmaschine MultiTalent 3, 20 Funktionen, Rührschüssel 2,3 L, Universalmesser, Schneid-Raspel-Wendescheibe, Schlagscheibe (Sahne), Einfüllhilfe, Deckel, 800 W, weiß, MCM3100W",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 43.99,
-         "currency": "EUR",
-         "displayAmount": "43,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 84.99,
-          "currency": "EUR",
-          "displayAmount": "84,99 €"
+          "displayAmount": "179,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 41.0,
+          "amount": 80.08,
           "currency": "EUR",
-          "displayAmount": "41,00 €"
+          "displayAmount": "80,08 €"
          },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 41.79,
-         "currency": "EUR",
-         "displayAmount": "41,79 €"
+         "percentage": 45
         }
        },
        "violatesMAP": false
@@ -225,13 +80,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H2VBDQKD",
-    "detailPageURL": "https://www.amazon.de/dp/B0H2VBDQKD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0G5MVK2FV",
+    "detailPageURL": "https://www.amazon.de/dp/B0G5MVK2FV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51dOmDBsMuL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51+n6hjJcvL._SL500_.jpg",
        "width": 500
       }
      }
@@ -239,18 +94,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Lanqinglv",
+       "displayValue": "PureCozy",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Lanqinglv Home",
+       "displayValue": "PureCozy",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Lanqinglv Boho Bettwäsche 135x200cm 85% Baumwolle 15% Leinen,Bunt Blumen | ÖKO-TEX Zertifiziert,Renforce,für Allergiker,Wende,Leinenoptik Bohemian Bettbezug mit Reißverschluss 1 Kissenbezug 80x80",
+      "displayValue": "PureCozy Teppich Wohnzimmer 120x170cm Schlafzimmer Blau Teppiche | Weicher Kurzflor, rutschfest, Pflegeleicht, Vintage Carpet, Esszimmer, Büro,Kinderzimmer",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -267,26 +122,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.99,
+         "amount": 35.99,
          "currency": "EUR",
-         "displayAmount": "19,99 €"
+         "displayAmount": "35,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 17.61,
+         "currency": "EUR",
+         "displayAmount": "17,61 € / Quadratmeter"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.99,
+          "amount": 49.99,
           "currency": "EUR",
-          "displayAmount": "39,99 €"
+          "displayAmount": "49,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 20.0,
+          "amount": 14.0,
           "currency": "EUR",
-          "displayAmount": "20,00 €"
+          "displayAmount": "14,00 €"
          },
-         "percentage": 50
+         "percentage": 28
         }
        },
        "violatesMAP": false
@@ -295,13 +155,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H2V7BB87",
-    "detailPageURL": "https://www.amazon.de/dp/B0H2V7BB87?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0G5N4YPGT",
+    "detailPageURL": "https://www.amazon.de/dp/B0G5N4YPGT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51q4J86PQdL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/5110aIpDcmL._SL500_.jpg",
        "width": 500
       }
      }
@@ -309,18 +169,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Lanqinglv",
+       "displayValue": "PureCozy",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Lanqinglv Home",
+       "displayValue": "PureCozy",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Lanqinglv Boho Bettwäsche 155x220cm 85% Baumwolle 15% Leinen,Bunt Blumen | ÖKO-TEX Zertifiziert,Renforce,für Allergiker,Wende,Leinenoptik Bohemian Bettbezug mit Reißverschluss 1 Kissenbezug 80x80",
+      "displayValue": "PureCozy Blau Teppich Wohnzimmer 200x300cm Schlafzimmer Teppiche | Weicher Kurzflor, rutschfest, Pflegeleicht, Vintage Carpet, Esszimmer, Büro,Kinderzimmer",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -337,234 +197,29 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.44,
+         "amount": 72.58,
          "currency": "EUR",
-         "displayAmount": "19,44 €"
+         "displayAmount": "72,58 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.21,
+         "currency": "EUR",
+         "displayAmount": "1,21 € / Quadratmeter"
         },
         "savingBasis": {
          "money": {
-          "amount": 36.99,
+          "amount": 109.99,
           "currency": "EUR",
-          "displayAmount": "36,99 €"
+          "displayAmount": "109,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 17.55,
+          "amount": 37.41,
           "currency": "EUR",
-          "displayAmount": "17,55 €"
-         },
-         "percentage": 47
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08J7KYCSF",
-    "detailPageURL": "https://www.amazon.de/dp/B08J7KYCSF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51migJ-SoiL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Lanqinglv",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Lanqinglv Bettwäsche",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Lanqinglv Winter Bettwäsche 135x200 Biber Dunkelgrün Plüsch Flanell | ÖKO-TEX Zertifiziert,Flauschig,Winterbettwäsche für Allergiker,Bettbezug und 1 Kissenbezüge 80x80 mit Reißverschluss",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.27,
-         "currency": "EUR",
-         "displayAmount": "19,27 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 32.99,
-          "currency": "EUR",
-          "displayAmount": "32,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 13.72,
-          "currency": "EUR",
-          "displayAmount": "13,72 €"
-         },
-         "percentage": 42
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FL6GQ3D1",
-    "detailPageURL": "https://www.amazon.de/dp/B0FL6GQ3D1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41v-uRRysRL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Lanqinglv",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Lanqinglv Home",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Lanqinglv Plüsch Bettwäsche 135x200 4Teilig Winter Warm Flauschige Flanell | Beige Gestreift,ÖKO-TEX Zertifiziert,Winterbettwäsche Thermo Kuschelig Bettbezug und 2 Kissenbezug 80x80 mit Reißverschluss",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 44.59,
-         "currency": "EUR",
-         "displayAmount": "44,59 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 75.99,
-          "currency": "EUR",
-          "displayAmount": "75,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 31.4,
-          "currency": "EUR",
-          "displayAmount": "31,40 €"
-         },
-         "percentage": 41
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CCVL4B1M",
-    "detailPageURL": "https://www.amazon.de/dp/B0CCVL4B1M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/419OIxQtAEL._SL500_.jpg",
-       "width": 486
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Lanqinglv",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Lanqinglv Home",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Winter Plüsch Bettwäsche 135x200 4Teilig Beige Flauschig Flanell Kunstfell | ÖKO-TEX,Gestreift,Winterbettwäsche Allergiker,Teddy Cashmere Touch Biber Bettbezug 2 Kissenbezüge 80x80 mit Reißverschluss",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 57.79,
-         "currency": "EUR",
-         "displayAmount": "57,79 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 87.99,
-          "currency": "EUR",
-          "displayAmount": "87,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 30.2,
-          "currency": "EUR",
-          "displayAmount": "30,20 €"
+          "displayAmount": "37,41 €"
          },
          "percentage": 34
         }
@@ -575,13 +230,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FMKNPNFB",
-    "detailPageURL": "https://www.amazon.de/dp/B0FMKNPNFB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FXGBFSP5",
+    "detailPageURL": "https://www.amazon.de/dp/B0FXGBFSP5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51gdzQI1JkL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51ESrpJf9IL._SL500_.jpg",
        "width": 500
       }
      }
@@ -589,18 +244,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Artistro",
+       "displayValue": "PureCozy",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ARTISTRO",
+       "displayValue": "PureCozy",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "ARTISTRO 72 Acrylstifte Dual-Tip Brush+Fein für Stein, Stoff, Holz & Glas | Weihnachtsbasteln & Geschenk für Kinder, praktische Aufbewahrungstasche hält das Set beisammen, schnell trocknend",
+      "displayValue": "PureCozy Grau Vintage Teppich Wohnzimmer 120x170cm Waschbar | Waschbarer Teppich, Weich rutschfest, Kurzflor im Retro, für wohnzimmerteppich Schlafzimmer Esszimmer, Carpet Teppiche",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -617,31 +272,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.99,
+         "amount": 36.97,
          "currency": "EUR",
-         "displayAmount": "19,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.28,
-         "currency": "EUR",
-         "displayAmount": "0,28 € / Stück"
+         "displayAmount": "36,97 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 35.99,
+          "amount": 49.99,
           "currency": "EUR",
-          "displayAmount": "35,99 €"
+          "displayAmount": "49,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 16.0,
+          "amount": 13.02,
           "currency": "EUR",
-          "displayAmount": "16,00 €"
+          "displayAmount": "13,02 €"
          },
-         "percentage": 44
+         "percentage": 26
         }
        },
        "violatesMAP": false
@@ -650,32 +300,107 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GZY7XXZ9",
-    "detailPageURL": "https://www.amazon.de/dp/B0GZY7XXZ9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FNMQ6MDV",
+    "detailPageURL": "https://www.amazon.de/dp/B0FNMQ6MDV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51Bgst9masL._SL500_.jpg",
-       "width": 486
+       "url": "https://m.media-amazon.com/images/I/51NRltBRalL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Artistro",
+       "displayValue": "PureCozy",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Artistro",
+       "displayValue": "PureCozy",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Artistro 50 Aquarellfarben-Set mit Palette & Wassertankpinsel für unterwegs | Weihnachtsgeschenke & Adventskalender-Füllung: Komplettset mit Bleistift, Radierer, Spitzer & Schwamm, zum Malen & Skizzieren",
+      "displayValue": "PureCozy Braun Teppich Wohnzimmer 200x300cm Waschbar Kurzflor | Waschbar Boho Teppich,rutschfest, Weich, Kurzflorig, für Wohnzimmerteppich,Schlafzimmer,Esszimmer,Büro,Kinderzimmer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-25T22:59:59Z",
+        "startTime": "2026-12-11T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 63.57,
+         "currency": "EUR",
+         "displayAmount": "63,57 €"
+        },
+        "pricePerUnit": {
+         "amount": 114.05,
+         "currency": "EUR",
+         "displayAmount": "114,05 € / Quadratmeter"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 109.99,
+          "currency": "EUR",
+          "displayAmount": "109,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 46.42,
+          "currency": "EUR",
+          "displayAmount": "46,42 €"
+         },
+         "percentage": 42
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FPFLMH1N",
+    "detailPageURL": "https://www.amazon.de/dp/B0FPFLMH1N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51lpp0tVJ5L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PureCozy",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PureCozy",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PureCozy Teppich Wohnzimmer Beige 240x300cm Waschbarer rutschfest Teppiche | Weicher Kurzflor, Pflegeleicht, Vintage Carpet, Schlafzimmer, Esszimmer, Büro,Kinderzimmer",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -692,26 +417,262 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.99,
+         "amount": 86.67,
          "currency": "EUR",
-         "displayAmount": "12,99 €"
+         "displayAmount": "86,67 €"
+        },
+        "pricePerUnit": {
+         "amount": 11.85,
+         "currency": "EUR",
+         "displayAmount": "11,85 € / Quadratmeter"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 139.99,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "139,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.0,
+          "amount": 53.32,
           "currency": "EUR",
-          "displayAmount": "7,00 €"
+          "displayAmount": "53,32 €"
          },
-         "percentage": 35
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 79.14,
+         "currency": "EUR",
+         "displayAmount": "79,14 €"
+        },
+        "pricePerUnit": {
+         "amount": 10.82,
+         "currency": "EUR",
+         "displayAmount": "10,82 € / Quadratmeter"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FWCFNQ8M",
+    "detailPageURL": "https://www.amazon.de/dp/B0FWCFNQ8M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51f4pptTGQL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PureCozy",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PureCozy",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PureCozy Vintage Teppich Wohnzimmer 120x170cm Taupe Waschbar Groß Teppiche | Retro Teppich,Waschbar,rutschfest,Weich Kurzflor,für Schlafzimmer,Esszimmer,Büro Rug",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 31.98,
+         "currency": "EUR",
+         "displayAmount": "31,98 €"
+        },
+        "pricePerUnit": {
+         "amount": 15.66,
+         "currency": "EUR",
+         "displayAmount": "15,66 € / Quadratmeter"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 18.01,
+          "currency": "EUR",
+          "displayAmount": "18,01 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0B7NLL93M",
+    "detailPageURL": "https://www.amazon.de/dp/B0B7NLL93M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31hbnPmyAUL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Lacoste",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Movado Group",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Lacoste Analog Quarzuhr für Damen Kollektion LACOSTE.12.12 mit Weisses Silikonarmband - 2001211",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 54.66,
+         "currency": "EUR",
+         "displayAmount": "54,66 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.0,
+          "currency": "EUR",
+          "displayAmount": "99,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 44.34,
+          "currency": "EUR",
+          "displayAmount": "44,34 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B084BZKVJX",
+    "detailPageURL": "https://www.amazon.de/dp/B084BZKVJX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41rTn+PFY4L._SL500_.jpg",
+       "width": 281
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Lacoste",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Lacoste",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Lacoste Analog Quarzuhr für Herren Kollektion Vienna mit Silbernes Edelstahlarmband - 2011073",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 95.13,
+         "currency": "EUR",
+         "displayAmount": "95,13 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 159.0,
+          "currency": "EUR",
+          "displayAmount": "159,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 63.87,
+          "currency": "EUR",
+          "displayAmount": "63,87 €"
+         },
+         "percentage": 40
         }
        },
        "violatesMAP": false
