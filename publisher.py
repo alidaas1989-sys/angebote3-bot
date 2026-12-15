@@ -25,6 +25,7 @@ from card import NoProductImage, card_from_url
 
 TZ = ZoneInfo("Europe/Berlin")
 CHANNEL_URL = "https://t.me/Angebote3"
+SHOP_URL = "https://angebote3.pages.dev"
 # CHANNEL=de posts the same deals to the German-only channel @angebote4, with titles from titles_de.json
 CHANNEL = os.environ.get("CHANNEL", "ar").strip() or "ar"
 DE_CHANNEL_URL = "https://t.me/angebote4"
@@ -169,8 +170,8 @@ def caption(deal: dict) -> str:
         f"▪ {title}\n\n"
         + (f"{price_line}\n\n" if price_line else "")
         + f"{link}\n\n"
-        "▪ رابط الانضمام إلى القناة 🔗📲📣\n\n"
-        f"{CHANNEL_URL}"
+        "▪ رابط متجرنا ❤️❤️\n\n"
+        f"{SHOP_URL}"
     )
     if len(text) > 1024:
         raise ValueError("النص أطول من 1024 حرفاً")
