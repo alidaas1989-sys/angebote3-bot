@@ -1,40 +1,34 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0BR84TS1H is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B09RQS1NC7",
-    "detailPageURL": "https://www.amazon.de/dp/B09RQS1NC7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B01EG5DDTY",
+    "detailPageURL": "https://www.amazon.de/dp/B01EG5DDTY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51kpOaAIpOL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41xuCZ5niuL._SL500_.jpg",
+       "width": 282
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "lila liebt dich",
+       "displayValue": "IronMaxx",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "lila liebt dich",
+       "displayValue": "IronMaxx",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Tattoos für Kinder -Phantasia - 100 Stk., hautfreundlich (6 Bögen) | Hautfreundliche Kindertattoos: Made in Germany, dermatest getestet, BHT- & talkumfrei. Tolle temporäre Tattoos.",
+      "displayValue": "IronMaxx Wasserkanister (1 Gallone) – Blau 2200 ml | Auslaufsichere Water Gallon Große Leichte Robuste Handliche Trinkflasche Fitness Wasserflasche Gym Sport Whey Sportflasche",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,37 +39,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 6.99,
+         "amount": 11.59,
          "currency": "EUR",
-         "displayAmount": "6,99 €"
+         "displayAmount": "11,59 €"
         },
         "pricePerUnit": {
-         "amount": 6.99,
+         "amount": 0.01,
          "currency": "EUR",
-         "displayAmount": "6,99 € / Stück"
+         "displayAmount": "0,01 € / millilitre(s)"
         },
         "savingBasis": {
          "money": {
-          "amount": 9.9,
+          "amount": 18.9,
           "currency": "EUR",
-          "displayAmount": "9,90 €"
+          "displayAmount": "18,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 2.91,
+          "amount": 7.31,
           "currency": "EUR",
-          "displayAmount": "2,91 €"
+          "displayAmount": "7,31 €"
          },
-         "percentage": 29
+         "percentage": 39
         }
        },
        "violatesMAP": false
@@ -84,13 +78,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B01C4G1SS0",
-    "detailPageURL": "https://www.amazon.de/dp/B01C4G1SS0?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B086V74KKR",
+    "detailPageURL": "https://www.amazon.de/dp/B086V74KKR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41A2922p19L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41IhB+Glz1L._SL500_.jpg",
        "width": 500
       }
      }
@@ -98,18 +92,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "STRAWGRACE",
+       "displayValue": "WeightWorld",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "STRAWGRACE",
+       "displayValue": "Comfort Click Ltd",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "STRAWGRACE 18x Glasstrohhalme - 9x lang (21,5cm) & 9x kurz (15cm) - Innendurchmesser: 7 mm | Außendurchmesser: 10 mm [Hochstabil] Strohhalme Glas Wiederverwendbar - Glasstrohhalme lang und kurz",
+      "displayValue": "WeightWorld Vitamin D3 4000 IE - 400 Tabletten - 1 Tablette alle 4 Tage | Vitamin D trägt zur Erhaltung normaler Knochen (EFSA), Vegatarisch, Frei von Magnesiumstearat, Quelle: Lanolin",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -120,348 +114,145 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-09T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 7.59,
+         "amount": 9.99,
          "currency": "EUR",
-         "displayAmount": "7,59 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 10.99,
-          "currency": "EUR",
-          "displayAmount": "10,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.4,
-          "currency": "EUR",
-          "displayAmount": "3,40 €"
-         },
-         "percentage": 31
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H6XTZQRF",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6XTZQRF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41eC7SspF-L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Xiaomi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Xiaomi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Xiaomi POCO X8, Smartphone 8+256 GB, Weiß, 8340mAh Akku, 67W Laden | 6,83\"-1,5K-AMOLED-Display, Snapdragon® 6s Gen 4, 50-MP-Kamera mit OIS, Sonnenlicht-Display mit 3.500 Nits, Xiaomi HyperOS 3",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 289.9,
-         "currency": "EUR",
-         "displayAmount": "289,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 399.9,
-          "currency": "EUR",
-          "displayAmount": "399,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 110.0,
-          "currency": "EUR",
-          "displayAmount": "110,00 €"
-         },
-         "percentage": 28
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 267.57,
-         "currency": "EUR",
-         "displayAmount": "267,57 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HGG7DN72",
-    "detailPageURL": "https://www.amazon.de/dp/B0HGG7DN72?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41KijMPZyEL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Xiaomi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Xiaomi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Xiaomi POCO C95 Pro, Smartphone 6+128 GB, Schwarz, 7500mAh, 45W Laden | Immersives 6,9\" Display mit 120 Hz, Leistungsstarker Helio G91-Ultra Prozessor, 50 MP KI-Dual-Kamerasystem, HyperOS 3",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 174.9,
-         "currency": "EUR",
-         "displayAmount": "174,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 279.9,
-          "currency": "EUR",
-          "displayAmount": "279,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 105.0,
-          "currency": "EUR",
-          "displayAmount": "105,00 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 169.65,
-         "currency": "EUR",
-         "displayAmount": "169,65 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HGGBY37K",
-    "detailPageURL": "https://www.amazon.de/dp/B0HGGBY37K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/416jGyLOI4L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Xiaomi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Xiaomi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Xiaomi POCO C95 Pro, Smartphone 6+128 GB, Blau, 7500mAh, 45W Schnellladen | Immersives 6,9\" Display mit 120 Hz, Leistungsstarker Helio G91-Ultra Prozessor, 50 MP KI-Dual-Kamerasystem, HyperOS 3",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 174.9,
-         "currency": "EUR",
-         "displayAmount": "174,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 279.9,
-          "currency": "EUR",
-          "displayAmount": "279,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 105.0,
-          "currency": "EUR",
-          "displayAmount": "105,00 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 169.65,
-         "currency": "EUR",
-         "displayAmount": "169,65 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09PYVX732",
-    "detailPageURL": "https://www.amazon.de/dp/B09PYVX732?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41B1RHGOTsL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Creano",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Creano GmbH, In der Wanne 1, 31832 Springe",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Creano® doppelwandige Gläser 400ml „DG-V“, 2er Set, großes Thermoglas | doppelwandig aus Borosilikatglas, Kaffeegläser, Teegläser, Latte Gläser, Doppelwandgläser",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.81,
-         "currency": "EUR",
-         "displayAmount": "11,81 €"
+         "displayAmount": "9,99 €"
         },
         "pricePerUnit": {
-         "amount": 5.91,
+         "amount": 172.24,
          "currency": "EUR",
-         "displayAmount": "5,91 € / Stück"
+         "displayAmount": "172,24 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.9,
+          "amount": 16.99,
           "currency": "EUR",
-          "displayAmount": "17,90 €"
+          "displayAmount": "16,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 6.09,
+          "amount": 7.0,
           "currency": "EUR",
-          "displayAmount": "6,09 €"
+          "displayAmount": "7,00 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-09T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 8.99,
+         "currency": "EUR",
+         "displayAmount": "8,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 155.0,
+         "currency": "EUR",
+         "displayAmount": "155,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.99,
+          "currency": "EUR",
+          "displayAmount": "16,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.0,
+          "currency": "EUR",
+          "displayAmount": "8,00 €"
+         },
+         "percentage": 47
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6ZPZ38N",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6ZPZ38N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31l5G8poFJL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "AIYATO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "AIYATO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "AIYATO 2-in-1 Rotorloser Turmventilator & Heizlüfter - 1600W, 30dB Leiser, 80° Oszillation/3-Gang-Modus/8 Geschwindigkeiten/9H Timer, Heizung mit Fernbedienung für Bad/Wohnzimmer/Schlafzimmer/Büro",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-14T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 79.99,
+         "currency": "EUR",
+         "displayAmount": "79,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 121.06,
+          "currency": "EUR",
+          "displayAmount": "121,06 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 41.07,
+          "currency": "EUR",
+          "displayAmount": "41,07 €"
          },
          "percentage": 34
         }
@@ -472,84 +263,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B09GYLVBNQ",
-    "detailPageURL": "https://www.amazon.de/dp/B09GYLVBNQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0D66RLZHZ",
+    "detailPageURL": "https://www.amazon.de/dp/B0D66RLZHZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21GYy9noZrL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "hummel",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "hummel",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "hummel Kids Actus Recycled Sneaker, Blue, Size 37",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-19T23:00:00Z",
-        "percentClaimed": 76,
-        "startTime": "2026-12-13T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 20.8,
-         "currency": "EUR",
-         "displayAmount": "20,80 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.95,
-          "currency": "EUR",
-          "displayAmount": "39,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 19.15,
-          "currency": "EUR",
-          "displayAmount": "19,15 €"
-         },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08L6L5HP8",
-    "detailPageURL": "https://www.amazon.de/dp/B08L6L5HP8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51gFXtvfUhL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41RArrEVoYL._SL500_.jpg",
        "width": 500
       }
      }
@@ -557,18 +277,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "M&A QUALITY",
+       "displayValue": "COSRX",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "M&A QUALITY",
+       "displayValue": "COSRX",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Bürstenaufsatz Akkuschrauber [6er Set] für Auto, Haushalt, Garten & mehr | Reinigungsbürste Akkuschrauber (Bürstenaufsatz Bohrmaschine) reinigt universell Auto, Felgen, Polster, Fliesen etc.",
+      "displayValue": "COSRX Niacinamide 15% Peptide Booster Set - Amazon Exclusive - Korean Skin Care Set, Gift Sets, Stocking Stuffers for Women, Niacinamide Serum, Face Serum",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -580,46 +300,91 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 16.99,
+         "amount": 27.2,
          "currency": "EUR",
-         "displayAmount": "16,99 €"
+         "displayAmount": "27,20 €"
+        },
+        "pricePerUnit": {
+         "amount": 181.33,
+         "currency": "EUR",
+         "displayAmount": "181,33 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 25.99,
+          "amount": 34.99,
           "currency": "EUR",
-          "displayAmount": "25,99 €"
+          "displayAmount": "34,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 9.0,
+          "amount": 7.79,
           "currency": "EUR",
-          "displayAmount": "9,00 €"
+          "displayAmount": "7,79 €"
          },
-         "percentage": 35
+         "percentage": 22
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 27.2,
+         "currency": "EUR",
+         "displayAmount": "27,20 €"
+        },
+        "pricePerUnit": {
+         "amount": 181.33,
+         "currency": "EUR",
+         "displayAmount": "181,33 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.99,
+          "currency": "EUR",
+          "displayAmount": "34,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.79,
+          "currency": "EUR",
+          "displayAmount": "7,79 €"
+         },
+         "percentage": 22
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0HF3T2JVQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0HF3T2JVQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CHYDCCJP",
+    "detailPageURL": "https://www.amazon.de/dp/B0CHYDCCJP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21Vw5fKjWxL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31KFIlHhnDL._SL500_.jpg",
        "width": 500
       }
      }
@@ -627,18 +392,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "QERILAY",
+       "displayValue": "Palado",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Ningbo Hailian Electric Appliance Technology Co., Ltd",
+       "displayValue": "Palado",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Heizlüfter Energiesparend Leise 1500W - Heizung Elektrisch mit ECO-Modus, PTC Keramik, Thermostat 15–45°C, Überhitzungs- & Kippschutz, 12 Std. Timer, 90° Oszillierend - für Schlafzimmer & Wintergarten",
+      "displayValue": "Palado Damen Stiefeletten Kastellorizo – elegante Boots aus Schafsleder - leicht gefütterte Stiefel - bequeme Winterschuhe Schwarz UK4,5 - EU37",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -648,16 +413,156 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-15T22:59:59Z",
-        "startTime": "2026-12-01T23:00:00Z"
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 49.49,
+         "amount": 44.99,
          "currency": "EUR",
-         "displayAmount": "49,49 €"
+         "displayAmount": "44,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 119.99,
+          "currency": "EUR",
+          "displayAmount": "119,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 75.0,
+          "currency": "EUR",
+          "displayAmount": "75,00 €"
+         },
+         "percentage": 63
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CJLR4FG9",
+    "detailPageURL": "https://www.amazon.de/dp/B0CJLR4FG9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/316M81RQEEL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Palado",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Palado",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Palado Damen Stiefeletten Lefkada 2 – bequeme Boots - robuste Stiefel - leicht gefütterte Schnürstiefel Schwarz UK5,5 - EU38",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 24.99,
+         "currency": "EUR",
+         "displayAmount": "24,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.99,
+          "currency": "EUR",
+          "displayAmount": "99,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 75.0,
+          "currency": "EUR",
+          "displayAmount": "75,00 €"
+         },
+         "percentage": 75
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CP9LN5KQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0CP9LN5KQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41WoquYkm7L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Palado",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Palado",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Palado Damen Stiefeletten Beyeal – bequeme Stiefel – ungefütterte Winterschuhe – elegante Boots für Übergangszeiten Beige UK4,5 - EU37",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 24.99,
+         "currency": "EUR",
+         "displayAmount": "24,99 €"
         },
         "savingBasis": {
          "money": {
@@ -665,18 +570,268 @@ HTTP 200
           "currency": "EUR",
           "displayAmount": "89,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 40.5,
+          "amount": 65.0,
           "currency": "EUR",
-          "displayAmount": "40,50 €"
+          "displayAmount": "65,00 €"
          },
-         "percentage": 45
+         "percentage": 72
         }
        },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DKJWSJW7",
+    "detailPageURL": "https://www.amazon.de/dp/B0DKJWSJW7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41XnOntezpL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Palado",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Palado",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Palado Damen Stiefeletten Natlea - bequeme Boots - warm gefütterte Stiefel - modische Winterschuhe Schwarz UK4,5 - EU37",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 39.99,
+         "currency": "EUR",
+         "displayAmount": "39,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.99,
+          "currency": "EUR",
+          "displayAmount": "99,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 60.0,
+          "currency": "EUR",
+          "displayAmount": "60,00 €"
+         },
+         "percentage": 60
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09D7YC1N3",
+    "detailPageURL": "https://www.amazon.de/dp/B09D7YC1N3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51VhaXFVZeS._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "FBSPORT",
+       "label": "Brand",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "FBSPORT Tischtennis Set Profi für Tisch mit 2 Tischtennisschläger + Einziehbarem Netz + 6 Tischtennis-Bälle + 1 Tragetasche, Table Tennis Set für Erwachsene Familien Indoor Outdoor",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-17T22:59:59Z",
+        "startTime": "2026-12-03T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.13,
+         "currency": "EUR",
+         "displayAmount": "16,13 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 22.99,
+          "currency": "EUR",
+          "displayAmount": "22,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.86,
+          "currency": "EUR",
+          "displayAmount": "6,86 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09XR6J4DZ",
+    "detailPageURL": "https://www.amazon.de/dp/B09XR6J4DZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31KSv95inrL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MY.SIZE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "R&S Consumer goods",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MY.SIZE Lube Me 2in1 Gleitgel | Gleitmittel geruchsneutral | Wasserbasiertes Playgel | Lubricant Gel für Toys & Latexkondome geeignet | 100 ml",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 5.99,
+         "currency": "EUR",
+         "displayAmount": "5,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 59.9,
+         "currency": "EUR",
+         "displayAmount": "59,90 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.95,
+          "currency": "EUR",
+          "displayAmount": "12,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.96,
+          "currency": "EUR",
+          "displayAmount": "6,96 €"
+         },
+         "percentage": 54
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 5.39,
+         "currency": "EUR",
+         "displayAmount": "5,39 €"
+        },
+        "pricePerUnit": {
+         "amount": 53.9,
+         "currency": "EUR",
+         "displayAmount": "53,90 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.95,
+          "currency": "EUR",
+          "displayAmount": "12,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.56,
+          "currency": "EUR",
+          "displayAmount": "7,56 €"
+         },
+         "percentage": 58
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
