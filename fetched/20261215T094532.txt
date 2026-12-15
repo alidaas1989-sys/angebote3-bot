@@ -1,0 +1,728 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B007HMQM6K",
+    "detailPageURL": "https://www.amazon.de/dp/B007HMQM6K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31ieQgKPrPL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "SEVERIN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Severin",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Severin Doppel-Kochplatte für Küche, Büro oder Camping, Kleine Herdplatte mit Stufenloser Temperatureinstellung, 2.500 W, DK 1042, Silber",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 32.97,
+         "currency": "EUR",
+         "displayAmount": "32,97 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 54.99,
+          "currency": "EUR",
+          "displayAmount": "54,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 22.02,
+          "currency": "EUR",
+          "displayAmount": "22,02 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 27.93,
+         "currency": "EUR",
+         "displayAmount": "27,93 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B00BXQTEMK",
+    "detailPageURL": "https://www.amazon.de/dp/B00BXQTEMK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/311tDI82pTL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "SEVERIN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Severin",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Severin Bügeleisen, Alu-Feinschliffsohle, Trockenbügeleisen | Nur 600g schwer, Weiß, 1200 W, 3211",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.0,
+         "currency": "EUR",
+         "displayAmount": "15,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.99,
+          "currency": "EUR",
+          "displayAmount": "27,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.99,
+          "currency": "EUR",
+          "displayAmount": "12,99 €"
+         },
+         "percentage": 46
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 13.79,
+         "currency": "EUR",
+         "displayAmount": "13,79 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B00EFEZ0RA",
+    "detailPageURL": "https://www.amazon.de/dp/B00EFEZ0RA?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31roGRgA7jL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "SEVERIN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Severin",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Severin Handmixer, Handrührgerät mit 5 Geschwindigkeitsstufen | Praktischer Handrührer mit 2 Edelstahl-Rührbesen und -Knethaken, weiß, 3820",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.7,
+         "currency": "EUR",
+         "displayAmount": "11,70 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.99,
+          "currency": "EUR",
+          "displayAmount": "34,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.29,
+          "currency": "EUR",
+          "displayAmount": "23,29 €"
+         },
+         "percentage": 67
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B097YWJV4V",
+    "detailPageURL": "https://www.amazon.de/dp/B097YWJV4V?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41zpUVu6G4L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "tillvex",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "DWD-Company",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "tillvex® Kühlbox elektrisch 32L | zum Kühlen und Warmhalten | 12 V & 230 V | Elektrische Kühlbox mit ECO & MAX Modus | Mini Kühlschrank für Auto und Steckdose | KFZ Camping Festival Reise | Sehr leise",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 79.7,
+         "currency": "EUR",
+         "displayAmount": "79,70 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 98.79,
+          "currency": "EUR",
+          "displayAmount": "98,79 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 19.09,
+          "currency": "EUR",
+          "displayAmount": "19,09 €"
+         },
+         "percentage": 19
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DNR78C5J",
+    "detailPageURL": "https://www.amazon.de/dp/B0DNR78C5J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41sA-yXNrIL._SL500_.jpg",
+       "width": 329
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ninja",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Ninja",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ninja Blast Kabelloser Mini-Mixer, 530 ml, 2er-Pack, Auslaufsicherer Trinkdeckel, Wiederaufladbar, Roségold & Silber",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 75.09,
+         "currency": "EUR",
+         "displayAmount": "75,09 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.99,
+          "currency": "EUR",
+          "displayAmount": "99,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 24.9,
+          "currency": "EUR",
+          "displayAmount": "24,90 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FNRMGRB4",
+    "detailPageURL": "https://www.amazon.de/dp/B0FNRMGRB4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41M5hNaXY7L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ZENACROSS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BMS International",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ZENACROSS Fitness Handtuch Mikrofaser 120x50 - Gymhandtuch - Sporthandtuch | Schnelltrocknend · Reißverschluss Tasche · Weiches Sporthandtuch fürs Fitnessstudio & Gym · Marineblau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.99,
+          "currency": "EUR",
+          "displayAmount": "17,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.0,
+          "currency": "EUR",
+          "displayAmount": "8,00 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DM8M1B4B",
+    "detailPageURL": "https://www.amazon.de/dp/B0DM8M1B4B?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41oVdGHOwxL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "FAMIVAC",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FAMIVAC",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "FAMIVAC FV2 Staubsauger mit Kabel, 7M, Beutellos, 600W & 60KPa Saugkraft | Handstaubsauger mit Matratzenbürste, Freistehend, 1,5-Liter Staubbehälter, Anti-Tangle für großer Schmutz/Tierhaare/Teppich",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 79.99,
+         "currency": "EUR",
+         "displayAmount": "79,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 159.99,
+          "currency": "EUR",
+          "displayAmount": "159,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 80.0,
+          "currency": "EUR",
+          "displayAmount": "80,00 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HHF4Y6GQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0HHF4Y6GQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41WlhEFjBHL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "FAMIVAC",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FAMIVAC",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "FAMIVAC Akku Staubsauger Kabellos 60KPa für Tierhaare/Teppiche/Hartböden | Knickrohr, Selbststehend, 50 Min Laufzeit, 120m² Reinigungsfläche, Anti-Tangle-Bürste, Grünes Licht, Leichter Handstaubsauger",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 99.99,
+         "currency": "EUR",
+         "displayAmount": "99,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 199.99,
+          "currency": "EUR",
+          "displayAmount": "199,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 100.0,
+          "currency": "EUR",
+          "displayAmount": "100,00 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6DZJX44",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6DZJX44?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51mLUOc58wL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "FAMIVAC",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FAMIVAC",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "FAMIVAC R10 Saugroboter mit Wischfunktion 3-in-1, 6000pa & 160mins Laufzeit | 7,6cm schlank, 50dB leise, Gyroskop-Navigation, saug und wischroboter, Alexa & App & Siri Steuerung, für Teppich, Hartboden",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 99.99,
+         "currency": "EUR",
+         "displayAmount": "99,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 199.99,
+          "currency": "EUR",
+          "displayAmount": "199,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 100.0,
+          "currency": "EUR",
+          "displayAmount": "100,00 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09YMJVX7Q",
+    "detailPageURL": "https://www.amazon.de/dp/B09YMJVX7Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51qw--2PE5L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "NATURTREU",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ZENKOH GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "NATURTREU® Maca Extrakt Rot 10:1 hochdosiert - Maca Komplex mit Salbei | Tribulus, Bockshornklee, Vitamin B6 & Zink für Frauen - 120 Kapseln - vegan",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.24,
+         "currency": "EUR",
+         "displayAmount": "17,24 €"
+        },
+        "pricePerUnit": {
+         "amount": 342.06,
+         "currency": "EUR",
+         "displayAmount": "342,06 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 22.99,
+          "currency": "EUR",
+          "displayAmount": "22,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.75,
+          "currency": "EUR",
+          "displayAmount": "5,75 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
