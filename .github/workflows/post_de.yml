@@ -1,6 +1,15 @@
-name: Post deals (German channel, manual only)
+name: Post deals (German channel)
 
 on:
+  schedule:
+    # GitHub delays or drops cron runs a lot. Each tick run stays alive ~5h40m and, before it ends,
+    # starts the next run itself (see "Start next run"), so the bot runs around the clock.
+    # The cron is only a backup that restarts the chain if it ever breaks.
+    - cron: "*/20 * * * *"
+  push:
+    # a change to this file starts (or queues) a run, so the chain begins without a manual start
+    branches: [main]
+    paths: [".github/workflows/post.yml"]
   workflow_dispatch:
     inputs:
       mode:
@@ -53,3 +62,9 @@ jobs:
             save_state
             sleep 30
           done
+      - name: Start next run
+        # keep the chain going; skipped for manual now/test runs and when a run is cancelled by hand
+        if: ${{ !cancelled() && (inputs.mode || 'tick') == 'tick' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run post_de.yml --repo "$GITHUB_REPOSITORY" --ref main -f mode=tick
