@@ -1,85 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0BR84TS1H is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FPDCMBDS",
-    "detailPageURL": "https://www.amazon.de/dp/B0FPDCMBDS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09RQS1NC7",
+    "detailPageURL": "https://www.amazon.de/dp/B09RQS1NC7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/311ufUwJmAL._SL500_.jpg",
-       "width": 400
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Canon",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Canon",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Canon PIXMA TS4150I -WLAN-Multifunktionsdrucker mit Papierkassette und Frontbedienung & Duplexdruck | Kabelloses Drucken vom Smartphone leicht gemacht PIXMA Print Plan kompatibel",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-13T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 37.81,
-         "currency": "EUR",
-         "displayAmount": "37,81 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 69.0,
-          "currency": "EUR",
-          "displayAmount": "69,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 31.19,
-          "currency": "EUR",
-          "displayAmount": "31,19 €"
-         },
-         "percentage": 45
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0C6MD1CZQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0C6MD1CZQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41QD2m6LHkL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51kpOaAIpOL._SL500_.jpg",
        "width": 500
       }
      }
@@ -87,88 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Oral-B",
+       "displayValue": "lila liebt dich",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Procter & Gamble",
+       "displayValue": "lila liebt dich",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Oral-B Pro Junior Elektrische Zahnbürste für Kinder, Lila | Inkl. 1 Aufsteckbürste, Kinderzahnbürste Elektrisch ab 6 Jahren, 3 Putzmodi für Zahnpflege, Weiche Borsten",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 29.99,
-         "currency": "EUR",
-         "displayAmount": "29,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 69.99,
-          "currency": "EUR",
-          "displayAmount": "69,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 40.0,
-          "currency": "EUR",
-          "displayAmount": "40,00 €"
-         },
-         "percentage": 57
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CPT8GC46",
-    "detailPageURL": "https://www.amazon.de/dp/B0CPT8GC46?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41c1JfGXABL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Mephisto",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Mephisto",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Mephisto Werkzeugkoffer 112-teilig, Ringratschenschlüssel, Chrom-Vanadium | Mit 7 Ringratschenschlüsseln, 72-Zahn-Ratsche, herausnehmbarer Bitbox und umfangreichem Chrom-Vanadium-Werkzeug",
+      "displayValue": "Tattoos für Kinder -Phantasia - 100 Stk., hautfreundlich (6 Bögen) | Hautfreundliche Kindertattoos: Made in Germany, dermatest getestet, BHT- & talkumfrei. Tolle temporäre Tattoos.",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -185,26 +51,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 58.9,
+         "amount": 6.99,
          "currency": "EUR",
-         "displayAmount": "58,90 €"
+         "displayAmount": "6,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 6.99,
+         "currency": "EUR",
+         "displayAmount": "6,99 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 99.0,
+          "amount": 9.9,
           "currency": "EUR",
-          "displayAmount": "99,00 €"
+          "displayAmount": "9,90 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 40.1,
+          "amount": 2.91,
           "currency": "EUR",
-          "displayAmount": "40,10 €"
+          "displayAmount": "2,91 €"
          },
-         "percentage": 41
+         "percentage": 29
         }
        },
        "violatesMAP": false
@@ -213,32 +84,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0F5BX99PJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0F5BX99PJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B01C4G1SS0",
+    "detailPageURL": "https://www.amazon.de/dp/B01C4G1SS0?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41sIQ33t99L._SL500_.jpg",
-       "width": 400
+       "url": "https://m.media-amazon.com/images/I/41A2922p19L._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PURE LIVING INTERIOR DESIGN",
+       "displayValue": "STRAWGRACE",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "BEMS Ventures GmbH",
+       "displayValue": "STRAWGRACE",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "PURE LIVING INTERIOR DESIGN Weihnachtsbaum künstlich PE Spitzen 120 cm | Naturgetreu wie echt, Tannenbaum künstlich, dichte Zweige, Nordmanntanne Optik, Holzständer, Aufbewahrungstasche, Christbaum",
+      "displayValue": "STRAWGRACE 18x Glasstrohhalme - 9x lang (21,5cm) & 9x kurz (15cm) - Innendurchmesser: 7 mm | Außendurchmesser: 10 mm [Hochstabil] Strohhalme Glas Wiederverwendbar - Glasstrohhalme lang und kurz",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -255,26 +126,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 79.95,
+         "amount": 7.59,
          "currency": "EUR",
-         "displayAmount": "79,95 €"
+         "displayAmount": "7,59 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 149.95,
+          "amount": 10.99,
           "currency": "EUR",
-          "displayAmount": "149,95 €"
+          "displayAmount": "10,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 70.0,
+          "amount": 3.4,
           "currency": "EUR",
-          "displayAmount": "70,00 €"
+          "displayAmount": "3,40 €"
          },
-         "percentage": 47
+         "percentage": 31
         }
        },
        "violatesMAP": false
@@ -283,83 +154,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GQHTCGBB",
-    "detailPageURL": "https://www.amazon.de/dp/B0GQHTCGBB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 344,
-       "url": "https://m.media-amazon.com/images/I/414ttYu3HDL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "TCL",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "TCL",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "TCL 43V6D 43 Zoll, 4K UHD, Smart TV, Fire TV, HDR10+, Dolby Atmos, DTS:X, Game Master, Motion Clarity, AirPlay 2, Kompatibel mit Alexa",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 259.0,
-         "currency": "EUR",
-         "displayAmount": "259,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 399.0,
-          "currency": "EUR",
-          "displayAmount": "399,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 140.0,
-          "currency": "EUR",
-          "displayAmount": "140,00 €"
-         },
-         "percentage": 35
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B00HR35FJE",
-    "detailPageURL": "https://www.amazon.de/dp/B00HR35FJE?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H6XTZQRF",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6XTZQRF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41cTp5Hh9mL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41eC7SspF-L._SL500_.jpg",
        "width": 500
       }
      }
@@ -367,18 +168,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Pink Papaya",
+       "displayValue": "Xiaomi",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "3S GmbH & Co KG",
+       "displayValue": "Xiaomi",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Pink Papaya Steckenpferd Goldy, mit Sound, Stockpferd Kinder, Hobby Horse | Plüsch-Stockpferd mit Sound Funktion: Hobby Horse, Pferd zum Reiten & Spielen für Kinder, Steckenpferd Geschenk",
+      "displayValue": "Xiaomi POCO X8, Smartphone 8+256 GB, Weiß, 8340mAh Akku, 67W Laden | 6,83\"-1,5K-AMOLED-Display, Snapdragon® 6s Gen 4, 50-MP-Kamera mit OIS, Sonnenlicht-Display mit 3.500 Nits, Xiaomi HyperOS 3",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -395,96 +196,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 27.49,
+         "amount": 289.9,
          "currency": "EUR",
-         "displayAmount": "27,49 €"
+         "displayAmount": "289,90 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 44.99,
+          "amount": 399.9,
           "currency": "EUR",
-          "displayAmount": "44,99 €"
+          "displayAmount": "399,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 17.5,
+          "amount": 110.0,
           "currency": "EUR",
-          "displayAmount": "17,50 €"
+          "displayAmount": "110,00 €"
          },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BPZ3W4HS",
-    "detailPageURL": "https://www.amazon.de/dp/B0BPZ3W4HS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41pcHvnNnlL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cecotec",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cecotec",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cecotec Stabmixer Katana TotalDestroy 1500XL DoubleKatana. 1500 W, Doppelklingensystem, 21 Geschwindigkeiten und Turbo, 4 Klingen mit schwarzem Titan, Spritzschutzhaube, 800 ml Glas.",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 79.99,
-         "currency": "EUR",
-         "displayAmount": "79,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 125.99,
-          "currency": "EUR",
-          "displayAmount": "125,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 46.0,
-          "currency": "EUR",
-          "displayAmount": "46,00 €"
-         },
-         "percentage": 37
+         "percentage": 28
         }
        },
        "violatesMAP": false
@@ -493,9 +224,9 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 54.59,
+         "amount": 267.57,
          "currency": "EUR",
-         "displayAmount": "54,59 €"
+         "displayAmount": "267,57 €"
         }
        },
        "violatesMAP": false
@@ -504,13 +235,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B00S1DHVXC",
-    "detailPageURL": "https://www.amazon.de/dp/B00S1DHVXC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HGG7DN72",
+    "detailPageURL": "https://www.amazon.de/dp/B0HGG7DN72?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51x6C5yyIbL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41KijMPZyEL._SL500_.jpg",
        "width": 500
       }
      }
@@ -518,18 +249,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "tectake",
+       "displayValue": "Xiaomi",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "TecTake",
+       "displayValue": "Xiaomi",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "tectake® Werkzeugkoffer, Werkzeugset, Werkzeugkoffer gefüllt 1200-teilig, Werkzeugtrolley, Werkzeugkiste mit 4 Ebenen, Alu Koffer mit Rollen, Teleskopgriff, 2 Schnappverschlüsse + Schlösser - schwarz",
+      "displayValue": "Xiaomi POCO C95 Pro, Smartphone 6+128 GB, Schwarz, 7500mAh, 45W Laden | Immersives 6,9\" Display mit 120 Hz, Leistungsstarker Helio G91-Ultra Prozessor, 50 MP KI-Dual-Kamerasystem, HyperOS 3",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -546,26 +277,37 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 76.32,
+         "amount": 174.9,
          "currency": "EUR",
-         "displayAmount": "76,32 €"
+         "displayAmount": "174,90 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 89.79,
+          "amount": 279.9,
           "currency": "EUR",
-          "displayAmount": "89,79 €"
+          "displayAmount": "279,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 13.47,
+          "amount": 105.0,
           "currency": "EUR",
-          "displayAmount": "13,47 €"
+          "displayAmount": "105,00 €"
          },
-         "percentage": 15
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 169.65,
+         "currency": "EUR",
+         "displayAmount": "169,65 €"
         }
        },
        "violatesMAP": false
@@ -574,13 +316,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CWP7M17B",
-    "detailPageURL": "https://www.amazon.de/dp/B0CWP7M17B?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HGGBY37K",
+    "detailPageURL": "https://www.amazon.de/dp/B0HGGBY37K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31nlgT47gdL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/416jGyLOI4L._SL500_.jpg",
        "width": 500
       }
      }
@@ -588,18 +330,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PHILIPS",
+       "displayValue": "Xiaomi",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Philips",
+       "displayValue": "Xiaomi",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Philips Airfryer 2000 Serie Heißluftfritteuse, Schwarz, 6,2L | Sichtfenster, RapidAir Technologie, Touchscreen, 13 Kochfunktionen, HomeID App (NA230/00)",
+      "displayValue": "Xiaomi POCO C95 Pro, Smartphone 6+128 GB, Blau, 7500mAh, 45W Schnellladen | Immersives 6,9\" Display mit 120 Hz, Leistungsstarker Helio G91-Ultra Prozessor, 50 MP KI-Dual-Kamerasystem, HyperOS 3",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -616,26 +358,37 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 79.99,
+         "amount": 174.9,
          "currency": "EUR",
-         "displayAmount": "79,99 €"
+         "displayAmount": "174,90 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 149.99,
+          "amount": 279.9,
           "currency": "EUR",
-          "displayAmount": "149,99 €"
+          "displayAmount": "279,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 70.0,
+          "amount": 105.0,
           "currency": "EUR",
-          "displayAmount": "70,00 €"
+          "displayAmount": "105,00 €"
          },
-         "percentage": 47
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 169.65,
+         "currency": "EUR",
+         "displayAmount": "169,65 €"
         }
        },
        "violatesMAP": false
@@ -644,13 +397,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0BBRY8H3S",
-    "detailPageURL": "https://www.amazon.de/dp/B0BBRY8H3S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09PYVX732",
+    "detailPageURL": "https://www.amazon.de/dp/B09PYVX732?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41DUY3QmeJL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41B1RHGOTsL._SL500_.jpg",
        "width": 500
       }
      }
@@ -658,18 +411,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "roba",
+       "displayValue": "Creano",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "roba",
+       "displayValue": "Creano GmbH, In der Wanne 1, 31832 Springe",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "roba Babyhochstuhl Sit Up Flex - Mitwachsender Hochstuhl aus Holz - Verstellbarer Kinderhochstuhl mit Schrittgurt - ab 6 Monaten bis 70 kg - Natur",
+      "displayValue": "Creano® doppelwandige Gläser 400ml „DG-V“, 2er Set, großes Thermoglas | doppelwandig aus Borosilikatglas, Kaffeegläser, Teegläser, Latte Gläser, Doppelwandgläser",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -680,32 +433,248 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 64.89,
+         "amount": 11.81,
          "currency": "EUR",
-         "displayAmount": "64,89 €"
+         "displayAmount": "11,81 €"
+        },
+        "pricePerUnit": {
+         "amount": 5.91,
+         "currency": "EUR",
+         "displayAmount": "5,91 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 99.9,
+          "amount": 17.9,
           "currency": "EUR",
-          "displayAmount": "99,90 €"
+          "displayAmount": "17,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 35.01,
+          "amount": 6.09,
           "currency": "EUR",
-          "displayAmount": "35,01 €"
+          "displayAmount": "6,09 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09GYLVBNQ",
+    "detailPageURL": "https://www.amazon.de/dp/B09GYLVBNQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21GYy9noZrL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "hummel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "hummel",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "hummel Kids Actus Recycled Sneaker, Blue, Size 37",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-19T23:00:00Z",
+        "percentClaimed": 76,
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 20.8,
+         "currency": "EUR",
+         "displayAmount": "20,80 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.95,
+          "currency": "EUR",
+          "displayAmount": "39,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 19.15,
+          "currency": "EUR",
+          "displayAmount": "19,15 €"
+         },
+         "percentage": 48
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08L6L5HP8",
+    "detailPageURL": "https://www.amazon.de/dp/B08L6L5HP8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51gFXtvfUhL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "M&A QUALITY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "M&A QUALITY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bürstenaufsatz Akkuschrauber [6er Set] für Auto, Haushalt, Garten & mehr | Reinigungsbürste Akkuschrauber (Bürstenaufsatz Bohrmaschine) reinigt universell Auto, Felgen, Polster, Fliesen etc.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.99,
+         "currency": "EUR",
+         "displayAmount": "16,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 25.99,
+          "currency": "EUR",
+          "displayAmount": "25,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.0,
+          "currency": "EUR",
+          "displayAmount": "9,00 €"
          },
          "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HF3T2JVQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0HF3T2JVQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21Vw5fKjWxL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "QERILAY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Ningbo Hailian Electric Appliance Technology Co., Ltd",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Heizlüfter Energiesparend Leise 1500W - Heizung Elektrisch mit ECO-Modus, PTC Keramik, Thermostat 15–45°C, Überhitzungs- & Kippschutz, 12 Std. Timer, 90° Oszillierend - für Schlafzimmer & Wintergarten",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-01T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 49.49,
+         "currency": "EUR",
+         "displayAmount": "49,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 89.99,
+          "currency": "EUR",
+          "displayAmount": "89,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 40.5,
+          "currency": "EUR",
+          "displayAmount": "40,50 €"
+         },
+         "percentage": 45
         }
        },
        "violatesMAP": false
