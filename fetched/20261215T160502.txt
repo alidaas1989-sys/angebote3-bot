@@ -1,0 +1,187 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B07VCG54BQ",
+    "detailPageURL": "https://www.amazon.de/dp/B07VCG54BQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51zqoWyWPYL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Monzana",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Monzana",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Monzana® 2X Schwerlastregal 170x75x30cm 350kg 5 MDF-Platten Regal Lagerregal Kellerregal Steckregal Werkstattregal",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 40.75,
+         "currency": "EUR",
+         "displayAmount": "40,75 €"
+        },
+        "pricePerUnit": {
+         "amount": 20.38,
+         "currency": "EUR",
+         "displayAmount": "20,38 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 76.95,
+          "currency": "EUR",
+          "displayAmount": "76,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 36.2,
+          "currency": "EUR",
+          "displayAmount": "36,20 €"
+         },
+         "percentage": 47
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B081QF9ZW6",
+    "detailPageURL": "https://www.amazon.de/dp/B081QF9ZW6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51Ss9KjoZaL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "DYNOMYCO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "DYNOMYCO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Mykorrhiza-Impfmittel - Hochleistungsstämme - Konzentrierte Formel - Verbessert die Nährstoffaufnahme - Steigert den Pflanzenertrag (3.5 Oz/Up to 20 Plants)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.95,
+         "currency": "EUR",
+         "displayAmount": "14,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.95,
+          "currency": "EUR",
+          "displayAmount": "18,95 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.0,
+          "currency": "EUR",
+          "displayAmount": "4,00 €"
+         },
+         "percentage": 21
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-15T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 13.45,
+         "currency": "EUR",
+         "displayAmount": "13,45 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.95,
+          "currency": "EUR",
+          "displayAmount": "18,95 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.5,
+          "currency": "EUR",
+          "displayAmount": "5,50 €"
+         },
+         "percentage": 29
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
