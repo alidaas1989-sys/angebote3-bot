@@ -9,7 +9,7 @@ on:
   push:
     # a change to this file starts (or queues) a run, so the chain begins without a manual start
     branches: [main]
-    paths: [".github/workflows/post.yml"]
+    paths: [".github/workflows/post_de.yml"]
   workflow_dispatch:
     inputs:
       mode:
