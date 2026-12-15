@@ -13,6 +13,7 @@ import re
 import sys
 import time
 from datetime import datetime, timedelta
+from functools import lru_cache
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -24,6 +25,10 @@ from card import NoProductImage, card_from_url
 
 TZ = ZoneInfo("Europe/Berlin")
 CHANNEL_URL = "https://t.me/Angebote3"
+# CHANNEL=de posts the same deals to the German-only channel @angebote4, with titles from titles_de.json
+CHANNEL = os.environ.get("CHANNEL", "ar").strip() or "ar"
+DE_CHANNEL_URL = "https://t.me/angebote4"
+DE_TITLES = Path(__file__).parent / "titles_de.json"
 ASIN_RE = re.compile(r"/(?:dp|gp/product|gp/aw/d)/([A-Z0-9]{10})(?:[/?]|$)", re.I)
 DAY_START, LAST, STEP = 9 * 60, 23 * 60 + 45, 10  # one deal every 10 minutes all day (owner, from 28 Nov)
 FAST_FROM, FAST_STEP = 19 * 60, 8  # from 19:00 one deal every 8 minutes, every day (owner, 6 Dec)
@@ -107,7 +112,44 @@ def image_for(deal: dict) -> str | None:
     return deal.get("image_url") or None
 
 
+@lru_cache(maxsize=None)
+def de_titles() -> dict:
+    return json.loads(DE_TITLES.read_text(encoding="utf-8")) if DE_TITLES.is_file() else {}
+
+
+def caption_de(deal: dict) -> str:
+    link = str(deal.get("link", "")).strip()
+    title = str(de_titles().get(deal_key(deal).split("-")[0], "")).strip()  # keys may carry a repost suffix
+    if not title or "\n" in title or not link.startswith("https://"):
+        raise ValueError("لا يوجد عنوان ألماني لهذا العرض")
+    now = fmt_price(deal["price_now"]) if deal.get("price_now") else None
+    before = fmt_price(deal["price_before"]) if deal.get("price_before") else None
+    if before and now and Decimal(now) >= Decimal(before):
+        raise ValueError("السعر الحالي ليس أقل من السعر السابق")
+
+    def eur(value: str) -> str:
+        return value.replace(".", ",") + "€"
+
+    if now is None:
+        price_line = None
+    else:
+        price_line = f"▪ Jetzt {eur(now)} statt {eur(before)}" if before else f"▪ Jetzt {eur(now)}"
+    text = (
+        "🔺Tägliche Angebote\n\n"
+        f"▪ {title}\n\n"
+        + (f"{price_line}\n\n" if price_line else "")
+        + f"{link}\n\n"
+        "▪ Jetzt dem Kanal beitreten 🔗📲📣\n\n"
+        f"{DE_CHANNEL_URL}"
+    )
+    if len(text) > 1024:
+        raise ValueError("النص أطول من 1024 حرفاً")
+    return text
+
+
 def caption(deal: dict) -> str:
+    if CHANNEL == "de":
+        return caption_de(deal)
     title = str(deal.get("title", "")).strip()
     link = str(deal.get("link", "")).strip()
     if not title or "\n" in title or not link.startswith("https://"):
@@ -163,11 +205,11 @@ def next_deal(deals: list[dict], state: dict) -> tuple[str, dict, str] | None:
     for deal in deals:
         try:
             key = deal_key(deal)
+            if key in state["posted"]:
+                continue  # already posted: skip before building the caption, so logs stay quiet
             text = caption(deal)
         except (KeyError, ValueError) as error:
             print(f"عرض مرفوض: {error}")
-            continue
-        if key in state["posted"]:
             continue
         if deal.get("hold"):  # held until its price is verified; stays in the queue
             continue
