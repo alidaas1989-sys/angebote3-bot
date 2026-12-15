@@ -140,8 +140,8 @@ def caption_de(deal: dict) -> str:
         f"▪ {title}\n\n"
         + (f"{price_line}\n\n" if price_line else "")
         + f"{link}\n\n"
-        "▪ Jetzt dem Kanal beitreten 🔗📲📣\n\n"
-        f"{DE_CHANNEL_URL}"
+        "▪ Zu unserem Shop ❤️❤️\n\n"
+        f"{SHOP_URL}"
     )
     if len(text) > 1024:
         raise ValueError("النص أطول من 1024 حرفاً")
