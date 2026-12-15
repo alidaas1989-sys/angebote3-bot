@@ -545,6 +545,11 @@
    "slot": "2026-11-19T19:45",
    "status": "sent"
   },
+  "B00BXQTEMK": {
+   "message_id": 8694,
+   "slot": "2026-12-15T15:22-test",
+   "status": "sent"
+  },
   "B00CYIOR4G": {
    "message_id": 169542,
    "slot": "2026-11-25T12:00",
@@ -17299,5 +17304,7 @@
    "status": "sent"
   }
  },
- "slots": {}
+ "slots": {
+  "2026-12-15T15:22-test": "B00BXQTEMK"
+ }
 }
