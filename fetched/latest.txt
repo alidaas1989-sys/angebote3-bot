@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B088BXWT2J",
-    "detailPageURL": "https://www.amazon.de/dp/B088BXWT2J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07HP9SDSV",
+    "detailPageURL": "https://www.amazon.de/dp/B07HP9SDSV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/417Y8FidEZL._SL500_.jpg",
-       "width": 442
+       "url": "https://m.media-amazon.com/images/I/41+cFXB2M8L._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Steens",
+       "displayValue": "White Omega",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Steens",
+       "displayValue": "Cellavent Healthcare GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Steens Manuka Honey MGO 515+ - 340 g rein roher 100% zertifizierter UMF 15+ Manuka Honig - abgefüllt und versiegelt in Neuseeland",
+      "displayValue": "Premium Omega 3 Schwangerschaft Kapseln - 293 mg DHA und 173 mg EPA - für Mama & Baby - sicheres & frisches Omega-3 - Schwangerschaft & Stillzeit - einfache Einnahme - 90 Mini Kapseln",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,37 +39,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-19T22:59:59Z",
-        "startTime": "2026-12-12T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 29.66,
+         "amount": 13.55,
          "currency": "EUR",
-         "displayAmount": "29,66 €"
+         "displayAmount": "13,55 €"
         },
         "pricePerUnit": {
-         "amount": 87.24,
+         "amount": 0.15,
          "currency": "EUR",
-         "displayAmount": "87,24 € / kg"
+         "displayAmount": "0,15 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 34.9,
+          "amount": 18.95,
           "currency": "EUR",
-          "displayAmount": "34,90 €"
+          "displayAmount": "18,95 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.24,
+          "amount": 5.4,
           "currency": "EUR",
-          "displayAmount": "5,24 €"
+          "displayAmount": "5,40 €"
          },
-         "percentage": 15
+         "percentage": 28
         }
        },
        "violatesMAP": false
@@ -78,37 +78,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-19T22:59:59Z",
-        "startTime": "2026-12-12T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 26.69,
+         "amount": 12.19,
          "currency": "EUR",
-         "displayAmount": "26,69 €"
+         "displayAmount": "12,19 €"
         },
         "pricePerUnit": {
-         "amount": 78.5,
+         "amount": 0.14,
          "currency": "EUR",
-         "displayAmount": "78,50 € / kg"
+         "displayAmount": "0,14 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 34.9,
+          "amount": 18.95,
           "currency": "EUR",
-          "displayAmount": "34,90 €"
+          "displayAmount": "18,95 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.21,
+          "amount": 6.76,
           "currency": "EUR",
-          "displayAmount": "8,21 €"
+          "displayAmount": "6,76 €"
          },
-         "percentage": 24
+         "percentage": 36
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
