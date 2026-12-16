@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0F17DWP1T",
+    "detailPageURL": "https://www.amazon.de/dp/B0F17DWP1T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41emCw5UxcL._SL500_.jpg",
+       "width": 338
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bloom Naturals Beauty Supplements",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Supplement Hub GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MSM Kapseln hochdosiert – 400 Tabletten – 2000 mg pro Tag + Vitamin C | Mit natürlichem Vitamin C – vegan, abgefüllt in Deutschland, laborgeprüft",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.7,
+         "currency": "EUR",
+         "displayAmount": "12,70 €"
+        },
+        "pricePerUnit": {
+         "amount": 31.05,
+         "currency": "EUR",
+         "displayAmount": "31,05 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.95,
+          "currency": "EUR",
+          "displayAmount": "17,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.25,
+          "currency": "EUR",
+          "displayAmount": "5,25 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 11.43,
+         "currency": "EUR",
+         "displayAmount": "11,43 €"
+        },
+        "pricePerUnit": {
+         "amount": 27.95,
+         "currency": "EUR",
+         "displayAmount": "27,95 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.95,
+          "currency": "EUR",
+          "displayAmount": "17,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.52,
+          "currency": "EUR",
+          "displayAmount": "6,52 €"
+         },
+         "percentage": 36
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

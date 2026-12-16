@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B009C5KM6G",
-    "detailPageURL": "https://www.amazon.de/dp/B009C5KM6G?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F17DWP1T",
+    "detailPageURL": "https://www.amazon.de/dp/B0F17DWP1T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21Wo4sEnDfL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41emCw5UxcL._SL500_.jpg",
+       "width": 338
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Wella Professionals",
+       "displayValue": "Bloom Naturals Beauty Supplements",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Wella Professionals",
+       "displayValue": "Supplement Hub GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Wella Professionals ILLUMINA COLOR - 7/81 Mittelblond Perl-Asch (60ml) | Permanente, vegane Premium-Haarfarbe - natürliche Farbergebnisse & bis zu 100% Grauabdeckung",
+      "displayValue": "MSM Kapseln hochdosiert – 400 Tabletten – 2000 mg pro Tag + Vitamin C | Mit natürlichem Vitamin C – vegan, abgefüllt in Deutschland, laborgeprüft",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,37 +39,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 7.44,
+         "amount": 12.7,
          "currency": "EUR",
-         "displayAmount": "7,44 €"
+         "displayAmount": "12,70 €"
         },
         "pricePerUnit": {
-         "amount": 124.0,
+         "amount": 31.05,
          "currency": "EUR",
-         "displayAmount": "124,00 € / l"
+         "displayAmount": "31,05 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 9.91,
+          "amount": 17.95,
           "currency": "EUR",
-          "displayAmount": "9,91 €"
+          "displayAmount": "17,95 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 2.47,
+          "amount": 5.25,
           "currency": "EUR",
-          "displayAmount": "2,47 €"
+          "displayAmount": "5,25 €"
          },
-         "percentage": 25
+         "percentage": 29
         }
        },
        "violatesMAP": false
@@ -78,37 +78,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 7.44,
+         "amount": 11.43,
          "currency": "EUR",
-         "displayAmount": "7,44 €"
+         "displayAmount": "11,43 €"
         },
         "pricePerUnit": {
-         "amount": 124.0,
+         "amount": 27.95,
          "currency": "EUR",
-         "displayAmount": "124,00 € / l"
+         "displayAmount": "27,95 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 9.91,
+          "amount": 17.95,
           "currency": "EUR",
-          "displayAmount": "9,91 €"
+          "displayAmount": "17,95 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 2.47,
+          "amount": 6.52,
           "currency": "EUR",
-          "displayAmount": "2,47 €"
+          "displayAmount": "6,52 €"
          },
-         "percentage": 25
+         "percentage": 36
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
