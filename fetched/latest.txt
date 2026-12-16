@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FKSNSX7W",
-    "detailPageURL": "https://www.amazon.de/dp/B0FKSNSX7W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DVPPF1GX",
+    "detailPageURL": "https://www.amazon.de/dp/B0DVPPF1GX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41gBLVqBdsL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/51CtWjxaRLL._SL500_.jpg",
+       "width": 435
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Gym Nutrition",
+       "displayValue": "VERY",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Supplement Hub GmbH",
+       "displayValue": "MOLLOX",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "BCAA Tabletten – 365 Stück - Leucin, Isoleucin & Valin (2:1:1) | vegan, abgefüllt in Deutschland, laborgeprüft",
+      "displayValue": "VERY® Color Waschmittel Flüssig Gel 10L KANISTER | Für bunte, dunkle & schwarze Wäsche, Buntwaschmittel XXL, Frischeduft, 20-95°C",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,31 +45,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.95,
+         "amount": 20.99,
          "currency": "EUR",
-         "displayAmount": "9,95 €"
+         "displayAmount": "20,99 €"
         },
         "pricePerUnit": {
-         "amount": 24.75,
+         "amount": 2.1,
          "currency": "EUR",
-         "displayAmount": "24,75 € / kg"
+         "displayAmount": "2,10 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 12.99,
+          "amount": 24.99,
           "currency": "EUR",
-          "displayAmount": "12,99 €"
+          "displayAmount": "24,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.04,
+          "amount": 4.0,
           "currency": "EUR",
-          "displayAmount": "3,04 €"
+          "displayAmount": "4,00 €"
          },
-         "percentage": 23
+         "percentage": 16
         }
        },
        "violatesMAP": false
@@ -84,31 +84,31 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 8.95,
+         "amount": 18.89,
          "currency": "EUR",
-         "displayAmount": "8,95 €"
+         "displayAmount": "18,89 €"
         },
         "pricePerUnit": {
-         "amount": 22.26,
+         "amount": 1.89,
          "currency": "EUR",
-         "displayAmount": "22,26 € / kg"
+         "displayAmount": "1,89 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 12.99,
+          "amount": 24.99,
           "currency": "EUR",
-          "displayAmount": "12,99 €"
+          "displayAmount": "24,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.04,
+          "amount": 6.1,
           "currency": "EUR",
-          "displayAmount": "4,04 €"
+          "displayAmount": "6,10 €"
          },
-         "percentage": 31
+         "percentage": 24
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
