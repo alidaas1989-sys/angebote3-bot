@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0CHMPJB3Y",
-    "detailPageURL": "https://www.amazon.de/dp/B0CHMPJB3Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B088BXWT2J",
+    "detailPageURL": "https://www.amazon.de/dp/B088BXWT2J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51RTj4iTloL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/417Y8FidEZL._SL500_.jpg",
+       "width": 442
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PHILIPS",
+       "displayValue": "Steens",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Philips Consumer Lifestyle B.V.",
+       "displayValue": "Steens",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "PHILIPS Shaver Series 3000 – Elektrischer Rasierer für Herren: Nass- & Trockenrasur, mit SkinProtect-Technologie, in Anthrazit, mit ausklappbarem Bartschneider, kabellos (S3145/00)",
+      "displayValue": "Steens Manuka Honey MGO 515+ - 340 g rein roher 100% zertifizierter UMF 15+ Manuka Honig - abgefüllt und versiegelt in Neuseeland",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,34 +39,79 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
+        "endTime": "2026-12-19T22:59:59Z",
+        "startTime": "2026-12-12T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 49.99,
+         "amount": 29.66,
          "currency": "EUR",
-         "displayAmount": "49,99 €"
+         "displayAmount": "29,66 €"
+        },
+        "pricePerUnit": {
+         "amount": 87.24,
+         "currency": "EUR",
+         "displayAmount": "87,24 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 69.99,
+          "amount": 34.9,
           "currency": "EUR",
-          "displayAmount": "69,99 €"
+          "displayAmount": "34,90 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 20.0,
+          "amount": 5.24,
           "currency": "EUR",
-          "displayAmount": "20,00 €"
+          "displayAmount": "5,24 €"
          },
-         "percentage": 29
+         "percentage": 15
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-19T22:59:59Z",
+        "startTime": "2026-12-12T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 26.69,
+         "currency": "EUR",
+         "displayAmount": "26,69 €"
+        },
+        "pricePerUnit": {
+         "amount": 78.5,
+         "currency": "EUR",
+         "displayAmount": "78,50 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.9,
+          "currency": "EUR",
+          "displayAmount": "34,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.21,
+          "currency": "EUR",
+          "displayAmount": "8,21 €"
+         },
+         "percentage": 24
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
