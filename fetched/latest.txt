@@ -3,731 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0GCCF4N8V",
-    "detailPageURL": "https://www.amazon.de/dp/B0GCCF4N8V?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08T5XFSGM",
+    "detailPageURL": "https://www.amazon.de/dp/B08T5XFSGM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51tLTfusglL._SL500_.jpg",
-       "width": 463
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Wowstar",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Wowstar",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Karaoke Maschine mit 2 mikrofonen, wiederaufladbaren Mikrofonen: Tragbarer Bluetooth-Lautsprecher für Erwachsene und Kinder – PA-System mit Lichteffekten, unterstützt TWS/TF-Karte/USB/AUX",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 69.99,
-         "currency": "EUR",
-         "displayAmount": "69,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 99.99,
-          "currency": "EUR",
-          "displayAmount": "99,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 30.0,
-          "currency": "EUR",
-          "displayAmount": "30,00 €"
-         },
-         "percentage": 30
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0035T9X2E",
-    "detailPageURL": "https://www.amazon.de/dp/B0035T9X2E?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51MAGi6hMoL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JOLLY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Brevillier Urban & Sachs GmbH & Co.KG",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JOLLY 3000-0246 Buntstifte Supersticks Kinderfest | Bruchfeste, ungiftige Farbstifte | Made in Austria | 12 Stifte",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.89,
-         "currency": "EUR",
-         "displayAmount": "11,89 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.99,
-         "currency": "EUR",
-         "displayAmount": "0,99 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 17.29,
-          "currency": "EUR",
-          "displayAmount": "17,29 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.4,
-          "currency": "EUR",
-          "displayAmount": "5,40 €"
-         },
-         "percentage": 31
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 11.89,
-         "currency": "EUR",
-         "displayAmount": "11,89 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.99,
-         "currency": "EUR",
-         "displayAmount": "0,99 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 17.29,
-          "currency": "EUR",
-          "displayAmount": "17,29 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.4,
-          "currency": "EUR",
-          "displayAmount": "5,40 €"
-         },
-         "percentage": 31
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B093BR2QD5",
-    "detailPageURL": "https://www.amazon.de/dp/B093BR2QD5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41SxrCoQ+vL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "BOLASEN",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "BOLASEN",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "4 Stück Nagelkleber für Eingerissene Nägel, Nägel Kleber Für Nägel, Nagelkleber für Kunstnägel Extra Stark, Kleber für Nägel-4 * 7ml",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 5.99,
-         "currency": "EUR",
-         "displayAmount": "5,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 213.93,
-         "currency": "EUR",
-         "displayAmount": "213,93 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 9.99,
-          "currency": "EUR",
-          "displayAmount": "9,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.0,
-          "currency": "EUR",
-          "displayAmount": "4,00 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 5.99,
-         "currency": "EUR",
-         "displayAmount": "5,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 213.93,
-         "currency": "EUR",
-         "displayAmount": "213,93 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 9.99,
-          "currency": "EUR",
-          "displayAmount": "9,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.0,
-          "currency": "EUR",
-          "displayAmount": "4,00 €"
-         },
-         "percentage": 40
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08NPXN4QY",
-    "detailPageURL": "https://www.amazon.de/dp/B08NPXN4QY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41PyyoaN4HL._SL500_.jpg",
-       "width": 250
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Wella Professionals",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Wella Professionals",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Wella Professionals COLOR FRESH MASK - Copper Glow (150ml) | Haarkur zum Beleben&Verändern der Haarfarbe, pflegende Tönung mit Avocadoöl - Für mittelblondes, hellbraunes & gefärbtes Haar",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.1,
-         "currency": "EUR",
-         "displayAmount": "9,10 €"
-        },
-        "pricePerUnit": {
-         "amount": 60.67,
-         "currency": "EUR",
-         "displayAmount": "60,67 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 22.25,
-          "currency": "EUR",
-          "displayAmount": "22,25 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 13.15,
-          "currency": "EUR",
-          "displayAmount": "13,15 €"
-         },
-         "percentage": 59
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 8.19,
-         "currency": "EUR",
-         "displayAmount": "8,19 €"
-        },
-        "pricePerUnit": {
-         "amount": 54.6,
-         "currency": "EUR",
-         "displayAmount": "54,60 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 22.25,
-          "currency": "EUR",
-          "displayAmount": "22,25 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.06,
-          "currency": "EUR",
-          "displayAmount": "14,06 €"
-         },
-         "percentage": 63
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09957F1KL",
-    "detailPageURL": "https://www.amazon.de/dp/B09957F1KL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31gW14qXD0L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "WOLTU",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "WOLTU",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "WOLTU Klapptisch Balkon, Aluminium, 50,5x59,5x47cm, Silber | Gartentisch, Balkontisch, Klapptisch, Beistelltisch, für Garten Terrasse Balkon",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 28.79,
-         "currency": "EUR",
-         "displayAmount": "28,79 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 42.99,
-          "currency": "EUR",
-          "displayAmount": "42,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.2,
-          "currency": "EUR",
-          "displayAmount": "14,20 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08PDLDQPM",
-    "detailPageURL": "https://www.amazon.de/dp/B08PDLDQPM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41voXrTcBeL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cecotec",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cecotec",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cecotec Einbau-Mikrowelle GrandHeat 2500 Steel Black, 25 L, 900 W mit Grill | 1000-W-Grill, 5 Stufen, 8 Programme, Auftauen Zeit/Gewicht, Quick Start, Auto-Start, 95-Min.-Timer, Kindersicherung, 31,5 cm",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 143.99,
-         "currency": "EUR",
-         "displayAmount": "143,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 221.14,
-          "currency": "EUR",
-          "displayAmount": "221,14 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 77.15,
-          "currency": "EUR",
-          "displayAmount": "77,15 €"
-         },
-         "percentage": 35
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CHSD1N1Y",
-    "detailPageURL": "https://www.amazon.de/dp/B0CHSD1N1Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51MOYYG0HsL._SL500_.jpg",
-       "width": 491
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Wowstar",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Wowstar",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Wowstar Karaoke Maschine mit 2 Mikrofone, Tragbaren Bluetooth Lautsprecher Box für Erwachsene/Kinder mit Lichteffekte PA Komplettsets, Unterstützt TF/USB, FM, AUX in, TWS für Party",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 44.98,
-         "currency": "EUR",
-         "displayAmount": "44,98 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 69.99,
-          "currency": "EUR",
-          "displayAmount": "69,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 25.01,
-          "currency": "EUR",
-          "displayAmount": "25,01 €"
-         },
-         "percentage": 36
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08FMNJ7Q7",
-    "detailPageURL": "https://www.amazon.de/dp/B08FMNJ7Q7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Ny7SRUELL._SL500_.jpg",
-       "width": 333
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "BEIBYE",
-       "label": "Brand",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "BEIBYE- Hartschalenkoffer Koffer Trolley Rollkoffer Reisekoffer Zahlenschloß 4 Zwilings-Rollen (Champagner, Middle-66cm)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-14T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 28.83,
-         "currency": "EUR",
-         "displayAmount": "28,83 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.9,
-          "currency": "EUR",
-          "displayAmount": "49,90 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 21.07,
-          "currency": "EUR",
-          "displayAmount": "21,07 €"
-         },
-         "percentage": 42
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09533GQL2",
-    "detailPageURL": "https://www.amazon.de/dp/B09533GQL2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31XNJgF50TS._SL500_.jpg",
-       "width": 281
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Multi Zifferblatt Quarz Uhr für Damen mit Edelstahlarmband - Erhältlich aus Gold oder Silber",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 88.99,
-         "currency": "EUR",
-         "displayAmount": "88,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 189.0,
-          "currency": "EUR",
-          "displayAmount": "189,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 100.01,
-          "currency": "EUR",
-          "displayAmount": "100,01 €"
-         },
-         "percentage": 53
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CKW2N6KZ",
-    "detailPageURL": "https://www.amazon.de/dp/B0CKW2N6KZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31j98AX8sIL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41Y+XJ2gDpL._SL500_.jpg",
        "width": 500
       }
      }
@@ -746,7 +28,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Blumtal Bademantel Herren Baumwolle 100% in L - OEKO-TEX zert. Morgenmantel Herren Kapuze - Bademantel Herren Frottee + Velours - Saunamantel - Dunkelblau-Blau",
+      "displayValue": "Blumtal Premium Frottier Handtücher Set 4 teilig 100% Baumwolle - Oeko-TEX zertifiziertes Badetuch 2X (70x140 cm) + Towel 4X (50x100 cm) - saugstarkes Frottiertücher Set - Handtücher Braun",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -763,26 +45,101 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 29.99,
+         "amount": 18.48,
          "currency": "EUR",
-         "displayAmount": "29,99 €"
+         "displayAmount": "18,48 €"
+        },
+        "pricePerUnit": {
+         "amount": 3.08,
+         "currency": "EUR",
+         "displayAmount": "3,08 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 59.99,
+          "amount": 26.99,
           "currency": "EUR",
-          "displayAmount": "59,99 €"
+          "displayAmount": "26,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 30.0,
+          "amount": 8.51,
           "currency": "EUR",
-          "displayAmount": "30,00 €"
+          "displayAmount": "8,51 €"
          },
-         "percentage": 50
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0B6FJ1H96",
+    "detailPageURL": "https://www.amazon.de/dp/B0B6FJ1H96?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31jekyTRVAL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "EASY EAGLE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Guang Zhou Yu Lei Dian Zi You Xian Gong Si",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "EASY EAGLE LED Deckenleuchte Flach, Rund Deckenlampe 4000k neutralweiß 36W 3600LM, Modern Badezimmer Lampe Badlampe Decke Küchenlampe für Bad Flur Schlafzimmer Balkon Wohnzimmer Küche Keller Ø23cm",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 15.99,
+          "currency": "EUR",
+          "displayAmount": "15,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 38
         }
        },
        "violatesMAP": false
