@@ -1,15 +1,25 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B09C35M97K is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B07HC7P3HJ is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0DNFPBQKK",
-    "detailPageURL": "https://www.amazon.de/dp/B0DNFPBQKK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0B9BMMLDH",
+    "detailPageURL": "https://www.amazon.de/dp/B0B9BMMLDH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/318hdeU-MZL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41mPV2ECRjL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +27,93 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Beyblade",
+       "displayValue": "ABSINA",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Hasbro",
+       "displayValue": "ABSINA",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Hasbro Beyblade X Victory Grip rechtsdrehendes Starter-Set",
+      "displayValue": "ABSINA 50er Pack Alkaline Knopfzellen Sortiment - Knopfzelle Set gemischt | 10x AG1 LR621, AG4 LR66, AG10 LR1130 / 15x AG3 LR41 / 5X AG13 LR44-1,5V Batterie auslaufsicher",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.49,
+         "currency": "EUR",
+         "displayAmount": "8,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.17,
+         "currency": "EUR",
+         "displayAmount": "0,17 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 11.99,
+          "currency": "EUR",
+          "displayAmount": "11,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.5,
+          "currency": "EUR",
+          "displayAmount": "3,50 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09TB6J5NL",
+    "detailPageURL": "https://www.amazon.de/dp/B09TB6J5NL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/415QOo06p7L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ABSINA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ABSINA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ABSINA AG3 LR41 Knopfzelle 1,5V Alkaline - auslaufsicher & langlebig | 10er Pack Knopfzellen - LR736 / L736 / G3 / G3A / 3GA / 192 / GP192 / V3GA / RW87 - Knopfbatterien Batterien Batterie",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,9 +124,388 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.49,
+         "amount": 5.99,
          "currency": "EUR",
-         "displayAmount": "19,49 €"
+         "displayAmount": "5,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.6,
+         "currency": "EUR",
+         "displayAmount": "0,60 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 7.99,
+          "currency": "EUR",
+          "displayAmount": "7,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.0,
+          "currency": "EUR",
+          "displayAmount": "2,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DX122DHW",
+    "detailPageURL": "https://www.amazon.de/dp/B0DX122DHW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31SUDBC1mrL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ANUA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ANUA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, 30ml | Gesichtsserum für Unreine & Empfindliche Haut, Hydratisierende Hautpflege bei Unreinheiten, Hyaluronserum, Korean Skincare",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 7,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.63,
+         "currency": "EUR",
+         "displayAmount": "14,63 €"
+        },
+        "pricePerUnit": {
+         "amount": 487.67,
+         "currency": "EUR",
+         "displayAmount": "487,67 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 25.0,
+          "currency": "EUR",
+          "displayAmount": "25,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.37,
+          "currency": "EUR",
+          "displayAmount": "10,37 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 7,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 13.9,
+         "currency": "EUR",
+         "displayAmount": "13,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 463.33,
+         "currency": "EUR",
+         "displayAmount": "463,33 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 25.0,
+          "currency": "EUR",
+          "displayAmount": "25,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.1,
+          "currency": "EUR",
+          "displayAmount": "11,10 €"
+         },
+         "percentage": 44
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DWFLY18Y",
+    "detailPageURL": "https://www.amazon.de/dp/B0DWFLY18Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31H14yvqt+L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ANUA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "COSMAX, INC.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Anua PDRN Hyaluronic Acid 100 Moisturizing Cream, 60ml | Leichte, feuchtigkeitsspendende Gesichtscreme mit Lachs-DNA für Glass Skin, Korean Skincare, Weihnachtsgeschenke",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 5,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.8,
+         "currency": "EUR",
+         "displayAmount": "16,80 €"
+        },
+        "pricePerUnit": {
+         "amount": 280.0,
+         "currency": "EUR",
+         "displayAmount": "280,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 28.0,
+          "currency": "EUR",
+          "displayAmount": "28,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.2,
+          "currency": "EUR",
+          "displayAmount": "11,20 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 5,
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 15.96,
+         "currency": "EUR",
+         "displayAmount": "15,96 €"
+        },
+        "pricePerUnit": {
+         "amount": 266.0,
+         "currency": "EUR",
+         "displayAmount": "266,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 28.0,
+          "currency": "EUR",
+          "displayAmount": "28,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.04,
+          "currency": "EUR",
+          "displayAmount": "12,04 €"
+         },
+         "percentage": 43
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07QRS5VPR",
+    "detailPageURL": "https://www.amazon.de/dp/B07QRS5VPR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51XYpUtBPKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "APPS2Car",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Wiiki-Tech",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "APPS2Car Handyhalterung Auto, 360° Saugnapf Windschutzscheibe & Armaturenbrett Handy Halter für Auto, Universale KFZ Handy Halterung PKW Kompatibel mit iPhone, Samsung & Anderen Smartphones (4.7-6.8\")",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.99,
+          "currency": "EUR",
+          "displayAmount": "12,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.0,
+          "currency": "EUR",
+          "displayAmount": "3,00 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BWNBP39L",
+    "detailPageURL": "https://www.amazon.de/dp/B0BWNBP39L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Sqk6o-3YL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ARNSSIEN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Yuemei Technology",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ARNSSIEN Digitalkamera für Kinder Kamera,2,4\"IPS Kinderkamera mit 180°Flip | 1080P videokamera & Selfie Kamera,Musik & Spiele,TF Karte.Für 3-12 Jahre Jungen Mädchen Festival Geburtstag Geschenk,X101",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 21.42,
+         "currency": "EUR",
+         "displayAmount": "21,42 €"
         },
         "savingBasis": {
          "money": {
@@ -54,498 +518,9 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 10.5,
+          "amount": 8.57,
           "currency": "EUR",
-          "displayAmount": "10,50 €"
-         },
-         "percentage": 35
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B087VTM5PF",
-    "detailPageURL": "https://www.amazon.de/dp/B087VTM5PF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41SxFEZJuRL._SL500_.jpg",
-       "width": 499
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Barista Kaffee & Technik",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "DS Produkte GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Barista Filterkaffeemaschine mit verstellbarem Mahlwerk | Warmhaltefunktion, 24h Timer & Permanentfilter | Für 10 Tassen Kaffee | Kaffeemaschine für Bohnen & Pulver [Edelstahl]",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 146.6,
-         "currency": "EUR",
-         "displayAmount": "146,60 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 209.99,
-          "currency": "EUR",
-          "displayAmount": "209,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 63.39,
-          "currency": "EUR",
-          "displayAmount": "63,39 €"
-         },
-         "percentage": 30
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 122.39,
-         "currency": "EUR",
-         "displayAmount": "122,39 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B01M20ZLHO",
-    "detailPageURL": "https://www.amazon.de/dp/B01M20ZLHO?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21RlGwa5BUL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Apollo",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "3S GmbH & Co. KG",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Apollo Longboard Tamana Komplettboard mit High Speed ABEC Kugellagern, Drop Through Freeride Skaten Cruiser Board",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 49.98,
-         "currency": "EUR",
-         "displayAmount": "49,98 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 79.99,
-          "currency": "EUR",
-          "displayAmount": "79,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 30.01,
-          "currency": "EUR",
-          "displayAmount": "30,01 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FG36PWKX",
-    "detailPageURL": "https://www.amazon.de/dp/B0FG36PWKX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Ml-1NSh8L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Apollo",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "3 S GmbH & Co. KG",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Apollo Stuntscooter Gravity - Fun-Kickscooter für Kinder und Teenager, Kinderroller, Trick Roller für Jungen und Mädchen ab 6 Jahren, Stunt Scooter auch für Beginner geeignet",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 56.99,
-         "currency": "EUR",
-         "displayAmount": "56,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 89.99,
-          "currency": "EUR",
-          "displayAmount": "89,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 33.0,
-          "currency": "EUR",
-          "displayAmount": "33,00 €"
-         },
-         "percentage": 37
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08PDHK2YF",
-    "detailPageURL": "https://www.amazon.de/dp/B08PDHK2YF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/510PSiWpEDL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Apollo",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "3S GmbH & Co. KG",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Apollo Ice Skates X Pro Schlittschuhe Kinder, Gr. 31-34, Weiß/Mint | Größenverstellbare Schlittschuhe für Kinder, Damen & Jugendliche: Eislaufschuhe, mitwachsend, Schlittschuh",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 49.98,
-         "currency": "EUR",
-         "displayAmount": "49,98 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 64.99,
-          "currency": "EUR",
-          "displayAmount": "64,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.01,
-          "currency": "EUR",
-          "displayAmount": "15,01 €"
-         },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B078JLP7FT",
-    "detailPageURL": "https://www.amazon.de/dp/B078JLP7FT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51KLEVsKMNL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Apollo",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "3S GmbH & Co. KG",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Apollo Longboard Flores, Twin-Tip Drop-Through Freeride Cruiser Board",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 59.98,
-         "currency": "EUR",
-         "displayAmount": "59,98 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 99.99,
-          "currency": "EUR",
-          "displayAmount": "99,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 40.01,
-          "currency": "EUR",
-          "displayAmount": "40,01 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CSSTGVRB",
-    "detailPageURL": "https://www.amazon.de/dp/B0CSSTGVRB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51nh9xt7ayL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Apollo",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "3S GmbH & Co. KG",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Apollo Champion Inliner Kinder, verstellbar, Gr. 35-38, Mint | Größenverstellbare Inline Skates für Kinder, Jungen, Mädchen, Damen & Herren ab Größe 31: Inlineskates, Rollerblades",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 44.98,
-         "currency": "EUR",
-         "displayAmount": "44,98 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 59.99,
-          "currency": "EUR",
-          "displayAmount": "59,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.01,
-          "currency": "EUR",
-          "displayAmount": "15,01 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BTPJ7LJ9",
-    "detailPageURL": "https://www.amazon.de/dp/B0BTPJ7LJ9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/515vQS3MeTL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Apollo",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "3S GmbH & Co. KG",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Apollo Speed Badminton & Federball Set, 2 Schläger & Tasche, Blau | Komplettes Federball Set: 2 Schläger, Bälle & Tasche, Speedbadminton für draußen, Squash Racket Tennis",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 28.49,
-         "currency": "EUR",
-         "displayAmount": "28,49 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.99,
-          "currency": "EUR",
-          "displayAmount": "39,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 11.5,
-          "currency": "EUR",
-          "displayAmount": "11,50 €"
+          "displayAmount": "8,57 €"
          },
          "percentage": 29
         }
@@ -556,116 +531,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B09N9XS8DN",
-    "detailPageURL": "https://www.amazon.de/dp/B09N9XS8DN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F9PJQX6N",
+    "detailPageURL": "https://www.amazon.de/dp/B0F9PJQX6N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/319-bgDxfAL._SL500_.jpg",
-       "width": 416
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "The INKEY List",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Be for Beauty",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "The INKEY List Gesichtsserum mit 2% Hyaluronsäure 30 ml | Feuchtigkeitsspendende Hautpflege, Bekämpft trockene Haut, Für Veganer geeignet, Für alle Hauttypen geeignet",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 6.28,
-         "currency": "EUR",
-         "displayAmount": "6,28 €"
-        },
-        "pricePerUnit": {
-         "amount": 209.33,
-         "currency": "EUR",
-         "displayAmount": "209,33 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.72,
-          "currency": "EUR",
-          "displayAmount": "3,72 €"
-         },
-         "percentage": 37
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 5.65,
-         "currency": "EUR",
-         "displayAmount": "5,65 €"
-        },
-        "pricePerUnit": {
-         "amount": 188.33,
-         "currency": "EUR",
-         "displayAmount": "188,33 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.35,
-          "currency": "EUR",
-          "displayAmount": "4,35 €"
-         },
-         "percentage": 44
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BW3SWJQK",
-    "detailPageURL": "https://www.amazon.de/dp/B0BW3SWJQK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/319WMO0m56L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41JEU5VOtcL._SL500_.jpg",
        "width": 500
       }
      }
@@ -673,18 +545,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "The INKEY List",
+       "displayValue": "Vax",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "The INKEY List",
+       "displayValue": "VAX",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "The INKEY List Serum mit 10% Azelainsäure 30 ml | Tages-/Nachtcreme, Bekämpft Rötungen, Zieht schnell ein, für Veganer geeignet, für alle Hauttypen geeignet",
+      "displayValue": "Vax SpinScrub Power Plus Polsterreiniger Gerät Teppichreiniger für Polster & Fleckenentfernung mit SpinScrub-Technologie, XL-Tank, schnelltrocknende Leistung und kraftvolle Haushalt Reinigung",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -695,79 +567,103 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-09T14:30:00Z"
+        "endTime": "2026-12-29T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 8.0,
+         "amount": 179.99,
          "currency": "EUR",
-         "displayAmount": "8,00 €"
-        },
-        "pricePerUnit": {
-         "amount": 266.67,
-         "currency": "EUR",
-         "displayAmount": "266,67 € / l"
+         "displayAmount": "179,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.0,
+          "amount": 299.99,
           "currency": "EUR",
-          "displayAmount": "17,00 €"
+          "displayAmount": "299,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 9.0,
+          "amount": 120.0,
           "currency": "EUR",
-          "displayAmount": "9,00 €"
+          "displayAmount": "120,00 €"
          },
-         "percentage": 53
+         "percentage": 40
         }
        },
        "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08PL2XZYQ",
+    "detailPageURL": "https://www.amazon.de/dp/B08PL2XZYQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31vunV3oP6L._SL500_.jpg",
+       "width": 428
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "NIVEA",
+       "label": "Brand",
+       "locale": "de_DE"
       },
+      "manufacturer": {
+       "displayValue": "Nivea",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Rejuvenating Hand Cream Anti-age Care Q10 100 Ml",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-09T14:30:00Z"
-       },
-       "isBuyBoxWinner": false,
+       "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 7.2,
+         "amount": 4.59,
          "currency": "EUR",
-         "displayAmount": "7,20 €"
+         "displayAmount": "4,59 €"
         },
         "pricePerUnit": {
-         "amount": 240.0,
+         "amount": 45.9,
          "currency": "EUR",
-         "displayAmount": "240,00 € / l"
+         "displayAmount": "45,90 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.0,
+          "amount": 6.6,
           "currency": "EUR",
-          "displayAmount": "17,00 €"
+          "displayAmount": "6,60 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 9.8,
+          "amount": 2.01,
           "currency": "EUR",
-          "displayAmount": "9,80 €"
+          "displayAmount": "2,01 €"
          },
-         "percentage": 58
+         "percentage": 30
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
