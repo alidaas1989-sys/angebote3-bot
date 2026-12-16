@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B07KDMX6YB",
+    "detailPageURL": "https://www.amazon.de/dp/B07KDMX6YB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41MUWcqZ-7L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Mammut Nutrition",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mammut Nutrition",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Mammut Nutrition Whey Protein Pulver Cookies, 1 kg | Molkenproteinkonzentrat, mit BCAA-Anteil, klumpenfrei löslich, in Wasser oder Milch, Geschmack Cookies",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.4,
+         "currency": "EUR",
+         "displayAmount": "27,40 €"
+        },
+        "pricePerUnit": {
+         "amount": 27.4,
+         "currency": "EUR",
+         "displayAmount": "27,40 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.99,
+          "currency": "EUR",
+          "displayAmount": "79,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 52.59,
+          "currency": "EUR",
+          "displayAmount": "52,59 €"
+         },
+         "percentage": 66
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 26.03,
+         "currency": "EUR",
+         "displayAmount": "26,03 €"
+        },
+        "pricePerUnit": {
+         "amount": 26.03,
+         "currency": "EUR",
+         "displayAmount": "26,03 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.99,
+          "currency": "EUR",
+          "displayAmount": "79,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 53.96,
+          "currency": "EUR",
+          "displayAmount": "53,96 €"
+         },
+         "percentage": 67
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
