@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B082MQ18JZ",
-    "detailPageURL": "https://www.amazon.de/dp/B082MQ18JZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GBX281B8",
+    "detailPageURL": "https://www.amazon.de/dp/B0GBX281B8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41+VudCsYdL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31HTE5QZ6bL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "cellavent healthcare",
+       "displayValue": "MORE NUTRITION",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Cellavent Healthcare GmbH",
+       "displayValue": "MORE NUTRITION",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Mizell Weihrauchkapseln - 50x effektiver - 600mg boswellia serrata, 250mg AKBA - Weihrauch Kapseln hochdosiert mit Vitamin K2 für Knochen - Bewelia PLUS Weihrauch Kapseln, 60 Stück",
+      "displayValue": "MORE Collagen+, Neutral, mit Kollagenhydrolysat, Hyaluronsäure, 300 g | Vitaminen, Mineralstoffen und Glycin, made in Germany",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,35 +39,35 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-17T22:59:59Z",
+        "startTime": "2026-12-11T00:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.5,
+         "amount": 19.49,
          "currency": "EUR",
-         "displayAmount": "19,50 €"
+         "displayAmount": "19,49 €"
         },
         "pricePerUnit": {
-         "amount": 439.19,
+         "amount": 64.97,
          "currency": "EUR",
-         "displayAmount": "439,19 € / kg"
+         "displayAmount": "64,97 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.95,
+          "amount": 29.99,
           "currency": "EUR",
-          "displayAmount": "29,95 €"
+          "displayAmount": "29,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.45,
+          "amount": 10.5,
           "currency": "EUR",
-          "displayAmount": "10,45 €"
+          "displayAmount": "10,50 €"
          },
          "percentage": 35
         }
@@ -78,37 +78,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-17T22:59:59Z",
+        "startTime": "2026-12-11T00:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 17.55,
+         "amount": 17.54,
          "currency": "EUR",
-         "displayAmount": "17,55 €"
+         "displayAmount": "17,54 €"
         },
         "pricePerUnit": {
-         "amount": 395.27,
+         "amount": 58.47,
          "currency": "EUR",
-         "displayAmount": "395,27 € / kg"
+         "displayAmount": "58,47 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.95,
+          "amount": 29.99,
           "currency": "EUR",
-          "displayAmount": "29,95 €"
+          "displayAmount": "29,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 12.4,
+          "amount": 12.45,
           "currency": "EUR",
-          "displayAmount": "12,40 €"
+          "displayAmount": "12,45 €"
          },
-         "percentage": 41
+         "percentage": 42
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
