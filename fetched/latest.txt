@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B07HP9SDSV",
-    "detailPageURL": "https://www.amazon.de/dp/B07HP9SDSV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BRMYHMS5",
+    "detailPageURL": "https://www.amazon.de/dp/B0BRMYHMS5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41+cFXB2M8L._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31z8zEMldYL._SL500_.jpg",
+       "width": 436
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "White Omega",
+       "displayValue": "medicube",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Cellavent Healthcare GmbH",
+       "displayValue": "APR",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Premium Omega 3 Schwangerschaft Kapseln - 293 mg DHA und 173 mg EPA - für Mama & Baby - sicheres & frisches Omega-3 - Schwangerschaft & Stillzeit - einfache Einnahme - 90 Mini Kapseln",
+      "displayValue": "medicube Wrapping Maske Kollagen Overnight Peel Off | Elastizitäts- & Feuchtigkeitspflege mit hydrolysiertem Kollagen, Für strahlendes Hautbild, Koreanische Hautpflege, 75ml",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,37 +39,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
+        "endTime": "2026-12-20T22:45:00Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 13.55,
+         "amount": 10.43,
          "currency": "EUR",
-         "displayAmount": "13,55 €"
+         "displayAmount": "10,43 €"
         },
         "pricePerUnit": {
-         "amount": 0.15,
+         "amount": 139.07,
          "currency": "EUR",
-         "displayAmount": "0,15 € / Stück"
+         "displayAmount": "139,07 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 18.95,
+          "amount": 17.15,
           "currency": "EUR",
-          "displayAmount": "18,95 €"
+          "displayAmount": "17,15 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.4,
+          "amount": 6.72,
           "currency": "EUR",
-          "displayAmount": "5,40 €"
+          "displayAmount": "6,72 €"
          },
-         "percentage": 28
+         "percentage": 39
         }
        },
        "violatesMAP": false
@@ -78,37 +78,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
+        "endTime": "2026-12-20T22:45:00Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 12.19,
+         "amount": 9.91,
          "currency": "EUR",
-         "displayAmount": "12,19 €"
+         "displayAmount": "9,91 €"
         },
         "pricePerUnit": {
-         "amount": 0.14,
+         "amount": 132.13,
          "currency": "EUR",
-         "displayAmount": "0,14 € / Stück"
+         "displayAmount": "132,13 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 18.95,
+          "amount": 17.15,
           "currency": "EUR",
-          "displayAmount": "18,95 €"
+          "displayAmount": "17,15 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.76,
+          "amount": 7.24,
           "currency": "EUR",
-          "displayAmount": "6,76 €"
+          "displayAmount": "7,24 €"
          },
-         "percentage": 36
+         "percentage": 42
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",

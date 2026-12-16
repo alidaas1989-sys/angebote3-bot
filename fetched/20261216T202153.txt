@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0BRMYHMS5",
+    "detailPageURL": "https://www.amazon.de/dp/B0BRMYHMS5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31z8zEMldYL._SL500_.jpg",
+       "width": 436
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "medicube",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "APR",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "medicube Wrapping Maske Kollagen Overnight Peel Off | Elastizitäts- & Feuchtigkeitspflege mit hydrolysiertem Kollagen, Für strahlendes Hautbild, Koreanische Hautpflege, 75ml",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:45:00Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.43,
+         "currency": "EUR",
+         "displayAmount": "10,43 €"
+        },
+        "pricePerUnit": {
+         "amount": 139.07,
+         "currency": "EUR",
+         "displayAmount": "139,07 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.15,
+          "currency": "EUR",
+          "displayAmount": "17,15 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.72,
+          "currency": "EUR",
+          "displayAmount": "6,72 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:45:00Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.91,
+         "currency": "EUR",
+         "displayAmount": "9,91 €"
+        },
+        "pricePerUnit": {
+         "amount": 132.13,
+         "currency": "EUR",
+         "displayAmount": "132,13 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.15,
+          "currency": "EUR",
+          "displayAmount": "17,15 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.24,
+          "currency": "EUR",
+          "displayAmount": "7,24 €"
+         },
+         "percentage": 42
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
