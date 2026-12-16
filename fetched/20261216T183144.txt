@@ -1,0 +1,110 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B000KTM2IY",
+    "detailPageURL": "https://www.amazon.de/dp/B000KTM2IY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41jugqcOY9L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Mammut Nutrition",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mammut",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Mammut Nutrition Formel 90 Mehrkomponenten-Proteinpulver Vanilla, 3 kg | 77 % Eiweiß aus Sojaproteinisolat, Molkenkonzentrat, Milchprotein und Eiprotein, mit Vitamin B6, Geschmack Vanilla",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 79.69,
+         "currency": "EUR",
+         "displayAmount": "79,69 €"
+        },
+        "pricePerUnit": {
+         "amount": 26.56,
+         "currency": "EUR",
+         "displayAmount": "26,56 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.99,
+          "currency": "EUR",
+          "displayAmount": "99,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.3,
+          "currency": "EUR",
+          "displayAmount": "20,30 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 79.69,
+         "currency": "EUR",
+         "displayAmount": "79,69 €"
+        },
+        "pricePerUnit": {
+         "amount": 26.56,
+         "currency": "EUR",
+         "displayAmount": "26,56 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.99,
+          "currency": "EUR",
+          "displayAmount": "99,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.3,
+          "currency": "EUR",
+          "displayAmount": "20,30 €"
+         },
+         "percentage": 20
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
