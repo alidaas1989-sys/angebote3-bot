@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B084G5XC29",
-    "detailPageURL": "https://www.amazon.de/dp/B084G5XC29?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0C59H7VX3",
+    "detailPageURL": "https://www.amazon.de/dp/B0C59H7VX3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41NE9CiwQzL._SL500_.jpg",
+       "height": 499,
+       "url": "https://m.media-amazon.com/images/I/412JKqo-RKL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "WeightWorld",
+       "displayValue": "vitabay",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Comfort Click Ltd",
+       "displayValue": "vitabay",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "WeightWorld Omega 3 Weichkapseln - 2000mg Fischöl - 660mg EPA & 440mg DHA | 1100mg Omega 3 pro Portion, 240 Omega 3 weich Kapseln, Fish Oil, 2 Weichkapseln täglich, Enthält IFOS zertifiziertes Fischöl",
+      "displayValue": "Vitabay Omega 3 Algenöl vegan – 600 mg DHA + 300 mg EPA je Tag – 60 Kapseln | Algenöl-Kapseln mit Vitamin E – Tagesdosis 2 Kapseln – laborgeprüft – 30 Tage Vorrat",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,20 +39,20 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-23T22:59:59Z",
-        "startTime": "2026-12-09T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 16.99,
+         "amount": 9.99,
          "currency": "EUR",
-         "displayAmount": "16,99 €"
+         "displayAmount": "9,99 €"
         },
         "pricePerUnit": {
-         "amount": 52.93,
+         "amount": 237.86,
          "currency": "EUR",
-         "displayAmount": "52,93 € / l"
+         "displayAmount": "237,86 € / kg"
         },
         "savingBasis": {
          "money": {
@@ -65,11 +65,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 3.0,
+          "amount": 10.0,
           "currency": "EUR",
-          "displayAmount": "3,00 €"
+          "displayAmount": "10,00 €"
          },
-         "percentage": 15
+         "percentage": 50
         }
        },
        "violatesMAP": false
@@ -78,20 +78,20 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-23T22:59:59Z",
-        "startTime": "2026-12-09T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 15.29,
+         "amount": 8.99,
          "currency": "EUR",
-         "displayAmount": "15,29 €"
+         "displayAmount": "8,99 €"
         },
         "pricePerUnit": {
-         "amount": 47.63,
+         "amount": 214.05,
          "currency": "EUR",
-         "displayAmount": "47,63 € / l"
+         "displayAmount": "214,05 € / kg"
         },
         "savingBasis": {
          "money": {
@@ -104,11 +104,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 4.7,
+          "amount": 11.0,
           "currency": "EUR",
-          "displayAmount": "4,70 €"
+          "displayAmount": "11,00 €"
          },
-         "percentage": 24
+         "percentage": 55
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
