@@ -3,21 +3,21 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0F17DWP1T",
-    "detailPageURL": "https://www.amazon.de/dp/B0F17DWP1T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0G4CG5K6T",
+    "detailPageURL": "https://www.amazon.de/dp/B0G4CG5K6T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41emCw5UxcL._SL500_.jpg",
-       "width": 338
+       "url": "https://m.media-amazon.com/images/I/41CLCImWmoL._SL500_.jpg",
+       "width": 358
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bloom Naturals Beauty Supplements",
+       "displayValue": "Gym Nutrition",
        "label": "Brand",
        "locale": "de_DE"
       },
@@ -28,7 +28,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "MSM Kapseln hochdosiert – 400 Tabletten – 2000 mg pro Tag + Vitamin C | Mit natürlichem Vitamin C – vegan, abgefüllt in Deutschland, laborgeprüft",
+      "displayValue": "Creatin Monohydrat Pulver – 1 kg (1000g) Kreatin – hochdosiert | Ultra reines Creatine Monohydrate – vegan, abgefüllt in Deutschland, laborgeprüft",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,31 +45,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.7,
+         "amount": 12.71,
          "currency": "EUR",
-         "displayAmount": "12,70 €"
+         "displayAmount": "12,71 €"
         },
         "pricePerUnit": {
-         "amount": 31.05,
+         "amount": 12.71,
          "currency": "EUR",
-         "displayAmount": "31,05 € / kg"
+         "displayAmount": "12,71 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.95,
+          "amount": 15.95,
           "currency": "EUR",
-          "displayAmount": "17,95 €"
+          "displayAmount": "15,95 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 5.25,
+          "amount": 3.24,
           "currency": "EUR",
-          "displayAmount": "5,25 €"
+          "displayAmount": "3,24 €"
          },
-         "percentage": 29
+         "percentage": 20
         }
        },
        "violatesMAP": false
@@ -84,31 +84,31 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 11.43,
+         "amount": 11.44,
          "currency": "EUR",
-         "displayAmount": "11,43 €"
+         "displayAmount": "11,44 €"
         },
         "pricePerUnit": {
-         "amount": 27.95,
+         "amount": 11.44,
          "currency": "EUR",
-         "displayAmount": "27,95 € / kg"
+         "displayAmount": "11,44 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.95,
+          "amount": 15.95,
           "currency": "EUR",
-          "displayAmount": "17,95 €"
+          "displayAmount": "15,95 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 6.52,
+          "amount": 4.51,
           "currency": "EUR",
-          "displayAmount": "6,52 €"
+          "displayAmount": "4,51 €"
          },
-         "percentage": 36
+         "percentage": 28
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
