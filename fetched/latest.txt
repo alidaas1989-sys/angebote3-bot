@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B07KDMX6YB",
-    "detailPageURL": "https://www.amazon.de/dp/B07KDMX6YB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B082MQ18JZ",
+    "detailPageURL": "https://www.amazon.de/dp/B082MQ18JZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41MUWcqZ-7L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41+VudCsYdL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Mammut Nutrition",
+       "displayValue": "cellavent healthcare",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Mammut Nutrition",
+       "displayValue": "Cellavent Healthcare GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Mammut Nutrition Whey Protein Pulver Cookies, 1 kg | Molkenproteinkonzentrat, mit BCAA-Anteil, klumpenfrei löslich, in Wasser oder Milch, Geschmack Cookies",
+      "displayValue": "Mizell Weihrauchkapseln - 50x effektiver - 600mg boswellia serrata, 250mg AKBA - Weihrauch Kapseln hochdosiert mit Vitamin K2 für Knochen - Bewelia PLUS Weihrauch Kapseln, 60 Stück",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,37 +39,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 27.4,
+         "amount": 19.5,
          "currency": "EUR",
-         "displayAmount": "27,40 €"
+         "displayAmount": "19,50 €"
         },
         "pricePerUnit": {
-         "amount": 27.4,
+         "amount": 439.19,
          "currency": "EUR",
-         "displayAmount": "27,40 € / kg"
+         "displayAmount": "439,19 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 79.99,
+          "amount": 29.95,
           "currency": "EUR",
-          "displayAmount": "79,99 €"
+          "displayAmount": "29,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 52.59,
+          "amount": 10.45,
           "currency": "EUR",
-          "displayAmount": "52,59 €"
+          "displayAmount": "10,45 €"
          },
-         "percentage": 66
+         "percentage": 35
         }
        },
        "violatesMAP": false
@@ -78,37 +78,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 26.03,
+         "amount": 17.55,
          "currency": "EUR",
-         "displayAmount": "26,03 €"
+         "displayAmount": "17,55 €"
         },
         "pricePerUnit": {
-         "amount": 26.03,
+         "amount": 395.27,
          "currency": "EUR",
-         "displayAmount": "26,03 € / kg"
+         "displayAmount": "395,27 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 79.99,
+          "amount": 29.95,
           "currency": "EUR",
-          "displayAmount": "79,99 €"
+          "displayAmount": "29,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 53.96,
+          "amount": 12.4,
           "currency": "EUR",
-          "displayAmount": "53,96 €"
+          "displayAmount": "12,40 €"
          },
-         "percentage": 67
+         "percentage": 41
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",

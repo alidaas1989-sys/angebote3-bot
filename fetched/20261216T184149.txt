@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B082MQ18JZ",
+    "detailPageURL": "https://www.amazon.de/dp/B082MQ18JZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41+VudCsYdL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "cellavent healthcare",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cellavent Healthcare GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Mizell Weihrauchkapseln - 50x effektiver - 600mg boswellia serrata, 250mg AKBA - Weihrauch Kapseln hochdosiert mit Vitamin K2 für Knochen - Bewelia PLUS Weihrauch Kapseln, 60 Stück",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.5,
+         "currency": "EUR",
+         "displayAmount": "19,50 €"
+        },
+        "pricePerUnit": {
+         "amount": 439.19,
+         "currency": "EUR",
+         "displayAmount": "439,19 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.95,
+          "currency": "EUR",
+          "displayAmount": "29,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.45,
+          "currency": "EUR",
+          "displayAmount": "10,45 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 17.55,
+         "currency": "EUR",
+         "displayAmount": "17,55 €"
+        },
+        "pricePerUnit": {
+         "amount": 395.27,
+         "currency": "EUR",
+         "displayAmount": "395,27 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.95,
+          "currency": "EUR",
+          "displayAmount": "29,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.4,
+          "currency": "EUR",
+          "displayAmount": "12,40 €"
+         },
+         "percentage": 41
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
