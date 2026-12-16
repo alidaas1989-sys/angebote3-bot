@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0C816LRD7",
+    "detailPageURL": "https://www.amazon.de/dp/B0C816LRD7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41CbHSPbDnL._SL500_.jpg",
+       "width": 312
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Castrol",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Castrol",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Castrol EDGE 5W-30 M Motoröl, 5L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-10T12:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 45.42,
+         "currency": "EUR",
+         "displayAmount": "45,42 €"
+        },
+        "pricePerUnit": {
+         "amount": 9.08,
+         "currency": "EUR",
+         "displayAmount": "9,08 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 72.53,
+          "currency": "EUR",
+          "displayAmount": "72,53 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 27.11,
+          "currency": "EUR",
+          "displayAmount": "27,11 €"
+         },
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-10T12:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 40.88,
+         "currency": "EUR",
+         "displayAmount": "40,88 €"
+        },
+        "pricePerUnit": {
+         "amount": 8.18,
+         "currency": "EUR",
+         "displayAmount": "8,18 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 72.53,
+          "currency": "EUR",
+          "displayAmount": "72,53 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 31.65,
+          "currency": "EUR",
+          "displayAmount": "31,65 €"
+         },
+         "percentage": 44
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
