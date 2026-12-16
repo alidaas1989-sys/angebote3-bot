@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B009C5KM6G",
+    "detailPageURL": "https://www.amazon.de/dp/B009C5KM6G?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21Wo4sEnDfL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Wella Professionals",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Wella Professionals",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Wella Professionals ILLUMINA COLOR - 7/81 Mittelblond Perl-Asch (60ml) | Permanente, vegane Premium-Haarfarbe - natürliche Farbergebnisse & bis zu 100% Grauabdeckung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.44,
+         "currency": "EUR",
+         "displayAmount": "7,44 €"
+        },
+        "pricePerUnit": {
+         "amount": 124.0,
+         "currency": "EUR",
+         "displayAmount": "124,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 9.91,
+          "currency": "EUR",
+          "displayAmount": "9,91 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.47,
+          "currency": "EUR",
+          "displayAmount": "2,47 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 7.44,
+         "currency": "EUR",
+         "displayAmount": "7,44 €"
+        },
+        "pricePerUnit": {
+         "amount": 124.0,
+         "currency": "EUR",
+         "displayAmount": "124,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 9.91,
+          "currency": "EUR",
+          "displayAmount": "9,91 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.47,
+          "currency": "EUR",
+          "displayAmount": "2,47 €"
+         },
+         "percentage": 25
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
