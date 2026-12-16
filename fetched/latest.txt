@@ -3,46 +3,42 @@ HTTP 200
  "errors": [
   {
    "code": "ItemNotAccessible",
-   "message": "The ItemId B0DHZV3YTH is not accessible through the Product Advertising API."
+   "message": "The ItemId B09C35M97K is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B07HC7P3HJ is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B077MTMNLK",
-    "detailPageURL": "https://www.amazon.de/dp/B077MTMNLK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0B9BMMLDH",
+    "detailPageURL": "https://www.amazon.de/dp/B0B9BMMLDH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21qe9R0kyNL._SL500_.jpg",
-       "width": 417
+       "url": "https://m.media-amazon.com/images/I/41mPV2ECRjL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PUMA",
+       "displayValue": "ABSINA",
        "label": "Brand",
        "locale": "de_DE"
       },
-      "contributors": [
-       {
-        "locale": "de_DE",
-        "name": "Puma",
-        "role": "Designer",
-        "roleType": "designer"
-       }
-      ],
       "manufacturer": {
-       "displayValue": "Puma",
+       "displayValue": "ABSINA",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "PUMA Unisex ST Runner v2 Full L Sneaker, White-White, 45 EU | Geschmeidiges Echtleder und durchgehende Gummisohle, Fersenclip für Stabilität bei jedem Schritt",
+      "displayValue": "ABSINA 50er Pack Alkaline Knopfzellen Sortiment - Knopfzelle Set gemischt | 10x AG1 LR621, AG4 LR66, AG10 LR1130 / 15x AG3 LR41 / 5X AG13 LR44-1,5V Batterie auslaufsicher",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -54,108 +50,36 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "percentClaimed": 13,
-        "startTime": "2026-12-14T19:00:00Z"
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 30.95,
+         "amount": 8.49,
          "currency": "EUR",
-         "displayAmount": "30,95 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 59.95,
-          "currency": "EUR",
-          "displayAmount": "59,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 29.0,
-          "currency": "EUR",
-          "displayAmount": "29,00 €"
-         },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08DD6LK5L",
-    "detailPageURL": "https://www.amazon.de/dp/B08DD6LK5L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31iXaUbpJZL._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PUMA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "stichd",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "PUMA Herren Boxershorts Unterwäsche 5er-Pack",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "percentClaimed": 17,
-        "startTime": "2026-12-14T19:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 22.57,
-         "currency": "EUR",
-         "displayAmount": "22,57 €"
+         "displayAmount": "8,49 €"
         },
         "pricePerUnit": {
-         "amount": 4.51,
+         "amount": 0.17,
          "currency": "EUR",
-         "displayAmount": "4,51 € / Stück"
+         "displayAmount": "0,17 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 44.9,
+          "amount": 11.99,
           "currency": "EUR",
-          "displayAmount": "44,90 €"
+          "displayAmount": "11,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 22.33,
+          "amount": 3.5,
           "currency": "EUR",
-          "displayAmount": "22,33 €"
+          "displayAmount": "3,50 €"
          },
-         "percentage": 50
+         "percentage": 29
         }
        },
        "violatesMAP": false
@@ -164,32 +88,101 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GBY8TD3M",
-    "detailPageURL": "https://www.amazon.de/dp/B0GBY8TD3M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09TB6J5NL",
+    "detailPageURL": "https://www.amazon.de/dp/B09TB6J5NL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/217dnuUApBL._SL500_.jpg",
-       "width": 375
+       "url": "https://m.media-amazon.com/images/I/415QOo06p7L._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "adidas",
+       "displayValue": "ABSINA",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Adidas",
+       "displayValue": "ABSINA",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "adidas Men's Brief (3 Pack) - Active Flex Cotton - Slip 3 Assorted920_4Am001 M",
+      "displayValue": "ABSINA AG3 LR41 Knopfzelle 1,5V Alkaline - auslaufsicher & langlebig | 10er Pack Knopfzellen - LR736 / L736 / G3 / G3A / 3GA / 192 / GP192 / V3GA / RW87 - Knopfbatterien Batterien Batterie",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 5.99,
+         "currency": "EUR",
+         "displayAmount": "5,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.6,
+         "currency": "EUR",
+         "displayAmount": "0,60 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 7.99,
+          "currency": "EUR",
+          "displayAmount": "7,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.0,
+          "currency": "EUR",
+          "displayAmount": "2,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DX122DHW",
+    "detailPageURL": "https://www.amazon.de/dp/B0DX122DHW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31SUDBC1mrL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ANUA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ANUA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, 30ml | Gesichtsserum für Unreine & Empfindliche Haut, Hydratisierende Hautpflege bei Unreinheiten, Hyaluronserum, Korean Skincare",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -201,137 +194,112 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "percentClaimed": 7,
-        "startTime": "2026-12-08T23:00:00Z"
+        "percentClaimed": 6,
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 20.08,
+         "amount": 14.63,
          "currency": "EUR",
-         "displayAmount": "20,08 €"
+         "displayAmount": "14,63 €"
+        },
+        "pricePerUnit": {
+         "amount": 487.67,
+         "currency": "EUR",
+         "displayAmount": "487,67 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 34.95,
+          "amount": 25.0,
           "currency": "EUR",
-          "displayAmount": "34,95 €"
+          "displayAmount": "25,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 14.87,
+          "amount": 10.37,
           "currency": "EUR",
-          "displayAmount": "14,87 €"
+          "displayAmount": "10,37 €"
          },
-         "percentage": 43
+         "percentage": 41
         }
        },
        "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09GYLVBNQ",
-    "detailPageURL": "https://www.amazon.de/dp/B09GYLVBNQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21GYy9noZrL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "hummel",
-       "label": "Brand",
-       "locale": "de_DE"
       },
-      "manufacturer": {
-       "displayValue": "hummel",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "hummel Kids Actus Recycled Sneaker, Blue, Size 37",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
       {
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-19T23:00:00Z",
-        "percentClaimed": 76,
-        "startTime": "2026-12-13T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 6,
+        "startTime": "2026-12-06T23:00:00Z"
        },
-       "isBuyBoxWinner": true,
+       "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 20.8,
+         "amount": 13.9,
          "currency": "EUR",
-         "displayAmount": "20,80 €"
+         "displayAmount": "13,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 463.33,
+         "currency": "EUR",
+         "displayAmount": "463,33 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.95,
+          "amount": 25.0,
           "currency": "EUR",
-          "displayAmount": "39,95 €"
+          "displayAmount": "25,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 19.15,
+          "amount": 11.1,
           "currency": "EUR",
-          "displayAmount": "19,15 €"
+          "displayAmount": "11,10 €"
          },
-         "percentage": 48
+         "percentage": 44
         }
        },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0DMFTDJP8",
-    "detailPageURL": "https://www.amazon.de/dp/B0DMFTDJP8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DWFLY18Y",
+    "detailPageURL": "https://www.amazon.de/dp/B0DWFLY18Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31QIUBG0n9L._SL500_.jpg",
-       "width": 385
+       "url": "https://m.media-amazon.com/images/I/31H14yvqt+L._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "adidas",
+       "displayValue": "ANUA",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Adidas",
+       "displayValue": "COSMAX, INC.",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "adidas Herren Trunk (5 Pack) - Active Flex Cotton - Boxershorts | Bequeme Unterwäsche",
+      "displayValue": "Anua PDRN Hyaluronic Acid 100 Moisturizing Cream, 60ml | Leichte, feuchtigkeitsspendende Gesichtscreme mit Lachs-DNA für Glass Skin, Korean Skincare, Weihnachtsgeschenke",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -344,106 +312,36 @@ HTTP 200
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
         "percentClaimed": 5,
-        "startTime": "2026-12-09T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 29.2,
-         "currency": "EUR",
-         "displayAmount": "29,20 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 54.95,
-          "currency": "EUR",
-          "displayAmount": "54,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 25.75,
-          "currency": "EUR",
-          "displayAmount": "25,75 €"
-         },
-         "percentage": 47
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07HP9SDSV",
-    "detailPageURL": "https://www.amazon.de/dp/B07HP9SDSV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41+cFXB2M8L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "White Omega",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cellavent Healthcare GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Premium Omega 3 Schwangerschaft Kapseln - 293 mg DHA und 173 mg EPA - für Mama & Baby - sicheres & frisches Omega-3 - Schwangerschaft & Stillzeit - einfache Einnahme - 90 Mini Kapseln",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 13.55,
+         "amount": 16.8,
          "currency": "EUR",
-         "displayAmount": "13,55 €"
+         "displayAmount": "16,80 €"
         },
         "pricePerUnit": {
-         "amount": 0.15,
+         "amount": 280.0,
          "currency": "EUR",
-         "displayAmount": "0,15 € / Stück"
+         "displayAmount": "280,00 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 18.95,
+          "amount": 28.0,
           "currency": "EUR",
-          "displayAmount": "18,95 €"
+          "displayAmount": "28,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.4,
+          "amount": 11.2,
           "currency": "EUR",
-          "displayAmount": "5,40 €"
+          "displayAmount": "11,20 €"
          },
-         "percentage": 28
+         "percentage": 40
         }
        },
        "violatesMAP": false
@@ -453,36 +351,37 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 5,
         "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 12.19,
+         "amount": 15.96,
          "currency": "EUR",
-         "displayAmount": "12,19 €"
+         "displayAmount": "15,96 €"
         },
         "pricePerUnit": {
-         "amount": 0.14,
+         "amount": 266.0,
          "currency": "EUR",
-         "displayAmount": "0,14 € / Stück"
+         "displayAmount": "266,00 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 18.95,
+          "amount": 28.0,
           "currency": "EUR",
-          "displayAmount": "18,95 €"
+          "displayAmount": "28,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.76,
+          "amount": 12.04,
           "currency": "EUR",
-          "displayAmount": "6,76 €"
+          "displayAmount": "12,04 €"
          },
-         "percentage": 36
+         "percentage": 43
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -492,13 +391,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H2F583ZG",
-    "detailPageURL": "https://www.amazon.de/dp/B0H2F583ZG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07QRS5VPR",
+    "detailPageURL": "https://www.amazon.de/dp/B07QRS5VPR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Nd-0qspyL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51XYpUtBPKL._SL500_.jpg",
        "width": 500
       }
      }
@@ -506,18 +405,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PHILIPS",
+       "displayValue": "APPS2Car",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Philips",
+       "displayValue": "Wiiki-Tech",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Philips Lumea 8000 IPL-Haarentfernungsgerät - Genieße jahrelang ein Gefühl seidig glatter Haut wie aus dem Salon¹, Anwendung zu Hause, 2 Aufsätze: Körper und Gesicht, BRI935/00",
+      "displayValue": "APPS2Car Handyhalterung Auto, 360° Saugnapf Windschutzscheibe & Armaturenbrett Handy Halter für Auto, Universale KFZ Handy Halterung PKW Kompatibel mit iPhone, Samsung & Anderen Smartphones (4.7-6.8\")",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -528,32 +427,241 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 279.99,
+         "amount": 9.99,
          "currency": "EUR",
-         "displayAmount": "279,99 €"
+         "displayAmount": "9,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 449.99,
+          "amount": 12.99,
           "currency": "EUR",
-          "displayAmount": "449,99 €"
+          "displayAmount": "12,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.0,
+          "currency": "EUR",
+          "displayAmount": "3,00 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BWNBP39L",
+    "detailPageURL": "https://www.amazon.de/dp/B0BWNBP39L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Sqk6o-3YL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ARNSSIEN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Yuemei Technology",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ARNSSIEN Digitalkamera für Kinder Kamera,2,4\"IPS Kinderkamera mit 180°Flip | 1080P videokamera & Selfie Kamera,Musik & Spiele,TF Karte.Für 3-12 Jahre Jungen Mädchen Festival Geburtstag Geschenk,X101",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 21.42,
+         "currency": "EUR",
+         "displayAmount": "21,42 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 170.0,
+          "amount": 8.57,
           "currency": "EUR",
-          "displayAmount": "170,00 €"
+          "displayAmount": "8,57 €"
          },
-         "percentage": 38
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F9PJQX6N",
+    "detailPageURL": "https://www.amazon.de/dp/B0F9PJQX6N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41JEU5VOtcL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Vax",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "VAX",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vax SpinScrub Power Plus Polsterreiniger Gerät Teppichreiniger für Polster & Fleckenentfernung mit SpinScrub-Technologie, XL-Tank, schnelltrocknende Leistung und kraftvolle Haushalt Reinigung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-29T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 179.99,
+         "currency": "EUR",
+         "displayAmount": "179,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 299.99,
+          "currency": "EUR",
+          "displayAmount": "299,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 120.0,
+          "currency": "EUR",
+          "displayAmount": "120,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08PL2XZYQ",
+    "detailPageURL": "https://www.amazon.de/dp/B08PL2XZYQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31vunV3oP6L._SL500_.jpg",
+       "width": 428
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "NIVEA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Nivea",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Rejuvenating Hand Cream Anti-age Care Q10 100 Ml",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 4.59,
+         "currency": "EUR",
+         "displayAmount": "4,59 €"
+        },
+        "pricePerUnit": {
+         "amount": 45.9,
+         "currency": "EUR",
+         "displayAmount": "45,90 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 6.6,
+          "currency": "EUR",
+          "displayAmount": "6,60 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.01,
+          "currency": "EUR",
+          "displayAmount": "2,01 €"
+         },
+         "percentage": 30
         }
        },
        "violatesMAP": false
