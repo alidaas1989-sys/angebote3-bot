@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B09PYYLFHV",
-    "detailPageURL": "https://www.amazon.de/dp/B09PYYLFHV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08V83DK34",
+    "detailPageURL": "https://www.amazon.de/dp/B08V83DK34?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51+d4CkoG4L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41d2n9ycKiL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Creano",
+       "displayValue": "accentra",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Creano GmbH, In der Wanne 1, 31832 Springe",
+       "displayValue": "Accentra",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Creano® doppelwandige Gläser 400ml „DG-V“, 6er Set, großes Thermoglas | doppelwandig aus Borosilikatglas, Kaffeegläser, Teegläser, Latte Gläser, Doppelwandgläser",
+      "displayValue": "Accentra Geschenkset MARBLE im Plastikschuh, 3-teilig | Badaccessoires im High Heel Deko-Schuh. Duschgel, Schaumbad und Bodylotion als dekoratives Präsent in glänzender Optik",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,468 +39,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 24.54,
+         "amount": 10.39,
          "currency": "EUR",
-         "displayAmount": "24,54 €"
+         "displayAmount": "10,39 €"
         },
         "pricePerUnit": {
-         "amount": 4.09,
+         "amount": 10.39,
          "currency": "EUR",
-         "displayAmount": "4,09 € / Stück"
+         "displayAmount": "10,39 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 36.9,
+          "amount": 16.95,
           "currency": "EUR",
-          "displayAmount": "36,90 €"
+          "displayAmount": "16,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 12.36,
+          "amount": 6.56,
           "currency": "EUR",
-          "displayAmount": "12,36 €"
+          "displayAmount": "6,56 €"
          },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B00ZI5Z5RK",
-    "detailPageURL": "https://www.amazon.de/dp/B00ZI5Z5RK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 384,
-       "url": "https://m.media-amazon.com/images/I/41hN4orUq4L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "LEONARDO HOME",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "glaskoch",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "LEONARDO HOME Senso Latte-Macchiato Tasse, Kaffee-Gläser mit Henkel, spülmaschinengeeignete Glas-Becher, 6er Set, 350 ml, 024014",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-10T09:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 25.39,
-         "currency": "EUR",
-         "displayAmount": "25,39 €"
-        },
-        "pricePerUnit": {
-         "amount": 4.23,
-         "currency": "EUR",
-         "displayAmount": "4,23 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 35.7,
-          "currency": "EUR",
-          "displayAmount": "35,70 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.31,
-          "currency": "EUR",
-          "displayAmount": "10,31 €"
-         },
-         "percentage": 29
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09NY8FK85",
-    "detailPageURL": "https://www.amazon.de/dp/B09NY8FK85?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41OZpr1btGL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Creano",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Creano GmbH, In der Wanne 1, 31832 Springe",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Creano® doppelwandige Gläser 250ml „DG-V“, 2er Set, großes Thermoglas | doppelwandig aus Borosilikatglas, Kaffeegläser, Teegläser, Latte Gläser, Doppelwandgläser",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 10.96,
-         "currency": "EUR",
-         "displayAmount": "10,96 €"
-        },
-        "pricePerUnit": {
-         "amount": 5.48,
-         "currency": "EUR",
-         "displayAmount": "5,48 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 16.9,
-          "currency": "EUR",
-          "displayAmount": "16,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.94,
-          "currency": "EUR",
-          "displayAmount": "5,94 €"
-         },
-         "percentage": 35
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B074NHZ61G",
-    "detailPageURL": "https://www.amazon.de/dp/B074NHZ61G?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31iBjNLlePL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Furinno",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Furinno",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Furinno LUDER 7-Würfel-Bücherregal, Bücherschrank, Weiß | 23,88 x 49,53 x 105,92 cm, für Wohn- und Schlafzimmer, Homeoffice",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-19T23:00:00Z",
-        "percentClaimed": 5,
-        "startTime": "2026-12-13T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 38.6,
-         "currency": "EUR",
-         "displayAmount": "38,60 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 50.99,
-          "currency": "EUR",
-          "displayAmount": "50,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.39,
-          "currency": "EUR",
-          "displayAmount": "12,39 €"
-         },
-         "percentage": 24
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B079Z951K6",
-    "detailPageURL": "https://www.amazon.de/dp/B079Z951K6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21QtwhsLUmL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PIERCINGLINE",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "PIERCINGLINE",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "PIERCINGLINE Bauchnabelpiercing Chirurgenstahl Bananabell BLUMENRANKE Goldfarben",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 15.33,
-         "currency": "EUR",
-         "displayAmount": "15,33 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 26.95,
-          "currency": "EUR",
-          "displayAmount": "26,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 11.62,
-          "currency": "EUR",
-          "displayAmount": "11,62 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08CHJQHS9",
-    "detailPageURL": "https://www.amazon.de/dp/B08CHJQHS9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/313G9W67T7L._SL500_.jpg",
-       "width": 378
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Vlazom",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Vlazom",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Vlazom Herren Pyjama Set Lang Schlafanzug für Männer XXL，B-Dunkelgrau | Rundhalsausschnitt, Bequem & Atmungsaktiv, Einfarbiges Oberteil + Karierte Hose, Winter Hausanzug für Herren",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 18.69,
-         "currency": "EUR",
-         "displayAmount": "18,69 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 33.99,
-          "currency": "EUR",
-          "displayAmount": "33,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.3,
-          "currency": "EUR",
-          "displayAmount": "15,30 €"
-         },
-         "percentage": 45
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07WYGJPHM",
-    "detailPageURL": "https://www.amazon.de/dp/B07WYGJPHM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41sLwCnMtKL._SL500_.jpg",
-       "width": 400
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "DEWENWILS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "DEWENWILS",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "DEWENWILS Mechanische Zeitschaltuhr Steckdose, Schaltuhr Steckdose Zeitschaltuhren, 24h Format Mini Zeitschaltuhr Analog mit 96 Segmente, für Kaffeemaschine, 2 Packs, Timer",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 13.99,
-         "currency": "EUR",
-         "displayAmount": "13,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.0,
-          "currency": "EUR",
-          "displayAmount": "6,00 €"
-         },
-         "percentage": 30
+         "percentage": 39
         }
        },
        "violatesMAP": false

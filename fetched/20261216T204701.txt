@@ -1,0 +1,82 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B08V83DK34",
+    "detailPageURL": "https://www.amazon.de/dp/B08V83DK34?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41d2n9ycKiL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "accentra",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Accentra",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Accentra Geschenkset MARBLE im Plastikschuh, 3-teilig | Badaccessoires im High Heel Deko-Schuh. Duschgel, Schaumbad und Bodylotion als dekoratives Präsent in glänzender Optik",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.39,
+         "currency": "EUR",
+         "displayAmount": "10,39 €"
+        },
+        "pricePerUnit": {
+         "amount": 10.39,
+         "currency": "EUR",
+         "displayAmount": "10,39 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.95,
+          "currency": "EUR",
+          "displayAmount": "16,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.56,
+          "currency": "EUR",
+          "displayAmount": "6,56 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
