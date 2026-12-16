@@ -3,14 +3,14 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0G4CG5K6T",
-    "detailPageURL": "https://www.amazon.de/dp/B0G4CG5K6T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FKSNSX7W",
+    "detailPageURL": "https://www.amazon.de/dp/B0FKSNSX7W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41CLCImWmoL._SL500_.jpg",
-       "width": 358
+       "url": "https://m.media-amazon.com/images/I/41gBLVqBdsL._SL500_.jpg",
+       "width": 500
       }
      }
     },
@@ -28,7 +28,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Creatin Monohydrat Pulver – 1 kg (1000g) Kreatin – hochdosiert | Ultra reines Creatine Monohydrate – vegan, abgefüllt in Deutschland, laborgeprüft",
+      "displayValue": "BCAA Tabletten – 365 Stück - Leucin, Isoleucin & Valin (2:1:1) | vegan, abgefüllt in Deutschland, laborgeprüft",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,31 +45,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.71,
+         "amount": 9.95,
          "currency": "EUR",
-         "displayAmount": "12,71 €"
+         "displayAmount": "9,95 €"
         },
         "pricePerUnit": {
-         "amount": 12.71,
+         "amount": 24.75,
          "currency": "EUR",
-         "displayAmount": "12,71 € / kg"
+         "displayAmount": "24,75 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 15.95,
+          "amount": 12.99,
           "currency": "EUR",
-          "displayAmount": "15,95 €"
+          "displayAmount": "12,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.24,
+          "amount": 3.04,
           "currency": "EUR",
-          "displayAmount": "3,24 €"
+          "displayAmount": "3,04 €"
          },
-         "percentage": 20
+         "percentage": 23
         }
        },
        "violatesMAP": false
@@ -84,31 +84,31 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 11.44,
+         "amount": 8.95,
          "currency": "EUR",
-         "displayAmount": "11,44 €"
+         "displayAmount": "8,95 €"
         },
         "pricePerUnit": {
-         "amount": 11.44,
+         "amount": 22.26,
          "currency": "EUR",
-         "displayAmount": "11,44 € / kg"
+         "displayAmount": "22,26 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 15.95,
+          "amount": 12.99,
           "currency": "EUR",
-          "displayAmount": "15,95 €"
+          "displayAmount": "12,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.51,
+          "amount": 4.04,
           "currency": "EUR",
-          "displayAmount": "4,51 €"
+          "displayAmount": "4,04 €"
          },
-         "percentage": 28
+         "percentage": 31
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
