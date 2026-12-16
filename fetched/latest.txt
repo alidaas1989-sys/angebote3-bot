@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0C46CG4F7",
-    "detailPageURL": "https://www.amazon.de/dp/B0C46CG4F7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08NK6558L",
+    "detailPageURL": "https://www.amazon.de/dp/B08NK6558L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41iAvff6jOL._SL500_.jpg",
-       "width": 491
+       "url": "https://m.media-amazon.com/images/I/41wFXs8RfFL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "the carpet",
+       "displayValue": "Apollo",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "the carpet",
+       "displayValue": "3S GmbH&Co. KG",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "the carpet Relax Moderner Flauschiger Kurzflor Teppich, Anti-Rutsch Unterseite, Waschbar bis 30 Grad, Super Soft, Felloptik, Creme, 80 x 300 cm",
+      "displayValue": "Apollo KidsPro 4 Kinderroller | klappbarer Kinder Scooter, höhenverstellbarer Dreiradscooter | Roller Kinder 3 Jahre Altersempfehlung | Kinderroller 3 Räder mit LED Rollen | Scooter Kinder-gerecht",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,26 +45,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 18.61,
+         "amount": 46.74,
          "currency": "EUR",
-         "displayAmount": "18,61 €"
+         "displayAmount": "46,74 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 28.98,
+          "amount": 79.99,
           "currency": "EUR",
-          "displayAmount": "28,98 €"
+          "displayAmount": "79,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.37,
+          "amount": 33.25,
           "currency": "EUR",
-          "displayAmount": "10,37 €"
+          "displayAmount": "33,25 €"
          },
-         "percentage": 36
+         "percentage": 42
         }
        },
        "violatesMAP": false
@@ -73,13 +73,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B09PP2FJN6",
-    "detailPageURL": "https://www.amazon.de/dp/B09PP2FJN6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07MGRNKBT",
+    "detailPageURL": "https://www.amazon.de/dp/B07MGRNKBT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21hj4DfEeVL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51soyAjGWmL._SL500_.jpg",
        "width": 500
       }
      }
@@ -87,133 +87,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "The INKEY List",
+       "displayValue": "Spin Master Games",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Be for Beauty",
+       "displayValue": "Spin Master",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "The INKEY List Coffein-Augencreme 15 ml | Verbessert dunkle Ringe, hellt die Augenpartie auf, parfümfrei, für Veganer geeignet, für alle Hauttypen geeignet",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-09T14:30:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.65,
-         "currency": "EUR",
-         "displayAmount": "7,65 €"
-        },
-        "pricePerUnit": {
-         "amount": 510.0,
-         "currency": "EUR",
-         "displayAmount": "510,00 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 11.0,
-          "currency": "EUR",
-          "displayAmount": "11,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.35,
-          "currency": "EUR",
-          "displayAmount": "3,35 €"
-         },
-         "percentage": 30
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-09T14:30:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 6.88,
-         "currency": "EUR",
-         "displayAmount": "6,88 €"
-        },
-        "pricePerUnit": {
-         "amount": 458.67,
-         "currency": "EUR",
-         "displayAmount": "458,67 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 11.0,
-          "currency": "EUR",
-          "displayAmount": "11,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.12,
-          "currency": "EUR",
-          "displayAmount": "4,12 €"
-         },
-         "percentage": 37
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07F39DCXL",
-    "detailPageURL": "https://www.amazon.de/dp/B07F39DCXL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41u6qqrksYL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "hodalump",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Osiko GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Hodalump - Premium Echt-Leder Geldbörse mit RFID-Schutz & Münzfach - Geldbeutel für Damen & Herren - Portmonee aus Büffelleder - Portemonnaie mit Doppelnaht aus Echtleder in Braun - Brieftasche Bayern",
+      "displayValue": "Spin Master Games Perplexus Epic 3D-Kugellabyrinth, ab 8 Jahren | 125 Hindernisse, 360° drehen, kippen & neigen, Fördert Konzentration, Trainiert Geschicklichkeit, Kniffliger Kugelparcours",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -225,31 +110,31 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-13T23:00:00Z"
+        "startTime": "2026-12-14T08:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 36.0,
+         "amount": 18.89,
          "currency": "EUR",
-         "displayAmount": "36,00 €"
+         "displayAmount": "18,89 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 49.95,
+          "amount": 29.99,
           "currency": "EUR",
-          "displayAmount": "49,95 €"
+          "displayAmount": "29,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 13.95,
+          "amount": 11.1,
           "currency": "EUR",
-          "displayAmount": "13,95 €"
+          "displayAmount": "11,10 €"
          },
-         "percentage": 28
+         "percentage": 37
         }
        },
        "violatesMAP": false
@@ -258,32 +143,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B07BXXTYKR",
-    "detailPageURL": "https://www.amazon.de/dp/B07BXXTYKR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08GFQ6DJF",
+    "detailPageURL": "https://www.amazon.de/dp/B08GFQ6DJF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41jQY4yJgZL._SL500_.jpg",
-       "width": 483
+       "url": "https://m.media-amazon.com/images/I/414ZjaWjCaL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Utopia Bedding",
+       "displayValue": "HOMCOM",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Utopia Bedding",
+       "displayValue": "MH Handel GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Utopia Bedding Spannbettlaken 90x200cm - Grau | 100% Polyester Mikrofaser Spannbetttuch - Boxspringbett - Oeko-Tex Zertifiziertes - 35-38 cm Tiefe Tasche",
+      "displayValue": "HOMCOM Kinder Schaukelpferd mit Tiergeräusche 65 x 32,5 x 61 cm Rosa | Baby Schaukeltier Pferd, Spielzeug, Haltegriffe, Weihnachtsgeschenke für 3-6 Jahre, Plüsch",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -294,30 +179,180 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 7.99,
+         "amount": 40.71,
          "currency": "EUR",
-         "displayAmount": "7,99 €"
+         "displayAmount": "40,71 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 10.99,
+          "amount": 52.9,
           "currency": "EUR",
-          "displayAmount": "10,99 €"
+          "displayAmount": "52,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.19,
+          "currency": "EUR",
+          "displayAmount": "12,19 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0G2SJFMZ4",
+    "detailPageURL": "https://www.amazon.de/dp/B0G2SJFMZ4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51n+D7MSyBL._SL500_.jpg",
+       "width": 403
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Magneo",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Magneo",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Magneo® Magnetische Bausteine (120 teilig inkl. 2 Autos) - Magnetbausteine für Kinder ab 3 Jahren - Pädagogisches Magnetspielzeug - Kreatives Magnet Spielzeug mit starken Magneten für Jungen & Mädchen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 47.49,
+         "currency": "EUR",
+         "displayAmount": "47,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.4,
+         "currency": "EUR",
+         "displayAmount": "0,40 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 59.9,
+          "currency": "EUR",
+          "displayAmount": "59,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.0,
+          "amount": 12.41,
           "currency": "EUR",
-          "displayAmount": "3,00 €"
+          "displayAmount": "12,41 €"
+         },
+         "percentage": 21
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01GNEXVLG",
+    "detailPageURL": "https://www.amazon.de/dp/B01GNEXVLG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41NtZ1jg+rL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ANTONIO ROSSI",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FM London",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ANTONIO ROSSI 12er-Pack Boxershorts Herren Baumwolle, Stretch-Bund | Atmungsaktive Herrenunterwäsche mit weicher, elastischer Passform für angenehmes Tragen im Alltag, Größen S–5XL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 28.9,
+         "currency": "EUR",
+         "displayAmount": "28,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.41,
+         "currency": "EUR",
+         "displayAmount": "2,41 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.59,
+          "currency": "EUR",
+          "displayAmount": "39,59 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.69,
+          "currency": "EUR",
+          "displayAmount": "10,69 €"
          },
          "percentage": 27
         }
@@ -328,83 +363,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B07B3N4P97",
-    "detailPageURL": "https://www.amazon.de/dp/B07B3N4P97?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GMGT447Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0GMGT447Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/413vSUR4V8L._SL500_.jpg",
-       "width": 400
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Utopia Bedding",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Utopia Bedding",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Utopia Bedding Bettwäsche 230x220 cm + 2 Kissenbezüge 50x75 cm, Weiß | Bettbezug Mikrofaser mit Reißverschluss, Oeko-TEX Zertifiziert, Einfache Montage – ideal für Zuhause und Hotels",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.89,
-         "currency": "EUR",
-         "displayAmount": "12,89 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 20.99,
-          "currency": "EUR",
-          "displayAmount": "20,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.1,
-          "currency": "EUR",
-          "displayAmount": "8,10 €"
-         },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08L9D82S4",
-    "detailPageURL": "https://www.amazon.de/dp/B08L9D82S4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 498,
-       "url": "https://m.media-amazon.com/images/I/61Ji5xYL7NL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41RNOn53vNL._SL500_.jpg",
        "width": 500
       }
      }
@@ -412,18 +377,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Utopia Towels",
+       "displayValue": "roborock",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Utopia Towels",
+       "displayValue": "roborock",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Utopia Towels - 8er-Pack Handtuch-Set mit Aufhängeschlaufe aus 97% Baumwolle, saugfähig und schnell trocknend 2 Badetücher, 2 Handtücher, 4 Waschlappen (Kühl Grau)",
+      "displayValue": "roborock Qrevo Edge 2 Saugroboter mit Wischfunktion, 25.000Pa Saugkraft | 80 °C Heißwasser-Moppwäsche, FlexiArm-Technologie, Anti-Tangle, ultraflach 7,98 cm, Reactive AI-Hinderniserkennung(Schwarz)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -434,37 +399,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 22.79,
+         "amount": 499.99,
          "currency": "EUR",
-         "displayAmount": "22,79 €"
-        },
-        "pricePerUnit": {
-         "amount": 2.85,
-         "currency": "EUR",
-         "displayAmount": "2,85 € / Stück"
+         "displayAmount": "499,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 27.99,
+          "amount": 889.99,
           "currency": "EUR",
-          "displayAmount": "27,99 €"
+          "displayAmount": "889,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.2,
+          "amount": 390.0,
           "currency": "EUR",
-          "displayAmount": "5,20 €"
+          "displayAmount": "390,00 €"
          },
-         "percentage": 19
+         "percentage": 44
         }
        },
        "violatesMAP": false
@@ -473,32 +433,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0D5HG6HJV",
-    "detailPageURL": "https://www.amazon.de/dp/B0D5HG6HJV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GHN39ZGJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0GHN39ZGJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41u0sHJzHjL._SL500_.jpg",
-       "width": 400
+       "url": "https://m.media-amazon.com/images/I/31DM19qY2PL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Utopia Bedding",
+       "displayValue": "roborock",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Utopia Bedding",
+       "displayValue": "roborock",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Utopia Bedding Kissenbezug 40 x 80 2er Set, kopfkissenbezug 40x80 Weiß | 100% Gebürstete Mikrofaser, Oeko-Tex-Zertifiziert, knitterfrei, farbecht und schmutzabweisend, Kissenfüllung Nicht enthalten",
+      "displayValue": "roborock Qrevo S Pro Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigung, Anti-Tangle System, Hindernisvermeidung, All-in-One Dock (Weiß)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -509,107 +469,183 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 5.49,
+         "amount": 329.99,
          "currency": "EUR",
-         "displayAmount": "5,49 €"
-        },
-        "pricePerUnit": {
-         "amount": 2.75,
-         "currency": "EUR",
-         "displayAmount": "2,75 € / Stück"
+         "displayAmount": "329,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 10.99,
+          "amount": 589.99,
           "currency": "EUR",
-          "displayAmount": "10,99 €"
+          "displayAmount": "589,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.5,
+          "amount": 260.0,
           "currency": "EUR",
-          "displayAmount": "5,50 €"
+          "displayAmount": "260,00 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GHN3V6BP",
+    "detailPageURL": "https://www.amazon.de/dp/B0GHN3V6BP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/3171CfemmWL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Qrevo S Pro Set Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigung, Anti-Tangle System, Hindernisvermeidung, All-in-One Dock (Schwarz)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 329.99,
+         "currency": "EUR",
+         "displayAmount": "329,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 599.99,
+          "currency": "EUR",
+          "displayAmount": "599,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 270.0,
+          "currency": "EUR",
+          "displayAmount": "270,00 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H9LVZZV1",
+    "detailPageURL": "https://www.amazon.de/dp/B0H9LVZZV1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31OmBEu49ZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bosch",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bosch",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bosch OneFlow Nass-Trockensauger, Serie 4, BHF41WS, Weiß | Kraftvoller kabelloser 2-in-1 Hartbodenreiniger mit Saug- und Wischfunktion, Selbstreinigend, Anti-Haarverwicklung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T16:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 299.0,
+         "currency": "EUR",
+         "displayAmount": "299,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 599.0,
+          "currency": "EUR",
+          "displayAmount": "599,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 300.0,
+          "currency": "EUR",
+          "displayAmount": "300,00 €"
          },
          "percentage": 50
         }
        },
        "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GX2N22LX",
-    "detailPageURL": "https://www.amazon.de/dp/B0GX2N22LX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 368,
-       "url": "https://m.media-amazon.com/images/I/41WKAKBQzDL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Utopia Bedding",
-       "label": "Brand",
-       "locale": "de_DE"
       },
-      "manufacturer": {
-       "displayValue": "Utopia Bedding",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Utopia Bedding Karierte Kuscheldecke, Fleecedecke - Salbeigrün, 150x200 cm | Weiche Blanket, Warme Sofa Decke & Tagesdecke, Geschenke für Frauen, Wohndecke für Couch, Schlafzimmer und Wohnzimmer",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
+       "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 13.99,
+         "amount": 275.51,
          "currency": "EUR",
-         "displayAmount": "13,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.0,
-          "currency": "EUR",
-          "displayAmount": "6,00 €"
-         },
-         "percentage": 30
+         "displayAmount": "275,51 €"
         }
        },
        "violatesMAP": false
@@ -618,13 +654,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0DZVMGHX5",
-    "detailPageURL": "https://www.amazon.de/dp/B0DZVMGHX5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GXG2RLQP",
+    "detailPageURL": "https://www.amazon.de/dp/B0GXG2RLQP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51HB39wmsRL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31qTIMcuaEL._SL500_.jpg",
        "width": 500
       }
      }
@@ -632,18 +668,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Rabano Art",
+       "displayValue": "Bissell",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Rabano Art",
+       "displayValue": "Bissell",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Rabano Pantomime Spiel Kinder | l Kinderspiel ab 4 für Mädchen und Junge | Pantomime Spiel Kinder | 50 illustrierte Karten | Lustiges Ratespiel für Familie, Freunde & Kindergeburtstag | Spiel ab 4",
+      "displayValue": "BISSELL CrossWave Reach Plus Staubsauger mit Wischfunktion, kabellos, 4498N | Reinigt komplett flachliegend, Heißluft-Trocknungsstation, ZeroGap, verhedderungsfrei, gezielte Hochdruckreinigung",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -655,101 +691,31 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "startTime": "2026-11-27T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.49,
+         "amount": 199.99,
          "currency": "EUR",
-         "displayAmount": "9,49 €"
+         "displayAmount": "199,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 14.99,
+          "amount": 279.99,
           "currency": "EUR",
-          "displayAmount": "14,99 €"
+          "displayAmount": "279,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.5,
+          "amount": 80.0,
           "currency": "EUR",
-          "displayAmount": "5,50 €"
+          "displayAmount": "80,00 €"
          },
-         "percentage": 37
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F8PKGWN4",
-    "detailPageURL": "https://www.amazon.de/dp/B0F8PKGWN4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 475,
-       "url": "https://m.media-amazon.com/images/I/41CJJdWrorL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Squishmallows",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Jazwares",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Squishmallows Plüsch Halloween 19 cm Woxie der Bigfoot Magenta Clown-Kostüm",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.99,
-         "currency": "EUR",
-         "displayAmount": "11,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.0,
-          "currency": "EUR",
-          "displayAmount": "8,00 €"
-         },
-         "percentage": 40
+         "percentage": 29
         }
        },
        "violatesMAP": false
