@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0GBX281B8",
-    "detailPageURL": "https://www.amazon.de/dp/B0GBX281B8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B084G5XC29",
+    "detailPageURL": "https://www.amazon.de/dp/B084G5XC29?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31HTE5QZ6bL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41NE9CiwQzL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "MORE NUTRITION",
+       "displayValue": "WeightWorld",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "MORE NUTRITION",
+       "displayValue": "Comfort Click Ltd",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "MORE Collagen+, Neutral, mit Kollagenhydrolysat, Hyaluronsäure, 300 g | Vitaminen, Mineralstoffen und Glycin, made in Germany",
+      "displayValue": "WeightWorld Omega 3 Weichkapseln - 2000mg Fischöl - 660mg EPA & 440mg DHA | 1100mg Omega 3 pro Portion, 240 Omega 3 weich Kapseln, Fish Oil, 2 Weichkapseln täglich, Enthält IFOS zertifiziertes Fischöl",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,37 +39,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-17T22:59:59Z",
-        "startTime": "2026-12-11T00:00:00Z"
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-09T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.49,
+         "amount": 16.99,
          "currency": "EUR",
-         "displayAmount": "19,49 €"
+         "displayAmount": "16,99 €"
         },
         "pricePerUnit": {
-         "amount": 64.97,
+         "amount": 52.93,
          "currency": "EUR",
-         "displayAmount": "64,97 € / kg"
+         "displayAmount": "52,93 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.99,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "29,99 €"
+          "displayAmount": "19,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 10.5,
+          "amount": 3.0,
           "currency": "EUR",
-          "displayAmount": "10,50 €"
+          "displayAmount": "3,00 €"
          },
-         "percentage": 35
+         "percentage": 15
         }
        },
        "violatesMAP": false
@@ -78,37 +78,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-17T22:59:59Z",
-        "startTime": "2026-12-11T00:00:00Z"
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-09T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 17.54,
+         "amount": 15.29,
          "currency": "EUR",
-         "displayAmount": "17,54 €"
+         "displayAmount": "15,29 €"
         },
         "pricePerUnit": {
-         "amount": 58.47,
+         "amount": 47.63,
          "currency": "EUR",
-         "displayAmount": "58,47 € / kg"
+         "displayAmount": "47,63 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.99,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "29,99 €"
+          "displayAmount": "19,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 12.45,
+          "amount": 4.7,
           "currency": "EUR",
-          "displayAmount": "12,45 €"
+          "displayAmount": "4,70 €"
          },
-         "percentage": 42
+         "percentage": 24
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
