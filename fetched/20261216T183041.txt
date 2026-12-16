@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0CX8RP68L",
+    "detailPageURL": "https://www.amazon.de/dp/B0CX8RP68L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/419Nwea4CqL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Mammut Nutrition",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mammut Nutrition",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Mammut Nutrition Whey Isolat CFM Molkenproteinisolat Blue Raspberry, 460 g | Mikrofiltriertes Molkenproteinisolat mit über 80 % Eiweiß, 46 % EAA, fettarm, zuckerarm, laktosearm, Geschmack Blue Raspberry",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.99,
+         "currency": "EUR",
+         "displayAmount": "18,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 41.28,
+         "currency": "EUR",
+         "displayAmount": "41,28 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 62.99,
+          "currency": "EUR",
+          "displayAmount": "62,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 44.0,
+          "currency": "EUR",
+          "displayAmount": "44,00 €"
+         },
+         "percentage": 70
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 18.04,
+         "currency": "EUR",
+         "displayAmount": "18,04 €"
+        },
+        "pricePerUnit": {
+         "amount": 39.22,
+         "currency": "EUR",
+         "displayAmount": "39,22 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 62.99,
+          "currency": "EUR",
+          "displayAmount": "62,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 44.95,
+          "currency": "EUR",
+          "displayAmount": "44,95 €"
+         },
+         "percentage": 71
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
