@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B08V83DK34",
-    "detailPageURL": "https://www.amazon.de/dp/B08V83DK34?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B000V3IS5K",
+    "detailPageURL": "https://www.amazon.de/dp/B000V3IS5K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41d2n9ycKiL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41jgYqdBM2L._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "accentra",
+       "displayValue": "Basica",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Accentra",
+       "displayValue": "Protina Pharmazeutische GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Accentra Geschenkset MARBLE im Plastikschuh, 3-teilig | Badaccessoires im High Heel Deko-Schuh. Duschgel, Schaumbad und Bodylotion als dekoratives Präsent in glänzender Optik",
+      "displayValue": "Basica Sport Trinkpulver, 660 g | Kohlenhydrat-Elektrolyt-Lösung | basische Mineralien & Vitamine | für Leistung* und Regeneration** beim Sport",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,39 +39,79 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 10.39,
+         "amount": 22.1,
          "currency": "EUR",
-         "displayAmount": "10,39 €"
+         "displayAmount": "22,10 €"
         },
         "pricePerUnit": {
-         "amount": 10.39,
+         "amount": 33.48,
          "currency": "EUR",
-         "displayAmount": "10,39 € / Stück"
+         "displayAmount": "33,48 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 16.95,
+          "amount": 26.0,
           "currency": "EUR",
-          "displayAmount": "16,95 €"
+          "displayAmount": "26,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.56,
+          "amount": 3.9,
           "currency": "EUR",
-          "displayAmount": "6,56 €"
+          "displayAmount": "3,90 €"
          },
-         "percentage": 39
+         "percentage": 15
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 20.99,
+         "currency": "EUR",
+         "displayAmount": "20,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 31.8,
+         "currency": "EUR",
+         "displayAmount": "31,80 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 26.0,
+          "currency": "EUR",
+          "displayAmount": "26,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.01,
+          "currency": "EUR",
+          "displayAmount": "5,01 €"
+         },
+         "percentage": 19
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
