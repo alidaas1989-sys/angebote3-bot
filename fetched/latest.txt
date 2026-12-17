@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B08LVNVNPF",
-    "detailPageURL": "https://www.amazon.de/dp/B08LVNVNPF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08LVP9KSD",
+    "detailPageURL": "https://www.amazon.de/dp/B08LVP9KSD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31wTeeE8LEL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31hyEf9MygL._SL500_.jpg",
        "width": 500
       }
      }
@@ -22,13 +22,13 @@ HTTP 200
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Lumene OY",
+       "displayValue": "Lumene",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "LUMENE CC Cream Color Correcting Cream Foundation | LSF 20 | Mittlere Deckkraft | Leicht und reich an Antioxidantien | Spendet Feuchtigkeit und reduziert Rötungen | Für alle Hauttypen | Vegan | Mittel",
+      "displayValue": "LUMENE CC Cream Color Correcting Cream Foundation | LSF 20 | Mittlere Deckkraft | Leicht und reich an Antioxidantien | Spendet Feuchtigkeit und reduziert Rötungen | Für alle Hauttypen | Vegan | Tan",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -36,23 +36,17 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.43,
+         "amount": 9.59,
          "currency": "EUR",
-         "displayAmount": "12,43 €"
+         "displayAmount": "9,59 €"
         },
         "pricePerUnit": {
-         "amount": 414.33,
+         "amount": 319.67,
          "currency": "EUR",
-         "displayAmount": "414,33 € / l"
+         "displayAmount": "319,67 € / l"
         },
         "savingBasis": {
          "money": {
@@ -65,33 +59,27 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 7.56,
+          "amount": 10.4,
           "currency": "EUR",
-          "displayAmount": "7,56 €"
+          "displayAmount": "10,40 €"
          },
-         "percentage": 38
+         "percentage": 52
         }
        },
        "violatesMAP": false
       },
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 11.19,
+         "amount": 8.63,
          "currency": "EUR",
-         "displayAmount": "11,19 €"
+         "displayAmount": "8,63 €"
         },
         "pricePerUnit": {
-         "amount": 373.0,
+         "amount": 287.67,
          "currency": "EUR",
-         "displayAmount": "373,00 € / l"
+         "displayAmount": "287,67 € / l"
         },
         "savingBasis": {
          "money": {
@@ -104,11 +92,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 8.8,
+          "amount": 11.36,
           "currency": "EUR",
-          "displayAmount": "8,80 €"
+          "displayAmount": "11,36 €"
          },
-         "percentage": 44
+         "percentage": 57
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
