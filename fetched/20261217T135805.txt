@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0F1MV2X5K",
+    "detailPageURL": "https://www.amazon.de/dp/B0F1MV2X5K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41V6VneQUgL._SL500_.jpg",
+       "width": 338
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bloom Naturals Beauty Supplements",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Supplement Hub GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vitamin D3 K2 hochdosiert – 120 Tabletten – 5000 IE D3 + 200 µg K2 | 99,7+% All-Trans K2-MK7 – abgefüllt in Deutschland, laborgeprüft",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.45,
+         "currency": "EUR",
+         "displayAmount": "8,45 €"
+        },
+        "pricePerUnit": {
+         "amount": 352.08,
+         "currency": "EUR",
+         "displayAmount": "352,08 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.95,
+          "currency": "EUR",
+          "displayAmount": "12,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.5,
+          "currency": "EUR",
+          "displayAmount": "4,50 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 7.6,
+         "currency": "EUR",
+         "displayAmount": "7,60 €"
+        },
+        "pricePerUnit": {
+         "amount": 316.67,
+         "currency": "EUR",
+         "displayAmount": "316,67 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.95,
+          "currency": "EUR",
+          "displayAmount": "12,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.35,
+          "currency": "EUR",
+          "displayAmount": "5,35 €"
+         },
+         "percentage": 41
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
