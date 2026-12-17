@@ -1,15 +1,513 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0CDCFRXPN is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B08LVP9KSD",
-    "detailPageURL": "https://www.amazon.de/dp/B08LVP9KSD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BFQLHRXK",
+    "detailPageURL": "https://www.amazon.de/dp/B0BFQLHRXK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31hyEf9MygL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41CaV980ejL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "FOREO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FOREO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "FOREO LUNA 4 Gesichtsreinigungsbürste - Straffende Gesichtsmassage - Anti-Aging-Pflege - Verbessert die Aufnahme von Gesichtspflegeprodukten - Einfache Gesichtspflege-Tools - Sensible Haut",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 109.9,
+         "currency": "EUR",
+         "displayAmount": "109,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 199.0,
+          "currency": "EUR",
+          "displayAmount": "199,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 89.1,
+          "currency": "EUR",
+          "displayAmount": "89,10 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0G4NC8KN7",
+    "detailPageURL": "https://www.amazon.de/dp/B0G4NC8KN7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41hSWX5J6HL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Saros 20 Set Saugroboter mit Wischfunktion&angebbarem Wischmopp | AdaptiLift Chassis 3.0, 36.000 Pa Saugkraft, Autonomes StarSight System 2.0, DirTect-Technologie, Brandneues RockDock",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 799.0,
+         "currency": "EUR",
+         "displayAmount": "799,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 1399.0,
+          "currency": "EUR",
+          "displayAmount": "1.399,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 600.0,
+          "currency": "EUR",
+          "displayAmount": "600,00 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 783.02,
+         "currency": "EUR",
+         "displayAmount": "783,02 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GHM34LVQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0GHM34LVQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/319sgrMzLAL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi H50 Saugroboter mit Wischfunktion, 10.000 Pa, Wischpad-Anhebung | Anti-Tangle-System, automatische Staubentleerung, Wischpad-Reinigung, Lufttrocknung, selbstreinigendes Waschbrett",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 242.99,
+         "currency": "EUR",
+         "displayAmount": "242,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 286.0,
+          "currency": "EUR",
+          "displayAmount": "286,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 43.01,
+          "currency": "EUR",
+          "displayAmount": "43,01 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 235.7,
+         "currency": "EUR",
+         "displayAmount": "235,70 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B083KM45BC",
+    "detailPageURL": "https://www.amazon.de/dp/B083KM45BC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 496,
+       "url": "https://m.media-amazon.com/images/I/416kUcMoyKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Braun",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Braun",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Braun Digitaler Reisewecker Mitteleuropäische Zeitzone (MEZ) mit Schlummerfunktion, kompakte Größe, Negatives LC-Display, Schnelleinstellfunktion, Crescendo-Alarm in Weiß, Modell BC08W-DCF",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 25.5,
+         "currency": "EUR",
+         "displayAmount": "25,50 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.94,
+          "currency": "EUR",
+          "displayAmount": "34,94 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.44,
+          "currency": "EUR",
+          "displayAmount": "9,44 €"
+         },
+         "percentage": 27
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FGXM16F7",
+    "detailPageURL": "https://www.amazon.de/dp/B0FGXM16F7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41G2RzTN2vL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PHILIPS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Philips",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Philips Avent Natural Response Babyfläschchen mit 260 ml und Saugern mit mittlerem Nahrungsfluss (Durchflussrate 3), 3er-Pack, mit Tropenmuster, SCY903/73",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.99,
+         "currency": "EUR",
+         "displayAmount": "22,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 87.08,
+         "currency": "EUR",
+         "displayAmount": "87,08 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 30.49,
+          "currency": "EUR",
+          "displayAmount": "30,49 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.5,
+          "currency": "EUR",
+          "displayAmount": "7,50 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07XCP6FX5",
+    "detailPageURL": "https://www.amazon.de/dp/B07XCP6FX5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41c3S0Z+xhL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "White Omega",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cellavent Healthcare GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Omega 3 Kinder - 518mg Fischöl: 293mg DHA & 173mg EPA - zuckerfrei, geschmacksneutral, leicht zu schlucken - Vergleichssieger 2025 - Omega 3 Kids Fischöl Kapseln - White Omega Kids, 270 Mini Pearlz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 33.95,
+         "currency": "EUR",
+         "displayAmount": "33,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 361.32,
+         "currency": "EUR",
+         "displayAmount": "361,32 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.95,
+          "currency": "EUR",
+          "displayAmount": "39,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 30.55,
+         "currency": "EUR",
+         "displayAmount": "30,55 €"
+        },
+        "pricePerUnit": {
+         "amount": 325.14,
+         "currency": "EUR",
+         "displayAmount": "325,14 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.95,
+          "currency": "EUR",
+          "displayAmount": "39,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.4,
+          "currency": "EUR",
+          "displayAmount": "9,40 €"
+         },
+         "percentage": 24
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08LVNVNPF",
+    "detailPageURL": "https://www.amazon.de/dp/B08LVNVNPF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31wTeeE8LEL._SL500_.jpg",
        "width": 500
       }
      }
@@ -22,13 +520,13 @@ HTTP 200
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Lumene",
+       "displayValue": "Lumene OY",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "LUMENE CC Cream Color Correcting Cream Foundation | LSF 20 | Mittlere Deckkraft | Leicht und reich an Antioxidantien | Spendet Feuchtigkeit und reduziert Rötungen | Für alle Hauttypen | Vegan | Tan",
+      "displayValue": "LUMENE CC Cream Color Correcting Cream Foundation | LSF 20 | Mittlere Deckkraft | Leicht und reich an Antioxidantien | Spendet Feuchtigkeit und reduziert Rötungen | Für alle Hauttypen | Vegan | Mittel",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -36,17 +534,23 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.59,
+         "amount": 12.43,
          "currency": "EUR",
-         "displayAmount": "9,59 €"
+         "displayAmount": "12,43 €"
         },
         "pricePerUnit": {
-         "amount": 319.67,
+         "amount": 414.33,
          "currency": "EUR",
-         "displayAmount": "319,67 € / l"
+         "displayAmount": "414,33 € / l"
         },
         "savingBasis": {
          "money": {
@@ -59,27 +563,33 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 10.4,
+          "amount": 7.56,
           "currency": "EUR",
-          "displayAmount": "10,40 €"
+          "displayAmount": "7,56 €"
          },
-         "percentage": 52
+         "percentage": 38
         }
        },
        "violatesMAP": false
       },
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 8.63,
+         "amount": 11.19,
          "currency": "EUR",
-         "displayAmount": "8,63 €"
+         "displayAmount": "11,19 €"
         },
         "pricePerUnit": {
-         "amount": 287.67,
+         "amount": 373.0,
          "currency": "EUR",
-         "displayAmount": "287,67 € / l"
+         "displayAmount": "373,00 € / l"
         },
         "savingBasis": {
          "money": {
@@ -92,14 +602,154 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 11.36,
+          "amount": 8.8,
           "currency": "EUR",
-          "displayAmount": "11,36 €"
+          "displayAmount": "8,80 €"
          },
-         "percentage": 57
+         "percentage": 44
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HL8V23M2",
+    "detailPageURL": "https://www.amazon.de/dp/B0HL8V23M2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41uusG-FIJL._SL500_.jpg",
+       "width": 411
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "XPLORA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "XPLORA Technologies Limited",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "XPLORA X6 Play Gen2 Telefon-Uhr für Kinder (mit SIM-Karte) GPS, Anrufe, SOS | 4G, Anrufe, Nachrichten, Schulmodus, SOS, GPS, Kamera, Schrittzähler - inkl kostenlosem Tarif-Vertrag für 3 Mon. (ROSA)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 149.0,
+         "currency": "EUR",
+         "displayAmount": "149,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 189.99,
+          "currency": "EUR",
+          "displayAmount": "189,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 40.99,
+          "currency": "EUR",
+          "displayAmount": "40,99 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CPPXSJ61",
+    "detailPageURL": "https://www.amazon.de/dp/B0CPPXSJ61?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Py4z1VXeL._SL500_.jpg",
+       "width": 461
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "XPLORA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "XPLORA Technologies Limited",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "XPLORA Kidzi Telefon Uhr für Kinder (mit SIM-Karte) 4G - GPS, SOS, Anrufe | Anrufe, Nachrichten, Schulmodus, SOS, GPS, Kamera, Schrittzähler - inkl kostenlosem Tarif-Vertrag für 3 Mon. (BLAU)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 79.98,
+         "currency": "EUR",
+         "displayAmount": "79,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 119.99,
+          "currency": "EUR",
+          "displayAmount": "119,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 40.01,
+          "currency": "EUR",
+          "displayAmount": "40,01 €"
+         },
+         "percentage": 33
+        }
+       },
        "violatesMAP": false
       }
      ]
