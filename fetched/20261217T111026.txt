@@ -1,0 +1,585 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B08MQSW6KD is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B005Y16NBK",
+    "detailPageURL": "https://www.amazon.de/dp/B005Y16NBK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31CZD7ch7bL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Chuckit!",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Petmate",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Chuckit! CH170015 Ultra Ball Medium 1-er Pack Multicolor",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 3.87,
+         "currency": "EUR",
+         "displayAmount": "3,87 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 6.99,
+          "currency": "EUR",
+          "displayAmount": "6,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.12,
+          "currency": "EUR",
+          "displayAmount": "3,12 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07N27HSQ1",
+    "detailPageURL": "https://www.amazon.de/dp/B07N27HSQ1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/4168Y7hqCuL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JAKO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "JAKO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JAKO Herren Hybridjacke Premium, Schwarz, XL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-19T23:00:00Z",
+        "percentClaimed": 57,
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 38.0,
+         "currency": "EUR",
+         "displayAmount": "38,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 89.99,
+          "currency": "EUR",
+          "displayAmount": "89,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 51.99,
+          "currency": "EUR",
+          "displayAmount": "51,99 €"
+         },
+         "percentage": 58
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DQ7XBCGF",
+    "detailPageURL": "https://www.amazon.de/dp/B0DQ7XBCGF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41712eUmX4L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Beurseaf",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Beurseaf",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Beurseaf Volleyball, Soft Touch Beachvolleyball, Sports Volley Ball, offizielle Größe 5 Indoor & Outdoor Indoor Outdoor Volleybälle (Blau & Gelb-1)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.54,
+         "currency": "EUR",
+         "displayAmount": "19,54 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.89,
+          "currency": "EUR",
+          "displayAmount": "29,89 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.35,
+          "currency": "EUR",
+          "displayAmount": "10,35 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BLSCHDZL",
+    "detailPageURL": "https://www.amazon.de/dp/B0BLSCHDZL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 480,
+       "url": "https://m.media-amazon.com/images/I/51NmKHNPMuL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "DHOBIA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "HEM/DHOBIA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Hem Räucherstäbchen 6er Set Gemischte Düfte - Gratis Crystal Ball",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-18T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 6.79,
+         "currency": "EUR",
+         "displayAmount": "6,79 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 7.99,
+          "currency": "EUR",
+          "displayAmount": "7,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 1.2,
+          "currency": "EUR",
+          "displayAmount": "1,20 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FFGQ7L2T",
+    "detailPageURL": "https://www.amazon.de/dp/B0FFGQ7L2T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31DiTELl5RL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Qrevo Curv 2 Pro Saugroboter mit Wischfunktion&Hebarem Wischmopp | 25.000 Pa HyperForce Saugkraft, Dual Anti-Tangle-System, 100°C Heißwasser-Moppwäsche, Reactive Al-Hinderniserkennung (Weiß)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 599.0,
+         "currency": "EUR",
+         "displayAmount": "599,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 799.0,
+          "currency": "EUR",
+          "displayAmount": "799,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 200.0,
+          "currency": "EUR",
+          "displayAmount": "200,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H9LVZZV1",
+    "detailPageURL": "https://www.amazon.de/dp/B0H9LVZZV1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31OmBEu49ZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bosch",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bosch",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bosch OneFlow Nass-Trockensauger, Serie 4, BHF41WS, Weiß | Kraftvoller kabelloser 2-in-1 Hartbodenreiniger mit Saug- und Wischfunktion, Selbstreinigend, Anti-Haarverwicklung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T16:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 299.0,
+         "currency": "EUR",
+         "displayAmount": "299,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 599.0,
+          "currency": "EUR",
+          "displayAmount": "599,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 300.0,
+          "currency": "EUR",
+          "displayAmount": "300,00 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 278.35,
+         "currency": "EUR",
+         "displayAmount": "278,35 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07YZWRC8F",
+    "detailPageURL": "https://www.amazon.de/dp/B07YZWRC8F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41mf61EjQAL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Braun",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "De'Longhi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Braun MultiQuick 7 - Stabmixer mit SplashControl-Technologie, ActiveBlade System, Präzise Geschwindigkeitsregelung, 500 ml Zerkleinerer, Schneebesen, 600 mL Becher, 1000W, Schwarz (MQ7035X)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 64.79,
+         "currency": "EUR",
+         "displayAmount": "64,79 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 88.9,
+          "currency": "EUR",
+          "displayAmount": "88,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 24.11,
+          "currency": "EUR",
+          "displayAmount": "24,11 €"
+         },
+         "percentage": 27
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CPT8GC46",
+    "detailPageURL": "https://www.amazon.de/dp/B0CPT8GC46?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41c1JfGXABL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Mephisto",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mephisto",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Mephisto Werkzeugkoffer 112-teilig, Ringratschenschlüssel, Chrom-Vanadium | Mit 7 Ringratschenschlüsseln, 72-Zahn-Ratsche, herausnehmbarer Bitbox und umfangreichem Chrom-Vanadium-Werkzeug",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 58.9,
+         "currency": "EUR",
+         "displayAmount": "58,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.0,
+          "currency": "EUR",
+          "displayAmount": "99,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 40.1,
+          "currency": "EUR",
+          "displayAmount": "40,10 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
