@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B000QB6HX2",
+    "detailPageURL": "https://www.amazon.de/dp/B000QB6HX2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31410Y0CX-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "WEICON",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Weicon",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "WEICON Zink-Spray 400 ml, Rostschutzfarbe für alle Metalle, Korrosionsschutz, Farbe: leicht angewitterte Feuerverzinkung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.99,
+         "currency": "EUR",
+         "displayAmount": "11,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 29.98,
+         "currency": "EUR",
+         "displayAmount": "29,98 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 20.24,
+          "currency": "EUR",
+          "displayAmount": "20,24 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.25,
+          "currency": "EUR",
+          "displayAmount": "8,25 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 11.39,
+         "currency": "EUR",
+         "displayAmount": "11,39 €"
+        },
+        "pricePerUnit": {
+         "amount": 28.48,
+         "currency": "EUR",
+         "displayAmount": "28,48 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 20.24,
+          "currency": "EUR",
+          "displayAmount": "20,24 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.85,
+          "currency": "EUR",
+          "displayAmount": "8,85 €"
+         },
+         "percentage": 44
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
