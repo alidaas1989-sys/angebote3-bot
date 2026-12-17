@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B000V3IS5K",
-    "detailPageURL": "https://www.amazon.de/dp/B000V3IS5K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08BTXFQ4F",
+    "detailPageURL": "https://www.amazon.de/dp/B08BTXFQ4F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41jgYqdBM2L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41TUeVNT8EL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Basica",
+       "displayValue": "WeightWorld",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Protina Pharmazeutische GmbH",
+       "displayValue": "Comfort Click Ltd",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Basica Sport Trinkpulver, 660 g | Kohlenhydrat-Elektrolyt-Lösung | basische Mineralien & Vitamine | für Leistung* und Regeneration** beim Sport",
+      "displayValue": "WeightWorld Magnesiumcitrat Kapseln gepuffert - 444mg Elemental Magnesium | 240 Kapseln, 4 Monate Vorrat, Magnesium trägt zur Verringerung von Müdigkeit & Erschöpfung bei (EFSA)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,35 +39,30 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-09T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 22.1,
+         "amount": 15.29,
          "currency": "EUR",
-         "displayAmount": "22,10 €"
-        },
-        "pricePerUnit": {
-         "amount": 33.48,
-         "currency": "EUR",
-         "displayAmount": "33,48 € / kg"
+         "displayAmount": "15,29 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 26.0,
+          "amount": 17.99,
           "currency": "EUR",
-          "displayAmount": "26,00 €"
+          "displayAmount": "17,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 3.9,
+          "amount": 2.7,
           "currency": "EUR",
-          "displayAmount": "3,90 €"
+          "displayAmount": "2,70 €"
          },
          "percentage": 15
         }
@@ -78,37 +73,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-09T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 20.99,
+         "amount": 13.76,
          "currency": "EUR",
-         "displayAmount": "20,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 31.8,
-         "currency": "EUR",
-         "displayAmount": "31,80 € / kg"
+         "displayAmount": "13,76 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 26.0,
+          "amount": 17.99,
           "currency": "EUR",
-          "displayAmount": "26,00 €"
+          "displayAmount": "17,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 5.01,
+          "amount": 4.23,
           "currency": "EUR",
-          "displayAmount": "5,01 €"
+          "displayAmount": "4,23 €"
          },
-         "percentage": 19
+         "percentage": 24
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
