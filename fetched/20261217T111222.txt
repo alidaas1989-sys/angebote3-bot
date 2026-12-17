@@ -1,0 +1,110 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B08LVP9KSD",
+    "detailPageURL": "https://www.amazon.de/dp/B08LVP9KSD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31hyEf9MygL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "LUMENE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Lumene",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LUMENE CC Cream Color Correcting Cream Foundation | LSF 20 | Mittlere Deckkraft | Leicht und reich an Antioxidantien | Spendet Feuchtigkeit und reduziert Rötungen | Für alle Hauttypen | Vegan | Tan",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.59,
+         "currency": "EUR",
+         "displayAmount": "9,59 €"
+        },
+        "pricePerUnit": {
+         "amount": 319.67,
+         "currency": "EUR",
+         "displayAmount": "319,67 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.4,
+          "currency": "EUR",
+          "displayAmount": "10,40 €"
+         },
+         "percentage": 52
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 8.63,
+         "currency": "EUR",
+         "displayAmount": "8,63 €"
+        },
+        "pricePerUnit": {
+         "amount": 287.67,
+         "currency": "EUR",
+         "displayAmount": "287,67 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.36,
+          "currency": "EUR",
+          "displayAmount": "11,36 €"
+         },
+         "percentage": 57
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
