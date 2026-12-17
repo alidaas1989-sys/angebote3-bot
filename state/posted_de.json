@@ -1,10 +1,4 @@
 {
- "delete": [
-  {
-   "key": "B0BW3SWJQK-R1216",
-   "message_id": 8771
-  }
- ],
  "posted": {
   "B0000A30VW": {
    "message_id": 170142,
@@ -7890,11 +7884,6 @@
   "B0BW3SWJQK-R1215": {
    "message_id": 8770,
    "slot": "2026-12-16T12:40",
-   "status": "sent"
-  },
-  "B0BW3SWJQK-R1216": {
-   "message_id": 8771,
-   "slot": "2026-12-16T12:50",
    "status": "sent"
   },
   "B0BW99V4BV": {
