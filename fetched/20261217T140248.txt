@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0GKVKT87N",
+    "detailPageURL": "https://www.amazon.de/dp/B0GKVKT87N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41qszJdqdHL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ariel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Procter & Gamble",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ariel Flüssigwaschmittel Color, 80 Wäschen, Waschmittel flüssig | Mit Fleck-Weg-Power beim 1. Waschen und zuverlässiger Reinigung auch in kaltem Wasser.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.03,
+         "currency": "EUR",
+         "displayAmount": "15,03 €"
+        },
+        "pricePerUnit": {
+         "amount": 4.18,
+         "currency": "EUR",
+         "displayAmount": "4,18 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 22.99,
+          "currency": "EUR",
+          "displayAmount": "22,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.96,
+          "currency": "EUR",
+          "displayAmount": "7,96 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 14.28,
+         "currency": "EUR",
+         "displayAmount": "14,28 €"
+        },
+        "pricePerUnit": {
+         "amount": 3.97,
+         "currency": "EUR",
+         "displayAmount": "3,97 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 22.99,
+          "currency": "EUR",
+          "displayAmount": "22,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.71,
+          "currency": "EUR",
+          "displayAmount": "8,71 €"
+         },
+         "percentage": 38
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
