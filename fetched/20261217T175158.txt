@@ -1,0 +1,714 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0FDGMRC9S",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDGMRC9S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41JcFel9RCL._SL500_.jpg",
+       "width": 273
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Mädchen T-Shirt Kurzarm Puff Print aus Baumwolle, Grau (Light Grey Heather), 4 Jahre",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.27,
+         "currency": "EUR",
+         "displayAmount": "7,27 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.9,
+          "currency": "EUR",
+          "displayAmount": "29,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 22.63,
+          "currency": "EUR",
+          "displayAmount": "22,63 €"
+         },
+         "percentage": 76
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GKP9BZ47",
+    "detailPageURL": "https://www.amazon.de/dp/B0GKP9BZ47?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31+BIagn+FL._SL500_.jpg",
+       "width": 335
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BOSS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "HUGO BOSS",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BOSS TShirtRN 3P Classic 10267938 0",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 40,
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 25.43,
+         "currency": "EUR",
+         "displayAmount": "25,43 €"
+        },
+        "pricePerUnit": {
+         "amount": 8.48,
+         "currency": "EUR",
+         "displayAmount": "8,48 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.95,
+          "currency": "EUR",
+          "displayAmount": "44,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 19.52,
+          "currency": "EUR",
+          "displayAmount": "19,52 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FY3DY5G6",
+    "detailPageURL": "https://www.amazon.de/dp/B0FY3DY5G6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31lJSw7fxWL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BOSS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Hugo Boss",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BOSS BoxerBrLong 3P Power 10267409",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.3,
+         "currency": "EUR",
+         "displayAmount": "22,30 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.16,
+          "currency": "EUR",
+          "displayAmount": "27,16 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.86,
+          "currency": "EUR",
+          "displayAmount": "4,86 €"
+         },
+         "percentage": 18
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B00004YTTD",
+    "detailPageURL": "https://www.amazon.de/dp/B00004YTTD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 462,
+       "url": "https://m.media-amazon.com/images/I/41mOKO3O9qL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BIG Spielwarenfabrik",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BIG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BIG-Bobby-Car Classic - Kinderfahrzeug für Jungen und Mädchen, klassisches Rutschfahrzeug belastbar bis 50 kg, für Kinder ab 1 Jahr, rot",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.99,
+         "currency": "EUR",
+         "displayAmount": "29,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B000JWEMVM",
+    "detailPageURL": "https://www.amazon.de/dp/B000JWEMVM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51L2LBIbAtL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roba",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Roba",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
+      "manufacturer": {
+       "displayValue": "ROBA Baumann GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roba Kasperlefiguren aus Stoff - Handpuppenset 6-teilig - Kasperpuppen für Puppentheater & Rollenspiel",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.29,
+         "currency": "EUR",
+         "displayAmount": "22,29 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.9,
+          "currency": "EUR",
+          "displayAmount": "34,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.61,
+          "currency": "EUR",
+          "displayAmount": "12,61 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B007WBXVTM",
+    "detailPageURL": "https://www.amazon.de/dp/B007WBXVTM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31tO2Cw6w-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tristar",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tristar",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tristar Kochplatte, Ø 15 cm, 1000 W, 5 Kochstufen, Gusseisen | Hitzebeständiges Gehäuse, Rutschfeste Füße, Kontrollleuchte, 0,9 m Kabellänge, KP-6185",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T08:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.99,
+         "currency": "EUR",
+         "displayAmount": "13,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HF8NT4DM",
+    "detailPageURL": "https://www.amazon.de/dp/B0HF8NT4DM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41m1DYXdC9L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bosch",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bosch",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bosch MultiTalent 3 Küchenmaschine, MCM3230W, Weiß | 800 Watt | über 30 Funktionen | SmartStorage | Mixeraufsatz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 89.99,
+         "currency": "EUR",
+         "displayAmount": "89,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 134.99,
+          "currency": "EUR",
+          "displayAmount": "134,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 45.0,
+          "currency": "EUR",
+          "displayAmount": "45,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 84.37,
+         "currency": "EUR",
+         "displayAmount": "84,37 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HSBPPG4C",
+    "detailPageURL": "https://www.amazon.de/dp/B0HSBPPG4C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41+3Z5vfSzL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "AMZCHEF",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "AMZCHEF",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "AMZCHEF Standmixer Glas 1200W, Smoothie Maker mit 1,5L Glasbehälter | 5 Geschwindigkeiten Smoothie Ice-Crush Selbstreinigung, 6 Edelstahlklingen,Sicherheitsverriegelung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 69.98,
+         "currency": "EUR",
+         "displayAmount": "69,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.99,
+          "currency": "EUR",
+          "displayAmount": "99,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 30.01,
+          "currency": "EUR",
+          "displayAmount": "30,01 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FFM6GVDB",
+    "detailPageURL": "https://www.amazon.de/dp/B0FFM6GVDB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51LPGVbbuVL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Azmsary",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Azmsary",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "200 W Slush Maschine – 2,5 L Eismaschine & Slushie Maschine für Zuhause | LED-Display | 6 voreingestellte Programme für Slushies, Eiscreme, Frappés & Milchshakes | Automatische Reinigung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 169.0,
+         "currency": "EUR",
+         "displayAmount": "169,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 299.0,
+          "currency": "EUR",
+          "displayAmount": "299,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 130.0,
+          "currency": "EUR",
+          "displayAmount": "130,00 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09ZCKXQBN",
+    "detailPageURL": "https://www.amazon.de/dp/B09ZCKXQBN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51WAJmmItpL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Baagl",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Presco Group a.s.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Baagl Federmäppchen Schulmäppchen Schreibwaren Jungen - Fussball | Das praktische Schüleretui und Federpenal bietet als stabiles Etui reichlich Platz für eine Federmappe für Schreibwaren.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.63,
+         "currency": "EUR",
+         "displayAmount": "10,63 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 15.19,
+          "currency": "EUR",
+          "displayAmount": "15,19 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.56,
+          "currency": "EUR",
+          "displayAmount": "4,56 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

@@ -3,589 +3,6 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0CZQ4GC8S",
-    "detailPageURL": "https://www.amazon.de/dp/B0CZQ4GC8S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41g-9m+Yc9L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MeMoreCool",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "MeMoreCool",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "MeMoreCool 2-in-1 Kindersofa Ausklappbares Grau Stern | Kindersessel mit Schlaffunktion, Mini Couch für Kinderzimmer Kuschelecke, geeignet für Mädchen und Jungen",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-13T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 36.09,
-         "currency": "EUR",
-         "displayAmount": "36,09 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 59.99,
-          "currency": "EUR",
-          "displayAmount": "59,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 23.9,
-          "currency": "EUR",
-          "displayAmount": "23,90 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DX1VNJ1D",
-    "detailPageURL": "https://www.amazon.de/dp/B0DX1VNJ1D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41QFNsJeVnL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MeMoreCool",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "WORLD BASE LLC",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "MeMoreCool Kinder Sitzsackbett 8–12 Jahre, groß mit Einhorn, Rosa Einhorn | Großer Sitzsack mit Füllung als Bodenliege für Mädchen und Jungen, mit Einhorn- und Dinosaurier-Design für Kinder.",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-28T22:59:59Z",
-        "startTime": "2026-12-14T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 56.99,
-         "currency": "EUR",
-         "displayAmount": "56,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 73.09,
-          "currency": "EUR",
-          "displayAmount": "73,09 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 16.1,
-          "currency": "EUR",
-          "displayAmount": "16,10 €"
-         },
-         "percentage": 22
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DCFSW26W",
-    "detailPageURL": "https://www.amazon.de/dp/B0DCFSW26W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41S68vNMtfL._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "CMTOP",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "CMTOP",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "CMTOP Winterjacke Damen Wasserdichte Winddichte Skijacke Gefüttert Regenjacke für Wandern Trekking Softshell Übergangsjacke Wanderjacke mit Abnehmbarer Kapuze(Blau,M)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-15T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 49.72,
-         "currency": "EUR",
-         "displayAmount": "49,72 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 64.99,
-          "currency": "EUR",
-          "displayAmount": "64,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.27,
-          "currency": "EUR",
-          "displayAmount": "15,27 €"
-         },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F295PTGJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0F295PTGJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/314pj5NbHbL._SL500_.jpg",
-       "width": 346
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Marks & Spencer",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Marks and Spencer PLC",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Marks & Spencer Hemd Regular Fit Blau | Ärmellänge: Langarm, Mit Kragen, Kentkragen, Mit Knopfleiste, Leicht",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 31.2,
-         "currency": "EUR",
-         "displayAmount": "31,20 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.0,
-          "currency": "EUR",
-          "displayAmount": "39,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.8,
-          "currency": "EUR",
-          "displayAmount": "7,80 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FDL68B2W",
-    "detailPageURL": "https://www.amazon.de/dp/B0FDL68B2W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41VKRZ-s+wL._SL500_.jpg",
-       "width": 238
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Herren Jeans Hose Relaxed River aus Baumwolle, Blau (Vic Blue), 40W/34L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.28,
-         "currency": "EUR",
-         "displayAmount": "12,28 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 15.16,
-          "currency": "EUR",
-          "displayAmount": "15,16 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 2.88,
-          "currency": "EUR",
-          "displayAmount": "2,88 €"
-         },
-         "percentage": 19
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FHWGB75W",
-    "detailPageURL": "https://www.amazon.de/dp/B0FHWGB75W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31e5oU-ayiL._SL500_.jpg",
-       "width": 217
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Herren T-Shirt Kurzarm US SailGP Property aus Baumwolle, Grau (Light Grey Heather), S",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.35,
-         "currency": "EUR",
-         "displayAmount": "9,35 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 10.94,
-          "currency": "EUR",
-          "displayAmount": "10,94 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 1.59,
-          "currency": "EUR",
-          "displayAmount": "1,59 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FXM4P1Q3",
-    "detailPageURL": "https://www.amazon.de/dp/B0FXM4P1Q3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31VoLuIdSHL._SL500_.jpg",
-       "width": 274
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "TOMMY HILFIGER",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Damen T-Shirt Kurzarm TH X Cadillac F1 Chevron Boxy Fit, Weiß (White), S",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 16.96,
-         "currency": "EUR",
-         "displayAmount": "16,96 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 44.9,
-          "currency": "EUR",
-          "displayAmount": "44,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 27.94,
-          "currency": "EUR",
-          "displayAmount": "27,94 €"
-         },
-         "percentage": 62
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FG844SG7",
-    "detailPageURL": "https://www.amazon.de/dp/B0FG844SG7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/319CN7XRQdL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Elisabet srl",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Kinder Unisex Sneakers Schnürschuhe, Nathan, blau/weiß, 33",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 18.56,
-         "currency": "EUR",
-         "displayAmount": "18,56 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GFB9CXB5",
-    "detailPageURL": "https://www.amazon.de/dp/B0GFB9CXB5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 214,
-       "url": "https://m.media-amazon.com/images/I/31Y9OTTVWIL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Damen Th Icon Court Light Suede Fw0fw09593 Low-Top, Brauner Ecru Meerrettich, 38 EU",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 44.95,
-         "currency": "EUR",
-         "displayAmount": "44,95 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 68.99,
-          "currency": "EUR",
-          "displayAmount": "68,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 24.04,
-          "currency": "EUR",
-          "displayAmount": "24,04 €"
-         },
-         "percentage": 35
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
     "asin": "B0FDGMRC9S",
     "detailPageURL": "https://www.amazon.de/dp/B0FDGMRC9S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
@@ -642,6 +59,649 @@ HTTP 200
           "displayAmount": "22,63 €"
          },
          "percentage": 76
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GKP9BZ47",
+    "detailPageURL": "https://www.amazon.de/dp/B0GKP9BZ47?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31+BIagn+FL._SL500_.jpg",
+       "width": 335
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BOSS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "HUGO BOSS",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BOSS TShirtRN 3P Classic 10267938 0",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 40,
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 25.43,
+         "currency": "EUR",
+         "displayAmount": "25,43 €"
+        },
+        "pricePerUnit": {
+         "amount": 8.48,
+         "currency": "EUR",
+         "displayAmount": "8,48 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.95,
+          "currency": "EUR",
+          "displayAmount": "44,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 19.52,
+          "currency": "EUR",
+          "displayAmount": "19,52 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FY3DY5G6",
+    "detailPageURL": "https://www.amazon.de/dp/B0FY3DY5G6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31lJSw7fxWL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BOSS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Hugo Boss",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BOSS BoxerBrLong 3P Power 10267409",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.3,
+         "currency": "EUR",
+         "displayAmount": "22,30 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.16,
+          "currency": "EUR",
+          "displayAmount": "27,16 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.86,
+          "currency": "EUR",
+          "displayAmount": "4,86 €"
+         },
+         "percentage": 18
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B00004YTTD",
+    "detailPageURL": "https://www.amazon.de/dp/B00004YTTD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 462,
+       "url": "https://m.media-amazon.com/images/I/41mOKO3O9qL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BIG Spielwarenfabrik",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BIG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BIG-Bobby-Car Classic - Kinderfahrzeug für Jungen und Mädchen, klassisches Rutschfahrzeug belastbar bis 50 kg, für Kinder ab 1 Jahr, rot",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.99,
+         "currency": "EUR",
+         "displayAmount": "29,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B000JWEMVM",
+    "detailPageURL": "https://www.amazon.de/dp/B000JWEMVM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51L2LBIbAtL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roba",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Roba",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
+      "manufacturer": {
+       "displayValue": "ROBA Baumann GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roba Kasperlefiguren aus Stoff - Handpuppenset 6-teilig - Kasperpuppen für Puppentheater & Rollenspiel",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.29,
+         "currency": "EUR",
+         "displayAmount": "22,29 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.9,
+          "currency": "EUR",
+          "displayAmount": "34,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.61,
+          "currency": "EUR",
+          "displayAmount": "12,61 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B007WBXVTM",
+    "detailPageURL": "https://www.amazon.de/dp/B007WBXVTM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31tO2Cw6w-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tristar",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tristar",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tristar Kochplatte, Ø 15 cm, 1000 W, 5 Kochstufen, Gusseisen | Hitzebeständiges Gehäuse, Rutschfeste Füße, Kontrollleuchte, 0,9 m Kabellänge, KP-6185",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T08:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.99,
+         "currency": "EUR",
+         "displayAmount": "13,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HF8NT4DM",
+    "detailPageURL": "https://www.amazon.de/dp/B0HF8NT4DM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41m1DYXdC9L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bosch",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bosch",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bosch MultiTalent 3 Küchenmaschine, MCM3230W, Weiß | 800 Watt | über 30 Funktionen | SmartStorage | Mixeraufsatz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 89.99,
+         "currency": "EUR",
+         "displayAmount": "89,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 134.99,
+          "currency": "EUR",
+          "displayAmount": "134,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 45.0,
+          "currency": "EUR",
+          "displayAmount": "45,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 84.37,
+         "currency": "EUR",
+         "displayAmount": "84,37 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HSBPPG4C",
+    "detailPageURL": "https://www.amazon.de/dp/B0HSBPPG4C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41+3Z5vfSzL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "AMZCHEF",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "AMZCHEF",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "AMZCHEF Standmixer Glas 1200W, Smoothie Maker mit 1,5L Glasbehälter | 5 Geschwindigkeiten Smoothie Ice-Crush Selbstreinigung, 6 Edelstahlklingen,Sicherheitsverriegelung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 69.98,
+         "currency": "EUR",
+         "displayAmount": "69,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.99,
+          "currency": "EUR",
+          "displayAmount": "99,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 30.01,
+          "currency": "EUR",
+          "displayAmount": "30,01 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FFM6GVDB",
+    "detailPageURL": "https://www.amazon.de/dp/B0FFM6GVDB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51LPGVbbuVL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Azmsary",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Azmsary",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "200 W Slush Maschine – 2,5 L Eismaschine & Slushie Maschine für Zuhause | LED-Display | 6 voreingestellte Programme für Slushies, Eiscreme, Frappés & Milchshakes | Automatische Reinigung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 169.0,
+         "currency": "EUR",
+         "displayAmount": "169,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 299.0,
+          "currency": "EUR",
+          "displayAmount": "299,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 130.0,
+          "currency": "EUR",
+          "displayAmount": "130,00 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09ZCKXQBN",
+    "detailPageURL": "https://www.amazon.de/dp/B09ZCKXQBN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51WAJmmItpL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Baagl",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Presco Group a.s.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Baagl Federmäppchen Schulmäppchen Schreibwaren Jungen - Fussball | Das praktische Schüleretui und Federpenal bietet als stabiles Etui reichlich Platz für eine Federmappe für Schreibwaren.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.63,
+         "currency": "EUR",
+         "displayAmount": "10,63 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 15.19,
+          "currency": "EUR",
+          "displayAmount": "15,19 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.56,
+          "currency": "EUR",
+          "displayAmount": "4,56 €"
+         },
+         "percentage": 30
         }
        },
        "violatesMAP": false
