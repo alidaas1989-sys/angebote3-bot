@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B08BTXFQ4F",
-    "detailPageURL": "https://www.amazon.de/dp/B08BTXFQ4F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HCYRNL3W",
+    "detailPageURL": "https://www.amazon.de/dp/B0HCYRNL3W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41TUeVNT8EL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/411BFXGj0XL._SL500_.jpg",
+       "width": 385
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "WeightWorld",
+       "displayValue": "Crewhpo",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Comfort Click Ltd",
+       "displayValue": "Crewhpo",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "WeightWorld Magnesiumcitrat Kapseln gepuffert - 444mg Elemental Magnesium | 240 Kapseln, 4 Monate Vorrat, Magnesium trägt zur Verringerung von Müdigkeit & Erschöpfung bei (EFSA)",
+      "displayValue": "Crewhpo Damen Langarmshirt mit Daumenloch Ärmel und V-Ausschnitt | Daumenloch Detail, Figurbetonter Schnitt, Flexible Bewegung, Casual Look, Reise, Freizeit und Stadt",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,69 +39,34 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-23T22:59:59Z",
-        "startTime": "2026-12-09T23:00:00Z"
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 15.29,
+         "amount": 5.99,
          "currency": "EUR",
-         "displayAmount": "15,29 €"
+         "displayAmount": "5,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.99,
+          "amount": 12.99,
           "currency": "EUR",
-          "displayAmount": "17,99 €"
+          "displayAmount": "12,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 2.7,
+          "amount": 7.0,
           "currency": "EUR",
-          "displayAmount": "2,70 €"
+          "displayAmount": "7,00 €"
          },
-         "percentage": 15
+         "percentage": 54
         }
        },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-23T22:59:59Z",
-        "startTime": "2026-12-09T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 13.76,
-         "currency": "EUR",
-         "displayAmount": "13,76 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 17.99,
-          "currency": "EUR",
-          "displayAmount": "17,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.23,
-          "currency": "EUR",
-          "displayAmount": "4,23 €"
-         },
-         "percentage": 24
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
