@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B08LVP9KSD",
-    "detailPageURL": "https://www.amazon.de/dp/B08LVP9KSD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B01N19H7MT",
+    "detailPageURL": "https://www.amazon.de/dp/B01N19H7MT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31hyEf9MygL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41XAwXCgunL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "LUMENE",
+       "displayValue": "RAUCH",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Lumene",
+       "displayValue": "Rauch Fruchtsäfte GmbH & Co",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "LUMENE CC Cream Color Correcting Cream Foundation | LSF 20 | Mittlere Deckkraft | Leicht und reich an Antioxidantien | Spendet Feuchtigkeit und reduziert Rötungen | Für alle Hauttypen | Vegan | Tan",
+      "displayValue": "Rauch Culinary Zitronensaft 100 % aus Konzentrat, 6er Vorratspack (6 x 1 l)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -36,67 +36,79 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.59,
+         "amount": 11.99,
          "currency": "EUR",
-         "displayAmount": "9,59 €"
+         "displayAmount": "11,99 €"
         },
         "pricePerUnit": {
-         "amount": 319.67,
+         "amount": 2.0,
          "currency": "EUR",
-         "displayAmount": "319,67 € / l"
+         "displayAmount": "2,00 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 17.94,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "17,94 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.4,
+          "amount": 5.95,
           "currency": "EUR",
-          "displayAmount": "10,40 €"
+          "displayAmount": "5,95 €"
          },
-         "percentage": 52
+         "percentage": 33
         }
        },
        "violatesMAP": false
       },
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 8.63,
+         "amount": 10.79,
          "currency": "EUR",
-         "displayAmount": "8,63 €"
+         "displayAmount": "10,79 €"
         },
         "pricePerUnit": {
-         "amount": 287.67,
+         "amount": 1.8,
          "currency": "EUR",
-         "displayAmount": "287,67 € / l"
+         "displayAmount": "1,80 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 17.94,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "17,94 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 11.36,
+          "amount": 7.15,
           "currency": "EUR",
-          "displayAmount": "11,36 €"
+          "displayAmount": "7,15 €"
          },
-         "percentage": 57
+         "percentage": 40
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
