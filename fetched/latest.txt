@@ -1,21 +1,15 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B095J2MDGG is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0G5XT1XZV",
-    "detailPageURL": "https://www.amazon.de/dp/B0G5XT1XZV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CY3V593K",
+    "detailPageURL": "https://www.amazon.de/dp/B0CY3V593K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41TMErmK+PL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51XvJbSeP+L._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PHOLEEY",
+       "displayValue": "Warrior",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "PHOLEEY",
+       "displayValue": "KBF Enterprises",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "PHOLEEY Boxershorts Herren 10er-Pack Unterhosen Ohne Kratzenden Zettel Männer Unterwäsche Retroshorts Boxer (Gr. M - 2XL)",
+      "displayValue": "Warrior Raw Proteinriegel 12 x 75 g – Doppelte Schokolade 12 Riegel, ballaststoffreich, mit Protein & Hafer, als Snack oder vor dem Training, vegetarisch",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -42,7 +36,82 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.74,
+         "currency": "EUR",
+         "displayAmount": "12,74 €"
+        },
+        "pricePerUnit": {
+         "amount": 14.16,
+         "currency": "EUR",
+         "displayAmount": "14,16 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.99,
+          "currency": "EUR",
+          "displayAmount": "17,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.25,
+          "currency": "EUR",
+          "displayAmount": "5,25 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 11.47,
+         "currency": "EUR",
+         "displayAmount": "11,47 €"
+        },
+        "pricePerUnit": {
+         "amount": 12.74,
+         "currency": "EUR",
+         "displayAmount": "12,74 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.99,
+          "currency": "EUR",
+          "displayAmount": "17,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.52,
+          "currency": "EUR",
+          "displayAmount": "6,52 €"
+         },
+         "percentage": 36
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
