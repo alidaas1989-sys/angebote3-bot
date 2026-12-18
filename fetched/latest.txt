@@ -1,277 +1,34 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B07KG2RTW1 is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B014MMNL3E",
-    "detailPageURL": "https://www.amazon.de/dp/B014MMNL3E?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F8QSLQLK",
+    "detailPageURL": "https://www.amazon.de/dp/B0F8QSLQLK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51IUGTAgD1L._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31hdhAXc2ML._SL500_.jpg",
+       "width": 400
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Aspirin",
+       "displayValue": "Tineco",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bayer Vital GmbH",
+       "displayValue": "i5 Stretch",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Aspirin Plus C Forte - Erkältungsmittel mit Vitamin C - wirkt schnell gegen stärkere Kopf-, Hals- und Gliederschmerzen und Fieber - mit der doppelten Menge an Wirkstoff - 1 x 10 Brausetabletten",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.1,
-         "currency": "EUR",
-         "displayAmount": "9,10 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.91,
-         "currency": "EUR",
-         "displayAmount": "0,91 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 9.97,
-          "currency": "EUR",
-          "displayAmount": "9,97 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 0.87,
-          "currency": "EUR",
-          "displayAmount": "0,87 €"
-         },
-         "percentage": 9
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 9.1,
-         "currency": "EUR",
-         "displayAmount": "9,10 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.91,
-         "currency": "EUR",
-         "displayAmount": "0,91 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 9.97,
-          "currency": "EUR",
-          "displayAmount": "9,97 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 0.87,
-          "currency": "EUR",
-          "displayAmount": "0,87 €"
-         },
-         "percentage": 9
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09CNFNZ3D",
-    "detailPageURL": "https://www.amazon.de/dp/B09CNFNZ3D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51H3X6qq-zL._SL500_.jpg",
-       "width": 489
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MAGNIFICENT 7 STAR",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "MAGNIFICENT 7 STAR",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "MAGNIFICENT 7 STAR Küchenschere & Haushaltsschere Allzweck, Schere Küche | Spülmaschinenfest, Edelstahl rostfrei, Scheren Set mit Präzisionsschere, Sägeschliff, Schutzhülle, Soft-Griff",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.99,
-         "currency": "EUR",
-         "displayAmount": "7,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 9.99,
-          "currency": "EUR",
-          "displayAmount": "9,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 2.0,
-          "currency": "EUR",
-          "displayAmount": "2,00 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HK7TVZ1H",
-    "detailPageURL": "https://www.amazon.de/dp/B0HK7TVZ1H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51RZ8pSAdcL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "ENRIPRT",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Yongkang City Jiayi Industry & Trade Co.,Ltd",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Akkuschrauber, 21V Akku Bohrschrauber Set mit 2 Akkus 2.0Ah,45 Nm Max | 25+3 Drehmomentstufen,2-Gang,10mm bohrfutter,LED-Licht, akkuschrauber mit 2 akkus,Cordless Screwdriver Set Für Reparatur DIY",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 33.99,
-         "currency": "EUR",
-         "displayAmount": "33,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 42.99,
-          "currency": "EUR",
-          "displayAmount": "42,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.0,
-          "currency": "EUR",
-          "displayAmount": "9,00 €"
-         },
-         "percentage": 21
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FR59LP5F",
-    "detailPageURL": "https://www.amazon.de/dp/B0FR59LP5F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51ABWYptP9L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "TLGREEN",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "TLGREEN",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "TLGREEN 101-tlg Akkuschrauber Set, 8V Akkuschrauber Werkzeugkoffer Gefüllt | Biteinsätze, Schraubendreher Werkzeugset Haushalts in stabilem Kunststoffkoffer, Akku Bohrschrauber Set für DIY Reparaturen",
+      "displayValue": "Tineco Floor ONE i5 Stretch Nass Trockensauger,180° Lay-Flat&Anti-Tangle | 2‑in‑1 Saugen & Wischen, 22kPa Starke Saugkraft Waschsauger, 30 Min Laufzeit, Beidseitige Kantenreinigung für Tierhaare",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -288,26 +45,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 27.99,
+         "amount": 139.0,
          "currency": "EUR",
-         "displayAmount": "27,99 €"
+         "displayAmount": "139,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.99,
+          "amount": 219.0,
           "currency": "EUR",
-          "displayAmount": "39,99 €"
+          "displayAmount": "219,00 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 12.0,
+          "amount": 80.0,
           "currency": "EUR",
-          "displayAmount": "12,00 €"
+          "displayAmount": "80,00 €"
          },
-         "percentage": 30
+         "percentage": 37
         }
        },
        "violatesMAP": false
@@ -316,13 +73,83 @@ HTTP 200
     }
    },
    {
-    "asin": "B0D5QJJ3HL",
-    "detailPageURL": "https://www.amazon.de/dp/B0D5QJJ3HL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HJZLGQGK",
+    "detailPageURL": "https://www.amazon.de/dp/B0HJZLGQGK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41TJYTZtXaL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31RLvGvhH0L._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "CFIAI",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Dongguan Hi-Tech Electronic Industrial Co., Ltd.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Power Bank Schnellladung, 15000mAh Tragbares Ladegerät, Graphit | USB-C- & iOS-Kabel integriert, lädt 4 Geräte zugleich, LED-Display, 22,5W Powerbank für iPhone 17/16 & Android",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-14T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.99,
+         "currency": "EUR",
+         "displayAmount": "15,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 57.11,
+          "currency": "EUR",
+          "displayAmount": "57,11 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 41.12,
+          "currency": "EUR",
+          "displayAmount": "41,12 €"
+         },
+         "percentage": 72
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C6M8G44N",
+    "detailPageURL": "https://www.amazon.de/dp/B0C6M8G44N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51IlUwV3VFL._SL500_.jpg",
        "width": 500
       }
      }
@@ -330,18 +157,88 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "WORKPRO",
+       "displayValue": "Oral-B",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Hang Zhou Great Star Industrial Co.,LTD",
+       "displayValue": "Procter & Gamble",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "WORKPRO Akkuschrauber Set 3,6V, Exzentrischer Schraubendreher, mit 21 Bits und Verlängerungsstange, 2000 mAh Akku, LED-Licht, USB-C-Kabel, Aufbewahrungsbox, für Heimwerker, Rosa",
+      "displayValue": "Oral-B Pro Kids 3+ Spiderman Elektrische Zahnbürste Kinder, Blau/Rot | Inkl. 1 Aufsteckbürste, Reise-Etui, Kinderzahnbürste Elektrisch ab 3 Jahren, 2 Putzmodi für Zahnpflege",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 54.99,
+          "currency": "EUR",
+          "displayAmount": "54,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 35.0,
+          "currency": "EUR",
+          "displayAmount": "35,00 €"
+         },
+         "percentage": 64
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07MQQ34S6",
+    "detailPageURL": "https://www.amazon.de/dp/B07MQQ34S6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41NGIRDkNXL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BEDSURE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bedshe",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BEDSURE Sherpa Kuscheldecke Flauschig 150x200 - Sofadecke, Türkis | Dicke Wolldecke, Weich Tagesdecke, Geschenke für Frauen, Warm Wohndecke für Couch, Schlafzimmer & Wohnzimmer,Waschbar",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -358,9 +255,364 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 15.99,
+         "amount": 19.2,
          "currency": "EUR",
-         "displayAmount": "15,99 €"
+         "displayAmount": "19,20 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.79,
+          "currency": "EUR",
+          "displayAmount": "10,79 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GR94NJQ7",
+    "detailPageURL": "https://www.amazon.de/dp/B0GR94NJQ7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41pNsCmNpnL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "TOSHIBA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "TOSHIBA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Toshiba MW2-MG20PE(SL) Mikrowellenherd 700 W mit knuspriger Grill- & Kombigarfunktion, 5 Leistungsstufen, 1000 W Grillleistung, Silber",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.99,
+         "currency": "EUR",
+         "displayAmount": "59,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.99,
+          "currency": "EUR",
+          "displayAmount": "99,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 40.0,
+          "currency": "EUR",
+          "displayAmount": "40,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07RPMHCRY",
+    "detailPageURL": "https://www.amazon.de/dp/B07RPMHCRY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31-KCwGAf3L._SL500_.jpg",
+       "width": 319
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Gigaset",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Gigaset Technologies GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Gigaset AS690 - Schnurloses DECT-Telefon - großes, kontrastreiches Display - Brillante Audioqualität - einstellbare Klangprofile - Freisprechfunktion - Anrufschutz, schwarz [Deutsche Version]",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 25.08,
+         "currency": "EUR",
+         "displayAmount": "25,08 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.99,
+          "currency": "EUR",
+          "displayAmount": "39,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.91,
+          "currency": "EUR",
+          "displayAmount": "14,91 €"
+         },
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 19.9,
+         "currency": "EUR",
+         "displayAmount": "19,90 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H7WGHBTL",
+    "detailPageURL": "https://www.amazon.de/dp/B0H7WGHBTL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31G8IrTudvL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cavva",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FEIXUN",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cavva Herren Pullover Elegant Rundhalspullover Zopfmuster Longsleeve Warm | Elegant Winterpullover, Gant Zopfmuster Longsleeve Warm, Rundhals Herrenpullover Langarm Regular Passform Winter, Schwarz M",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FDKWGVSW",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDKWGVSW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41rBKl+OyiL._SL500_.jpg",
+       "width": 406
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Remxi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Remxi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Remxi Herren Zip Strickpullover Langarm Pullover Hemd Klassisches Warm Strukturiert Poloshirt Herbst Winter Polokragen Strickjacken Grau L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 31.99,
+          "currency": "EUR",
+          "displayAmount": "31,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.0,
+          "currency": "EUR",
+          "displayAmount": "12,00 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H1C7M89G",
+    "detailPageURL": "https://www.amazon.de/dp/B0H1C7M89G?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41bdWbfEP8L._SL500_.jpg",
+       "width": 386
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "COOFANDY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "COOFANDY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "COOFANDY Herren V Ausschnitt Pullover Langarm Strickpullover Feinstrick Zopfmuste Winterpullover Männer Pulli Khaki XXL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
         },
         "savingBasis": {
          "money": {
@@ -373,11 +625,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 11.0,
+          "amount": 12.0,
           "currency": "EUR",
-          "displayAmount": "11,00 €"
+          "displayAmount": "12,00 €"
          },
-         "percentage": 41
+         "percentage": 44
         }
        },
        "violatesMAP": false
@@ -386,32 +638,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0F91652KM",
-    "detailPageURL": "https://www.amazon.de/dp/B0F91652KM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FG299XGC",
+    "detailPageURL": "https://www.amazon.de/dp/B0FG299XGC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51sZucKgFbL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41pV2llMlTL._SL500_.jpg",
+       "width": 386
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Greenworks",
+       "displayValue": "COOFANDY",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Greenworks",
+       "displayValue": "COOFANDY",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Bohr + Schlagschrauber | 45 Nm + 220 Nm, Leicht, inkl. 2× 2.0Ah USB-C Akkus (12.000 mAh), 65W USB-C Schnellladegerät, CK321",
+      "displayValue": "COOFANDY Herren Poloshirt Slim Fit Langarm Strickpullover Beige XL | Winter,Warm,Business,Freizeit,Golf,Urlaub",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -419,105 +671,29 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-09T09:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 109.99,
+         "amount": 11.99,
          "currency": "EUR",
-         "displayAmount": "109,99 €"
+         "displayAmount": "11,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 229.99,
+          "amount": 16.99,
           "currency": "EUR",
-          "displayAmount": "229,99 €"
+          "displayAmount": "16,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 120.0,
+          "amount": 5.0,
           "currency": "EUR",
-          "displayAmount": "120,00 €"
+          "displayAmount": "5,00 €"
          },
-         "percentage": 52
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0B77CYRVX",
-    "detailPageURL": "https://www.amazon.de/dp/B0B77CYRVX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41enq2l2IhL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Dong Cheng",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "DongCheng",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "DongCheng Schlagbohrmaschine 710W, 2-in-1 Bohrmaschine 13mm Bohrfutter | 45,000 IPM, 3,000 RPM, 360°drehbarer Griff, mit 15-teiliges Bohrerset für Metall, Holz und Ziegelmauer",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-29T22:59:59Z",
-        "startTime": "2026-12-15T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 30.67,
-         "currency": "EUR",
-         "displayAmount": "30,67 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.98,
-          "currency": "EUR",
-          "displayAmount": "39,98 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.31,
-          "currency": "EUR",
-          "displayAmount": "9,31 €"
-         },
-         "percentage": 23
+         "percentage": 29
         }
        },
        "violatesMAP": false
