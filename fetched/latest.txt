@@ -1,15 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B09SHH7TDS is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0CY3V593K",
-    "detailPageURL": "https://www.amazon.de/dp/B0CY3V593K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08LVXG2V1",
+    "detailPageURL": "https://www.amazon.de/dp/B08LVXG2V1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51XvJbSeP+L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51Jf+VO7UsL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Warrior",
+       "displayValue": "BELLISSIMA",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "KBF Enterprises",
+       "displayValue": "IMETEC",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Warrior Raw Proteinriegel 12 x 75 g – Doppelte Schokolade 12 Riegel, ballaststoffreich, mit Protein & Hafer, als Snack oder vor dem Training, vegetarisch",
+      "displayValue": "BELLISSIMA My Pro Diffon Ceramic DF1 3000, Heißluftdiffusor für lockiges Haar, Keramiktechnologie, 700 W, 2 Luft/Temperatur-Kombinationen, ohne Kraus-Effekt",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,31 +51,553 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.74,
+         "amount": 48.99,
          "currency": "EUR",
-         "displayAmount": "12,74 €"
-        },
-        "pricePerUnit": {
-         "amount": 14.16,
-         "currency": "EUR",
-         "displayAmount": "14,16 € / kg"
+         "displayAmount": "48,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.99,
+          "amount": 79.9,
           "currency": "EUR",
-          "displayAmount": "17,99 €"
+          "displayAmount": "79,90 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.25,
+          "amount": 30.91,
           "currency": "EUR",
-          "displayAmount": "5,25 €"
+          "displayAmount": "30,91 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 46.33,
+         "currency": "EUR",
+         "displayAmount": "46,33 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GSZ6BPW9",
+    "detailPageURL": "https://www.amazon.de/dp/B0GSZ6BPW9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31BTkiPGeSL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Qrevo EdgeT Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | Dual Anti-Tangle-System, FlexiArm Technologie, 75℃ Heißwasser-Moppwäsche, Intelligenter Sprachassistent (Weiß)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 399.99,
+         "currency": "EUR",
+         "displayAmount": "399,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 699.99,
+          "currency": "EUR",
+          "displayAmount": "699,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 300.0,
+          "currency": "EUR",
+          "displayAmount": "300,00 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 369.56,
+         "currency": "EUR",
+         "displayAmount": "369,56 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B071DVGYS8",
+    "detailPageURL": "https://www.amazon.de/dp/B071DVGYS8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 333,
+       "url": "https://m.media-amazon.com/images/I/31H1FgGZCEL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BLACKROLL",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BLACKROLL AG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BLACKROLL® Loop Band Set (3er), Fitnessband Set für funktionales Training, hautfreundliche Trainingsbänder in 3 Stärken: leicht (orange), mittel (grün) & stark (blau), Made in Germany",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 23.9,
+         "currency": "EUR",
+         "displayAmount": "23,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.9,
+          "currency": "EUR",
+          "displayAmount": "39,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.0,
+          "currency": "EUR",
+          "displayAmount": "16,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0G58PYX53",
+    "detailPageURL": "https://www.amazon.de/dp/B0G58PYX53?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31M9pqmpo1L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Uniexcosm",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Uniexcosm",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Uniexcosm Boxershorts Herren Baumwolle (2er - 5er Pack) B+B+B+B+B a L | Retroshorts Männer ohne kratzendes Etikett Bequeme Atmungsaktive Unterhosen für Alltag & Sport",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.99,
+         "currency": "EUR",
+         "displayAmount": "8,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.8,
+         "currency": "EUR",
+         "displayAmount": "1,80 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.99,
+          "currency": "EUR",
+          "displayAmount": "18,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 53
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09MQBNKY1",
+    "detailPageURL": "https://www.amazon.de/dp/B09MQBNKY1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41daPiODUGL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "VASAGLE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "VASAGLE",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "VASAGLE Barhocker, 2er Set, mit Rückenlehne, Stahlgestell | Barstühle, Küchenstühle, einfache Montage, vintagebraun-tintenschwarz, Daxton Kollektion LBC078B01",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 42.94,
+         "currency": "EUR",
+         "displayAmount": "42,94 €"
+        },
+        "pricePerUnit": {
+         "amount": 21.47,
+         "currency": "EUR",
+         "displayAmount": "21,47 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 57.99,
+          "currency": "EUR",
+          "displayAmount": "57,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.05,
+          "currency": "EUR",
+          "displayAmount": "15,05 €"
+         },
+         "percentage": 26
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CTFGZ8KB",
+    "detailPageURL": "https://www.amazon.de/dp/B0CTFGZ8KB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31Q0daJk5vL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "VASAGLE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "VASAGLE",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "VASAGLE Nachttisch mit Schublade und offener Ablage, Holzbeine | Beistelltisch, Couchtisch für Wohnzimmer, Schlafzimmer, Sofa, Schneeweiss, MIRANTA Kollektion LET655W01",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.74,
+         "currency": "EUR",
+         "displayAmount": "27,74 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 36.99,
+          "currency": "EUR",
+          "displayAmount": "36,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.25,
+          "currency": "EUR",
+          "displayAmount": "9,25 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GXZM788J",
+    "detailPageURL": "https://www.amazon.de/dp/B0GXZM788J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41zyfUsdK5L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "VASAGLE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "VASAGLE",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "VASAGLE Bücherregal, Hochschrank, 3 Schubladen, verstellbare Ablagen | Modern, platzsparend, Wohnzimmer, Schlafzimmer, Arbeitszimmer, vintagebraun, Kailyn Kollektion LBC188KD01",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 61.97,
+         "currency": "EUR",
+         "displayAmount": "61,97 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 86.99,
+          "currency": "EUR",
+          "displayAmount": "86,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 25.02,
+          "currency": "EUR",
+          "displayAmount": "25,02 €"
          },
          "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09SV3L22D",
+    "detailPageURL": "https://www.amazon.de/dp/B09SV3L22D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51uTPbBE4SL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Lay's",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PepsiCo Deutschland GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Lay's Salt & Vinegar Geschmack- Knusprig gewürzte Kartoffelchips für eine gelungene Party (9 x 150 g) (Verpackungsdesign kann abweichen)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-09T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.99,
+         "currency": "EUR",
+         "displayAmount": "12,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 9.62,
+         "currency": "EUR",
+         "displayAmount": "9,62 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.91,
+          "currency": "EUR",
+          "displayAmount": "17,91 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.92,
+          "currency": "EUR",
+          "displayAmount": "4,92 €"
+         },
+         "percentage": 27
         }
        },
        "violatesMAP": false
@@ -79,39 +607,109 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
+        "startTime": "2026-12-09T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 11.47,
+         "amount": 12.99,
          "currency": "EUR",
-         "displayAmount": "11,47 €"
+         "displayAmount": "12,99 €"
         },
         "pricePerUnit": {
-         "amount": 12.74,
+         "amount": 9.62,
          "currency": "EUR",
-         "displayAmount": "12,74 € / kg"
+         "displayAmount": "9,62 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.99,
+          "amount": 17.91,
           "currency": "EUR",
-          "displayAmount": "17,99 €"
+          "displayAmount": "17,91 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.52,
+          "amount": 4.92,
           "currency": "EUR",
-          "displayAmount": "6,52 €"
+          "displayAmount": "4,92 €"
          },
-         "percentage": 36
+         "percentage": 27
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HMR6XKRK",
+    "detailPageURL": "https://www.amazon.de/dp/B0HMR6XKRK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/4155Ls7efjL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "LOLBOX",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "LOLBOX",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LOLBOX Musik-Boxmaschine mit LED & Bluetooth | Touchscreen, Lautstärke 0–30, Punch-Zähler bis 99, 5–6 h Betriebszeit, bohrfreie Montage",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-29T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.99,
+         "currency": "EUR",
+         "displayAmount": "29,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.99,
+          "currency": "EUR",
+          "displayAmount": "99,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 70.0,
+          "currency": "EUR",
+          "displayAmount": "70,00 €"
+         },
+         "percentage": 70
+        }
+       },
        "violatesMAP": false
       }
      ]
