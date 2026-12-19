@@ -1,21 +1,15 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B07RBV3LZT is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0H1B6KGWH",
-    "detailPageURL": "https://www.amazon.de/dp/B0H1B6KGWH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07GYVS8PQ",
+    "detailPageURL": "https://www.amazon.de/dp/B07GYVS8PQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31VLGqoyAyL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31AUIv3H9EL._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Uniexcosm",
+       "displayValue": "Meister",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Uniexcosm",
+       "displayValue": "Meister",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Uniexcosm Herren Boxershorts aus Baumwolle 3er-5er Pack B+B+B+B+B b L | Bequeme Retroshorts ohne störendes Etikett,Atmungsaktive Unterwäsche für Alltag und Sport",
+      "displayValue": "Meister Einkaufstrolley, 54 + 5 L – Standard – schwarz | Klappbarer Einkaufsroller mit großen Reifen und Kühlfach – Abnehmbare, regenfeste Tasche – Mit Aufhängung für Einkaufswagen",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -46,36 +40,31 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "startTime": "2026-12-10T16:30:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 8.99,
+         "amount": 39.99,
          "currency": "EUR",
-         "displayAmount": "8,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 1.8,
-         "currency": "EUR",
-         "displayAmount": "1,80 € / Stück"
+         "displayAmount": "39,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 21.99,
+          "amount": 54.99,
           "currency": "EUR",
-          "displayAmount": "21,99 €"
+          "displayAmount": "54,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 13.0,
+          "amount": 15.0,
           "currency": "EUR",
-          "displayAmount": "13,00 €"
+          "displayAmount": "15,00 €"
          },
-         "percentage": 59
+         "percentage": 27
         }
        },
        "violatesMAP": false
@@ -84,102 +73,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GS6VHTB2",
-    "detailPageURL": "https://www.amazon.de/dp/B0GS6VHTB2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0C1RH3RCN",
+    "detailPageURL": "https://www.amazon.de/dp/B0C1RH3RCN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41zYO2lXmmL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31HQMKYGJXL._SL500_.jpg",
+       "width": 385
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Heinrich´s",
+       "displayValue": "Calvin Klein Jeans",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Ramanco GmbH",
+       "displayValue": "Calvin Klein Jeans",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Heinrich´s Waschmaschine | 8kg |15 Programme | 1400 U/min. | Aqua-Stop | LED-Display | inkl. Timer | mit Kindersicherung | langlebiger Inverter Motor | Energieeffizienzklasse A | weiß",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-24T22:59:59Z",
-        "startTime": "2026-12-10T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 266.82,
-         "currency": "EUR",
-         "displayAmount": "266,82 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 319.9,
-          "currency": "EUR",
-          "displayAmount": "319,90 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 53.08,
-          "currency": "EUR",
-          "displayAmount": "53,08 €"
-         },
-         "percentage": 17
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DQYMHFND",
-    "detailPageURL": "https://www.amazon.de/dp/B0DQYMHFND?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31MXLz7UPgL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Panasonic",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Panasonic",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Panasonic LUMIX DC-TZ99E-S Kompakte Travel Zoom Kamera, Leica DC-Objektiv, 30-facher Zoom, 24-720mm, 20,3 MP, OIS, 4K 30p Video, 7,6cm klappbarer Monitor, WLAN, Bluetooth, Silber",
+      "displayValue": "Calvin Klein Herren Jeans Hose Slim Tapered Fit, Schwarz (Denim Black), 36W/32L",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -191,183 +110,32 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-14T19:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 499.0,
-         "currency": "EUR",
-         "displayAmount": "499,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 649.0,
-          "currency": "EUR",
-          "displayAmount": "649,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 150.0,
-          "currency": "EUR",
-          "displayAmount": "150,00 €"
-         },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 455.28,
-         "currency": "EUR",
-         "displayAmount": "455,28 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08QVJRQXD",
-    "detailPageURL": "https://www.amazon.de/dp/B08QVJRQXD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31JsUgpFXoL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JBL",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Harman",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JBL Tune 660 BTNC On-Ear active Noise Cancelling Kopfhörer – JBL Pure Bass Sound – Via Bluetooth - oder Kabel-Verbindung – Schwarz",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-15T00:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 33.99,
-         "currency": "EUR",
-         "displayAmount": "33,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 44.99,
-          "currency": "EUR",
-          "displayAmount": "44,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 11.0,
-          "currency": "EUR",
-          "displayAmount": "11,00 €"
-         },
-         "percentage": 24
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GS95Z38K",
-    "detailPageURL": "https://www.amazon.de/dp/B0GS95Z38K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 333,
-       "url": "https://m.media-amazon.com/images/I/31+3ELXvmbL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Levi's",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "SUGI",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Levis Kids Curtis Sneakers Street",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-19T23:00:00Z",
         "percentClaimed": 0,
-        "startTime": "2026-12-13T23:00:00Z"
+        "startTime": "2026-12-09T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 37.7,
+         "amount": 46.61,
          "currency": "EUR",
-         "displayAmount": "37,70 €"
+         "displayAmount": "46,61 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 49.99,
+          "amount": 99.9,
           "currency": "EUR",
-          "displayAmount": "49,99 €"
+          "displayAmount": "99,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 12.29,
+          "amount": 53.29,
           "currency": "EUR",
-          "displayAmount": "12,29 €"
+          "displayAmount": "53,29 €"
          },
-         "percentage": 25
+         "percentage": 53
         }
        },
        "violatesMAP": false
@@ -376,13 +144,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FKT9VQKM",
-    "detailPageURL": "https://www.amazon.de/dp/B0FKT9VQKM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FWCK1934",
+    "detailPageURL": "https://www.amazon.de/dp/B0FWCK1934?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41huZ1UjuLL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/511UD7wucKL._SL500_.jpg",
        "width": 500
       }
      }
@@ -390,18 +158,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PHOLEEY",
+       "displayValue": "PureCozy",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "PHOLEEY",
+       "displayValue": "PureCozy",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "PHOLEEY Boxershorts Herren 5er-Pack Baumwolle Unterhosen Ohne Kratzenden Zettel Männer Unterwäsche Retroshorts Boxer (Gr. M - 2XL)",
+      "displayValue": "PureCozy Vintage Teppich Wohnzimmer 200x300cm Grün Waschbar Groß Teppiche | Retro Teppich,Waschbar,rutschfest,Weich Kurzflor,für Schlafzimmer,Esszimmer,Büro Rug",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -413,36 +181,36 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-11T23:00:00Z"
+        "startTime": "2026-12-07T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.99,
+         "amount": 87.99,
          "currency": "EUR",
-         "displayAmount": "9,99 €"
+         "displayAmount": "87,99 €"
         },
         "pricePerUnit": {
-         "amount": 2.0,
+         "amount": 14.67,
          "currency": "EUR",
-         "displayAmount": "2,00 € / Stück"
+         "displayAmount": "14,67 € / Quadratmeter"
         },
         "savingBasis": {
          "money": {
-          "amount": 27.99,
+          "amount": 109.99,
           "currency": "EUR",
-          "displayAmount": "27,99 €"
+          "displayAmount": "109,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 18.0,
+          "amount": 22.0,
           "currency": "EUR",
-          "displayAmount": "18,00 €"
+          "displayAmount": "22,00 €"
          },
-         "percentage": 64
+         "percentage": 20
         }
        },
        "violatesMAP": false
@@ -451,13 +219,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B08TJ4TG91",
-    "detailPageURL": "https://www.amazon.de/dp/B08TJ4TG91?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09T6QTXYF",
+    "detailPageURL": "https://www.amazon.de/dp/B09T6QTXYF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41c3TFaEI7L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51S1RbnbQGL._SL500_.jpg",
        "width": 500
       }
      }
@@ -465,18 +233,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "LOOKS by Wolfgang Joop",
+       "displayValue": "Doritos",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "LOOKS by Wolfgang Joop",
+       "displayValue": "Pepsico Deutschland GmbH 1",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "LOOKS by Wolfgang Joop Handtuch 50x100 cm blau – Frottee Tuch | 100 % Baumwolle, hochwertiges kleines Badetuch OEKO-TEX®, weiches WC-/Haarhandtuch, 550 g/m² marine, bunt, waschbar und dick",
+      "displayValue": "Doritos Nacho Cheese -Tortilla Nachos mit Käse Geschmack - Herzhafter Snack zum Knabbern aus Mais (12 x 110g) (Verpackungsdesign kann abweichen)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -487,66 +255,111 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-09T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.49,
+         "amount": 13.99,
          "currency": "EUR",
-         "displayAmount": "9,49 €"
+         "displayAmount": "13,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 10.6,
+         "currency": "EUR",
+         "displayAmount": "10,60 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 23.88,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "23,88 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.5,
+          "amount": 9.89,
           "currency": "EUR",
-          "displayAmount": "10,50 €"
+          "displayAmount": "9,89 €"
          },
-         "percentage": 53
+         "percentage": 41
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-09T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 13.99,
+         "currency": "EUR",
+         "displayAmount": "13,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 10.6,
+         "currency": "EUR",
+         "displayAmount": "10,60 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.88,
+          "currency": "EUR",
+          "displayAmount": "23,88 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.89,
+          "currency": "EUR",
+          "displayAmount": "9,89 €"
+         },
+         "percentage": 41
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0FPCNKHBF",
-    "detailPageURL": "https://www.amazon.de/dp/B0FPCNKHBF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0C65KQ5CH",
+    "detailPageURL": "https://www.amazon.de/dp/B0C65KQ5CH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41NP9LBQkML._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/315vWQgdkZL._SL500_.jpg",
+       "width": 400
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "LOOKS by Wolfgang Joop",
+       "displayValue": "Canon",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Ibena",
+       "displayValue": "Canon",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "LOOKS BY WOLFGANG JOOP Handtuch 50x100 cm Salbei – Frottee Tuch | 100 % Baumwolle, hochwertiges kleines Badetuch OEKO-TEX®, weiches WC-/Haarhandtuch, 550 g/m² mint, bunt, waschbar und dick",
+      "displayValue": "Canon EOS R100 mit RF-S 18–45mm – 24,1 MP APS-C Systemkamera – Dual Pixel AF, 4K-Video, 6,5 B/s, Augen- & Gesichtserkennung, WLAN & Bluetooth - Perfekt, um kostbare Erinnerungen festzuhalten",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -557,32 +370,323 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-10T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.49,
+         "amount": 399.0,
          "currency": "EUR",
-         "displayAmount": "9,49 €"
+         "displayAmount": "399,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 15.99,
+          "amount": 460.94,
           "currency": "EUR",
-          "displayAmount": "15,99 €"
+          "displayAmount": "460,94 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 6.5,
+          "amount": 61.94,
           "currency": "EUR",
-          "displayAmount": "6,50 €"
+          "displayAmount": "61,94 €"
          },
-         "percentage": 41
+         "percentage": 13
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 383.04,
+         "currency": "EUR",
+         "displayAmount": "383,04 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BDK9XBMY",
+    "detailPageURL": "https://www.amazon.de/dp/B0BDK9XBMY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/315Lhy7mtEL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Canon",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Canon",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Canon EOS R10 Systemkamera + RF-S 18-45mm F4.5-6.3 is STM Zoomobjektiv (24.2 MP, 4K Videokamera, APS-C Sensor, Kamera mit Deep Learning AF II, STM, WLAN, Bluetooth, ideal für Content Creator)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-10T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 779.0,
+         "currency": "EUR",
+         "displayAmount": "779,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 879.0,
+          "currency": "EUR",
+          "displayAmount": "879,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 100.0,
+          "currency": "EUR",
+          "displayAmount": "100,00 €"
+         },
+         "percentage": 11
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DDL8WGH5",
+    "detailPageURL": "https://www.amazon.de/dp/B0DDL8WGH5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41e8PUhQbzL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "DJI",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "DJI",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "DJI Mic Mini (2 Sender + 1 Empf. + Ladesch.), Ultraleicht, Detailr. Audio | 48 Std. Nutzung, Geräuschunterdrückung, Autom. Begrenzung, Wireless Mikrofon/iPhone/Android, Vlog, Streaming",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 79.0,
+         "currency": "EUR",
+         "displayAmount": "79,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.0,
+          "currency": "EUR",
+          "displayAmount": "99,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F9PJQX6N",
+    "detailPageURL": "https://www.amazon.de/dp/B0F9PJQX6N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41JEU5VOtcL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Vax",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "VAX",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vax SpinScrub Power Plus Polsterreiniger Gerät Teppichreiniger für Polster & Fleckenentfernung mit SpinScrub-Technologie, XL-Tank, schnelltrocknende Leistung und kraftvolle Haushalt Reinigung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-29T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 179.99,
+         "currency": "EUR",
+         "displayAmount": "179,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 299.99,
+          "currency": "EUR",
+          "displayAmount": "299,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 120.0,
+          "currency": "EUR",
+          "displayAmount": "120,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01M5EYJM2",
+    "detailPageURL": "https://www.amazon.de/dp/B01M5EYJM2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 459,
+       "url": "https://m.media-amazon.com/images/I/31LgI9ATwZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Alvi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Alvi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Alvi Reisebettmatratze Uni Grau - Grau 60x120 | Für Kinder und Babys, waschbar, leicht und praktisch mit süßen Motiven, ideal für Urlaub und Reisen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.93,
+         "currency": "EUR",
+         "displayAmount": "27,93 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.9,
+          "currency": "EUR",
+          "displayAmount": "39,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.97,
+          "currency": "EUR",
+          "displayAmount": "11,97 €"
+         },
+         "percentage": 30
         }
        },
        "violatesMAP": false
