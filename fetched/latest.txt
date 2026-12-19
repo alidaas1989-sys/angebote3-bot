@@ -1,21 +1,15 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B095J2MDGG is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FF43WWM4",
-    "detailPageURL": "https://www.amazon.de/dp/B0FF43WWM4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08CY3HC5R",
+    "detailPageURL": "https://www.amazon.de/dp/B08CY3HC5R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41X8-5Xtw-L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31CYOkMy0uL._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "VASAGLE",
+       "displayValue": "PHILIPS",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "VASAGLE",
+       "displayValue": "Philips",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "VASAGLE Beistelltisch rund, Couchtisch mit Steckdose, Korb aus Stoff | Wohnzimmertisch, Kleiner Tisch, Stauraum für Wohnzimmer, naturbeige-cremeweiß, LILEA Kollektion LET228LL01",
+      "displayValue": "Philips Beutelloser Staubsauger 2000 Serie, 850W, Blau | 8,8 m Aktionsradius, Mehrzweckdüse, Super-Clean-Luftfilter, 1,3 L Tankvolumen (XB2125/09)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -51,176 +45,66 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 24.21,
+         "amount": 79.79,
          "currency": "EUR",
-         "displayAmount": "24,21 €"
+         "displayAmount": "79,79 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 42.99,
+          "amount": 99.99,
           "currency": "EUR",
-          "displayAmount": "42,99 €"
+          "displayAmount": "99,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 18.78,
+          "amount": 20.2,
           "currency": "EUR",
-          "displayAmount": "18,78 €"
-         },
-         "percentage": 44
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0G3QK1GXC",
-    "detailPageURL": "https://www.amazon.de/dp/B0G3QK1GXC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31l7FzKtA7L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Barbie",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Mattel",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Barbie in the Nutcracker Clara Ballerina Puppe | Mit rosa Satinkleid, Puffärmeln, beweglichen Fußgelenken und Spielzeug-Nussknacker, JLW51",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "percentClaimed": 71,
-        "startTime": "2026-12-10T13:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 13.49,
-         "currency": "EUR",
-         "displayAmount": "13,49 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 26.99,
-          "currency": "EUR",
-          "displayAmount": "26,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 13.5,
-          "currency": "EUR",
-          "displayAmount": "13,50 €"
-         },
-         "percentage": 50
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B01LNWO50Y",
-    "detailPageURL": "https://www.amazon.de/dp/B01LNWO50Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/319J2jnc8NL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "LOOVARA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "LOOVARA",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "LOOVARA Gleitgel Wasserbasis 250 ml, LALALUBE, gefühlsechtes Gleitgel wasserbasierend für Mann und Frau, kondomsicher & für Sexspielzeug geeignet",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 5.59,
-         "currency": "EUR",
-         "displayAmount": "5,59 €"
-        },
-        "pricePerUnit": {
-         "amount": 22.36,
-         "currency": "EUR",
-         "displayAmount": "22,36 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 6.99,
-          "currency": "EUR",
-          "displayAmount": "6,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 1.4,
-          "currency": "EUR",
-          "displayAmount": "1,40 €"
+          "displayAmount": "20,20 €"
          },
          "percentage": 20
         }
        },
        "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H3M291T4",
+    "detailPageURL": "https://www.amazon.de/dp/B0H3M291T4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41d80u91bCL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ninja",
+       "label": "Brand",
+       "locale": "de_DE"
       },
+      "manufacturer": {
+       "displayValue": "Ninja",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ninja AutoBarista Kaffeevollautomat, 1-2 Tassen, Espresso, 10 Getränkeprogramme, Silber, Filterkaffee & Cold Brew, 4 Milchaufschäum-Voreinstellungen, spülmaschinengeeignete Teile - AE1021EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
       {
        "dealDetails": {
         "accessType": "ALL",
@@ -228,106 +112,40 @@ HTTP 200
         "endTime": "2026-12-20T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 579.99,
+         "currency": "EUR",
+         "displayAmount": "579,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 829.99,
+          "currency": "EUR",
+          "displayAmount": "829,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 250.0,
+          "currency": "EUR",
+          "displayAmount": "250,00 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      },
+      {
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 5.31,
+         "amount": 533.59,
          "currency": "EUR",
-         "displayAmount": "5,31 €"
-        },
-        "pricePerUnit": {
-         "amount": 21.24,
-         "currency": "EUR",
-         "displayAmount": "21,24 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 6.99,
-          "currency": "EUR",
-          "displayAmount": "6,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 1.68,
-          "currency": "EUR",
-          "displayAmount": "1,68 €"
-         },
-         "percentage": 24
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09QT26V79",
-    "detailPageURL": "https://www.amazon.de/dp/B09QT26V79?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21KDYjsg+mL._SL500_.jpg",
-       "width": 346
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Flexfit",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Flexfit",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Flexfit Unisex Wooly Combed Baseballkappe, Toddler, blk/blk",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-19T23:00:00Z",
-        "percentClaimed": 50,
-        "startTime": "2026-12-13T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.0,
-         "currency": "EUR",
-         "displayAmount": "9,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 15.9,
-          "currency": "EUR",
-          "displayAmount": "15,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.9,
-          "currency": "EUR",
-          "displayAmount": "6,90 €"
-         },
-         "percentage": 43
+         "displayAmount": "533,59 €"
         }
        },
        "violatesMAP": false
@@ -336,153 +154,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B089K2YDM3",
-    "detailPageURL": "https://www.amazon.de/dp/B089K2YDM3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CKW2N6KZ",
+    "detailPageURL": "https://www.amazon.de/dp/B0CKW2N6KZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/4112hZ-ZLfL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Furlinic",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "niuli",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Furlinic Duschvorhang Textil Anti-schimmel Wasserdicht Schwarz 120x200cm | Waschbar Badvorhang aus Polyester Stoff für Badewanne Und Mit Ösen Mit Gewicht Unten Hochwertig mit 8 Duschvorhangringen.",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 8.49,
-         "currency": "EUR",
-         "displayAmount": "8,49 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 14.99,
-          "currency": "EUR",
-          "displayAmount": "14,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.5,
-          "currency": "EUR",
-          "displayAmount": "6,50 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09MQZPQ4W",
-    "detailPageURL": "https://www.amazon.de/dp/B09MQZPQ4W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41n4+KJU3VL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "WORKPRO",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "WORKPRO",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "WORKPRO Kombinationswinkel 150mm, Universalwinkel mit Wasserwaage | Einstellbarer Anschlagwinkel aus Edelstahl mit Anreißnadel, Winkelmesser mit Zinklegierungsgriff für Holzbearbeitung",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.64,
-         "currency": "EUR",
-         "displayAmount": "7,64 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 11.99,
-          "currency": "EUR",
-          "displayAmount": "11,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.35,
-          "currency": "EUR",
-          "displayAmount": "4,35 €"
-         },
-         "percentage": 36
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CKVXPDPX",
-    "detailPageURL": "https://www.amazon.de/dp/B0CKVXPDPX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41icDCFYEuL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31j98AX8sIL._SL500_.jpg",
        "width": 500
       }
      }
@@ -501,7 +179,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Blumtal Bademantel Damen, kuschelig weicher Bademantel Damen Baumwolle mit gefütterter Kapuze und samtigen Frottee-Velours, Oeko-TEX® Zertifiziert, Größe S, Taupe und weiß",
+      "displayValue": "Blumtal Bademantel Herren Baumwolle 100% in L - OEKO-TEX zert. Morgenmantel Herren Kapuze - Bademantel Herren Frottee + Velours - Saunamantel - Dunkelblau-Blau",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -546,13 +224,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B09YD5BRNH",
-    "detailPageURL": "https://www.amazon.de/dp/B09YD5BRNH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FFM6GVDB",
+    "detailPageURL": "https://www.amazon.de/dp/B0FFM6GVDB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41nM27ERMmL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51LPGVbbuVL._SL500_.jpg",
        "width": 500
       }
      }
@@ -560,18 +238,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "COSTWAY",
+       "displayValue": "Azmsary",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "COSTWAY",
+       "displayValue": "Azmsary",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "COSTWAY Kinder Roller mit LED Rädern, Kinder Scooter ab 4 Jahre, Cityroller höhenverstellbar, Kinder Kickscooter Tretroller für Junge und Mädchen (Lila)",
+      "displayValue": "200 W Slush Maschine – 2,5 L Eismaschine & Slushie Maschine für Zuhause | LED-Display | 6 voreingestellte Programme für Slushies, Eiscreme, Frappés & Milchshakes | Automatische Reinigung",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -582,102 +260,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 37.39,
-         "currency": "EUR",
-         "displayAmount": "37,39 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 47.99,
-          "currency": "EUR",
-          "displayAmount": "47,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.6,
-          "currency": "EUR",
-          "displayAmount": "10,60 €"
-         },
-         "percentage": 22
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BRRP352N",
-    "detailPageURL": "https://www.amazon.de/dp/B0BRRP352N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Coi+ObkRL._SL500_.jpg",
-       "width": 315
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "GAGAKU",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Brandworl",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "GAGAKU Weiche Stoffpuppe 40cm Einhorn Schutzengel Puppen, Taufe Geschenk Taufgeschenke für Mädchen Baby mit Flügeln Kuschelpuppe Glücksbringer für Kinder von 0-5 Jahren - Rosa",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-19T22:59:59Z",
+        "endTime": "2026-12-21T22:59:59Z",
         "startTime": "2026-12-07T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 11.99,
+         "amount": 169.0,
          "currency": "EUR",
-         "displayAmount": "11,99 €"
+         "displayAmount": "169,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 299.0,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "299,00 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 8.0,
+          "amount": 130.0,
           "currency": "EUR",
-          "displayAmount": "8,00 €"
+          "displayAmount": "130,00 €"
          },
-         "percentage": 40
+         "percentage": 43
         }
        },
        "violatesMAP": false
