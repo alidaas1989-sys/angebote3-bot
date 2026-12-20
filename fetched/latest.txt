@@ -1,515 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B006LOE4SI is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0GX5V1KBS",
-    "detailPageURL": "https://www.amazon.de/dp/B0GX5V1KBS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FGQ9J5BK",
+    "detailPageURL": "https://www.amazon.de/dp/B0FGQ9J5BK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31lc7fO04pL._SL500_.jpg",
-       "width": 386
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JMIERR",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "JMIERR",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JMIERR Jogginganzug Herren Streetwear Trainingsanzug Set,Schwarz L | Casual 2-Teiliger Freizeitanzug,Ganzjährig,Einfarbig,Herren Sportanzug,Sweatshirts und Jogginghose,Klassisch Tracksuit",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 24.79,
-         "currency": "EUR",
-         "displayAmount": "24,79 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 29.16,
-          "currency": "EUR",
-          "displayAmount": "29,16 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.37,
-          "currency": "EUR",
-          "displayAmount": "4,37 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H6WVYQ3F",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6WVYQ3F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31vRInNi6DL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "FEOEOR",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "FEOEOR",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "FEOEOR 6er Pack Mädchen Leggings Baumwolle Weich Atmungsaktiv für Kinder | 95% Baumwolle,7-8 Jahre, Weich Atmungsaktiv Dehnbar, Elastische Lange Sport Yoga Hosen,Multi Pack,Farbenfroh，Waschfest",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.99,
-         "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 1.67,
-         "currency": "EUR",
-         "displayAmount": "1,67 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 17.99,
-          "currency": "EUR",
-          "displayAmount": "17,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.0,
-          "currency": "EUR",
-          "displayAmount": "8,00 €"
-         },
-         "percentage": 44
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B001PERMGA",
-    "detailPageURL": "https://www.amazon.de/dp/B001PERMGA?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31QuK4sk56L._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Playshoes",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Playshoes",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Playshoes Fleece-Jacke Unisex Kinder Outdoor-Oberteil, dunkelblau, 86",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "percentClaimed": 33,
-        "startTime": "2026-12-09T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.5,
-         "currency": "EUR",
-         "displayAmount": "11,50 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 23.99,
-          "currency": "EUR",
-          "displayAmount": "23,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.49,
-          "currency": "EUR",
-          "displayAmount": "12,49 €"
-         },
-         "percentage": 52
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DBQFGJ6J",
-    "detailPageURL": "https://www.amazon.de/dp/B0DBQFGJ6J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31cbLT9WMqL._SL500_.jpg",
-       "width": 408
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Ekouaer",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Ekouaer",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Ekouaer Schlafanzug Damen Lang Velour Pyjama Set Nachtwäsche Hausanzug Khaki M",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.99,
-         "currency": "EUR",
-         "displayAmount": "19,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 10.0,
-         "currency": "EUR",
-         "displayAmount": "10,00 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 35.99,
-          "currency": "EUR",
-          "displayAmount": "35,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 16.0,
-          "currency": "EUR",
-          "displayAmount": "16,00 €"
-         },
-         "percentage": 44
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H71JRFNV",
-    "detailPageURL": "https://www.amazon.de/dp/B0H71JRFNV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41NArOLQTcL._SL500_.jpg",
-       "width": 429
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "YESWEL",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "YESWEL",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "YESWEL Lange Boxershorts Herren 10er Pack, Baumwolle Unterhosen Männer | 10 Lange Boxershorts für Herren mit 3D Beutel und elastischem Bund, weich am Bein, ohne spürbares Hochrutschen im Alltag",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.99,
-         "currency": "EUR",
-         "displayAmount": "14,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 1.5,
-         "currency": "EUR",
-         "displayAmount": "1,50 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.0,
-          "currency": "EUR",
-          "displayAmount": "5,00 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GY13KTCW",
-    "detailPageURL": "https://www.amazon.de/dp/B0GY13KTCW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31WJQLZbIJL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "YEAUPE PRO",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "YEAUPE PRO",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "YEAUPE PRO Bademantel Damen Frottee mit Kapuze, Baumwolle 100%, OEKO-TEX | Sauna Bademantel Damen Velours-Frottier, Morgenmantel, Bathrobe for Woman mit Geschenkbox, ideal für Bade, Sauna, Schwimmen",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-30T22:59:59Z",
-        "startTime": "2026-12-16T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 18.99,
-         "currency": "EUR",
-         "displayAmount": "18,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.99,
-          "currency": "EUR",
-          "displayAmount": "39,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 21.0,
-          "currency": "EUR",
-          "displayAmount": "21,00 €"
-         },
-         "percentage": 53
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08KQJCCSX",
-    "detailPageURL": "https://www.amazon.de/dp/B08KQJCCSX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/319wfBLTPFL._SL500_.jpg",
-       "width": 186
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "NY Threads",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "NY Threads",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "NY Threads Kuschelig Fleece Sauna Bademantel Damen Schalkragen Flauschig Morgenmantel (Stahlgrau, M)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.99,
-         "currency": "EUR",
-         "displayAmount": "14,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 21.84,
-          "currency": "EUR",
-          "displayAmount": "21,84 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.85,
-          "currency": "EUR",
-          "displayAmount": "6,85 €"
-         },
-         "percentage": 31
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B078H4FKWL",
-    "detailPageURL": "https://www.amazon.de/dp/B078H4FKWL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31lpGOQqKtL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/61pChyKR+BL._SL500_.jpg",
        "width": 500
       }
      }
@@ -517,18 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "roba",
+       "displayValue": "Pourbibi",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ROBA Baumann GmbH",
+       "displayValue": "Pourbibi",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "roba Sitzverkleinerer, Hochstuhleinlage 'Indibär', 2-teiliges Sitzkissen für Treppenhochstühle",
+      "displayValue": "Pourbibi Magnetische Bausteine,Magnetbausteine 108 Teile, Professioneller | Magnetspielzeug,Magnetische Spielzeug Magnetblöcke für Kinder ab 3 4 5 6 7 8 9 Jahre,Baue Mine Welt,Weihnachten,Halloween",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -545,26 +51,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 11.39,
+         "amount": 19.95,
          "currency": "EUR",
-         "displayAmount": "11,39 €"
+         "displayAmount": "19,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.18,
+         "currency": "EUR",
+         "displayAmount": "0,18 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.9,
+          "amount": 31.99,
           "currency": "EUR",
-          "displayAmount": "19,90 €"
+          "displayAmount": "31,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.51,
+          "amount": 12.04,
           "currency": "EUR",
-          "displayAmount": "8,51 €"
+          "displayAmount": "12,04 €"
          },
-         "percentage": 43
+         "percentage": 38
         }
        },
        "violatesMAP": false
@@ -573,83 +84,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0B5LF9K1N",
-    "detailPageURL": "https://www.amazon.de/dp/B0B5LF9K1N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B005Y16NBK",
+    "detailPageURL": "https://www.amazon.de/dp/B005Y16NBK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41svMhVhJqL._SL500_.jpg",
-       "width": 400
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "DANISH ENDURANCE",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "DANISH ENDURANCE",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "DANISH ENDURANCE Merino Mütze, Klassische Wollmütze, Grün | Merino Mütze, Warm & Weich mit Grobstrick-Design für kalte Wintertage, Unisex",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:45:00Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 25.95,
-         "currency": "EUR",
-         "displayAmount": "25,95 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 43.95,
-          "currency": "EUR",
-          "displayAmount": "43,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 18.0,
-          "currency": "EUR",
-          "displayAmount": "18,00 €"
-         },
-         "percentage": 41
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F8PKGWN4",
-    "detailPageURL": "https://www.amazon.de/dp/B0F8PKGWN4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 475,
-       "url": "https://m.media-amazon.com/images/I/41CJJdWrorL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31CZD7ch7bL._SL500_.jpg",
        "width": 500
       }
      }
@@ -657,18 +98,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Squishmallows",
+       "displayValue": "Chuckit!",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Jazwares",
+       "displayValue": "Petmate",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Squishmallows Plüsch Halloween 19 cm Woxie der Bigfoot Magenta Clown-Kostüm",
+      "displayValue": "Chuckit! CH170015 Ultra Ball Medium 1-er Pack Multicolor",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -685,26 +126,449 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 11.99,
+         "amount": 3.87,
          "currency": "EUR",
-         "displayAmount": "11,99 €"
+         "displayAmount": "3,87 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 6.99,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "6,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.12,
+          "currency": "EUR",
+          "displayAmount": "3,12 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6ZPZ38N",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6ZPZ38N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31l5G8poFJL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "AIYATO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "AIYATO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "AIYATO 2-in-1 Rotorloser Turmventilator & Heizlüfter - 1600W, 30dB Leiser, 80° Oszillation/3-Gang-Modus/8 Geschwindigkeiten/9H Timer, Heizung mit Fernbedienung für Bad/Wohnzimmer/Schlafzimmer/Büro",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-14T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 79.99,
+         "currency": "EUR",
+         "displayAmount": "79,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 121.06,
+          "currency": "EUR",
+          "displayAmount": "121,06 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 8.0,
+          "amount": 41.07,
           "currency": "EUR",
-          "displayAmount": "8,00 €"
+          "displayAmount": "41,07 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FKGQH63B",
+    "detailPageURL": "https://www.amazon.de/dp/B0FKGQH63B?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41TLsxn7PGL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JMIERR",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "JMIERR",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JMIERR Herren Jogginganzug Set 2-Teiliger Trainingsanzug,Schwarz L | Casual Textured Sportanzug,Ganzjährig,Atmungsaktiv und faltenfrei,Rundhals Sweatshirt und Jogginghose,Tracksuit Set",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.0,
+         "currency": "EUR",
+         "displayAmount": "26,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.99,
+          "currency": "EUR",
+          "displayAmount": "39,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.99,
+          "currency": "EUR",
+          "displayAmount": "13,99 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H4H61NGD",
+    "detailPageURL": "https://www.amazon.de/dp/B0H4H61NGD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/311OKsKGPsL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ekouaer",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Ekouaer",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ekouaer Schlafanzug Damen Lang Pyjama Set Nachtwäsche, Schwarz M | v-Ausschnitt, kuschelig Zweiteiler, Herbst Winter schlafanzüge, Langarm Hausanzug, einfarbig Loungewear Set",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 7.5,
+         "currency": "EUR",
+         "displayAmount": "7,50 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.99,
+          "currency": "EUR",
+          "displayAmount": "24,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
          },
          "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CZPR3RK9",
+    "detailPageURL": "https://www.amazon.de/dp/B0CZPR3RK9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31FCdZuA8YL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Damen Essentials 3-Stripes Track Suit, Black, M | Pflegeleicht | Schnelltrocknend | Feuchtigkeitsregulierend | Elastisch | 100% recyceltes Polyester | lange Hose",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 35.95,
+         "currency": "EUR",
+         "displayAmount": "35,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 70.0,
+          "currency": "EUR",
+          "displayAmount": "70,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 34.05,
+          "currency": "EUR",
+          "displayAmount": "34,05 €"
+         },
+         "percentage": 49
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07Q2CFPGH",
+    "detailPageURL": "https://www.amazon.de/dp/B07Q2CFPGH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41BTRiADV0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "accentra",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Accentra",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Accentra Wellness Badeset BOTANIC SPA im Seegraskörbchen mit , 4-teilig | Wellnesskörbchen als Überraschung mit Duschgel, Bodylotion, Badezusatz und Netzschwamm, dekorativ verpackt zum Verschenken",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.79,
+         "currency": "EUR",
+         "displayAmount": "12,79 €"
+        },
+        "pricePerUnit": {
+         "amount": 12.79,
+         "currency": "EUR",
+         "displayAmount": "12,79 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.95,
+          "currency": "EUR",
+          "displayAmount": "18,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.16,
+          "currency": "EUR",
+          "displayAmount": "6,16 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6ZLTGF3",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6ZLTGF3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31NzsKIArrL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "YERIOK",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "YERIOK",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "YERIOK 4er Pack Mädchen Schlaghose Leggings Mädchenhosen Baumwolle für Alltag Tanz Set B 7-8 Jahre",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.5,
+         "currency": "EUR",
+         "displayAmount": "2,50 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.0,
+          "currency": "EUR",
+          "displayAmount": "23,00 €"
+         },
+         "percentage": 70
         }
        },
        "violatesMAP": false
