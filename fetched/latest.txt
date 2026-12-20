@@ -1,115 +1,34 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B006LOE4SI is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FGQ9J5BK",
-    "detailPageURL": "https://www.amazon.de/dp/B0FGQ9J5BK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HDJYV424",
+    "detailPageURL": "https://www.amazon.de/dp/B0HDJYV424?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/61pChyKR+BL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41DbZ6QnrwL._SL500_.jpg",
+       "width": 386
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Pourbibi",
+       "displayValue": "Ekouaer",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Pourbibi",
+       "displayValue": "Ekouaer",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Pourbibi Magnetische Bausteine,Magnetbausteine 108 Teile, Professioneller | Magnetspielzeug,Magnetische Spielzeug Magnetblöcke für Kinder ab 3 4 5 6 7 8 9 Jahre,Baue Mine Welt,Weihnachten,Halloween",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.95,
-         "currency": "EUR",
-         "displayAmount": "19,95 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.18,
-         "currency": "EUR",
-         "displayAmount": "0,18 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 31.99,
-          "currency": "EUR",
-          "displayAmount": "31,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.04,
-          "currency": "EUR",
-          "displayAmount": "12,04 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B005Y16NBK",
-    "detailPageURL": "https://www.amazon.de/dp/B005Y16NBK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31CZD7ch7bL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Chuckit!",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Petmate",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Chuckit! CH170015 Ultra Ball Medium 1-er Pack Multicolor",
+      "displayValue": "Ekouaer Schlafanzug Damen Lang Pyjama Set Hausanzug, Blaue Schleife M | Langarm Lounge Set, Herbst Winter nachtwäsche, Knopfleiste, Loungewear Zweiteilige, elastischer Bund mit Kordelzug",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -121,31 +40,31 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Endet in ",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "startTime": "2026-12-13T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 3.87,
+         "amount": 18.04,
          "currency": "EUR",
-         "displayAmount": "3,87 €"
+         "displayAmount": "18,04 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 6.99,
+          "amount": 27.99,
           "currency": "EUR",
-          "displayAmount": "6,99 €"
+          "displayAmount": "27,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.12,
+          "amount": 9.95,
           "currency": "EUR",
-          "displayAmount": "3,12 €"
+          "displayAmount": "9,95 €"
          },
-         "percentage": 45
+         "percentage": 36
         }
        },
        "violatesMAP": false
@@ -154,32 +73,96 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H6ZPZ38N",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6ZPZ38N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BGHNRF9Z",
+    "detailPageURL": "https://www.amazon.de/dp/B0BGHNRF9Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31l5G8poFJL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31DUOwJVs1L._SL500_.jpg",
+       "width": 232
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "AIYATO",
+       "displayValue": "Vlazom",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "AIYATO",
+       "displayValue": "Vlazom",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "AIYATO 2-in-1 Rotorloser Turmventilator & Heizlüfter - 1600W, 30dB Leiser, 80° Oszillation/3-Gang-Modus/8 Geschwindigkeiten/9H Timer, Heizung mit Fernbedienung für Bad/Wohnzimmer/Schlafzimmer/Büro",
+      "displayValue": "Vlazom Damen Fleece Schlafanzug Lang mit Rundhals Pyjama Set M，Dunkelgrau | Vordertaschen, Ohne Kapuze, Geeignet für Herbst & Winter, zu Hause Freizeit",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.79,
+         "currency": "EUR",
+         "displayAmount": "19,79 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.2,
+          "currency": "EUR",
+          "displayAmount": "13,20 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07KR3YBXF",
+    "detailPageURL": "https://www.amazon.de/dp/B07KR3YBXF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31g7IhY9p3L._SL500_.jpg",
+       "width": 376
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "TOM TAILOR Denim",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tom Tailor Denim (NOS)",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "TOM TAILOR Denim Herren Piers Slim Jeans 10280 - Light Stone Wash Denim 34W / 34L",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -191,31 +174,32 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Endet in ",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-14T23:00:00Z"
+        "percentClaimed": 18,
+        "startTime": "2026-12-09T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 79.99,
+         "amount": 26.25,
          "currency": "EUR",
-         "displayAmount": "79,99 €"
+         "displayAmount": "26,25 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 121.06,
+          "amount": 49.99,
           "currency": "EUR",
-          "displayAmount": "121,06 €"
+          "displayAmount": "49,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 41.07,
+          "amount": 23.74,
           "currency": "EUR",
-          "displayAmount": "41,07 €"
+          "displayAmount": "23,74 €"
          },
-         "percentage": 34
+         "percentage": 47
         }
        },
        "violatesMAP": false
@@ -224,13 +208,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FKGQH63B",
-    "detailPageURL": "https://www.amazon.de/dp/B0FKGQH63B?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0887W2PS4",
+    "detailPageURL": "https://www.amazon.de/dp/B0887W2PS4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41TLsxn7PGL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/21d6mNKPiOL._SL500_.jpg",
        "width": 375
       }
      }
@@ -238,18 +222,82 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "JMIERR",
+       "displayValue": "ONLY",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "JMIERR",
+       "displayValue": "ONLY",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "JMIERR Herren Jogginganzug Set 2-Teiliger Trainingsanzug,Schwarz L | Casual Textured Sportanzug,Ganzjährig,Atmungsaktiv und faltenfrei,Rundhals Sweatshirt und Jogginghose,Tracksuit Set",
+      "displayValue": "ONLY Damen Onlpoptrash Life Easy Col Pant PNT Noos Regular Fit Hose Mit Kordelzugverschluss Für Lounge Und Freizeit, Pure Cashmere,L / 34L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.95,
+         "currency": "EUR",
+         "displayAmount": "14,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.99,
+          "currency": "EUR",
+          "displayAmount": "39,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 25.04,
+          "currency": "EUR",
+          "displayAmount": "25,04 €"
+         },
+         "percentage": 63
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DW8Z2PKZ",
+    "detailPageURL": "https://www.amazon.de/dp/B0DW8Z2PKZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51CKBbCITOL._SL500_.jpg",
+       "width": 370
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BliBliTaTa",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BliBliTaTa",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BliBliTaTa Mädchen Slips Unterwäsche Unterhosen Schlüpfer Kinder, Wald-8 | Gekämmte Baumwolle,Atmungsaktiv,Passgenau,Etikettenlos,Optimale Abdeckung,Elastisches Gewebe,Robuste Nähte,Geringes Einlaufen",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -266,26 +314,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 26.0,
+         "amount": 9.99,
          "currency": "EUR",
-         "displayAmount": "26,00 €"
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.25,
+         "currency": "EUR",
+         "displayAmount": "1,25 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.99,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "39,99 €"
+          "displayAmount": "19,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 13.99,
+          "amount": 10.0,
           "currency": "EUR",
-          "displayAmount": "13,99 €"
+          "displayAmount": "10,00 €"
          },
-         "percentage": 35
+         "percentage": 50
         }
        },
        "violatesMAP": false
@@ -294,32 +347,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H4H61NGD",
-    "detailPageURL": "https://www.amazon.de/dp/B0H4H61NGD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DR5PYTXF",
+    "detailPageURL": "https://www.amazon.de/dp/B0DR5PYTXF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/311OKsKGPsL._SL500_.jpg",
-       "width": 375
+       "url": "https://m.media-amazon.com/images/I/31BuPqgzp1L._SL500_.jpg",
+       "width": 381
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Ekouaer",
+       "displayValue": "Evolyline",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Ekouaer",
+       "displayValue": "Evolyline",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Ekouaer Schlafanzug Damen Lang Pyjama Set Nachtwäsche, Schwarz M | v-Ausschnitt, kuschelig Zweiteiler, Herbst Winter schlafanzüge, Langarm Hausanzug, einfarbig Loungewear Set",
+      "displayValue": "Evolyline Schlafanzug Damen Lang, Weihnachts Pyjama Damen Lang | 2 Teilig Schlafanzüge für Damen, Rundhalsausschnitt Lounge Set, Loungewear für Frauen Mit Taschen, Weich Pijamas Damen S-XL",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -336,29 +389,29 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.99,
+         "amount": 11.99,
          "currency": "EUR",
-         "displayAmount": "14,99 €"
+         "displayAmount": "11,99 €"
         },
         "pricePerUnit": {
-         "amount": 7.5,
+         "amount": 6.0,
          "currency": "EUR",
-         "displayAmount": "7,50 € / Stück"
+         "displayAmount": "6,00 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 24.99,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "24,99 €"
+          "displayAmount": "19,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 10.0,
+          "amount": 8.0,
           "currency": "EUR",
-          "displayAmount": "10,00 €"
+          "displayAmount": "8,00 €"
          },
          "percentage": 40
         }
@@ -369,96 +422,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CZPR3RK9",
-    "detailPageURL": "https://www.amazon.de/dp/B0CZPR3RK9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FLNTY6FW",
+    "detailPageURL": "https://www.amazon.de/dp/B0FLNTY6FW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31FCdZuA8YL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31W5vesZT4L._SL500_.jpg",
+       "width": 375
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "adidas",
+       "displayValue": "JMIERR",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "adidas",
+       "displayValue": "JMIERR",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "adidas Damen Essentials 3-Stripes Track Suit, Black, M | Pflegeleicht | Schnelltrocknend | Feuchtigkeitsregulierend | Elastisch | 100% recyceltes Polyester | lange Hose",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 35.95,
-         "currency": "EUR",
-         "displayAmount": "35,95 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 70.0,
-          "currency": "EUR",
-          "displayAmount": "70,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 34.05,
-          "currency": "EUR",
-          "displayAmount": "34,05 €"
-         },
-         "percentage": 49
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07Q2CFPGH",
-    "detailPageURL": "https://www.amazon.de/dp/B07Q2CFPGH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41BTRiADV0L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "accentra",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Accentra",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Accentra Wellness Badeset BOTANIC SPA im Seegraskörbchen mit , 4-teilig | Wellnesskörbchen als Überraschung mit Duschgel, Bodylotion, Badezusatz und Netzschwamm, dekorativ verpackt zum Verschenken",
+      "displayValue": "JMIERR Herren 2 Pcs Sweatsuit Outfits Hoodie Sweatpants Set,Beige L | Textur Sweatshirt & Joggers, Fall Sportanzug, Elastische Manschettiert Hoodie Sweatpants",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -469,37 +458,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.79,
+         "amount": 27.57,
          "currency": "EUR",
-         "displayAmount": "12,79 €"
-        },
-        "pricePerUnit": {
-         "amount": 12.79,
-         "currency": "EUR",
-         "displayAmount": "12,79 € / Stück"
+         "displayAmount": "27,57 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 18.95,
+          "amount": 32.43,
           "currency": "EUR",
-          "displayAmount": "18,95 €"
+          "displayAmount": "32,43 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 6.16,
+          "amount": 4.86,
           "currency": "EUR",
-          "displayAmount": "6,16 €"
+          "displayAmount": "4,86 €"
          },
-         "percentage": 33
+         "percentage": 15
         }
        },
        "violatesMAP": false
@@ -508,13 +492,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H6ZLTGF3",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6ZLTGF3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0D95VYVZ5",
+    "detailPageURL": "https://www.amazon.de/dp/B0D95VYVZ5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31NzsKIArrL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31mg4QsQwLL._SL500_.jpg",
        "width": 375
       }
      }
@@ -522,18 +506,88 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "YERIOK",
+       "displayValue": "DiaryLook",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "YERIOK",
+       "displayValue": "DiaryLook",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "YERIOK 4er Pack Mädchen Schlaghose Leggings Mädchenhosen Baumwolle für Alltag Tanz Set B 7-8 Jahre",
+      "displayValue": "Diarylook Schal Damen Winter , Geschenk FüR Frauen Oma Mama MäDchen | Kariert Weicher GroßEr Damenschal Mit Fransen,FüR Herbst Und Winter, Als Schultertuch Und Stola Tragbar, Geschenk FüR Frauen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-24T22:59:59Z",
+        "startTime": "2026-12-18T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.99,
+         "currency": "EUR",
+         "displayAmount": "7,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 14.99,
+          "currency": "EUR",
+          "displayAmount": "14,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.0,
+          "currency": "EUR",
+          "displayAmount": "7,00 €"
+         },
+         "percentage": 47
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0D7QDNB9Y",
+    "detailPageURL": "https://www.amazon.de/dp/B0D7QDNB9Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21ur6G+AREL._SL500_.jpg",
+       "width": 283
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PVH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Herren 3er Pack Tank Tops mit Rundhalsausschnitt, Schwarz (Black, Black, Black), L",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -544,31 +598,95 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.99,
+         "amount": 18.3,
          "currency": "EUR",
-         "displayAmount": "9,99 €"
+         "displayAmount": "18,30 €"
         },
         "pricePerUnit": {
-         "amount": 2.5,
+         "amount": 6.1,
          "currency": "EUR",
-         "displayAmount": "2,50 € / Stück"
+         "displayAmount": "6,10 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 32.99,
+          "amount": 44.9,
           "currency": "EUR",
-          "displayAmount": "32,99 €"
+          "displayAmount": "44,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 23.0,
+          "amount": 26.6,
           "currency": "EUR",
-          "displayAmount": "23,00 €"
+          "displayAmount": "26,60 €"
          },
-         "percentage": 70
+         "percentage": 59
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HC5379BX",
+    "detailPageURL": "https://www.amazon.de/dp/B0HC5379BX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Z6AzlSnWL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cavva",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cavva",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cavva Herren Hemd Langarm Fleece Holzfällerhemd Flanellhemd Winterjacke | 5Taschen, Regular Fit, Thermohemd, Gefüttert mit Fleece, Kariertes hemd, Flanell jacke für Freizeit Outdoor und Büro, XL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.99,
+          "currency": "EUR",
+          "displayAmount": "39,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "percentage": 50
         }
        },
        "violatesMAP": false
