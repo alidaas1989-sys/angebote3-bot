@@ -9,13 +9,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B08XWM3J42",
-    "detailPageURL": "https://www.amazon.de/dp/B08XWM3J42?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CHMPJB3Y",
+    "detailPageURL": "https://www.amazon.de/dp/B0CHMPJB3Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41oBSAOA+zL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51RTj4iTloL._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,163 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "ShoeDry",
+       "displayValue": "PHILIPS",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ShoeDry",
+       "displayValue": "Philips Consumer Lifestyle B.V.",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "SHOEDRY Schuhtrockner & Schuherfrischer, ION-Technologie, 100 W | ION-Technologie beseitigt Gerüche & Feuchtigkeit, Trocknet in 2 Std, Schuhe, Stiefel, Handschuhe & Helme, Energieeffizient",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 39.95,
-         "currency": "EUR",
-         "displayAmount": "39,95 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 59.95,
-          "currency": "EUR",
-          "displayAmount": "59,95 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 20.0,
-          "currency": "EUR",
-          "displayAmount": "20,00 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09XR6F8ZN",
-    "detailPageURL": "https://www.amazon.de/dp/B09XR6F8ZN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41aA+M-L+ZL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MY.SIZE",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "R&S Consumer goods",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "MY.SIZE Lube Me Premium Gleitgel Vegan 100 ml | Gleitmittel ohne tierische Inhaltsstoffe | Lubricant Gel für Toys & Latexkondome geeignet",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 5.99,
-         "currency": "EUR",
-         "displayAmount": "5,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 59.9,
-         "currency": "EUR",
-         "displayAmount": "59,90 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 9.99,
-          "currency": "EUR",
-          "displayAmount": "9,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.0,
-          "currency": "EUR",
-          "displayAmount": "4,00 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GHN3V6BP",
-    "detailPageURL": "https://www.amazon.de/dp/B0GHN3V6BP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/3171CfemmWL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "roborock",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "roborock",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "roborock Qrevo S Pro Set Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigung, Anti-Tangle System, Hindernisvermeidung, All-in-One Dock (Schwarz)",
+      "displayValue": "PHILIPS Shaver Series 3000 – Elektrischer Rasierer für Herren: Nass- & Trockenrasur, mit SkinProtect-Technologie, in Anthrazit, mit ausklappbarem Bartschneider, kabellos (S3145/00)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -190,32 +45,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-13T23:00:00Z"
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 329.99,
+         "amount": 49.99,
          "currency": "EUR",
-         "displayAmount": "329,99 €"
+         "displayAmount": "49,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 599.99,
+          "amount": 69.99,
           "currency": "EUR",
-          "displayAmount": "599,99 €"
+          "displayAmount": "69,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 270.0,
+          "amount": 20.0,
           "currency": "EUR",
-          "displayAmount": "270,00 €"
+          "displayAmount": "20,00 €"
          },
-         "percentage": 45
+         "percentage": 29
         }
        },
        "violatesMAP": false
@@ -224,13 +79,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B08BX439HX",
-    "detailPageURL": "https://www.amazon.de/dp/B08BX439HX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FFGQ7L2T",
+    "detailPageURL": "https://www.amazon.de/dp/B0FFGQ7L2T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41G061OYf+L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31DiTELl5RL._SL500_.jpg",
        "width": 500
       }
      }
@@ -238,18 +93,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Nutravita",
+       "displayValue": "roborock",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Nutravita",
+       "displayValue": "roborock",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Nutravita Multivitamin & Mineralstoffe - 365 vegane Tabletten | Hochdosiert mit Bioaktiv-Formen und Premium-Rohstoffen - Laborgetestet - Multivitamintabletten mit 26 aktiven Vitamine",
+      "displayValue": "roborock Qrevo Curv 2 Pro Saugroboter mit Wischfunktion&Hebarem Wischmopp | 25.000 Pa HyperForce Saugkraft, Dual Anti-Tangle-System, 100°C Heißwasser-Moppwäsche, Reactive Al-Hinderniserkennung (Weiß)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -266,35 +121,66 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 13.71,
+         "amount": 599.0,
          "currency": "EUR",
-         "displayAmount": "13,71 €"
-        },
-        "pricePerUnit": {
-         "amount": 29.68,
-         "currency": "EUR",
-         "displayAmount": "29,68 € / kg"
+         "displayAmount": "599,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 799.0,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "799,00 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.28,
+          "amount": 200.0,
           "currency": "EUR",
-          "displayAmount": "6,28 €"
+          "displayAmount": "200,00 €"
          },
-         "percentage": 31
+         "percentage": 25
         }
        },
        "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GZZ96X7N",
+    "detailPageURL": "https://www.amazon.de/dp/B0GZZ96X7N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31D8SNs2odL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
       },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Qrevo 2 Pro Set Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Dual Anti-Tangle-System, Automatisches Entfernen des Mopps, 75°C Heißwasser-Moppwäsche, FlexiArm-Kantenwischsystem (Weiß)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
       {
        "dealDetails": {
         "accessType": "ALL",
@@ -302,37 +188,31 @@ HTTP 200
         "endTime": "2026-12-20T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
-       "isBuyBoxWinner": false,
+       "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.34,
+         "amount": 399.99,
          "currency": "EUR",
-         "displayAmount": "12,34 €"
-        },
-        "pricePerUnit": {
-         "amount": 26.71,
-         "currency": "EUR",
-         "displayAmount": "26,71 € / kg"
+         "displayAmount": "399,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 699.99,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "699,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.65,
+          "amount": 300.0,
           "currency": "EUR",
-          "displayAmount": "7,65 €"
+          "displayAmount": "300,00 €"
          },
-         "percentage": 38
+         "percentage": 43
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
