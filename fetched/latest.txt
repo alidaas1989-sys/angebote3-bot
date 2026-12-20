@@ -1,34 +1,185 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0FFN4DQ9H is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0D9441BN5",
-    "detailPageURL": "https://www.amazon.de/dp/B0D9441BN5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08XWM3J42",
+    "detailPageURL": "https://www.amazon.de/dp/B08XWM3J42?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41aNdXM66dL._SL500_.jpg",
-       "width": 442
+       "url": "https://m.media-amazon.com/images/I/41oBSAOA+zL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Steens",
+       "displayValue": "ShoeDry",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Steens",
+       "displayValue": "ShoeDry",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Steens Manuka Honey MGO 830+ - 500 g rein roher 100% zertifizierter UMF 20+ - über Manuka Honig 800 MGO - abgefüllt und versiegelt in Neuseeland 500 g",
+      "displayValue": "SHOEDRY Schuhtrockner & Schuherfrischer, ION-Technologie, 100 W | ION-Technologie beseitigt Gerüche & Feuchtigkeit, Trocknet in 2 Std, Schuhe, Stiefel, Handschuhe & Helme, Energieeffizient",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 39.95,
+         "currency": "EUR",
+         "displayAmount": "39,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 59.95,
+          "currency": "EUR",
+          "displayAmount": "59,95 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09XR6F8ZN",
+    "detailPageURL": "https://www.amazon.de/dp/B09XR6F8ZN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41aA+M-L+ZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MY.SIZE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "R&S Consumer goods",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MY.SIZE Lube Me Premium Gleitgel Vegan 100 ml | Gleitmittel ohne tierische Inhaltsstoffe | Lubricant Gel für Toys & Latexkondome geeignet",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 5.99,
+         "currency": "EUR",
+         "displayAmount": "5,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 59.9,
+         "currency": "EUR",
+         "displayAmount": "59,90 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 9.99,
+          "currency": "EUR",
+          "displayAmount": "9,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.0,
+          "currency": "EUR",
+          "displayAmount": "4,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GHN3V6BP",
+    "detailPageURL": "https://www.amazon.de/dp/B0GHN3V6BP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/3171CfemmWL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Qrevo S Pro Set Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigung, Anti-Tangle System, Hindernisvermeidung, All-in-One Dock (Schwarz)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,32 +190,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-24T22:59:59Z",
-        "startTime": "2026-12-16T23:00:00Z"
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 79.9,
+         "amount": 329.99,
          "currency": "EUR",
-         "displayAmount": "79,90 €"
+         "displayAmount": "329,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 129.95,
+          "amount": 599.99,
           "currency": "EUR",
-          "displayAmount": "129,95 €"
+          "displayAmount": "599,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 50.05,
+          "amount": 270.0,
           "currency": "EUR",
-          "displayAmount": "50,05 €"
+          "displayAmount": "270,00 €"
          },
-         "percentage": 39
+         "percentage": 45
         }
        },
        "violatesMAP": false
@@ -73,13 +224,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B09YVH9L1H",
-    "detailPageURL": "https://www.amazon.de/dp/B09YVH9L1H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08BX439HX",
+    "detailPageURL": "https://www.amazon.de/dp/B08BX439HX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41feWI816uL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41G061OYf+L._SL500_.jpg",
        "width": 500
       }
      }
@@ -87,18 +238,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "sodastream",
+       "displayValue": "Nutravita",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "SodaStream",
+       "displayValue": "Nutravita",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "SodaStream DUO Wassersprudler - 4x 1L Sprudlerflaschen & CO2-Zylinder, Weiß | Sprudelwasser-Maschine mit 60L Quick-Connect CO2-Zylinder, 2x Glasflaschen & 2x Kunststoffflaschen, spülmaschinengeeignet",
+      "displayValue": "Nutravita Multivitamin & Mineralstoffe - 365 vegane Tabletten | Hochdosiert mit Bioaktiv-Formen und Premium-Rohstoffen - Laborgetestet - Multivitamintabletten mit 26 aktiven Vitamine",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -108,398 +259,38 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T08:00:00Z"
+        "badge": "Endet in ",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 109.99,
+         "amount": 13.71,
          "currency": "EUR",
-         "displayAmount": "109,99 €"
+         "displayAmount": "13,71 €"
+        },
+        "pricePerUnit": {
+         "amount": 29.68,
+         "currency": "EUR",
+         "displayAmount": "29,68 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 149.99,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "149,99 €"
+          "displayAmount": "19,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 40.0,
+          "amount": 6.28,
           "currency": "EUR",
-          "displayAmount": "40,00 €"
+          "displayAmount": "6,28 €"
          },
-         "percentage": 27
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B00FXEJLA8",
-    "detailPageURL": "https://www.amazon.de/dp/B00FXEJLA8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51Aw5ZrMUXL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "bonsport",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "bonsport",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bodenschutzmatten Fitness 40x40cm 36-TLG. Bodenmatte Matten Fitnessraum | Gym Boden für Home Gym, Fitnessgerät, Laufband - Schutzmatten Unterlegmatte Bodenmatten Boden Matte schalldämmend",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 16.99,
-         "currency": "EUR",
-         "displayAmount": "16,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 1.42,
-         "currency": "EUR",
-         "displayAmount": "1,42 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 29.99,
-          "currency": "EUR",
-          "displayAmount": "29,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 13.0,
-          "currency": "EUR",
-          "displayAmount": "13,00 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B002ECK5UC",
-    "detailPageURL": "https://www.amazon.de/dp/B002ECK5UC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41czp9M24bL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Leuchtturm",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Leuchtturm",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Leuchtturm Presso Münzalbum Euro Collection, 57 Fächer 2-Euro-Münzen | Inkl. Flaggen-Stickerset Aller 29 Länder, passgenaue Felder, Farbiger Vordruck, laminierter Karton",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:45:00Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.12,
-         "currency": "EUR",
-         "displayAmount": "9,12 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 14.99,
-          "currency": "EUR",
-          "displayAmount": "14,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.87,
-          "currency": "EUR",
-          "displayAmount": "5,87 €"
-         },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B092CM6L1T",
-    "detailPageURL": "https://www.amazon.de/dp/B092CM6L1T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Xqe0Zry5L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Rowenta",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Rowenta",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Rowenta Express Style Haarglätter, Keramik-Turmalin-Beschichtung | zwei Temperaturen, 180 °C und 210 °C BOOST, extralange Platten ideal für lange Haare, schnelles Aufheizen, Schwarz, SF1810F0",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 17.99,
-         "currency": "EUR",
-         "displayAmount": "17,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 17.99,
-         "currency": "EUR",
-         "displayAmount": "17,99 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.99,
-          "currency": "EUR",
-          "displayAmount": "34,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 17.0,
-          "currency": "EUR",
-          "displayAmount": "17,00 €"
-         },
-         "percentage": 49
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0851FCWSC",
-    "detailPageURL": "https://www.amazon.de/dp/B0851FCWSC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41ER-PIOK3L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Aigostar",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Aigostar",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Aigostar Elektrische Zitruspresse 700ml, 2 Kegel & BPA-Frei, 40W | Saftpresse Elektrisch Spülmaschinenfest, Staubschutzdeckel, Links-/Rechtslauf, Fruchtfleisch-Sieb | Thomas",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.53,
-         "currency": "EUR",
-         "displayAmount": "14,53 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 17.99,
-          "currency": "EUR",
-          "displayAmount": "17,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.46,
-          "currency": "EUR",
-          "displayAmount": "3,46 €"
-         },
-         "percentage": 19
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0B61V2M19",
-    "detailPageURL": "https://www.amazon.de/dp/B0B61V2M19?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/417E9fyJKqL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bitterliebe",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "BitterPower GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "BitterLiebe® Bitter Probio-Kulturen Komplex - flüssige Darmbakterien - magensaftresistentes Mittel mit 20 Bakterienstämmen und 15 Milliarden Bakterien",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 44.73,
-         "currency": "EUR",
-         "displayAmount": "44,73 €"
-        },
-        "pricePerUnit": {
-         "amount": 29.82,
-         "currency": "EUR",
-         "displayAmount": "29,82 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 68.82,
-          "currency": "EUR",
-          "displayAmount": "68,82 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 24.09,
-          "currency": "EUR",
-          "displayAmount": "24,09 €"
-         },
-         "percentage": 35
+         "percentage": 31
         }
        },
        "violatesMAP": false
@@ -514,311 +305,31 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 44.73,
+         "amount": 12.34,
          "currency": "EUR",
-         "displayAmount": "44,73 €"
+         "displayAmount": "12,34 €"
         },
         "pricePerUnit": {
-         "amount": 29.82,
+         "amount": 26.71,
          "currency": "EUR",
-         "displayAmount": "29,82 € / l"
+         "displayAmount": "26,71 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 68.82,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "68,82 €"
+          "displayAmount": "19,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 24.09,
+          "amount": 7.65,
           "currency": "EUR",
-          "displayAmount": "24,09 €"
+          "displayAmount": "7,65 €"
          },
-         "percentage": 35
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B000JLM4XG",
-    "detailPageURL": "https://www.amazon.de/dp/B000JLM4XG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31-KuohmC6L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Manfrotto",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Manfrotto",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Manfrotto 035 Superclamp Universal Befestigungs-Mechanismus (Aluminium) | Professionelles Foto-Videozubehör, flüssige Verstellung, starker Halt auf flachen und gebogenen Oberflächen, 15 kg Tragkraft",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 18.99,
-         "currency": "EUR",
-         "displayAmount": "18,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 42.99,
-          "currency": "EUR",
-          "displayAmount": "42,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 24.0,
-          "currency": "EUR",
-          "displayAmount": "24,00 €"
-         },
-         "percentage": 56
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07PFJKF61",
-    "detailPageURL": "https://www.amazon.de/dp/B07PFJKF61?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41PZeJ+jwXL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "ELIAS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "ELIAS",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "ELIAS Schimmel Dry – Das Original: Anti-Schimmel Heizung für Innenwände, Infrarot-Heizmodul 50 W zur Wandtrocknung, ohne Chemie, ohne Bohren, TÜV-zertifiziert, gefertigt in Österreich",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 74.9,
-         "currency": "EUR",
-         "displayAmount": "74,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 98.55,
-          "currency": "EUR",
-          "displayAmount": "98,55 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 23.65,
-          "currency": "EUR",
-          "displayAmount": "23,65 €"
-         },
-         "percentage": 24
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 74.9,
-         "currency": "EUR",
-         "displayAmount": "74,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 98.55,
-          "currency": "EUR",
-          "displayAmount": "98,55 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 23.65,
-          "currency": "EUR",
-          "displayAmount": "23,65 €"
-         },
-         "percentage": 24
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B00TFIO10S",
-    "detailPageURL": "https://www.amazon.de/dp/B00TFIO10S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 332,
-       "url": "https://m.media-amazon.com/images/I/41Qer7wyqmL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Kaps",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Kaps",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Fersenkeile für Schuhe, Fersenerhöhung, 5 mm, Größe S - Kaps Topmed | Selbstklebende Einlagen für Damen und Herren, Oberseite aus Schafleder, formstabiler Kern, Paar links/rechts, für Stiefel",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.64,
-         "currency": "EUR",
-         "displayAmount": "7,64 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 15.99,
-          "currency": "EUR",
-          "displayAmount": "15,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.35,
-          "currency": "EUR",
-          "displayAmount": "8,35 €"
-         },
-         "percentage": 52
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 7.26,
-         "currency": "EUR",
-         "displayAmount": "7,26 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 15.99,
-          "currency": "EUR",
-          "displayAmount": "15,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.73,
-          "currency": "EUR",
-          "displayAmount": "8,73 €"
-         },
-         "percentage": 55
+         "percentage": 38
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
