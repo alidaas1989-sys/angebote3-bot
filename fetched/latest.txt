@@ -3,93 +3,19 @@ HTTP 200
  "errors": [
   {
    "code": "ItemNotAccessible",
-   "message": "The ItemId B00VTLIYZC is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0CSFZ7DBN is not accessible through the Product Advertising API."
+   "message": "The ItemId B0H6XL2R3D is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B076Y897GV",
-    "detailPageURL": "https://www.amazon.de/dp/B076Y897GV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BB3BNMFL",
+    "detailPageURL": "https://www.amazon.de/dp/B0BB3BNMFL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41yPmF+qmGL._SL500_.jpg",
-       "width": 450
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "KEFITEVD",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "FEIXUN",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "KEFITEVD Herren Fliegerjacke Winter Cargo Jacke Gefüttert Warm Windjacke | Winter Cargo,Fliegerjacke,Gefütterte Warme Parka mit Abtrennbarer Kapuze,winddichte Atmungsaktive Fleece,Dunkeloliv M",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 49.99,
-         "currency": "EUR",
-         "displayAmount": "49,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 85.98,
-          "currency": "EUR",
-          "displayAmount": "85,98 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 35.99,
-          "currency": "EUR",
-          "displayAmount": "35,99 €"
-         },
-         "percentage": 42
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09RLS7J1B",
-    "detailPageURL": "https://www.amazon.de/dp/B09RLS7J1B?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41slGYc+8vL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/316XChRJm7L._SL500_.jpg",
        "width": 500
       }
      }
@@ -97,18 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Paladone",
+       "displayValue": "ion8",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Paladone Products Ltd",
+       "displayValue": "Ion8",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Paladone Xbox Controller Wecker - Offiziell Lizenziertes Microsoft Digital-Schwarz-Uhrwerk mit Datum, Geschenkaccessoire für Gamer, Schlafzimmerdeko",
+      "displayValue": "ion8 Kindertrinkflasche, Auslaufsicher, 350ml (12oz), Marienkäfer | Spülmaschinengeeignet, Leicht zu Öffnen, Sicherer Verschluss, Tragegriff, Hygienischer Klappdeckel, Leicht zu Reinigen",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -120,31 +46,31 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Endet in ",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-07T08:00:00Z"
+        "startTime": "2026-12-10T09:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 17.47,
+         "amount": 10.1,
          "currency": "EUR",
-         "displayAmount": "17,47 €"
+         "displayAmount": "10,10 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 24.99,
+          "amount": 14.99,
           "currency": "EUR",
-          "displayAmount": "24,99 €"
+          "displayAmount": "14,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.52,
+          "amount": 4.89,
           "currency": "EUR",
-          "displayAmount": "7,52 €"
+          "displayAmount": "4,89 €"
          },
-         "percentage": 30
+         "percentage": 33
         }
        },
        "violatesMAP": false
@@ -153,32 +79,102 @@ HTTP 200
     }
    },
    {
-    "asin": "B09JCBXFGZ",
-    "detailPageURL": "https://www.amazon.de/dp/B09JCBXFGZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CZ788Y8M",
+    "detailPageURL": "https://www.amazon.de/dp/B0CZ788Y8M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41WjqWr7RTL._SL500_.jpg",
-       "width": 385
+       "url": "https://m.media-amazon.com/images/I/41JI+bOQV9L._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "MAGCOMSEN",
+       "displayValue": "Palado",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "MAGCOMSEN",
+       "displayValue": "Palado",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "MAGCOMSEN Softshelljacke für Damen Arbeitsjacke Winter Skijacke Gefüttert | Laufjacke Sport,Outdoor-Sportjacke,Wärme Funktionsjacke,Gefütterte Fleecejacke,Softshelljacke mit Kapuze,Dunkelviolett",
+      "displayValue": "Palado Damen Sandaletten Cinv - modische Pantoletten - elegante Sommerschuhe - bequeme Sandalen mit verstellbaren Riemen Pink UK7 - EU40",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.99,
+          "currency": "EUR",
+          "displayAmount": "69,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 50.0,
+          "currency": "EUR",
+          "displayAmount": "50,00 €"
+         },
+         "percentage": 71
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08CY95F37",
+    "detailPageURL": "https://www.amazon.de/dp/B08CY95F37?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/419eze4KTCL._SL500_.jpg",
+       "width": 377
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Brandit",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Brandit",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Brandit Marine Pullover Troyer, Farbe: anthrazit, Größe: XXL 56",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -190,31 +186,31 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-23T22:59:59Z",
-        "startTime": "2026-12-09T23:00:00Z"
+        "startTime": "2026-12-16T14:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 59.98,
+         "amount": 16.76,
          "currency": "EUR",
-         "displayAmount": "59,98 €"
+         "displayAmount": "16,76 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 79.98,
+          "amount": 39.9,
           "currency": "EUR",
-          "displayAmount": "79,98 €"
+          "displayAmount": "39,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 20.0,
+          "amount": 23.14,
           "currency": "EUR",
-          "displayAmount": "20,00 €"
+          "displayAmount": "23,14 €"
          },
-         "percentage": 25
+         "percentage": 58
         }
        },
        "violatesMAP": false
@@ -223,32 +219,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0883L9SF5",
-    "detailPageURL": "https://www.amazon.de/dp/B0883L9SF5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B091Q3F2Z4",
+    "detailPageURL": "https://www.amazon.de/dp/B091Q3F2Z4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/413oHRM3OOL._SL500_.jpg",
-       "width": 412
+       "url": "https://m.media-amazon.com/images/I/51iaPwu6bEL._SL500_.jpg",
+       "width": 400
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Büchel",
+       "displayValue": "NORDMUT",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Büchel",
+       "displayValue": "Nordmut GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Büchel Fahrradtasche für Gepäckträger I 25.4 L - 100% Wasserdicht I mit Tragegriff und Schultergurt I fahrradtasche gepäckträger, gepäckträgertasche, Fahrrad Taschen hinten",
+      "displayValue": "NORDMUT® Wanderstöcke Teleskop aus stabilen Aluminium oder Carbon - Leichte Nordic Walking Stöcke Damen und Herren - Komfortable Korkgriffe mit Eva-Schaum Verlängerung Aluminium/Wanderstöcke",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -260,29 +256,217 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Endet in ",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-15T23:00:00Z"
+        "startTime": "2026-12-07T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.79,
+         "amount": 31.77,
          "currency": "EUR",
-         "displayAmount": "19,79 €"
+         "displayAmount": "31,77 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 34.99,
+          "amount": 44.9,
           "currency": "EUR",
-          "displayAmount": "34,99 €"
+          "displayAmount": "44,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.13,
+          "currency": "EUR",
+          "displayAmount": "13,13 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07JW26ZPV",
+    "detailPageURL": "https://www.amazon.de/dp/B07JW26ZPV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31F1fsohtjL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Lee",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Lee",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LEE - Jeans Herren - Regular Straight Fit - Extreme Motion - Schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-20T22:59:59Z",
+        "percentClaimed": 17,
+        "startTime": "2026-12-09T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 35.71,
+         "currency": "EUR",
+         "displayAmount": "35,71 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 75.0,
+          "currency": "EUR",
+          "displayAmount": "75,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 15.2,
+          "amount": 39.29,
           "currency": "EUR",
-          "displayAmount": "15,20 €"
+          "displayAmount": "39,29 €"
+         },
+         "percentage": 52
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07QC4GHXR",
+    "detailPageURL": "https://www.amazon.de/dp/B07QC4GHXR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41dW0o7WQnL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Amazon Essentials",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Amazon Essentials",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Amazon Essentials Damen Leichter Rollkragenpullover mit Zopfmuster aus Baumwolle, Rot, S",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.43,
+         "currency": "EUR",
+         "displayAmount": "11,43 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0B12XKVVR",
+    "detailPageURL": "https://www.amazon.de/dp/B0B12XKVVR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31F3eo2hgFL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ROSS CAMP",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Turkuaz",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ROSS CAMP Jogginghose Herren Baumwolle Sporthose, Grau, L | Bequeme Trainingshose für Männer – vielseitige Sweathose für Sport, Fitness und Freizeit",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-01T22:59:59Z",
+        "startTime": "2026-12-18T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.68,
+         "currency": "EUR",
+         "displayAmount": "9,68 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.98,
+          "currency": "EUR",
+          "displayAmount": "16,98 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.3,
+          "currency": "EUR",
+          "displayAmount": "7,30 €"
          },
          "percentage": 43
         }
@@ -293,32 +477,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B07JVSJ9F4",
-    "detailPageURL": "https://www.amazon.de/dp/B07JVSJ9F4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07SLVDYF1",
+    "detailPageURL": "https://www.amazon.de/dp/B07SLVDYF1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31re1XtJlaL._SL500_.jpg",
-       "width": 409
+       "url": "https://m.media-amazon.com/images/I/31Q0k86lM6L._SL500_.jpg",
+       "width": 385
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Vlazom",
+       "displayValue": "Playshoes",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Vlazom",
+       "displayValue": "Playshoes",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Vlazom Damen Bademantel Flanell Weiche Winter Bademantel Saunamantel Morgenmantel Lange Ärmel Hausmantel für Damen（L，Hellgrau）",
+      "displayValue": "Playshoes Unisex Kinder Fleece-Bademantel Morgenmantel, marine, 134/140",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -330,255 +514,72 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Endet in ",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "percentClaimed": 37,
+        "startTime": "2026-12-09T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 23.99,
+         "amount": 13.04,
          "currency": "EUR",
-         "displayAmount": "23,99 €"
+         "displayAmount": "13,04 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.99,
+          "amount": 22.99,
           "currency": "EUR",
-          "displayAmount": "39,99 €"
+          "displayAmount": "22,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
-         "money": {
-          "amount": 16.0,
-          "currency": "EUR",
-          "displayAmount": "16,00 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09QM62V5K",
-    "detailPageURL": "https://www.amazon.de/dp/B09QM62V5K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41HdtL6sLkL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "VASAGLE",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "VASAGLE",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "VASAGLE Wäschekorb 3 Fächer, mit Ablage, 120 L | Wäschesystem, 92,5 x 33 x 72 cm, Abnehmbar, Tragbar, Tintenschwarz und Vintagebraun, BRENTA Kollektion BLH301B01",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 39.99,
-         "currency": "EUR",
-         "displayAmount": "39,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.99,
-          "currency": "EUR",
-          "displayAmount": "49,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BN48F6LP",
-    "detailPageURL": "https://www.amazon.de/dp/B0BN48F6LP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 480,
-       "url": "https://m.media-amazon.com/images/I/61FF8YuOckL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "HELDENWERK",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "HELDENWERK",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "HELDENWERK® Erste Hilfe Set Auto Norm 2026 DIN 13164:2022 StVZO konform | Verbandskasten Auto europaweit nutzbar, Nach neuster Verordnung, kompakt & griffbereit, Wasserabweisend, Steril verpackt",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-13T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.9,
-         "currency": "EUR",
-         "displayAmount": "9,90 €"
-        },
-        "pricePerUnit": {
-         "amount": 9.9,
-         "currency": "EUR",
-         "displayAmount": "9,90 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 16.97,
-          "currency": "EUR",
-          "displayAmount": "16,97 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.07,
-          "currency": "EUR",
-          "displayAmount": "7,07 €"
-         },
-         "percentage": 42
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08Q8NQMRM",
-    "detailPageURL": "https://www.amazon.de/dp/B08Q8NQMRM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Wn4jc2iRL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bitterliebe",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "BitterPower GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "BitterLiebe® Bitterstoffe Tropfen in praktischer Reisegröße 20ml I Bittertropfen aus Die Höhle der Löwen I Hildegard von Bingen, Bitterkräuter",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 5.47,
-         "currency": "EUR",
-         "displayAmount": "5,47 €"
-        },
-        "pricePerUnit": {
-         "amount": 136.75,
-         "currency": "EUR",
-         "displayAmount": "136,75 € / l"
-        },
-        "savingBasis": {
          "money": {
           "amount": 9.95,
           "currency": "EUR",
           "displayAmount": "9,95 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.48,
-          "currency": "EUR",
-          "displayAmount": "4,48 €"
-         },
-         "percentage": 45
+         "percentage": 43
         }
        },
        "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FWJCTBJM",
+    "detailPageURL": "https://www.amazon.de/dp/B0FWJCTBJM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41iF6Crz2lL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cuptacc",
+       "label": "Brand",
+       "locale": "de_DE"
       },
+      "manufacturer": {
+       "displayValue": "Cuptacc",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cuptacc Langarmshirt Damen Elegante High Neck Pullover Slim Fit Schwarz M | High Neck,Eng,Rippung,Einfarbige,Komfort,Lässig,Warm Halten,Elegante,Stretch,Herbst",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
       {
        "dealDetails": {
         "accessType": "ALL",
@@ -586,37 +587,31 @@ HTTP 200
         "endTime": "2026-12-20T22:59:59Z",
         "startTime": "2026-12-06T23:00:00Z"
        },
-       "isBuyBoxWinner": false,
+       "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 5.2,
+         "amount": 10.99,
          "currency": "EUR",
-         "displayAmount": "5,20 €"
-        },
-        "pricePerUnit": {
-         "amount": 130.0,
-         "currency": "EUR",
-         "displayAmount": "130,00 € / l"
+         "displayAmount": "10,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 9.95,
+          "amount": 21.99,
           "currency": "EUR",
-          "displayAmount": "9,95 €"
+          "displayAmount": "21,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 4.75,
+          "amount": 11.0,
           "currency": "EUR",
-          "displayAmount": "4,75 €"
+          "displayAmount": "11,00 €"
          },
-         "percentage": 48
+         "percentage": 50
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
