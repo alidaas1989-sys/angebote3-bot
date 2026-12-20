@@ -3,119 +3,42 @@ HTTP 200
  "errors": [
   {
    "code": "ItemNotAccessible",
-   "message": "The ItemId B0H4HBPMPR is not accessible through the Product Advertising API."
+   "message": "The ItemId B00VTLIYZC is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0CSFZ7DBN is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0HGGBY37K",
-    "detailPageURL": "https://www.amazon.de/dp/B0HGGBY37K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B076Y897GV",
+    "detailPageURL": "https://www.amazon.de/dp/B076Y897GV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/416jGyLOI4L._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41yPmF+qmGL._SL500_.jpg",
+       "width": 450
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Xiaomi",
+       "displayValue": "KEFITEVD",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Xiaomi",
+       "displayValue": "FEIXUN",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Xiaomi POCO C95 Pro, Smartphone 6+128 GB, Blau, 7500mAh, 45W Schnellladen | Immersives 6,9\" Display mit 120 Hz, Leistungsstarker Helio G91-Ultra Prozessor, 50 MP KI-Dual-Kamerasystem, HyperOS 3",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 174.9,
-         "currency": "EUR",
-         "displayAmount": "174,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 279.9,
-          "currency": "EUR",
-          "displayAmount": "279,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 105.0,
-          "currency": "EUR",
-          "displayAmount": "105,00 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 169.65,
-         "currency": "EUR",
-         "displayAmount": "169,65 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FWCFNQ8M",
-    "detailPageURL": "https://www.amazon.de/dp/B0FWCFNQ8M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51f4pptTGQL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PureCozy",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "PureCozy",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "PureCozy Vintage Teppich Wohnzimmer 120x170cm Taupe Waschbar Groß Teppiche | Retro Teppich,Waschbar,rutschfest,Weich Kurzflor,für Schlafzimmer,Esszimmer,Büro Rug",
+      "displayValue": "KEFITEVD Herren Fliegerjacke Winter Cargo Jacke Gefüttert Warm Windjacke | Winter Cargo,Fliegerjacke,Gefütterte Warme Parka mit Abtrennbarer Kapuze,winddichte Atmungsaktive Fleece,Dunkeloliv M",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -132,14 +55,359 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 31.98,
+         "amount": 49.99,
          "currency": "EUR",
-         "displayAmount": "31,98 €"
+         "displayAmount": "49,99 €"
         },
-        "pricePerUnit": {
-         "amount": 15.66,
+        "savingBasis": {
+         "money": {
+          "amount": 85.98,
+          "currency": "EUR",
+          "displayAmount": "85,98 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 35.99,
+          "currency": "EUR",
+          "displayAmount": "35,99 €"
+         },
+         "percentage": 42
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09RLS7J1B",
+    "detailPageURL": "https://www.amazon.de/dp/B09RLS7J1B?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41slGYc+8vL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Paladone",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Paladone Products Ltd",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Paladone Xbox Controller Wecker - Offiziell Lizenziertes Microsoft Digital-Schwarz-Uhrwerk mit Datum, Geschenkaccessoire für Gamer, Schlafzimmerdeko",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-07T08:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.47,
          "currency": "EUR",
-         "displayAmount": "15,66 € / Quadratmeter"
+         "displayAmount": "17,47 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.99,
+          "currency": "EUR",
+          "displayAmount": "24,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.52,
+          "currency": "EUR",
+          "displayAmount": "7,52 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09JCBXFGZ",
+    "detailPageURL": "https://www.amazon.de/dp/B09JCBXFGZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41WjqWr7RTL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MAGCOMSEN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "MAGCOMSEN",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MAGCOMSEN Softshelljacke für Damen Arbeitsjacke Winter Skijacke Gefüttert | Laufjacke Sport,Outdoor-Sportjacke,Wärme Funktionsjacke,Gefütterte Fleecejacke,Softshelljacke mit Kapuze,Dunkelviolett",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-09T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.98,
+         "currency": "EUR",
+         "displayAmount": "59,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.98,
+          "currency": "EUR",
+          "displayAmount": "79,98 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0883L9SF5",
+    "detailPageURL": "https://www.amazon.de/dp/B0883L9SF5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/413oHRM3OOL._SL500_.jpg",
+       "width": 412
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Büchel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Büchel",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Büchel Fahrradtasche für Gepäckträger I 25.4 L - 100% Wasserdicht I mit Tragegriff und Schultergurt I fahrradtasche gepäckträger, gepäckträgertasche, Fahrrad Taschen hinten",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.79,
+         "currency": "EUR",
+         "displayAmount": "19,79 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.99,
+          "currency": "EUR",
+          "displayAmount": "34,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.2,
+          "currency": "EUR",
+          "displayAmount": "15,20 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07JVSJ9F4",
+    "detailPageURL": "https://www.amazon.de/dp/B07JVSJ9F4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31re1XtJlaL._SL500_.jpg",
+       "width": 409
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Vlazom",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Vlazom",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vlazom Damen Bademantel Flanell Weiche Winter Bademantel Saunamantel Morgenmantel Lange Ärmel Hausmantel für Damen（L，Hellgrau）",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 23.99,
+         "currency": "EUR",
+         "displayAmount": "23,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.99,
+          "currency": "EUR",
+          "displayAmount": "39,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.0,
+          "currency": "EUR",
+          "displayAmount": "16,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09QM62V5K",
+    "detailPageURL": "https://www.amazon.de/dp/B09QM62V5K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41HdtL6sLkL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "VASAGLE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "VASAGLE",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "VASAGLE Wäschekorb 3 Fächer, mit Ablage, 120 L | Wäschesystem, 92,5 x 33 x 72 cm, Abnehmbar, Tragbar, Tintenschwarz und Vintagebraun, BRENTA Kollektion BLH301B01",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 39.99,
+         "currency": "EUR",
+         "displayAmount": "39,99 €"
         },
         "savingBasis": {
          "money": {
@@ -152,11 +420,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 18.01,
+          "amount": 10.0,
           "currency": "EUR",
-          "displayAmount": "18,01 €"
+          "displayAmount": "10,00 €"
          },
-         "percentage": 36
+         "percentage": 20
         }
        },
        "violatesMAP": false
@@ -165,13 +433,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0G5N98LBK",
-    "detailPageURL": "https://www.amazon.de/dp/B0G5N98LBK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BN48F6LP",
+    "detailPageURL": "https://www.amazon.de/dp/B0BN48F6LP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31NTytGijOL._SL500_.jpg",
+       "height": 480,
+       "url": "https://m.media-amazon.com/images/I/61FF8YuOckL._SL500_.jpg",
        "width": 500
       }
      }
@@ -179,82 +447,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Xiaomi",
+       "displayValue": "HELDENWERK",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Xiaomi",
+       "displayValue": "HELDENWERK",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Xiaomi Redmi Buds 8 Pro, In-Ear Kopfhörer, ANC, Schwarz | 55dB ANC, Dreifach-Treiber, Hi-Res HiFi, Dolby Audio, 33h+, BT 5.4, IP54",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 59.99,
-         "currency": "EUR",
-         "displayAmount": "59,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 75.99,
-          "currency": "EUR",
-          "displayAmount": "75,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 16.0,
-          "currency": "EUR",
-          "displayAmount": "16,00 €"
-         },
-         "percentage": 21
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H713VV82",
-    "detailPageURL": "https://www.amazon.de/dp/B0H713VV82?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41fSl0H8SsL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Xiaomi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Xiaomi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Xiaomi REDMI 17 5G, Smartphone 4+128 GB, Orange, 7500mAh Akku, 45W Laden | Snapdragon® 4 Gen 5 mit 5G, Langlebiges Corning® Gorilla® Glass 7i, Immersives 6,9\"-Display, 50-MP-KI-Dual-Kamerasystem",
+      "displayValue": "HELDENWERK® Erste Hilfe Set Auto Norm 2026 DIN 13164:2022 StVZO konform | Verbandskasten Auto europaweit nutzbar, Nach neuster Verordnung, kompakt & griffbereit, Wasserabweisend, Steril verpackt",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -264,197 +468,155 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Befristetes Angebot",
+        "badge": "Endet in ",
         "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "startTime": "2026-12-13T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 189.9,
+         "amount": 9.9,
          "currency": "EUR",
-         "displayAmount": "189,90 €"
+         "displayAmount": "9,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 9.9,
+         "currency": "EUR",
+         "displayAmount": "9,90 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 259.9,
+          "amount": 16.97,
           "currency": "EUR",
-          "displayAmount": "259,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 70.0,
-          "currency": "EUR",
-          "displayAmount": "70,00 €"
-         },
-         "percentage": 27
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 178.51,
-         "currency": "EUR",
-         "displayAmount": "178,51 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GDGFH2L8",
-    "detailPageURL": "https://www.amazon.de/dp/B0GDGFH2L8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41VGDAitaLL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Xiaomi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Xiaomi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Xiaomi H50 Pro Saugroboter mit Wischfunktion, 15.000 Pa, ausfahrbarer Arm | Anti-Tangle-System, Selbstreinigung, Heißlufttrocknung, 10mm Wischpad-Anhebung, Weitwinkel-Hindernisvermeidung",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 336.84,
-         "currency": "EUR",
-         "displayAmount": "336,84 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 499.0,
-          "currency": "EUR",
-          "displayAmount": "499,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 162.16,
-          "currency": "EUR",
-          "displayAmount": "162,16 €"
-         },
-         "percentage": 32
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GHM34LVQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0GHM34LVQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/319sgrMzLAL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Xiaomi",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Xiaomi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Xiaomi H50 Saugroboter mit Wischfunktion, 10.000 Pa, Wischpad-Anhebung | Anti-Tangle-System, automatische Staubentleerung, Wischpad-Reinigung, Lufttrocknung, selbstreinigendes Waschbrett",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 242.99,
-         "currency": "EUR",
-         "displayAmount": "242,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 286.0,
-          "currency": "EUR",
-          "displayAmount": "286,00 €"
+          "displayAmount": "16,97 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 43.01,
+          "amount": 7.07,
           "currency": "EUR",
-          "displayAmount": "43,01 €"
+          "displayAmount": "7,07 €"
          },
-         "percentage": 15
+         "percentage": 42
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08Q8NQMRM",
+    "detailPageURL": "https://www.amazon.de/dp/B08Q8NQMRM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Wn4jc2iRL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bitterliebe",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BitterPower GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BitterLiebe® Bitterstoffe Tropfen in praktischer Reisegröße 20ml I Bittertropfen aus Die Höhle der Löwen I Hildegard von Bingen, Bitterkräuter",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 5.47,
+         "currency": "EUR",
+         "displayAmount": "5,47 €"
+        },
+        "pricePerUnit": {
+         "amount": 136.75,
+         "currency": "EUR",
+         "displayAmount": "136,75 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 9.95,
+          "currency": "EUR",
+          "displayAmount": "9,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.48,
+          "currency": "EUR",
+          "displayAmount": "4,48 €"
+         },
+         "percentage": 45
         }
        },
        "violatesMAP": false
       },
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-20T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 235.7,
+         "amount": 5.2,
          "currency": "EUR",
-         "displayAmount": "235,70 €"
+         "displayAmount": "5,20 €"
+        },
+        "pricePerUnit": {
+         "amount": 130.0,
+         "currency": "EUR",
+         "displayAmount": "130,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 9.95,
+          "currency": "EUR",
+          "displayAmount": "9,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.75,
+          "currency": "EUR",
+          "displayAmount": "4,75 €"
+         },
+         "percentage": 48
         }
        },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
