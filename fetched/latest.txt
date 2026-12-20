@@ -3,32 +3,101 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B07K1V1H3T",
-    "detailPageURL": "https://www.amazon.de/dp/B07K1V1H3T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H6X2CKDK",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6X2CKDK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41u9HKW-yxL._SL500_.jpg",
-       "width": 400
+       "url": "https://m.media-amazon.com/images/I/31rQW-wUioL._SL500_.jpg",
+       "width": 375
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "maamgic",
+       "displayValue": "FEOEOR",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Maamgic",
+       "displayValue": "FEOEOR",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "maamgic Schal Damen Zweifarbig Baumwolle Herbst Winter Stola Geschenk | Weiche Baumwollmischung, warm, zweifarbig, Herbst Winter, vielseitig als Schal oder Stola, Geschenkidee",
+      "displayValue": "FEOEOR 5er Pack Mädchen Leggings Baumwolle Weich Atmungsaktiv für Kinder | 95% Baumwolle,4-5 Jahre, Weich Atmungsaktiv Dehnbar, Elastische Lange Sport Yoga Hosen,Multi Pack,Farbenfroh，Waschfest",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.99,
+         "currency": "EUR",
+         "displayAmount": "8,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.8,
+         "currency": "EUR",
+         "displayAmount": "1,80 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.99,
+          "currency": "EUR",
+          "displayAmount": "16,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.0,
+          "currency": "EUR",
+          "displayAmount": "8,00 €"
+         },
+         "percentage": 47
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GLGXL2FZ",
+    "detailPageURL": "https://www.amazon.de/dp/B0GLGXL2FZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41YSFmmheoL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JONR",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "JONR",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JONR 20000 Pa X9 PRO Roller Wischwalze Saugroboter mit Wischfunktion, Kontinuierlicher Frischwasser-Selbstreinigung, Moppwäsche mit 40-75℃ Heißem Wasser, KI-Hindernisvermeidung.",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,32 +108,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
+        "endTime": "2027-01-01T22:59:59Z",
+        "startTime": "2026-12-18T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 6.99,
+         "amount": 499.99,
          "currency": "EUR",
-         "displayAmount": "6,99 €"
+         "displayAmount": "499,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 18.99,
+          "amount": 629.99,
           "currency": "EUR",
-          "displayAmount": "18,99 €"
+          "displayAmount": "629,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 12.0,
+          "amount": 130.0,
           "currency": "EUR",
-          "displayAmount": "12,00 €"
+          "displayAmount": "130,00 €"
          },
-         "percentage": 63
+         "percentage": 21
         }
        },
        "violatesMAP": false
@@ -73,32 +142,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0BGHNH9F2",
-    "detailPageURL": "https://www.amazon.de/dp/B0BGHNH9F2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F7JPJJ3T",
+    "detailPageURL": "https://www.amazon.de/dp/B0F7JPJJ3T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Fe-A7O05L._SL500_.jpg",
-       "width": 302
+       "url": "https://m.media-amazon.com/images/I/51u-i0wZvUL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Vlazom",
+       "displayValue": "EDELHAUS",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Vlazom",
+       "displayValue": "EDELHAUS",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Vlazom Damen Schlafanzug Flanell Hausanzug Winter Pyjama Set Lang Zweiteiliger Schlafanzug（M,Dunkelgrau mit Kapuze）",
+      "displayValue": "EDELHAUS Ölsprüher Glas & Edelstahl, nachfüllbare Sprühflasche für Speiseöl | 2 × 100 ml – Ölspray zum Kochen für Airfryer, Ölzerstäuber für Heißluftfritteuse mit 20 Etiketten, Trichter und Silikonpinsel",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -115,26 +184,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 18.8,
+         "amount": 15.95,
          "currency": "EUR",
-         "displayAmount": "18,80 €"
+         "displayAmount": "15,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 7.98,
+         "currency": "EUR",
+         "displayAmount": "7,98 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 32.99,
+          "amount": 24.95,
           "currency": "EUR",
-          "displayAmount": "32,99 €"
+          "displayAmount": "24,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 14.19,
+          "amount": 9.0,
           "currency": "EUR",
-          "displayAmount": "14,19 €"
+          "displayAmount": "9,00 €"
          },
-         "percentage": 43
+         "percentage": 36
         }
        },
        "violatesMAP": false
@@ -143,32 +217,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FLQ9HJXG",
-    "detailPageURL": "https://www.amazon.de/dp/B0FLQ9HJXG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CZY23DYB",
+    "detailPageURL": "https://www.amazon.de/dp/B0CZY23DYB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41I41owUfUL._SL500_.jpg",
-       "width": 341
+       "url": "https://m.media-amazon.com/images/I/41d-kzAYLTL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "SFreeBo",
+       "displayValue": "Ninja",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Lushan Rainrui garment factory",
+       "displayValue": "Ninja",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "SFreeBo Baby Winter Overall mit Kapuze Zwei-Wege Reißverschluss Schneeanzug | Doppelreißverschluss Fleecefutter Winterkleidung mit Fleecekapuze Casual Baby Jungen Mädchen Winter Strampler 6-12 Monate Rot",
+      "displayValue": "Ninja Double Stack XL Heißluftfritteuse, 9,5 L, 6-in-1, Schwarz/Kupfer | 2 vertikale Schubladen, 4 Kochstufen, 2 Einschübe, platzsparendes Design, 8 Portionen, Zange - SL400EUCP",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -178,33 +252,44 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:59:59Z",
-        "startTime": "2026-12-13T23:00:00Z"
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.99,
+         "amount": 169.99,
          "currency": "EUR",
-         "displayAmount": "19,99 €"
+         "displayAmount": "169,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 35.99,
+          "amount": 269.99,
           "currency": "EUR",
-          "displayAmount": "35,99 €"
+          "displayAmount": "269,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 16.0,
+          "amount": 100.0,
           "currency": "EUR",
-          "displayAmount": "16,00 €"
+          "displayAmount": "100,00 €"
          },
-         "percentage": 44
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 152.75,
+         "currency": "EUR",
+         "displayAmount": "152,75 €"
         }
        },
        "violatesMAP": false
@@ -213,13 +298,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FJXCW9N2",
-    "detailPageURL": "https://www.amazon.de/dp/B0FJXCW9N2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CRVX13YN",
+    "detailPageURL": "https://www.amazon.de/dp/B0CRVX13YN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41K+kz8gkrL._SL500_.jpg",
+       "height": 475,
+       "url": "https://m.media-amazon.com/images/I/41NW+yBJ3wL._SL500_.jpg",
        "width": 500
       }
      }
@@ -227,82 +312,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "TACVASEN",
+       "displayValue": "AEG",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "TACVASEN-EU",
+       "displayValue": "AEG",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "TACVASEN Herren Pilotenjacke Freizeit Arbeitsjacke Frühling Dünne Jacket | Blouson Jacke Herren, Wasserabweisend, Winter, Herbst, Warme, College Jacket mit Zip Taschen, Stehkragen,Thermo Schwarz L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 29.99,
-         "currency": "EUR",
-         "displayAmount": "29,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 54.99,
-          "currency": "EUR",
-          "displayAmount": "54,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 25.0,
-          "currency": "EUR",
-          "displayAmount": "25,00 €"
-         },
-         "percentage": 45
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H6KDLNJZ",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6KDLNJZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31qPPGZvBJL._SL500_.jpg",
-       "width": 313
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "AUSELILY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "AUSELILY",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "AUSELILY Kleid Langarm Damen Herbstkleid Winterkleider Elegant Lässiges | Leichtes Elegantes Empire Taille Pulloverkleid für Herbst und Winter, Rollkragen, Maxikleid mit 2 Taschen",
+      "displayValue": "AEG 7000 Heissluftfritteuse AAF7B / Fassungsvermögen: 6,8 l AAF7B Black",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -319,370 +340,37 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 16.99,
+         "amount": 89.95,
          "currency": "EUR",
-         "displayAmount": "16,99 €"
+         "displayAmount": "89,95 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 32.99,
+          "amount": 199.95,
           "currency": "EUR",
-          "displayAmount": "32,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 16.0,
-          "currency": "EUR",
-          "displayAmount": "16,00 €"
-         },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0978C5PZR",
-    "detailPageURL": "https://www.amazon.de/dp/B0978C5PZR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31rxfMtEFKL._SL500_.jpg",
-       "width": 333
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Catalonia Classy",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Catalonia Classy",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Catalonia Classy Lange Weiche Kapuzendecke, Kuschelige Geschenke für Sie, Fleece Warme Tragedecke, Übergroße Kapuze für Erwachsene Männer Frauen, Rosa",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 15.99,
-         "currency": "EUR",
-         "displayAmount": "15,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 20.99,
-          "currency": "EUR",
-          "displayAmount": "20,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.0,
-          "currency": "EUR",
-          "displayAmount": "5,00 €"
-         },
-         "percentage": 24
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H5PM4WDF",
-    "detailPageURL": "https://www.amazon.de/dp/B0H5PM4WDF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41m1xAQfL3L._SL500_.jpg",
-       "width": 386
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JMIERR",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "JMIERR",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JMIERR Herren Lederjacke 2026 Casual Zip Leder Jacke Loose Fit Braun,L | Kunstleder, Metall Reißverschluss, abgefallene Schulter, Seitentaschen, Knopf Manschetten",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.99,
-         "currency": "EUR",
-         "displayAmount": "19,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.99,
-          "currency": "EUR",
-          "displayAmount": "49,99 €"
+          "displayAmount": "199,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 30.0,
+          "amount": 110.0,
           "currency": "EUR",
-          "displayAmount": "30,00 €"
+          "displayAmount": "110,00 €"
          },
-         "percentage": 60
+         "percentage": 55
         }
        },
        "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0B4NS7H8F",
-    "detailPageURL": "https://www.amazon.de/dp/B0B4NS7H8F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51LUn4ZIRmL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Disney",
-       "label": "Brand",
-       "locale": "de_DE"
       },
-      "manufacturer": {
-       "displayValue": "Cerda",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Disney Stitch Mädchen Winter Accessoires, Kinder Mütze, Handschuhe, Schal - Wähle aus Sets, Geschenke für Kinder (Blau Stitch 3-Teilig)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-20T22:45:00Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
+       "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 15.99,
+         "amount": 84.0,
          "currency": "EUR",
-         "displayAmount": "15,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 27.99,
-          "currency": "EUR",
-          "displayAmount": "27,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.0,
-          "currency": "EUR",
-          "displayAmount": "12,00 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CF5T788Z",
-    "detailPageURL": "https://www.amazon.de/dp/B0CF5T788Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51tN0DEDg2L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "INSISMY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "INSISMY",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "INSISMY Schal Mütze Handschuhe Set Damen Wintermützen mit Pompon, 3 Stück | Beanie Mütze Damen mit Bommel und Fleecefutter, Touchscreen Handschuhe für Smartphones, Strick Schal mit Schneeflockenmuster",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.99,
-         "currency": "EUR",
-         "displayAmount": "19,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 33.99,
-          "currency": "EUR",
-          "displayAmount": "33,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.0,
-          "currency": "EUR",
-          "displayAmount": "14,00 €"
-         },
-         "percentage": 41
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B099Y429B7",
-    "detailPageURL": "https://www.amazon.de/dp/B099Y429B7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31F6K4gZEIL._SL500_.jpg",
-       "width": 376
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "TOM TAILOR Denim",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "TOM TAILOR GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "TOM TAILOR Denim Herren T-Shirt mit Logo-Print aus Bio-Baumwolle 10668 - Sky Captain Blue XL",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-16T08:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 5.95,
-         "currency": "EUR",
-         "displayAmount": "5,95 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 12.99,
-          "currency": "EUR",
-          "displayAmount": "12,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.04,
-          "currency": "EUR",
-          "displayAmount": "7,04 €"
-         },
-         "percentage": 54
+         "displayAmount": "84,00 €"
         }
        },
        "violatesMAP": false
