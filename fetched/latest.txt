@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0098QQ88U",
-    "detailPageURL": "https://www.amazon.de/dp/B0098QQ88U?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DB6G12W7",
+    "detailPageURL": "https://www.amazon.de/dp/B0DB6G12W7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21YWRwCCHDL._SL500_.jpg",
-       "width": 135
+       "url": "https://m.media-amazon.com/images/I/31IA2KYhNqL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Moroccanoil",
+       "displayValue": "HUGO BOSS",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Moroccanoil",
+       "displayValue": "Coty Beauty Germany GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Moroccanoil Feuchtigkeitsspendender Conditioner",
+      "displayValue": "BOSS Bottled Absolu Parfum Intense | Für Herren mit selbstsicherem Auftreten: ein kraftvoller Duft",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,31 +39,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 23.2,
+         "amount": 55.77,
          "currency": "EUR",
-         "displayAmount": "23,20 €"
+         "displayAmount": "55,77 €"
         },
         "pricePerUnit": {
-         "amount": 92.8,
+         "amount": 557.7,
          "currency": "EUR",
-         "displayAmount": "92,80 € / l"
+         "displayAmount": "557,70 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.0,
+          "amount": 145.0,
           "currency": "EUR",
-          "displayAmount": "29,00 €"
+          "displayAmount": "145,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.8,
+          "amount": 89.23,
           "currency": "EUR",
-          "displayAmount": "5,80 €"
+          "displayAmount": "89,23 €"
          },
-         "percentage": 20
+         "percentage": 62
         }
        },
        "violatesMAP": false
@@ -72,31 +72,31 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 22.04,
+         "amount": 55.77,
          "currency": "EUR",
-         "displayAmount": "22,04 €"
+         "displayAmount": "55,77 €"
         },
         "pricePerUnit": {
-         "amount": 88.16,
+         "amount": 557.7,
          "currency": "EUR",
-         "displayAmount": "88,16 € / l"
+         "displayAmount": "557,70 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.0,
+          "amount": 145.0,
           "currency": "EUR",
-          "displayAmount": "29,00 €"
+          "displayAmount": "145,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.96,
+          "amount": 89.23,
           "currency": "EUR",
-          "displayAmount": "6,96 €"
+          "displayAmount": "89,23 €"
          },
-         "percentage": 24
+         "percentage": 62
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
