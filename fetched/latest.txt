@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B082QJZRCP",
-    "detailPageURL": "https://www.amazon.de/dp/B082QJZRCP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B00F992RIK",
+    "detailPageURL": "https://www.amazon.de/dp/B00F992RIK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51XH69Mta8L._SL500_.jpg",
-       "width": 309
+       "url": "https://m.media-amazon.com/images/I/410d3-BOUVL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "MELPURA",
+       "displayValue": "COLOUR ME",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ecotrade GmbH, Chodowieckistr. 17A, 10405 Berlin",
+       "displayValue": "Milton-Lloyd Ltd",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "MELPURA Manuka Honig MGO 400+ 500g aus Neuseeland | mit zertifiziertem, natürlichem Methylglyoxal-Gehalt – Laborgeprüft, verifizierte Herkunft, fairer Handel direkt vom Erzeuger",
+      "displayValue": "COLOUR ME Oud Parfum für Männer. 90ml Eau de Parfum, Luxusduft - Herren Aftershave, langanhaltender Duft von Milton-Lloyd",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,31 +45,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 39.9,
+         "amount": 13.35,
          "currency": "EUR",
-         "displayAmount": "39,90 €"
+         "displayAmount": "13,35 €"
         },
         "pricePerUnit": {
-         "amount": 79.8,
+         "amount": 0.15,
          "currency": "EUR",
-         "displayAmount": "79,80 € / kg"
+         "displayAmount": "0,15 € / Meter"
         },
         "savingBasis": {
          "money": {
-          "amount": 49.9,
+          "amount": 17.09,
           "currency": "EUR",
-          "displayAmount": "49,90 €"
+          "displayAmount": "17,09 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.0,
+          "amount": 3.74,
           "currency": "EUR",
-          "displayAmount": "10,00 €"
+          "displayAmount": "3,74 €"
          },
-         "percentage": 20
+         "percentage": 22
         }
        },
        "violatesMAP": false
@@ -84,31 +84,31 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 37.9,
+         "amount": 12.01,
          "currency": "EUR",
-         "displayAmount": "37,90 €"
+         "displayAmount": "12,01 €"
         },
         "pricePerUnit": {
-         "amount": 75.8,
+         "amount": 0.13,
          "currency": "EUR",
-         "displayAmount": "75,80 € / kg"
+         "displayAmount": "0,13 € / Meter"
         },
         "savingBasis": {
          "money": {
-          "amount": 49.9,
+          "amount": 17.09,
           "currency": "EUR",
-          "displayAmount": "49,90 €"
+          "displayAmount": "17,09 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 12.0,
+          "amount": 5.08,
           "currency": "EUR",
-          "displayAmount": "12,00 €"
+          "displayAmount": "5,08 €"
          },
-         "percentage": 24
+         "percentage": 30
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
