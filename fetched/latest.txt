@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B09X9R453G",
-    "detailPageURL": "https://www.amazon.de/dp/B09X9R453G?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08GG6TPN6",
+    "detailPageURL": "https://www.amazon.de/dp/B08GG6TPN6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41kulZPuuyL._SL500_.jpg",
-       "width": 442
+       "url": "https://m.media-amazon.com/images/I/41Wb-PEzSpL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Steens",
+       "displayValue": "WeightWorld",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Steens",
+       "displayValue": "Comfort Click Ltd",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Steens Manuka Honey MGO 400 + - 500 g rein roher 100% zertifizierter UMF 13+ Manuka Honig - abgefüllt und versiegelt in Neuseeland - 500 g",
+      "displayValue": "WeightWorld Vitamin B Komplex - 1 Jahr Vorrat - Mit Vitamin C 365 Tabletten | Alle 8 B Vitamin B12, B1, B2, B3, B5, B6, B7, B9, Mit Ascorbinsäure, Biotin, Folsäure, Vegane B Complex",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -36,57 +36,69 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-12T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 44.95,
+         "amount": 16.99,
          "currency": "EUR",
-         "displayAmount": "44,95 €"
+         "displayAmount": "16,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 54.95,
+          "amount": 23.99,
           "currency": "EUR",
-          "displayAmount": "54,95 €"
+          "displayAmount": "23,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.0,
+          "amount": 7.0,
           "currency": "EUR",
-          "displayAmount": "10,00 €"
+          "displayAmount": "7,00 €"
          },
-         "percentage": 18
+         "percentage": 29
         }
        },
        "violatesMAP": false
       },
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-12T23:00:00Z"
+       },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 40.45,
+         "amount": 15.29,
          "currency": "EUR",
-         "displayAmount": "40,45 €"
+         "displayAmount": "15,29 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 54.95,
+          "amount": 23.99,
           "currency": "EUR",
-          "displayAmount": "54,95 €"
+          "displayAmount": "23,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 14.5,
+          "amount": 8.7,
           "currency": "EUR",
-          "displayAmount": "14,50 €"
+          "displayAmount": "8,70 €"
          },
-         "percentage": 26
+         "percentage": 36
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
