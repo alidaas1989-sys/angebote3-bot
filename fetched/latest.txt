@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B08GG6TPN6",
-    "detailPageURL": "https://www.amazon.de/dp/B08GG6TPN6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0B5VMJND6",
+    "detailPageURL": "https://www.amazon.de/dp/B0B5VMJND6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Wb-PEzSpL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41n-B7aWAXL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,7 +17,7 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "WeightWorld",
+       "displayValue": "maxmedix",
        "label": "Brand",
        "locale": "de_DE"
       },
@@ -28,7 +28,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "WeightWorld Vitamin B Komplex - 1 Jahr Vorrat - Mit Vitamin C 365 Tabletten | Alle 8 B Vitamin B12, B1, B2, B3, B5, B6, B7, B9, Mit Ascorbinsäure, Biotin, Folsäure, Vegane B Complex",
+      "displayValue": "maxmedix Vitamin D3 Kinder Gummibärchen - 1000 IE Cholecalciferol | 120 Sonnenvitamine Orangen Fruchtgummies, 1 vegetarisches Gummibärchen alle 2 Tage, Für Kinder von 3-12 Jahren, Glutenfrei",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -40,31 +40,31 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-23T22:59:59Z",
-        "startTime": "2026-12-12T23:00:00Z"
+        "startTime": "2026-12-09T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 16.99,
+         "amount": 15.22,
          "currency": "EUR",
-         "displayAmount": "16,99 €"
+         "displayAmount": "15,22 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 23.99,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "23,99 €"
+          "displayAmount": "19,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.0,
+          "amount": 4.77,
           "currency": "EUR",
-          "displayAmount": "7,00 €"
+          "displayAmount": "4,77 €"
          },
-         "percentage": 29
+         "percentage": 24
         }
        },
        "violatesMAP": false
@@ -74,31 +74,31 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-23T22:59:59Z",
-        "startTime": "2026-12-12T23:00:00Z"
+        "startTime": "2026-12-09T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 15.29,
+         "amount": 13.7,
          "currency": "EUR",
-         "displayAmount": "15,29 €"
+         "displayAmount": "13,70 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 23.99,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "23,99 €"
+          "displayAmount": "19,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.7,
+          "amount": 6.29,
           "currency": "EUR",
-          "displayAmount": "8,70 €"
+          "displayAmount": "6,29 €"
          },
-         "percentage": 36
+         "percentage": 31
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
