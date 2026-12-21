@@ -1,0 +1,526 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0CZQ4GC8S",
+    "detailPageURL": "https://www.amazon.de/dp/B0CZQ4GC8S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41g-9m+Yc9L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MeMoreCool",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "MeMoreCool",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MeMoreCool Kindersofa Ausklappbar 2-in-1, Klappsofa Kinder, Grau Stern | Faltbarer Kindersessel 60x45x43 cm mit Schaumstoff, waschbarer Plüschbezug für Kinderzimmer, Spielzimmer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.99,
+         "currency": "EUR",
+         "displayAmount": "59,99 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DX1VNJ1D",
+    "detailPageURL": "https://www.amazon.de/dp/B0DX1VNJ1D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41QFNsJeVnL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MeMoreCool",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "WORLD BASE LLC",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MeMoreCool Kinder Sitzsackbett 8–12 Jahre, groß mit Einhorn, Rosa Einhorn | Großer Sitzsack mit Füllung als Bodenliege für Mädchen und Jungen, mit Einhorn- und Dinosaurier-Design für Kinder.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-28T22:59:59Z",
+        "startTime": "2026-12-14T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 56.99,
+         "currency": "EUR",
+         "displayAmount": "56,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 73.09,
+          "currency": "EUR",
+          "displayAmount": "73,09 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.1,
+          "currency": "EUR",
+          "displayAmount": "16,10 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DCFSW26W",
+    "detailPageURL": "https://www.amazon.de/dp/B0DCFSW26W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41S68vNMtfL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "CMTOP",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "CMTOP",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "CMTOP Winterjacke Damen Wasserdichte Winddichte Skijacke Gefüttert Regenjacke für Wandern Trekking Softshell Übergangsjacke Wanderjacke mit Abnehmbarer Kapuze(Blau,M)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 49.72,
+         "currency": "EUR",
+         "displayAmount": "49,72 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 64.99,
+          "currency": "EUR",
+          "displayAmount": "64,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.27,
+          "currency": "EUR",
+          "displayAmount": "15,27 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F295PTGJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0F295PTGJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/314pj5NbHbL._SL500_.jpg",
+       "width": 346
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Marks & Spencer",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Marks and Spencer PLC",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Marks & Spencer Hemd Regular Fit Blau | Ärmellänge: Langarm, Mit Kragen, Kentkragen, Mit Knopfleiste, Leicht",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 39.0,
+         "currency": "EUR",
+         "displayAmount": "39,00 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FDL68B2W",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDL68B2W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41VKRZ-s+wL._SL500_.jpg",
+       "width": 238
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Herren Jeans Hose Relaxed River aus Baumwolle, Blau (Vic Blue), 40W/34L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FHWGB75W",
+    "detailPageURL": "https://www.amazon.de/dp/B0FHWGB75W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31e5oU-ayiL._SL500_.jpg",
+       "width": 217
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Herren T-Shirt Kurzarm US SailGP Property aus Baumwolle, Grau (Light Grey Heather), S",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FXM4P1Q3",
+    "detailPageURL": "https://www.amazon.de/dp/B0FXM4P1Q3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31VoLuIdSHL._SL500_.jpg",
+       "width": 274
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "TOMMY HILFIGER",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Damen T-Shirt Kurzarm TH X Cadillac F1 Chevron Boxy Fit, Weiß (White), S",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.67,
+         "currency": "EUR",
+         "displayAmount": "17,67 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.9,
+          "currency": "EUR",
+          "displayAmount": "44,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 27.23,
+          "currency": "EUR",
+          "displayAmount": "27,23 €"
+         },
+         "percentage": 61
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FG844SG7",
+    "detailPageURL": "https://www.amazon.de/dp/B0FG844SG7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/319CN7XRQdL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Elisabet srl",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Kinder Unisex Sneakers Schnürschuhe, Nathan, blau/weiß, 33",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 47.18,
+         "currency": "EUR",
+         "displayAmount": "47,18 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GFB9CXB5",
+    "detailPageURL": "https://www.amazon.de/dp/B0GFB9CXB5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 214,
+       "url": "https://m.media-amazon.com/images/I/31Y9OTTVWIL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Damen Th Icon Court Light Suede Fw0fw09593 Low-Top, Brauner Ecru Meerrettich, 38 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.95,
+         "currency": "EUR",
+         "displayAmount": "59,95 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FDGMRC9S",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDGMRC9S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41JcFel9RCL._SL500_.jpg",
+       "width": 273
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Mädchen T-Shirt Kurzarm Puff Print aus Baumwolle, Grau (Light Grey Heather), 4 Jahre",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.9,
+         "currency": "EUR",
+         "displayAmount": "29,90 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
