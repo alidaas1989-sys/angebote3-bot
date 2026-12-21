@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B078XM1ZHL",
-    "detailPageURL": "https://www.amazon.de/dp/B078XM1ZHL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0098QQ88U",
+    "detailPageURL": "https://www.amazon.de/dp/B0098QQ88U?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41uJ+hGLrdL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/21YWRwCCHDL._SL500_.jpg",
+       "width": 135
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Best Body Nutrition",
+       "displayValue": "Moroccanoil",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Best Body Nutrition",
+       "displayValue": "Moroccanoil",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Best Body Nutrition – Omega 3 Kapseln – 260 mg Omega-3-Fettsäuren – Vitamin E – 120 Stück – Fischöl – Hochdosiert – EPA und DHA – Nahrungsergänzung – Herzgesundheit – Gehirnfunktion – Sehkraft",
+      "displayValue": "Moroccanoil Feuchtigkeitsspendender Conditioner",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -36,79 +36,67 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 7.59,
+         "amount": 23.2,
          "currency": "EUR",
-         "displayAmount": "7,59 €"
+         "displayAmount": "23,20 €"
         },
         "pricePerUnit": {
-         "amount": 0.06,
+         "amount": 92.8,
          "currency": "EUR",
-         "displayAmount": "0,06 € / Stück"
+         "displayAmount": "92,80 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 13.99,
+          "amount": 29.0,
           "currency": "EUR",
-          "displayAmount": "13,99 €"
+          "displayAmount": "29,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.4,
+          "amount": 5.8,
           "currency": "EUR",
-          "displayAmount": "6,40 €"
+          "displayAmount": "5,80 €"
          },
-         "percentage": 46
+         "percentage": 20
         }
        },
        "violatesMAP": false
       },
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-11-30T23:00:00Z"
-       },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 7.21,
+         "amount": 22.04,
          "currency": "EUR",
-         "displayAmount": "7,21 €"
+         "displayAmount": "22,04 €"
         },
         "pricePerUnit": {
-         "amount": 0.06,
+         "amount": 88.16,
          "currency": "EUR",
-         "displayAmount": "0,06 € / Stück"
+         "displayAmount": "88,16 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 13.99,
+          "amount": 29.0,
           "currency": "EUR",
-          "displayAmount": "13,99 €"
+          "displayAmount": "29,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.78,
+          "amount": 6.96,
           "currency": "EUR",
-          "displayAmount": "6,78 €"
+          "displayAmount": "6,96 €"
          },
-         "percentage": 48
+         "percentage": 24
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",

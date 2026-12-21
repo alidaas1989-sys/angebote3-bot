@@ -1,0 +1,110 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0098QQ88U",
+    "detailPageURL": "https://www.amazon.de/dp/B0098QQ88U?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21YWRwCCHDL._SL500_.jpg",
+       "width": 135
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Moroccanoil",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Moroccanoil",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Moroccanoil Feuchtigkeitsspendender Conditioner",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 23.2,
+         "currency": "EUR",
+         "displayAmount": "23,20 €"
+        },
+        "pricePerUnit": {
+         "amount": 92.8,
+         "currency": "EUR",
+         "displayAmount": "92,80 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.0,
+          "currency": "EUR",
+          "displayAmount": "29,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.8,
+          "currency": "EUR",
+          "displayAmount": "5,80 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 22.04,
+         "currency": "EUR",
+         "displayAmount": "22,04 €"
+        },
+        "pricePerUnit": {
+         "amount": 88.16,
+         "currency": "EUR",
+         "displayAmount": "88,16 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.0,
+          "currency": "EUR",
+          "displayAmount": "29,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.96,
+          "currency": "EUR",
+          "displayAmount": "6,96 €"
+         },
+         "percentage": 24
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
