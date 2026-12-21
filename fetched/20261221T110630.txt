@@ -1,0 +1,657 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0DT1B2LT3 is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0GF3431FG",
+    "detailPageURL": "https://www.amazon.de/dp/B0GF3431FG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 254,
+       "url": "https://m.media-amazon.com/images/I/41jaYtsXNlL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Calvin Klein",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Herren Runner Sneaker Eva Sock Mesh mit Logo, Blau (Calvin Navy/Bright White), 44",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 42.75,
+         "currency": "EUR",
+         "displayAmount": "42,75 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.9,
+          "currency": "EUR",
+          "displayAmount": "79,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 37.15,
+          "currency": "EUR",
+          "displayAmount": "37,15 €"
+         },
+         "percentage": 46
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GLZMXT3H",
+    "detailPageURL": "https://www.amazon.de/dp/B0GLZMXT3H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21IMKUgJ+RL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Coty Beauty Germany GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Satin Cream Duftspray für Körper und Haar | Ambriertes Duftspray mit Vanilleschlagsahne, Schwarzer Johannisbeere und Moschus, spendet Feuchtigkeit, mit seidigem Duft.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.95,
+         "currency": "EUR",
+         "displayAmount": "17,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 179.5,
+         "currency": "EUR",
+         "displayAmount": "179,50 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.0,
+          "currency": "EUR",
+          "displayAmount": "24,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.05,
+          "currency": "EUR",
+          "displayAmount": "6,05 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 17.95,
+         "currency": "EUR",
+         "displayAmount": "17,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 179.5,
+         "currency": "EUR",
+         "displayAmount": "179,50 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.0,
+          "currency": "EUR",
+          "displayAmount": "24,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.05,
+          "currency": "EUR",
+          "displayAmount": "6,05 €"
+         },
+         "percentage": 25
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GFB5B8NX",
+    "detailPageURL": "https://www.amazon.de/dp/B0GFB5B8NX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41T2OQCkD9L._SL500_.jpg",
+       "width": 299
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Calvin Klein",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Herren Ss 30 EU Repeat Stnd Logo Graphi Lv04lh802g Graphic Tees (1er Pack), Weiß (Hellweiß), L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.95,
+         "currency": "EUR",
+         "displayAmount": "17,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.9,
+          "currency": "EUR",
+          "displayAmount": "39,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 21.95,
+          "currency": "EUR",
+          "displayAmount": "21,95 €"
+         },
+         "percentage": 55
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FDFBW9WW",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDFBW9WW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 233,
+       "url": "https://m.media-amazon.com/images/I/21QRu2mnNgL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Calvin Klein",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Low Top",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 28.03,
+         "currency": "EUR",
+         "displayAmount": "28,03 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 129.9,
+          "currency": "EUR",
+          "displayAmount": "129,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 101.87,
+          "currency": "EUR",
+          "displayAmount": "101,87 €"
+         },
+         "percentage": 78
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FVY8RFKD",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVY8RFKD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31yjjwtYqSL._SL500_.jpg",
+       "width": 462
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Calvin Klein",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Boy's Chest Mono Ls T-Shirt 2-Pack LVCKTJI21B Set, Schwarz (Brightwhite/Pvhblack), 4 Jahre",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 24.34,
+         "currency": "EUR",
+         "displayAmount": "24,34 €"
+        },
+        "pricePerUnit": {
+         "amount": 12.17,
+         "currency": "EUR",
+         "displayAmount": "12,17 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.9,
+          "currency": "EUR",
+          "displayAmount": "39,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.56,
+          "currency": "EUR",
+          "displayAmount": "15,56 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FVYB254Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVYB254Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31Z4I3V-V3L._SL500_.jpg",
+       "width": 461
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Calvin Klein",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Jungen T-Shirt LVCKTJI18B mit gesticktem Logo, Schwarz, 4 Jahre, 2 Stück",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.72,
+         "currency": "EUR",
+         "displayAmount": "16,72 €"
+        },
+        "pricePerUnit": {
+         "amount": 8.36,
+         "currency": "EUR",
+         "displayAmount": "8,36 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.9,
+          "currency": "EUR",
+          "displayAmount": "34,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 18.18,
+          "currency": "EUR",
+          "displayAmount": "18,18 €"
+         },
+         "percentage": 52
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GF98TJ79",
+    "detailPageURL": "https://www.amazon.de/dp/B0GF98TJ79?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 280,
+       "url": "https://m.media-amazon.com/images/I/21wTJPz6vEL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein Jeans",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "MARCHON EYEWEAR - VSP GLOBAL",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Jeans Men's Sunglasses CKJ26202S - Gold/Matte Green with Mirror Solid Green Lens",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 30.24,
+         "currency": "EUR",
+         "displayAmount": "30,24 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 135.0,
+          "currency": "EUR",
+          "displayAmount": "135,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 104.76,
+          "currency": "EUR",
+          "displayAmount": "104,76 €"
+         },
+         "percentage": 78
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DSYBYCQK",
+    "detailPageURL": "https://www.amazon.de/dp/B0DSYBYCQK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31gtpThXVTL._SL500_.jpg",
+       "width": 229
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "8719965074583",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Herren Hoodie Terry Box Graphic Regular Fit, Blau (Smoke Blue), L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 31.96,
+         "currency": "EUR",
+         "displayAmount": "31,96 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.9,
+          "currency": "EUR",
+          "displayAmount": "99,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 67.94,
+          "currency": "EUR",
+          "displayAmount": "67,94 €"
+         },
+         "percentage": 68
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09GYL646V",
+    "detailPageURL": "https://www.amazon.de/dp/B09GYL646V?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21eSGaZKZLL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "hummel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "hummel",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "hummel ACTUS JR, Black, Size 33",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-26T23:00:00Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.6,
+         "currency": "EUR",
+         "displayAmount": "17,60 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.95,
+          "currency": "EUR",
+          "displayAmount": "39,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 22.35,
+          "currency": "EUR",
+          "displayAmount": "22,35 €"
+         },
+         "percentage": 56
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

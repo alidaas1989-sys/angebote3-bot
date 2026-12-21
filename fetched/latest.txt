@@ -1,157 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0DT1B2LT3 is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0F7Y1QW9M",
-    "detailPageURL": "https://www.amazon.de/dp/B0F7Y1QW9M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GF3431FG",
+    "detailPageURL": "https://www.amazon.de/dp/B0GF3431FG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/315VtwKdV4L._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Lmtd",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bestseller A/S",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Lmtd Herren Nlmbirm DNM R Loose Pant Noos, Light Grey Denim, 128",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-26T23:00:00Z",
-        "percentClaimed": 0,
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 8.5,
-         "currency": "EUR",
-         "displayAmount": "8,50 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 36.99,
-          "currency": "EUR",
-          "displayAmount": "36,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 28.49,
-          "currency": "EUR",
-          "displayAmount": "28,49 €"
-         },
-         "percentage": 77
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DQL96N4H",
-    "detailPageURL": "https://www.amazon.de/dp/B0DQL96N4H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31KHBNBTOIL._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JACK & JONES",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bestseller A/S",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JACK & JONES Jcoblanks Knit Ls Crew Neck",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-26T23:00:00Z",
-        "percentClaimed": 0,
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.4,
-         "currency": "EUR",
-         "displayAmount": "12,40 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 59.99,
-          "currency": "EUR",
-          "displayAmount": "59,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 47.59,
-          "currency": "EUR",
-          "displayAmount": "47,59 €"
-         },
-         "percentage": 79
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09BW4241F",
-    "detailPageURL": "https://www.amazon.de/dp/B09BW4241F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51C3hYYK7iL._SL500_.jpg",
+       "height": 254,
+       "url": "https://m.media-amazon.com/images/I/41jaYtsXNlL._SL500_.jpg",
        "width": 500
       }
      }
@@ -159,18 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Hot Wheels",
+       "displayValue": "Calvin Klein",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Mattel",
+       "displayValue": "Calvin Klein",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Hot Wheels Unlimited Benzinkanister Stunt-Box Spielset & Auto | Tragbare Autorennbahn im Benzinkanister-Look mit 14 Teilen & Fahrzeug im Maßstab 1:64, HDX78",
+      "displayValue": "Calvin Klein Herren Runner Sneaker Eva Sock Mesh mit Logo, Blau (Calvin Navy/Bright White), 44",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -181,26 +45,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 29.99,
+         "amount": 42.75,
          "currency": "EUR",
-         "displayAmount": "29,99 €"
+         "displayAmount": "42,75 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 34.99,
+          "amount": 79.9,
           "currency": "EUR",
-          "displayAmount": "34,99 €"
+          "displayAmount": "79,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.0,
+          "amount": 37.15,
           "currency": "EUR",
-          "displayAmount": "5,00 €"
+          "displayAmount": "37,15 €"
          },
-         "percentage": 14
+         "percentage": 46
         }
        },
        "violatesMAP": false
@@ -209,360 +73,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CYZZ1SQ2",
-    "detailPageURL": "https://www.amazon.de/dp/B0CYZZ1SQ2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GLZMXT3H",
+    "detailPageURL": "https://www.amazon.de/dp/B0GLZMXT3H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41LKtZyWybL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "ATM Gaming",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "contributors": [
-       {
-        "locale": "de_DE",
-        "name": "Wannebroucq",
-        "role": "Autor",
-        "roleType": "author"
-       }
-      ],
-      "manufacturer": {
-       "displayValue": "ATM Gaming",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "ATM Gaming Quickstop - Das Buchstaben-Duell | Kartenspiel für Jugendliche und Erwachsene | Schnell und Verrückt | 2 bis 7 Spieler, ab 10 Jahren | Familienspiel",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-19T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 13.19,
-         "currency": "EUR",
-         "displayAmount": "13,19 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.8,
-          "currency": "EUR",
-          "displayAmount": "6,80 €"
-         },
-         "percentage": 34
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DMPKFX57",
-    "detailPageURL": "https://www.amazon.de/dp/B0DMPKFX57?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51JPeI-24+L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "TOSY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "ROBOFI LLC",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "TOSY Magnet Fidget Spinner Mini – 8 Bausteine, 100+ Formen, 3-in-1 Fidgetspielzeug, 2x2-Puzzle- & Infinity-Würfel, STEM-Geschenk zu Weihnachten & Geburtstag für Kinder, Teenager & Erwachsene",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.99,
-         "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
-         },
-         "percentage": 50
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FHWH1K3X",
-    "detailPageURL": "https://www.amazon.de/dp/B0FHWH1K3X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31iu9pHm7RL._SL500_.jpg",
-       "width": 220
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Herren T-Shirt Kurzarm US SailGP Graphic aus Baumwolle, Weiß (White), XS",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.53,
-         "currency": "EUR",
-         "displayAmount": "7,53 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.9,
-          "currency": "EUR",
-          "displayAmount": "49,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 42.37,
-          "currency": "EUR",
-          "displayAmount": "42,37 €"
-         },
-         "percentage": 85
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FHWK86D6",
-    "detailPageURL": "https://www.amazon.de/dp/B0FHWK86D6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31R9Z0c3kKL._SL500_.jpg",
-       "width": 227
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Herren Sweatshirt US SailGP Property aus Baumwolle, Grau (Light Grey Heather), S",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-26T23:00:00Z",
-        "percentClaimed": 25,
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.0,
-         "currency": "EUR",
-         "displayAmount": "19,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 24.82,
-          "currency": "EUR",
-          "displayAmount": "24,82 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.82,
-          "currency": "EUR",
-          "displayAmount": "5,82 €"
-         },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DTJ28GR1",
-    "detailPageURL": "https://www.amazon.de/dp/B0DTJ28GR1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31sMFcFL3WL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Hilfiger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Elisabet srl",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Hilfiger Gummistiefel, Rudy, Rot, 33",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 15.88,
-         "currency": "EUR",
-         "displayAmount": "15,88 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 44.95,
-          "currency": "EUR",
-          "displayAmount": "44,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 29.07,
-          "currency": "EUR",
-          "displayAmount": "29,07 €"
-         },
-         "percentage": 65
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0012RSWQ4",
-    "detailPageURL": "https://www.amazon.de/dp/B0012RSWQ4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21QkorZboPL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/21IMKUgJ+RL._SL500_.jpg",
        "width": 500
       }
      }
@@ -581,7 +98,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Calvin Klein CK IN2U for Her Eau de Toilette",
+      "displayValue": "Calvin Klein Satin Cream Duftspray für Körper und Haar | Ambriertes Duftspray mit Vanilleschlagsahne, Schwarzer Johannisbeere und Moschus, spendet Feuchtigkeit, mit seidigem Duft.",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -592,31 +109,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 13.72,
+         "amount": 17.95,
          "currency": "EUR",
-         "displayAmount": "13,72 €"
+         "displayAmount": "17,95 €"
         },
         "pricePerUnit": {
-         "amount": 274.4,
+         "amount": 179.5,
          "currency": "EUR",
-         "displayAmount": "274,40 € / l"
+         "displayAmount": "179,50 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 46.0,
+          "amount": 24.0,
           "currency": "EUR",
-          "displayAmount": "46,00 €"
+          "displayAmount": "24,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 32.28,
+          "amount": 6.05,
           "currency": "EUR",
-          "displayAmount": "32,28 €"
+          "displayAmount": "6,05 €"
          },
-         "percentage": 70
+         "percentage": 25
         }
        },
        "violatesMAP": false
@@ -625,31 +142,31 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 13.72,
+         "amount": 17.95,
          "currency": "EUR",
-         "displayAmount": "13,72 €"
+         "displayAmount": "17,95 €"
         },
         "pricePerUnit": {
-         "amount": 274.4,
+         "amount": 179.5,
          "currency": "EUR",
-         "displayAmount": "274,40 € / l"
+         "displayAmount": "179,50 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 46.0,
+          "amount": 24.0,
           "currency": "EUR",
-          "displayAmount": "46,00 €"
+          "displayAmount": "24,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 32.28,
+          "amount": 6.05,
           "currency": "EUR",
-          "displayAmount": "32,28 €"
+          "displayAmount": "6,05 €"
          },
-         "percentage": 70
+         "percentage": 25
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -659,14 +176,14 @@ HTTP 200
     }
    },
    {
-    "asin": "B0F4DMRPPK",
-    "detailPageURL": "https://www.amazon.de/dp/B0F4DMRPPK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GFB5B8NX",
+    "detailPageURL": "https://www.amazon.de/dp/B0GFB5B8NX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/317qSbQYEYL._SL500_.jpg",
-       "width": 240
+       "url": "https://m.media-amazon.com/images/I/41T2OQCkD9L._SL500_.jpg",
+       "width": 299
       }
      }
     },
@@ -684,7 +201,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Calvin Klein Herren T-Shirt Kurzarm NYC Graphic mit Logo, Blau (Teal Marine), S",
+      "displayValue": "Calvin Klein Herren Ss 30 EU Repeat Stnd Logo Graphi Lv04lh802g Graphic Tees (1er Pack), Weiß (Hellweiß), L",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -692,12 +209,18 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.09,
+         "amount": 17.95,
          "currency": "EUR",
-         "displayAmount": "9,09 €"
+         "displayAmount": "17,95 €"
         },
         "savingBasis": {
          "money": {
@@ -710,11 +233,418 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 30.81,
+          "amount": 21.95,
           "currency": "EUR",
-          "displayAmount": "30,81 €"
+          "displayAmount": "21,95 €"
          },
-         "percentage": 77
+         "percentage": 55
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FDFBW9WW",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDFBW9WW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 233,
+       "url": "https://m.media-amazon.com/images/I/21QRu2mnNgL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Calvin Klein",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Low Top",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 28.03,
+         "currency": "EUR",
+         "displayAmount": "28,03 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 129.9,
+          "currency": "EUR",
+          "displayAmount": "129,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 101.87,
+          "currency": "EUR",
+          "displayAmount": "101,87 €"
+         },
+         "percentage": 78
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FVY8RFKD",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVY8RFKD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31yjjwtYqSL._SL500_.jpg",
+       "width": 462
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Calvin Klein",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Boy's Chest Mono Ls T-Shirt 2-Pack LVCKTJI21B Set, Schwarz (Brightwhite/Pvhblack), 4 Jahre",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 24.34,
+         "currency": "EUR",
+         "displayAmount": "24,34 €"
+        },
+        "pricePerUnit": {
+         "amount": 12.17,
+         "currency": "EUR",
+         "displayAmount": "12,17 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.9,
+          "currency": "EUR",
+          "displayAmount": "39,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.56,
+          "currency": "EUR",
+          "displayAmount": "15,56 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FVYB254Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVYB254Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31Z4I3V-V3L._SL500_.jpg",
+       "width": 461
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Calvin Klein",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Jungen T-Shirt LVCKTJI18B mit gesticktem Logo, Schwarz, 4 Jahre, 2 Stück",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.72,
+         "currency": "EUR",
+         "displayAmount": "16,72 €"
+        },
+        "pricePerUnit": {
+         "amount": 8.36,
+         "currency": "EUR",
+         "displayAmount": "8,36 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.9,
+          "currency": "EUR",
+          "displayAmount": "34,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 18.18,
+          "currency": "EUR",
+          "displayAmount": "18,18 €"
+         },
+         "percentage": 52
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GF98TJ79",
+    "detailPageURL": "https://www.amazon.de/dp/B0GF98TJ79?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 280,
+       "url": "https://m.media-amazon.com/images/I/21wTJPz6vEL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein Jeans",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "MARCHON EYEWEAR - VSP GLOBAL",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Jeans Men's Sunglasses CKJ26202S - Gold/Matte Green with Mirror Solid Green Lens",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 30.24,
+         "currency": "EUR",
+         "displayAmount": "30,24 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 135.0,
+          "currency": "EUR",
+          "displayAmount": "135,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 104.76,
+          "currency": "EUR",
+          "displayAmount": "104,76 €"
+         },
+         "percentage": 78
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DSYBYCQK",
+    "detailPageURL": "https://www.amazon.de/dp/B0DSYBYCQK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31gtpThXVTL._SL500_.jpg",
+       "width": 229
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Calvin Klein",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "8719965074583",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Calvin Klein Herren Hoodie Terry Box Graphic Regular Fit, Blau (Smoke Blue), L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 31.96,
+         "currency": "EUR",
+         "displayAmount": "31,96 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.9,
+          "currency": "EUR",
+          "displayAmount": "99,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 67.94,
+          "currency": "EUR",
+          "displayAmount": "67,94 €"
+         },
+         "percentage": 68
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09GYL646V",
+    "detailPageURL": "https://www.amazon.de/dp/B09GYL646V?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21eSGaZKZLL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "hummel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "hummel",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "hummel ACTUS JR, Black, Size 33",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-26T23:00:00Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.6,
+         "currency": "EUR",
+         "displayAmount": "17,60 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.95,
+          "currency": "EUR",
+          "displayAmount": "39,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 22.35,
+          "currency": "EUR",
+          "displayAmount": "22,35 €"
+         },
+         "percentage": 56
         }
        },
        "violatesMAP": false
