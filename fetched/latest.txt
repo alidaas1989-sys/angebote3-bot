@@ -1,15 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0776XXJLV is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B07LH5Z8GC",
-    "detailPageURL": "https://www.amazon.de/dp/B07LH5Z8GC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B087WL2YKF",
+    "detailPageURL": "https://www.amazon.de/dp/B087WL2YKF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41ozBFdPXyL._SL500_.jpg",
+       "height": 191,
+       "url": "https://m.media-amazon.com/images/I/21o1hJRZO2L._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "KabelDirekt",
+       "displayValue": "Levi's",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "KabelDirekt",
+       "displayValue": "Levi's",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "KabelDirekt – Netzwerkkabel – 10m – 100% Glasfaser-Speed, Schwarz/Silber | LAN & Ethernet-Kabel für Gigabit-Netzwerke – für Router, Modem, Switch, PC & Konsole via RJ45 – schwarz/silbern, flexibel",
+      "displayValue": "Levi's Damen Hermosilla APPAREL_BELT,Regular Black, 90",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -36,35 +42,29 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-24T22:59:59Z",
-        "startTime": "2026-12-10T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 7.49,
+         "amount": 14.98,
          "currency": "EUR",
-         "displayAmount": "7,49 €"
+         "displayAmount": "14,98 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 10.99,
+          "amount": 29.95,
           "currency": "EUR",
-          "displayAmount": "10,99 €"
+          "displayAmount": "29,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.5,
+          "amount": 14.97,
           "currency": "EUR",
-          "displayAmount": "3,50 €"
+          "displayAmount": "14,97 €"
          },
-         "percentage": 32
+         "percentage": 50
         }
        },
        "violatesMAP": false
@@ -73,13 +73,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B00E3RC9LO",
-    "detailPageURL": "https://www.amazon.de/dp/B00E3RC9LO?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DK4VJY8Y",
+    "detailPageURL": "https://www.amazon.de/dp/B0DK4VJY8Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41+ap1BjJYL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31zu8+acXDL._SL500_.jpg",
        "width": 500
       }
      }
@@ -87,18 +87,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Moneta",
+       "displayValue": "adidas",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Alluflon S.p.A",
+       "displayValue": "adidas",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Moneta Etnea Grillpfanne 28x28cm, Aluminum, Schwarz, 28 Centimeters cm",
+      "displayValue": "adidas Unisex Linear Crew Cushioned 6 Pair Pack Socks, Black/White, 34-36",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -106,69 +106,102 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 26.94,
+         "amount": 9.28,
          "currency": "EUR",
-         "displayAmount": "26,94 €"
+         "displayAmount": "9,28 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.33,
+         "currency": "EUR",
+         "displayAmount": "0,33 € / Gramm"
         },
         "savingBasis": {
          "money": {
-          "amount": 46.9,
+          "amount": 18.0,
           "currency": "EUR",
-          "displayAmount": "46,90 €"
+          "displayAmount": "18,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 19.96,
+          "amount": 8.72,
           "currency": "EUR",
-          "displayAmount": "19,96 €"
+          "displayAmount": "8,72 €"
          },
-         "percentage": 43
+         "percentage": 48
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.28,
+         "currency": "EUR",
+         "displayAmount": "9,28 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.33,
+         "currency": "EUR",
+         "displayAmount": "0,33 € / Gramm"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.0,
+          "currency": "EUR",
+          "displayAmount": "18,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.72,
+          "currency": "EUR",
+          "displayAmount": "8,72 €"
+         },
+         "percentage": 48
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0BHQ76TB5",
-    "detailPageURL": "https://www.amazon.de/dp/B0BHQ76TB5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FP2X9F8R",
+    "detailPageURL": "https://www.amazon.de/dp/B0FP2X9F8R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/5147fPlez+L._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41RaOkUJsRL._SL500_.jpg",
+       "width": 485
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "DURATECH",
+       "displayValue": "Wmcaps",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Hang Zhou Great Star Industrial Co.,LTD",
+       "displayValue": "Wmcaps",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "DURATECH Fahrrad Reparaturset 31-teilig mit Werkzeugkoffer | Tragbarer Fahrrad Werkzeug Set für Fahrrad Kette Pedal Reifen Montage Reparaturen",
+      "displayValue": "Wmcaps Mütze mit LED Licht und Ohrenklappen, gefüttert, Type-C, Schwarz | Warme Wintermütze mit LED Stirnlampe, wiederaufladbar, Innenfutter – ideal für Gassi, Angeln und Jagd, für Damen und Herren.",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -185,26 +218,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 23.99,
+         "amount": 7.99,
          "currency": "EUR",
-         "displayAmount": "23,99 €"
+         "displayAmount": "7,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.99,
+          "amount": 17.99,
           "currency": "EUR",
-          "displayAmount": "39,99 €"
+          "displayAmount": "17,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 16.0,
+          "amount": 10.0,
           "currency": "EUR",
-          "displayAmount": "16,00 €"
+          "displayAmount": "10,00 €"
          },
-         "percentage": 40
+         "percentage": 56
         }
        },
        "violatesMAP": false
@@ -213,32 +246,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FXYKNLH1",
-    "detailPageURL": "https://www.amazon.de/dp/B0FXYKNLH1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H9JF3YP4",
+    "detailPageURL": "https://www.amazon.de/dp/B0H9JF3YP4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31IJB3HidwL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41rdJcMW0NL._SL500_.jpg",
+       "width": 385
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "adidas",
+       "displayValue": "Demegimi",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "adidas",
+       "displayValue": "XHDXFMYW00183EU_A_M",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "adidas Unisex Cushioned Crew Socks 6 Pair Pack Socks, white/dark blue/maroon/collegiate green, 6-7 Years",
+      "displayValue": "Demegimi Weihnachtspullover Damen mit Schneeflocken Jacquard | Weihnachtspulli Damen und Strickpullover Damen für Weihnachtsfeier mit Rundhals Langarm Rippbündchen für Herbst und Winter",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -246,12 +279,35 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-14T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.5,
+         "amount": 12.99,
          "currency": "EUR",
-         "displayAmount": "9,50 €"
+         "displayAmount": "12,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.99,
+          "currency": "EUR",
+          "displayAmount": "34,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 22.0,
+          "currency": "EUR",
+          "displayAmount": "22,00 €"
+         },
+         "percentage": 63
         }
        },
        "violatesMAP": false
@@ -260,32 +316,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B085GZK26Y",
-    "detailPageURL": "https://www.amazon.de/dp/B085GZK26Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07DLBNN9T",
+    "detailPageURL": "https://www.amazon.de/dp/B07DLBNN9T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31qMFEyXBhL._SL500_.jpg",
-       "width": 375
+       "url": "https://m.media-amazon.com/images/I/21xQ5N04xFL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "JACK & JONES",
+       "displayValue": "Reolink",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bestseller A/S",
+       "displayValue": "Reolink",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "JACK & JONES JPSTMARCO JJDAVE 2PK MP NOOS",
+      "displayValue": "Reolink 16CH PoE NVR Überwachungssystem Rekorder mit 4TB HDD, RLN16-410 | PoE Video Rekorder mit 4TB Festplatte für Haus, Innen, Aussen Sicherheit. Unterstützt 16MP/12MP/4K/5MP/4MP HD IP Kameras",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -296,38 +352,275 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-26T23:00:00Z",
-        "percentClaimed": 19,
+        "endTime": "2026-12-27T22:59:59Z",
         "startTime": "2026-12-20T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 22.3,
+         "amount": 390.99,
          "currency": "EUR",
-         "displayAmount": "22,30 €"
+         "displayAmount": "390,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 459.99,
+          "currency": "EUR",
+          "displayAmount": "459,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 69.0,
+          "currency": "EUR",
+          "displayAmount": "69,00 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07V4GTT81",
+    "detailPageURL": "https://www.amazon.de/dp/B07V4GTT81?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41MkI8M0ecL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Targus",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Targus",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Targus AWE55GL Laptop Kühler Cooling Pad/Lap Chill Mat 15-17\"",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.1,
+         "currency": "EUR",
+         "displayAmount": "29,10 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.89,
+          "currency": "EUR",
+          "displayAmount": "15,89 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B000Z605H2",
+    "detailPageURL": "https://www.amazon.de/dp/B000Z605H2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31K-AmeNpmL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Too Faced",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Too Faced",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Too Faced Lip Injection Extreme Lip Plumper Gloss | Aufpolsternder Lipgloss für sichtbar vollere Lippen und intensiven Glanz | Original",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-14T18:30:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.36,
+         "currency": "EUR",
+         "displayAmount": "17,36 €"
         },
         "pricePerUnit": {
-         "amount": 11.15,
+         "amount": 4340.0,
          "currency": "EUR",
-         "displayAmount": "11,15 € / Stück"
+         "displayAmount": "4.340,00 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 54.99,
+          "amount": 31.0,
           "currency": "EUR",
-          "displayAmount": "54,99 €"
+          "displayAmount": "31,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.64,
+          "currency": "EUR",
+          "displayAmount": "13,64 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-14T18:30:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 17.36,
+         "currency": "EUR",
+         "displayAmount": "17,36 €"
+        },
+        "pricePerUnit": {
+         "amount": 4340.0,
+         "currency": "EUR",
+         "displayAmount": "4.340,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 31.0,
+          "currency": "EUR",
+          "displayAmount": "31,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.64,
+          "currency": "EUR",
+          "displayAmount": "13,64 €"
+         },
+         "percentage": 44
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01N9ONQSK",
+    "detailPageURL": "https://www.amazon.de/dp/B01N9ONQSK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/311Evw9suXL._SL500_.jpg",
+       "width": 377
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "be quiet!",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "be quiet!",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "be quiet! Pure Base 600 Silver ATX Midi Tower Gaming/Office PC Gehäuse | 2X vorinstallierte Pure Wings 2 Lüfter, Radiatoren bis 360mm, verstellbare HDD-Slots, Deckel, Front, Seiten komplett gedämmt",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.89,
+         "currency": "EUR",
+         "displayAmount": "59,89 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.2,
+          "currency": "EUR",
+          "displayAmount": "79,20 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 32.69,
+          "amount": 19.31,
           "currency": "EUR",
-          "displayAmount": "32,69 €"
+          "displayAmount": "19,31 €"
          },
-         "percentage": 59
+         "percentage": 24
         }
        },
        "violatesMAP": false
@@ -336,13 +629,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GHXD7SF9",
-    "detailPageURL": "https://www.amazon.de/dp/B0GHXD7SF9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B004U4QU1K",
+    "detailPageURL": "https://www.amazon.de/dp/B004U4QU1K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 463,
-       "url": "https://m.media-amazon.com/images/I/41az7jfaIfL._SL500_.jpg",
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21da1KQX2CL._SL500_.jpg",
        "width": 500
       }
      }
@@ -350,18 +643,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Three Geese",
+       "displayValue": "Tork",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ZHEJIANGSHENGLI",
+       "displayValue": "Tork",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Three Geese Daunenbettdecke 155x220 cm – Alljahresdecke mit Gänsedaunen-Feder-Mischung (1200g), 100% Baumwollbezug, Ökotex & RDS Zertifiziert",
+      "displayValue": "Tork Xpress Mini Spender für Multifold-Handtücher Weiß H2, Einzeltuchentnahme, Elevation Design, 552100",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -369,305 +662,40 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-23T22:59:59Z",
-        "startTime": "2026-12-11T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 39.33,
+         "amount": 27.09,
          "currency": "EUR",
-         "displayAmount": "39,33 €"
+         "displayAmount": "27,09 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 95.99,
+          "amount": 48.99,
           "currency": "EUR",
-          "displayAmount": "95,99 €"
+          "displayAmount": "48,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 56.66,
+          "amount": 21.9,
           "currency": "EUR",
-          "displayAmount": "56,66 €"
+          "displayAmount": "21,90 €"
          },
-         "percentage": 59
+         "percentage": 45
         }
        },
        "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FQJKX8Q2",
-    "detailPageURL": "https://www.amazon.de/dp/B0FQJKX8Q2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41OH1c65aQL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Saodimallsu",
-       "label": "Brand",
-       "locale": "de_DE"
       },
-      "manufacturer": {
-       "displayValue": "Saodimallsu",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Saodimallsu Pullover Damen Rollkragen Oversized Fledermausärmel Grün S | Strickpullover,Turtleneck,Einfarbig,Elegant,Winter,Casual Gestrickt,Obertiele,Pullis,Longpullover,Sweater",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
+       "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 18.99,
+         "amount": 20.43,
          "currency": "EUR",
-         "displayAmount": "18,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 32.99,
-          "currency": "EUR",
-          "displayAmount": "32,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.0,
-          "currency": "EUR",
-          "displayAmount": "14,00 €"
-         },
-         "percentage": 42
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H719BPW3",
-    "detailPageURL": "https://www.amazon.de/dp/B0H719BPW3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/414VHSKLnQL._SL500_.jpg",
-       "width": 373
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Saodimallsu",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Saodimallsu",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Saodimallsu Damen Leichte Pullover V Ausschnitt Herbst Oberteile,Schwarz,XL | Langarm Strickpullover Elegant Feinstrickpullover lässige Pulli Winter Einfarbig Sweater",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.99,
-         "currency": "EUR",
-         "displayAmount": "14,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 23.99,
-          "currency": "EUR",
-          "displayAmount": "23,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.0,
-          "currency": "EUR",
-          "displayAmount": "9,00 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FDB46657",
-    "detailPageURL": "https://www.amazon.de/dp/B0FDB46657?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/417kHgAhPvL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Saodimallsu",
-       "label": "Brand",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Saodimallsu Strickjacke Damen Leichte Oversize Longjacke Cardigan Open Front Sweater Casual Einfarbig Strickmantel Khaki S",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 18.99,
-         "currency": "EUR",
-         "displayAmount": "18,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 59.99,
-          "currency": "EUR",
-          "displayAmount": "59,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 41.0,
-          "currency": "EUR",
-          "displayAmount": "41,00 €"
-         },
-         "percentage": 68
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0D1BZRG36",
-    "detailPageURL": "https://www.amazon.de/dp/B0D1BZRG36?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41GAbyBoP5L._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Saodimallsu",
-       "label": "Brand",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Saodimallsu Damen Strickjacke Langarm Reißverschluss Cardigan Zopfmuster Jacke Strickpullover Lässig Mantel, Beige, XXL",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 24.69,
-         "currency": "EUR",
-         "displayAmount": "24,69 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.98,
-          "currency": "EUR",
-          "displayAmount": "39,98 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.29,
-          "currency": "EUR",
-          "displayAmount": "15,29 €"
-         },
-         "percentage": 38
+         "displayAmount": "20,43 €"
         }
        },
        "violatesMAP": false

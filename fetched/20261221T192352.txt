@@ -1,0 +1,708 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0776XXJLV is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B087WL2YKF",
+    "detailPageURL": "https://www.amazon.de/dp/B087WL2YKF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 191,
+       "url": "https://m.media-amazon.com/images/I/21o1hJRZO2L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Levi's",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Levi's",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Levi's Damen Hermosilla APPAREL_BELT,Regular Black, 90",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.98,
+         "currency": "EUR",
+         "displayAmount": "14,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.95,
+          "currency": "EUR",
+          "displayAmount": "29,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.97,
+          "currency": "EUR",
+          "displayAmount": "14,97 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DK4VJY8Y",
+    "detailPageURL": "https://www.amazon.de/dp/B0DK4VJY8Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31zu8+acXDL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Unisex Linear Crew Cushioned 6 Pair Pack Socks, Black/White, 34-36",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.28,
+         "currency": "EUR",
+         "displayAmount": "9,28 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.33,
+         "currency": "EUR",
+         "displayAmount": "0,33 € / Gramm"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.0,
+          "currency": "EUR",
+          "displayAmount": "18,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.72,
+          "currency": "EUR",
+          "displayAmount": "8,72 €"
+         },
+         "percentage": 48
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.28,
+         "currency": "EUR",
+         "displayAmount": "9,28 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.33,
+         "currency": "EUR",
+         "displayAmount": "0,33 € / Gramm"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.0,
+          "currency": "EUR",
+          "displayAmount": "18,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.72,
+          "currency": "EUR",
+          "displayAmount": "8,72 €"
+         },
+         "percentage": 48
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FP2X9F8R",
+    "detailPageURL": "https://www.amazon.de/dp/B0FP2X9F8R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41RaOkUJsRL._SL500_.jpg",
+       "width": 485
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Wmcaps",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Wmcaps",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Wmcaps Mütze mit LED Licht und Ohrenklappen, gefüttert, Type-C, Schwarz | Warme Wintermütze mit LED Stirnlampe, wiederaufladbar, Innenfutter – ideal für Gassi, Angeln und Jagd, für Damen und Herren.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.99,
+         "currency": "EUR",
+         "displayAmount": "7,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.99,
+          "currency": "EUR",
+          "displayAmount": "17,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 56
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H9JF3YP4",
+    "detailPageURL": "https://www.amazon.de/dp/B0H9JF3YP4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41rdJcMW0NL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Demegimi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "XHDXFMYW00183EU_A_M",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Demegimi Weihnachtspullover Damen mit Schneeflocken Jacquard | Weihnachtspulli Damen und Strickpullover Damen für Weihnachtsfeier mit Rundhals Langarm Rippbündchen für Herbst und Winter",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-14T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.99,
+         "currency": "EUR",
+         "displayAmount": "12,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.99,
+          "currency": "EUR",
+          "displayAmount": "34,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 22.0,
+          "currency": "EUR",
+          "displayAmount": "22,00 €"
+         },
+         "percentage": 63
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07DLBNN9T",
+    "detailPageURL": "https://www.amazon.de/dp/B07DLBNN9T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21xQ5N04xFL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Reolink",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Reolink",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Reolink 16CH PoE NVR Überwachungssystem Rekorder mit 4TB HDD, RLN16-410 | PoE Video Rekorder mit 4TB Festplatte für Haus, Innen, Aussen Sicherheit. Unterstützt 16MP/12MP/4K/5MP/4MP HD IP Kameras",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 390.99,
+         "currency": "EUR",
+         "displayAmount": "390,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 459.99,
+          "currency": "EUR",
+          "displayAmount": "459,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 69.0,
+          "currency": "EUR",
+          "displayAmount": "69,00 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07V4GTT81",
+    "detailPageURL": "https://www.amazon.de/dp/B07V4GTT81?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41MkI8M0ecL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Targus",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Targus",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Targus AWE55GL Laptop Kühler Cooling Pad/Lap Chill Mat 15-17\"",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.1,
+         "currency": "EUR",
+         "displayAmount": "29,10 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.89,
+          "currency": "EUR",
+          "displayAmount": "15,89 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B000Z605H2",
+    "detailPageURL": "https://www.amazon.de/dp/B000Z605H2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31K-AmeNpmL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Too Faced",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Too Faced",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Too Faced Lip Injection Extreme Lip Plumper Gloss | Aufpolsternder Lipgloss für sichtbar vollere Lippen und intensiven Glanz | Original",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-14T18:30:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.36,
+         "currency": "EUR",
+         "displayAmount": "17,36 €"
+        },
+        "pricePerUnit": {
+         "amount": 4340.0,
+         "currency": "EUR",
+         "displayAmount": "4.340,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 31.0,
+          "currency": "EUR",
+          "displayAmount": "31,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.64,
+          "currency": "EUR",
+          "displayAmount": "13,64 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-14T18:30:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 17.36,
+         "currency": "EUR",
+         "displayAmount": "17,36 €"
+        },
+        "pricePerUnit": {
+         "amount": 4340.0,
+         "currency": "EUR",
+         "displayAmount": "4.340,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 31.0,
+          "currency": "EUR",
+          "displayAmount": "31,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.64,
+          "currency": "EUR",
+          "displayAmount": "13,64 €"
+         },
+         "percentage": 44
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01N9ONQSK",
+    "detailPageURL": "https://www.amazon.de/dp/B01N9ONQSK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/311Evw9suXL._SL500_.jpg",
+       "width": 377
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "be quiet!",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "be quiet!",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "be quiet! Pure Base 600 Silver ATX Midi Tower Gaming/Office PC Gehäuse | 2X vorinstallierte Pure Wings 2 Lüfter, Radiatoren bis 360mm, verstellbare HDD-Slots, Deckel, Front, Seiten komplett gedämmt",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.89,
+         "currency": "EUR",
+         "displayAmount": "59,89 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.2,
+          "currency": "EUR",
+          "displayAmount": "79,20 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 19.31,
+          "currency": "EUR",
+          "displayAmount": "19,31 €"
+         },
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B004U4QU1K",
+    "detailPageURL": "https://www.amazon.de/dp/B004U4QU1K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21da1KQX2CL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tork",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tork",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tork Xpress Mini Spender für Multifold-Handtücher Weiß H2, Einzeltuchentnahme, Elevation Design, 552100",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.09,
+         "currency": "EUR",
+         "displayAmount": "27,09 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 48.99,
+          "currency": "EUR",
+          "displayAmount": "48,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 21.9,
+          "currency": "EUR",
+          "displayAmount": "21,90 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 20.43,
+         "currency": "EUR",
+         "displayAmount": "20,43 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
