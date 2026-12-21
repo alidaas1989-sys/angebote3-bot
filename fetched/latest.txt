@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0CQXN5M3K",
-    "detailPageURL": "https://www.amazon.de/dp/B0CQXN5M3K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B01LSLQWRY",
+    "detailPageURL": "https://www.amazon.de/dp/B01LSLQWRY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31KpW21jCpL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31d+vd-uhDL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,431 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Redchef",
+       "displayValue": "Best Body Nutrition",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Redchef",
+       "displayValue": "Best Body Nutrition",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Redchef 5-teiliges Keramik-Bratpfannen-Set mit abnehmbarem Griff,Beige | 5‑teiliges Kochgeschirr‑Set, Induktion‑geeignet, abnehmbare Griffe, stapelbar, PFOA‑PTFE‑PFAS‑frei für Camping",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 39.99,
-         "currency": "EUR",
-         "displayAmount": "39,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 65.99,
-          "currency": "EUR",
-          "displayAmount": "65,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 26.0,
-          "currency": "EUR",
-          "displayAmount": "26,00 €"
-         },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H981X4LT",
-    "detailPageURL": "https://www.amazon.de/dp/B0H981X4LT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51dW3wLf1-L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Camtryzine",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Camtryzine",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Digitalkamera 5K 75MP für Fotografie und Vlogging, 18X Digitalzoom mit WLAN | Autofokus Bildstabilisator Kompaktkamera für Einsteiger, Digitale Kamera mit 32GB SD Karte für Anfänger Jugendliche (Schwarz)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-28T22:59:59Z",
-        "startTime": "2026-12-14T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 59.99,
-         "currency": "EUR",
-         "displayAmount": "59,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 99.99,
-          "currency": "EUR",
-          "displayAmount": "99,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 40.0,
-          "currency": "EUR",
-          "displayAmount": "40,00 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H93K6Q5M",
-    "detailPageURL": "https://www.amazon.de/dp/B0H93K6Q5M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51uzvxlj31L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Camtryzine",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Camtryzine",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "5K Digitalkameras 75MP mit Frontkamera, Weitwinkel/Makroobjektive | Digitalkamera mit 18-fachem Digitalzoom, 2 Akkus, 32GB SD-Karte, Vlogging, für Anfänger, Jugendliche und Erwachsene",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-28T22:59:59Z",
-        "startTime": "2026-12-14T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 89.99,
-         "currency": "EUR",
-         "displayAmount": "89,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 149.99,
-          "currency": "EUR",
-          "displayAmount": "149,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 60.0,
-          "currency": "EUR",
-          "displayAmount": "60,00 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0D7QDNB9Y",
-    "detailPageURL": "https://www.amazon.de/dp/B0D7QDNB9Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21ur6G+AREL._SL500_.jpg",
-       "width": 283
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Calvin Klein",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "PVH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Calvin Klein Herren 3er Pack Tank Tops mit Rundhalsausschnitt, Schwarz (Black, Black, Black), L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 18.3,
-         "currency": "EUR",
-         "displayAmount": "18,30 €"
-        },
-        "pricePerUnit": {
-         "amount": 6.1,
-         "currency": "EUR",
-         "displayAmount": "6,10 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 44.9,
-          "currency": "EUR",
-          "displayAmount": "44,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 26.6,
-          "currency": "EUR",
-          "displayAmount": "26,60 €"
-         },
-         "percentage": 59
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DK1VKM96",
-    "detailPageURL": "https://www.amazon.de/dp/B0DK1VKM96?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 383,
-       "url": "https://m.media-amazon.com/images/I/513zhn3tp5L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Calvin Klein",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "PVH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Calvin Klein Herren Kartenetui Bold aus Leder, Schwarz (Black), Einheitsgröße",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.9,
-         "currency": "EUR",
-         "displayAmount": "19,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.9,
-          "currency": "EUR",
-          "displayAmount": "49,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 30.0,
-          "currency": "EUR",
-          "displayAmount": "30,00 €"
-         },
-         "percentage": 60
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BCQNN2LG",
-    "detailPageURL": "https://www.amazon.de/dp/B0BCQNN2LG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51wv4kK7dqL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "LYVANAS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "LYVANAS",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "LYVANAS Eiskratzer Auto TESTSIEGER 2026* - Ergonomisch, schnell & stark | Profi Scheibenkratzer - Effizienter & sicherer Schneekratzer Auto aus Premium ABS - Kratzer Auto Zubehör",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-23T22:59:59Z",
-        "startTime": "2026-12-19T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.99,
-         "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 12.99,
-          "currency": "EUR",
-          "displayAmount": "12,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.0,
-          "currency": "EUR",
-          "displayAmount": "3,00 €"
-         },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B073WC3GNN",
-    "detailPageURL": "https://www.amazon.de/dp/B073WC3GNN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41RQ8DiaZ5L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "roba",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "roba Baumann GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "roba Puppenhochstuhl 'Scarlett', für Puppen & Babypuppen, weiß lackiert, 1 Stück (1er Pack)",
+      "displayValue": "Best Body Nutrition Eiweißshaker 600 ml Proteinshaker mit Sieb orange | 600 ml Füllmenge, Skalierung in 50-ml-Schritten, BPA-frei, Siebeinsatz gegen Klumpen, auslaufsicher, Farbe orange",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -453,31 +40,36 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-08T23:00:00Z"
+        "startTime": "2026-11-30T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 29.79,
+         "amount": 3.89,
          "currency": "EUR",
-         "displayAmount": "29,79 €"
+         "displayAmount": "3,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 3.89,
+         "currency": "EUR",
+         "displayAmount": "3,89 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 44.9,
+          "amount": 7.49,
           "currency": "EUR",
-          "displayAmount": "44,90 €"
+          "displayAmount": "7,49 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 15.11,
+          "amount": 3.6,
           "currency": "EUR",
-          "displayAmount": "15,11 €"
+          "displayAmount": "3,60 €"
          },
-         "percentage": 34
+         "percentage": 48
         }
        },
        "violatesMAP": false
@@ -486,13 +78,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B09DPLQ3RG",
-    "detailPageURL": "https://www.amazon.de/dp/B09DPLQ3RG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08XZH4X1N",
+    "detailPageURL": "https://www.amazon.de/dp/B08XZH4X1N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41SsE8doulL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41yhaEgKcaL._SL500_.jpg",
        "width": 500
       }
      }
@@ -500,88 +92,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "OneOdio",
+       "displayValue": "sodastream",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "OneOdio",
+       "displayValue": "SodaStream",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "OneOdio A71 Hi-Res Kopfhörer mit Kabel für Studio, DJ und Monitoring | Abnehmbares Kabel, 3,5/6,35-mm-Klinke und SharePort, geschlossene Over-Ear Kopfhörer für Recording, Mixing, Gitarre und PC",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-07T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 29.99,
-         "currency": "EUR",
-         "displayAmount": "29,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.99,
-          "currency": "EUR",
-          "displayAmount": "39,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HLG75WWV",
-    "detailPageURL": "https://www.amazon.de/dp/B0HLG75WWV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 497,
-       "url": "https://m.media-amazon.com/images/I/41oYp-z4iJL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tapo",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "TP-Link",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tapo RV30 Max Turbo Saugroboter mit Wischfunktion, 25,000 Pa Saugkraft | verbessert von RV30 Max Plus, Absaugstation für bis zu 90 Tage, Anti-Tangle, dToF-LiDAR-Navigation, Matter",
+      "displayValue": "SodaStream DUO Wassersprudler - 4x 1L Sprudlerflaschen & CO2-Zylinder | Sprudelwasser-Maschine mit 60L Quick-Connect CO2-Zylinder, 2x Glasflaschen & 2x Kunststoffflaschen, spülmaschinengeeignet",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -592,32 +114,43 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-30T22:59:59Z",
-        "startTime": "2026-12-16T23:00:00Z"
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-08T09:30:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 199.89,
+         "amount": 115.99,
          "currency": "EUR",
-         "displayAmount": "199,89 €"
+         "displayAmount": "115,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 299.99,
+          "amount": 139.99,
           "currency": "EUR",
-          "displayAmount": "299,99 €"
+          "displayAmount": "139,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 100.1,
+          "amount": 24.0,
           "currency": "EUR",
-          "displayAmount": "100,10 €"
+          "displayAmount": "24,00 €"
          },
-         "percentage": 33
+         "percentage": 17
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 107.22,
+         "currency": "EUR",
+         "displayAmount": "107,22 €"
         }
        },
        "violatesMAP": false
@@ -626,13 +159,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H75BJSL5",
-    "detailPageURL": "https://www.amazon.de/dp/B0H75BJSL5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HHHXZFVJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0HHHXZFVJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31DcWR0KzEL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31EWC89dgLL._SL500_.jpg",
        "width": 500
       }
      }
@@ -651,7 +184,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "roborock F25 Pro Turbo Nass Trockensauger, 25.000 Pa, 60 Min Laufzeit | 180° Lay-Flat Saugwischer, HyperScrub Tiefenreinigungs, 95°C Hochtemperatur Selbstreinigung, Anti-Tangle, WLAN",
+      "displayValue": "roborock F25 Steam Nass Trockensauger mit Dampf, 180 °C Dampfmopp | 25.000 Pa Staubsauger mit Wischfunktion, 80 Min Laufzeit, 95 °C Selbstreinigung, Dampfsauger für eingetrocknete Flecken",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -668,26 +201,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 341.1,
+         "amount": 319.0,
          "currency": "EUR",
-         "displayAmount": "341,10 €"
+         "displayAmount": "319,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 549.0,
+          "amount": 589.0,
           "currency": "EUR",
-          "displayAmount": "549,00 €"
+          "displayAmount": "589,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 207.9,
+          "amount": 270.0,
           "currency": "EUR",
-          "displayAmount": "207,90 €"
+          "displayAmount": "270,00 €"
          },
-         "percentage": 38
+         "percentage": 46
         }
        },
        "violatesMAP": false
@@ -696,9 +229,409 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 313.81,
+         "amount": 303.05,
          "currency": "EUR",
-         "displayAmount": "313,81 €"
+         "displayAmount": "303,05 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09CLMZJRK",
+    "detailPageURL": "https://www.amazon.de/dp/B09CLMZJRK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31y3O8EYk9L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "lavera",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Laverana GmbH & Co. KG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "lavera Hyaluron Liquid Foundation Natural Ivory 01 30 ml | vegane Naturkosmetik, ebenmäßiger Teint & natürliches Finish, leichte Textur",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.84,
+         "currency": "EUR",
+         "displayAmount": "9,84 €"
+        },
+        "pricePerUnit": {
+         "amount": 328.0,
+         "currency": "EUR",
+         "displayAmount": "328,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.19,
+          "currency": "EUR",
+          "displayAmount": "13,19 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.35,
+          "currency": "EUR",
+          "displayAmount": "3,35 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.35,
+         "currency": "EUR",
+         "displayAmount": "9,35 €"
+        },
+        "pricePerUnit": {
+         "amount": 311.67,
+         "currency": "EUR",
+         "displayAmount": "311,67 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.19,
+          "currency": "EUR",
+          "displayAmount": "13,19 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.84,
+          "currency": "EUR",
+          "displayAmount": "3,84 €"
+         },
+         "percentage": 29
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09671LH9M",
+    "detailPageURL": "https://www.amazon.de/dp/B09671LH9M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41zex46ge5L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tuiste",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tuiste",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tuiste Handtücher Set Anthrazit Grau | Handtuch Set 8 Teilig | 2X Badetücher Set, 4X Handtücher, 2X Gästetücher | Weich und Saugstark | Farbe : Anthrazit Grau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 23.99,
+         "currency": "EUR",
+         "displayAmount": "23,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 3.0,
+         "currency": "EUR",
+         "displayAmount": "3,00 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B088PQQS43",
+    "detailPageURL": "https://www.amazon.de/dp/B088PQQS43?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51AIsBz0PJL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "seago",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "SEAGO ELECTRlC CO.,LTD",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Seago Elektrische Zahnbürste, Schallzahnbürste mit 40000VPM weißen Ihre Zähne in zwei Wochen, USB wiederaufladbar, mit persönlichen 5-Modi und 8-Köpfen, Elektrische Schallzahnbürste, SG-958(Schwarz)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 23.2,
+         "currency": "EUR",
+         "displayAmount": "23,20 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 40.33,
+          "currency": "EUR",
+          "displayAmount": "40,33 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.13,
+          "currency": "EUR",
+          "displayAmount": "17,13 €"
+         },
+         "percentage": 42
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FFM6GVDB",
+    "detailPageURL": "https://www.amazon.de/dp/B0FFM6GVDB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51LPGVbbuVL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Azmsary",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Azmsary",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "200 W Slush Maschine – 2,5 L Eismaschine & Slushie Maschine für Zuhause | LED-Display | 6 voreingestellte Programme für Slushies, Eiscreme, Frappés & Milchshakes | Automatische Reinigung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 169.0,
+         "currency": "EUR",
+         "displayAmount": "169,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 299.0,
+          "currency": "EUR",
+          "displayAmount": "299,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 130.0,
+          "currency": "EUR",
+          "displayAmount": "130,00 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H1C7M89G",
+    "detailPageURL": "https://www.amazon.de/dp/B0H1C7M89G?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41bdWbfEP8L._SL500_.jpg",
+       "width": 386
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "COOFANDY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "COOFANDY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "COOFANDY Herren V Ausschnitt Pullover Langarm Strickpullover Feinstrick Zopfmuste Winterpullover Männer Pulli Khaki XXL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 26.99,
+          "currency": "EUR",
+          "displayAmount": "26,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.0,
+          "currency": "EUR",
+          "displayAmount": "12,00 €"
+         },
+         "percentage": 44
         }
        },
        "violatesMAP": false
