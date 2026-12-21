@@ -1,0 +1,76 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0CGM47GH9",
+    "detailPageURL": "https://www.amazon.de/dp/B0CGM47GH9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41aSmMz550L._SL500_.jpg",
+       "width": 442
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Steens",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Steens",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Steens Manuka Honey MGO 515+ - 500 g rein roher 100% zertifizierter UMF 15+ Manuka Honig - abgefüllt und versiegelt in Neuseeland",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.9,
+         "currency": "EUR",
+         "displayAmount": "59,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 119.8,
+         "currency": "EUR",
+         "displayAmount": "119,80 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 64.95,
+          "currency": "EUR",
+          "displayAmount": "64,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.05,
+          "currency": "EUR",
+          "displayAmount": "5,05 €"
+         },
+         "percentage": 8
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
