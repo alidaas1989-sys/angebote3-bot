@@ -3,19 +3,19 @@ HTTP 200
  "errors": [
   {
    "code": "ItemNotAccessible",
-   "message": "The ItemId B0776XXJLV is not accessible through the Product Advertising API."
+   "message": "The ItemId B0GZP149XD is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B087WL2YKF",
-    "detailPageURL": "https://www.amazon.de/dp/B087WL2YKF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08CD3ZTM8",
+    "detailPageURL": "https://www.amazon.de/dp/B08CD3ZTM8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 191,
-       "url": "https://m.media-amazon.com/images/I/21o1hJRZO2L._SL500_.jpg",
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31vp0vvYFlL._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,185 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Levi's",
+       "displayValue": "Netrox",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Levi's",
+       "displayValue": "Netrox",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Levi's Damen Hermosilla APPAREL_BELT,Regular Black, 90",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.98,
-         "currency": "EUR",
-         "displayAmount": "14,98 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 29.95,
-          "currency": "EUR",
-          "displayAmount": "29,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.97,
-          "currency": "EUR",
-          "displayAmount": "14,97 €"
-         },
-         "percentage": 50
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DK4VJY8Y",
-    "detailPageURL": "https://www.amazon.de/dp/B0DK4VJY8Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31zu8+acXDL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "adidas",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "adidas",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "adidas Unisex Linear Crew Cushioned 6 Pair Pack Socks, Black/White, 34-36",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.28,
-         "currency": "EUR",
-         "displayAmount": "9,28 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.33,
-         "currency": "EUR",
-         "displayAmount": "0,33 € / Gramm"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 18.0,
-          "currency": "EUR",
-          "displayAmount": "18,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.72,
-          "currency": "EUR",
-          "displayAmount": "8,72 €"
-         },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 9.28,
-         "currency": "EUR",
-         "displayAmount": "9,28 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.33,
-         "currency": "EUR",
-         "displayAmount": "0,33 € / Gramm"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 18.0,
-          "currency": "EUR",
-          "displayAmount": "18,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.72,
-          "currency": "EUR",
-          "displayAmount": "8,72 €"
-         },
-         "percentage": 48
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FP2X9F8R",
-    "detailPageURL": "https://www.amazon.de/dp/B0FP2X9F8R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41RaOkUJsRL._SL500_.jpg",
-       "width": 485
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Wmcaps",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Wmcaps",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Wmcaps Mütze mit LED Licht und Ohrenklappen, gefüttert, Type-C, Schwarz | Warme Wintermütze mit LED Stirnlampe, wiederaufladbar, Innenfutter – ideal für Gassi, Angeln und Jagd, für Damen und Herren.",
+      "displayValue": "Netrox Runde Sonnenbrille Retro Metallrahmen UV400, schwarz | Mit Etui und Microfaserbeutel, Vintage Unisex für Herren und Damen, Sonnenbrillen, Gläser verspiegelt, Sunglasses",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -218,26 +51,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 7.99,
+         "amount": 14.99,
          "currency": "EUR",
-         "displayAmount": "7,99 €"
+         "displayAmount": "14,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.99,
+          "amount": 21.89,
           "currency": "EUR",
-          "displayAmount": "17,99 €"
+          "displayAmount": "21,89 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.0,
+          "amount": 6.9,
           "currency": "EUR",
-          "displayAmount": "10,00 €"
+          "displayAmount": "6,90 €"
          },
-         "percentage": 56
+         "percentage": 32
         }
        },
        "violatesMAP": false
@@ -246,32 +79,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H9JF3YP4",
-    "detailPageURL": "https://www.amazon.de/dp/B0H9JF3YP4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BMPC6NWM",
+    "detailPageURL": "https://www.amazon.de/dp/B0BMPC6NWM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41rdJcMW0NL._SL500_.jpg",
-       "width": 385
+       "url": "https://m.media-amazon.com/images/I/41FNx1rDlLL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Demegimi",
+       "displayValue": "DURFICST",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "XHDXFMYW00183EU_A_M",
+       "displayValue": "DURFICST",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Demegimi Weihnachtspullover Damen mit Schneeflocken Jacquard | Weihnachtspulli Damen und Strickpullover Damen für Weihnachtsfeier mit Rundhals Langarm Rippbündchen für Herbst und Winter",
+      "displayValue": "DURFICST WM710A Feuchtigkeitsmessgerät mit 3-Zoll-HD-Farb-Großbild | Feuchtigkeitsmessgerät Wand 20-40 mm Tiefenanalyse, Feuchtigkeitsmesser für Alle Baumaterialien, Holz, Wand, Putz, Mauerwerk",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -283,31 +116,31 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Endet in ",
         "endTime": "2026-12-21T22:59:59Z",
-        "startTime": "2026-12-14T23:00:00Z"
+        "startTime": "2026-12-07T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.99,
+         "amount": 67.49,
          "currency": "EUR",
-         "displayAmount": "12,99 €"
+         "displayAmount": "67,49 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 34.99,
+          "amount": 89.99,
           "currency": "EUR",
-          "displayAmount": "34,99 €"
+          "displayAmount": "89,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 22.0,
+          "amount": 22.5,
           "currency": "EUR",
-          "displayAmount": "22,00 €"
+          "displayAmount": "22,50 €"
          },
-         "percentage": 63
+         "percentage": 25
         }
        },
        "violatesMAP": false
@@ -316,13 +149,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B07DLBNN9T",
-    "detailPageURL": "https://www.amazon.de/dp/B07DLBNN9T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HSBPPG4C",
+    "detailPageURL": "https://www.amazon.de/dp/B0HSBPPG4C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21xQ5N04xFL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41+3Z5vfSzL._SL500_.jpg",
        "width": 500
       }
      }
@@ -330,18 +163,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Reolink",
+       "displayValue": "AMZCHEF",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Reolink",
+       "displayValue": "AMZCHEF",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Reolink 16CH PoE NVR Überwachungssystem Rekorder mit 4TB HDD, RLN16-410 | PoE Video Rekorder mit 4TB Festplatte für Haus, Innen, Aussen Sicherheit. Unterstützt 16MP/12MP/4K/5MP/4MP HD IP Kameras",
+      "displayValue": "AMZCHEF Standmixer Glas 1200W, Smoothie Maker mit 1,5L Glasbehälter | 5 Geschwindigkeiten Smoothie Ice-Crush Selbstreinigung, 6 Edelstahlklingen,Sicherheitsverriegelung",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -353,31 +186,31 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
+        "startTime": "2026-12-13T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 390.99,
+         "amount": 69.98,
          "currency": "EUR",
-         "displayAmount": "390,99 €"
+         "displayAmount": "69,98 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 459.99,
+          "amount": 99.99,
           "currency": "EUR",
-          "displayAmount": "459,99 €"
+          "displayAmount": "99,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 69.0,
+          "amount": 30.01,
           "currency": "EUR",
-          "displayAmount": "69,00 €"
+          "displayAmount": "30,01 €"
          },
-         "percentage": 15
+         "percentage": 30
         }
        },
        "violatesMAP": false
@@ -386,13 +219,83 @@ HTTP 200
     }
    },
    {
-    "asin": "B07V4GTT81",
-    "detailPageURL": "https://www.amazon.de/dp/B07V4GTT81?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H2VWWHRL",
+    "detailPageURL": "https://www.amazon.de/dp/B0H2VWWHRL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41MkI8M0ecL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51YyreKDiML._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cavva",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cavva",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cavva Flanellhemd Herren Übergangsjacke Holzfäller Jacken Arbeitsjacke | Robuste Verarbeitung, vielseitig kombinierbar, zeitloses Design für Alltag und Freizeit, Braun, XL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-09T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 30.0,
+          "currency": "EUR",
+          "displayAmount": "30,00 €"
+         },
+         "percentage": 60
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FWQ1NZFJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0FWQ1NZFJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41rMFwwmFfL._SL500_.jpg",
        "width": 500
       }
      }
@@ -400,18 +303,99 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Targus",
+       "displayValue": "ETENWOLF",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Targus",
+       "displayValue": "ETENWOLF",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Targus AWE55GL Laptop Kühler Cooling Pad/Lap Chill Mat 15-17\"",
+      "displayValue": "ETENWOLF 16 Stück Reifenreparaturset, Reifenreparaturset mit Gummistopfen | Verbessertem T-Griff tragbares Reifenflickzeug für Auto,Geländewagen,Motor,Elektrofahrzeuge,Fahrräder und weitere Fahrzeuge",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-21T22:59:59Z",
+        "startTime": "2026-12-07T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.98,
+         "currency": "EUR",
+         "displayAmount": "12,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.99,
+          "currency": "EUR",
+          "displayAmount": "18,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.01,
+          "currency": "EUR",
+          "displayAmount": "6,01 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 10.52,
+         "currency": "EUR",
+         "displayAmount": "10,52 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08LVNVNPF",
+    "detailPageURL": "https://www.amazon.de/dp/B08LVNVNPF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31wTeeE8LEL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "LUMENE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Lumene OY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LUMENE CC Cream Color Correcting Cream Foundation | LSF 20 | Mittlere Deckkraft | Leicht und reich an Antioxidantien | Spendet Feuchtigkeit und reduziert Rötungen | Für alle Hauttypen | Vegan | Mittel",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -422,140 +406,64 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 29.1,
+         "amount": 12.98,
          "currency": "EUR",
-         "displayAmount": "29,10 €"
+         "displayAmount": "12,98 €"
+        },
+        "pricePerUnit": {
+         "amount": 432.67,
+         "currency": "EUR",
+         "displayAmount": "432,67 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 44.99,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "44,99 €"
+          "displayAmount": "19,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 15.89,
+          "amount": 7.01,
           "currency": "EUR",
-          "displayAmount": "15,89 €"
+          "displayAmount": "7,01 €"
          },
          "percentage": 35
         }
        },
        "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B000Z605H2",
-    "detailPageURL": "https://www.amazon.de/dp/B000Z605H2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31K-AmeNpmL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Too Faced",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Too Faced",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Too Faced Lip Injection Extreme Lip Plumper Gloss | Aufpolsternder Lipgloss für sichtbar vollere Lippen und intensiven Glanz | Original",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-14T18:30:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 17.36,
-         "currency": "EUR",
-         "displayAmount": "17,36 €"
-        },
-        "pricePerUnit": {
-         "amount": 4340.0,
-         "currency": "EUR",
-         "displayAmount": "4.340,00 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 31.0,
-          "currency": "EUR",
-          "displayAmount": "31,00 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 13.64,
-          "currency": "EUR",
-          "displayAmount": "13,64 €"
-         },
-         "percentage": 44
-        }
-       },
-       "violatesMAP": false
       },
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-14T18:30:00Z"
-       },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 17.36,
+         "amount": 11.68,
          "currency": "EUR",
-         "displayAmount": "17,36 €"
+         "displayAmount": "11,68 €"
         },
         "pricePerUnit": {
-         "amount": 4340.0,
+         "amount": 389.33,
          "currency": "EUR",
-         "displayAmount": "4.340,00 € / kg"
+         "displayAmount": "389,33 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 31.0,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "31,00 €"
+          "displayAmount": "19,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 13.64,
+          "amount": 8.31,
           "currency": "EUR",
-          "displayAmount": "13,64 €"
+          "displayAmount": "8,31 €"
          },
-         "percentage": 44
+         "percentage": 42
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -565,32 +473,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B01N9ONQSK",
-    "detailPageURL": "https://www.amazon.de/dp/B01N9ONQSK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DT6PZD5L",
+    "detailPageURL": "https://www.amazon.de/dp/B0DT6PZD5L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/311Evw9suXL._SL500_.jpg",
-       "width": 377
+       "url": "https://m.media-amazon.com/images/I/51QA0gKs-wL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "be quiet!",
+       "displayValue": "PHILIPS",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "be quiet!",
+       "displayValue": "Philips Consumer Lifestyle B.V.",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "be quiet! Pure Base 600 Silver ATX Midi Tower Gaming/Office PC Gehäuse | 2X vorinstallierte Pure Wings 2 Lüfter, Radiatoren bis 360mm, verstellbare HDD-Slots, Deckel, Front, Seiten komplett gedämmt",
+      "displayValue": "Philips elektrischer Rasierer i9000 Prestige Ultra, Nass- und Trockenrasierer für Herren, chrom, Druck- und Bewegungssensor, Trimmeraufsatz, Reinigungsstation, Ladestation und Reiseetui (XP9404/31)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -598,29 +506,35 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 59.89,
+         "amount": 269.99,
          "currency": "EUR",
-         "displayAmount": "59,89 €"
+         "displayAmount": "269,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 79.2,
+          "amount": 499.99,
           "currency": "EUR",
-          "displayAmount": "79,20 €"
+          "displayAmount": "499,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 19.31,
+          "amount": 230.0,
           "currency": "EUR",
-          "displayAmount": "19,31 €"
+          "displayAmount": "230,00 €"
          },
-         "percentage": 24
+         "percentage": 46
         }
        },
        "violatesMAP": false
@@ -629,13 +543,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B004U4QU1K",
-    "detailPageURL": "https://www.amazon.de/dp/B004U4QU1K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DT6NDW4L",
+    "detailPageURL": "https://www.amazon.de/dp/B0DT6NDW4L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21da1KQX2CL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41xejU-WaJL._SL500_.jpg",
        "width": 500
       }
      }
@@ -643,18 +557,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Tork",
+       "displayValue": "PHILIPS",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Tork",
+       "displayValue": "Philips Consumer Lifestyle B.V.",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Tork Xpress Mini Spender für Multifold-Handtücher Weiß H2, Einzeltuchentnahme, Elevation Design, 552100",
+      "displayValue": "Philips elektrischer Rasierer i9000 Prestige, Nass- und Trockenrasierer für Herren mit integriertem Trimmer, grau-silber, Drucksensor, Reinigungsstation, Ladestation und Reiseetui (XP9205/30)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -662,40 +576,35 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 27.09,
+         "amount": 209.99,
          "currency": "EUR",
-         "displayAmount": "27,09 €"
+         "displayAmount": "209,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 48.99,
+          "amount": 399.99,
           "currency": "EUR",
-          "displayAmount": "48,99 €"
+          "displayAmount": "399,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 21.9,
+          "amount": 190.0,
           "currency": "EUR",
-          "displayAmount": "21,90 €"
+          "displayAmount": "190,00 €"
          },
-         "percentage": 45
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 20.43,
-         "currency": "EUR",
-         "displayAmount": "20,43 €"
+         "percentage": 48
         }
        },
        "violatesMAP": false
