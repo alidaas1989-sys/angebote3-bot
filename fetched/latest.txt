@@ -1,441 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B07D1RJBVQ is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0HLG75WWV",
-    "detailPageURL": "https://www.amazon.de/dp/B0HLG75WWV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 497,
-       "url": "https://m.media-amazon.com/images/I/41oYp-z4iJL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tapo",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "TP-Link",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tapo RV30 Max Turbo Saugroboter mit Wischfunktion, 25,000 Pa Saugkraft | verbessert von RV30 Max Plus, Absaugstation für bis zu 90 Tage, Anti-Tangle, dToF-LiDAR-Navigation, Matter",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-30T22:59:59Z",
-        "startTime": "2026-12-16T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 199.89,
-         "currency": "EUR",
-         "displayAmount": "199,89 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 299.99,
-          "currency": "EUR",
-          "displayAmount": "299,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 100.1,
-          "currency": "EUR",
-          "displayAmount": "100,10 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FKNLB92T",
-    "detailPageURL": "https://www.amazon.de/dp/B0FKNLB92T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H93K6Q5M",
+    "detailPageURL": "https://www.amazon.de/dp/B0H93K6Q5M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41qYTDm2dRL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cecotec",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cecotec",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cecotec Heißluftfritteuse und Ofen 18L Cecofry FoodCourt 18000 4Pizza+, 9L | 2700W, Pizzaofen 12\" Inklusive Stone, Heißluftfritteuse, Trennwand, Farbbildschirm, Edelstahl, Synchronisation der Körbe",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-16T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 109.46,
-         "currency": "EUR",
-         "displayAmount": "109,46 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 179.0,
-          "currency": "EUR",
-          "displayAmount": "179,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 69.54,
-          "currency": "EUR",
-          "displayAmount": "69,54 €"
-         },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 103.92,
-         "currency": "EUR",
-         "displayAmount": "103,92 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07W55TF2R",
-    "detailPageURL": "https://www.amazon.de/dp/B07W55TF2R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41RkWAwj3yL._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "KEFITEVD",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "KEFITEVD",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "KEFITEVD Winterjacke Herren Army Arbeitsjacke Fleece Gefüttert Feldjacke | Zeitloses Schwarz Geeignet für jeden Anlass, Fleece-Innenfutter, Rippstrickbündchen, 7 Taschen für Sichere Aufbewahrung, L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-23T22:59:59Z",
-        "startTime": "2026-12-09T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 39.99,
-         "currency": "EUR",
-         "displayAmount": "39,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 68.98,
-          "currency": "EUR",
-          "displayAmount": "68,98 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 28.99,
-          "currency": "EUR",
-          "displayAmount": "28,99 €"
-         },
-         "percentage": 42
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DJ8X6V2X",
-    "detailPageURL": "https://www.amazon.de/dp/B0DJ8X6V2X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41i65tVLBpL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MQW",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "MQW",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "MQW 60W LED Deckenleuchte Dimmbar, Moderne Deckenlampe Wohnzimmer 80cm | Rechteckige 2700-7000K Wohnzimmer Lampe Decke mit Fernbedienung, memory funktion, für Schlafzimmer, Küche, Schwarz CRI 90+",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 59.66,
-         "currency": "EUR",
-         "displayAmount": "59,66 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 79.99,
-          "currency": "EUR",
-          "displayAmount": "79,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 20.33,
-          "currency": "EUR",
-          "displayAmount": "20,33 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CTTYRJJY",
-    "detailPageURL": "https://www.amazon.de/dp/B0CTTYRJJY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51FovkYLARL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "QUNREDA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "QUNREDA",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "QUNREDA Ferngesteuertes Stunt Auto Pink 4WD 2.4GHz Mädchen RC Car Doppelseitig 360° Flip Rotation LED Licht Modularer Akku Robustes Outdoor Spielzeug 6‑12 Jahre Geburtstags Weihnachts Geschenk",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 25.49,
-         "currency": "EUR",
-         "displayAmount": "25,49 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.99,
-          "currency": "EUR",
-          "displayAmount": "39,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.5,
-          "currency": "EUR",
-          "displayAmount": "14,50 €"
-         },
-         "percentage": 36
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09Z9G7YWX",
-    "detailPageURL": "https://www.amazon.de/dp/B09Z9G7YWX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51eRsJIIJ8L._SL500_.jpg",
-       "width": 356
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JACKETOWN",
-       "label": "Brand",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JACKETOWN Jungen Sweatjacke Gefüttert Kinder Hoodie Sweatshirt Kapuzenpullover Fleecejacke mit Kapuze Langarm Warme Winterjacke Classic Pullover mit Reißverschluss(Schwarz Grau-XL)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.54,
-         "currency": "EUR",
-         "displayAmount": "19,54 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 33.99,
-          "currency": "EUR",
-          "displayAmount": "33,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.45,
-          "currency": "EUR",
-          "displayAmount": "14,45 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H6TWQRCH",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6TWQRCH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51PH5Ipe8pL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51uzvxlj31L._SL500_.jpg",
        "width": 500
       }
      }
@@ -454,7 +34,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "6K Digitalkamera 64MP mit WLAN, 16X Digitalzoom, Weitwinkel/Makroobjektive | 3\" 180° Klappbildschirm, Autofokus, externes Mikrofon, 2 Akkus, 64GB Karte, Vlogging für Jugendliche und Erwachsene, Schwarz",
+      "displayValue": "5K Digitalkameras 75MP mit Frontkamera, Weitwinkel/Makroobjektive | Digitalkamera mit 18-fachem Digitalzoom, 2 Akkus, 32GB SD-Karte, Vlogging, für Anfänger, Jugendliche und Erwachsene",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -471,26 +51,403 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 125.99,
+         "amount": 89.99,
          "currency": "EUR",
-         "displayAmount": "125,99 €"
+         "displayAmount": "89,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 169.99,
+          "amount": 149.99,
           "currency": "EUR",
-          "displayAmount": "169,99 €"
+          "displayAmount": "149,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 44.0,
+          "amount": 60.0,
           "currency": "EUR",
-          "displayAmount": "44,00 €"
+          "displayAmount": "60,00 €"
          },
-         "percentage": 26
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FGXM16F7",
+    "detailPageURL": "https://www.amazon.de/dp/B0FGXM16F7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41G2RzTN2vL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PHILIPS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Philips",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Philips Avent Natural Response Babyfläschchen mit 260 ml und Saugern mit mittlerem Nahrungsfluss (Durchflussrate 3), 3er-Pack, mit Tropenmuster, SCY903/73",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.99,
+         "currency": "EUR",
+         "displayAmount": "22,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 87.08,
+         "currency": "EUR",
+         "displayAmount": "87,08 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 30.49,
+          "currency": "EUR",
+          "displayAmount": "30,49 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.5,
+          "currency": "EUR",
+          "displayAmount": "7,50 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 21.36,
+         "currency": "EUR",
+         "displayAmount": "21,36 €"
+        },
+        "pricePerUnit": {
+         "amount": 80.91,
+         "currency": "EUR",
+         "displayAmount": "80,91 € / Stück"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07BXDN3HH",
+    "detailPageURL": "https://www.amazon.de/dp/B07BXDN3HH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51IBLIEaJRL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "FitBeast",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FitBeast",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "FitBeast Griffstärker, Unterarmstärker, Handgriffe, 5 Stück, verstellbarer Widerstand",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.39,
+         "currency": "EUR",
+         "displayAmount": "11,39 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.99,
+          "currency": "EUR",
+          "displayAmount": "23,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.6,
+          "currency": "EUR",
+          "displayAmount": "12,60 €"
+         },
+         "percentage": 53
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B00ANBKK4C",
+    "detailPageURL": "https://www.amazon.de/dp/B00ANBKK4C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 400,
+       "url": "https://m.media-amazon.com/images/I/41W8njQQDgL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Wahl",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Wahl",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Wahl Haircut & Beard Haarschneider mit/ohne Kabel, Präzisionsklinge | Leistungsstarker Motor, Klinge aus Edelstahl, schlankes Design, 10 Aufsteckkämme, wiederaufladbar, 60-Min Laufzeit",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 24.99,
+         "currency": "EUR",
+         "displayAmount": "24,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 35.7,
+          "currency": "EUR",
+          "displayAmount": "35,70 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.71,
+          "currency": "EUR",
+          "displayAmount": "10,71 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C2ZJ2RC7",
+    "detailPageURL": "https://www.amazon.de/dp/B0C2ZJ2RC7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51K5n4pjMnL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Apitor",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Apitor",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Apitor Robot E MINT-Roboterbausatz, ab 8 Jahren, DIY-Roboter | 218 Teile, 14 Modelle, erklärt Mechanik faszinierend, Lernspielzeug für physikalisches Wissen, Geschenk für Jungen & Mädchen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "percentClaimed": 68,
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.89,
+         "currency": "EUR",
+         "displayAmount": "26,89 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.82,
+          "currency": "EUR",
+          "displayAmount": "44,82 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.93,
+          "currency": "EUR",
+          "displayAmount": "17,93 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FNMQ6MDV",
+    "detailPageURL": "https://www.amazon.de/dp/B0FNMQ6MDV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51NRltBRalL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PureCozy",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PureCozy",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PureCozy Braun Teppich Wohnzimmer 200x300cm Waschbar Kurzflor | Waschbar Boho Teppich,rutschfest, Weich, Kurzflorig, für Wohnzimmerteppich,Schlafzimmer,Esszimmer,Büro,Kinderzimmer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-25T22:59:59Z",
+        "startTime": "2026-12-11T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 63.57,
+         "currency": "EUR",
+         "displayAmount": "63,57 €"
+        },
+        "pricePerUnit": {
+         "amount": 114.05,
+         "currency": "EUR",
+         "displayAmount": "114,05 € / Quadratmeter"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 109.99,
+          "currency": "EUR",
+          "displayAmount": "109,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 46.42,
+          "currency": "EUR",
+          "displayAmount": "46,42 €"
+         },
+         "percentage": 42
         }
        },
        "violatesMAP": false
