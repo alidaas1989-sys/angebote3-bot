@@ -1,34 +1,104 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0C74HMY1B is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0B5LGZCDB",
-    "detailPageURL": "https://www.amazon.de/dp/B0B5LGZCDB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H4ZMPSXG",
+    "detailPageURL": "https://www.amazon.de/dp/B0H4ZMPSXG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Xg1ZlmZ2L._SL500_.jpg",
-       "width": 375
+       "url": "https://m.media-amazon.com/images/I/31nm77V4yUL._SL500_.jpg",
+       "width": 400
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "YEAUPE",
+       "displayValue": "ZOEREA",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "YEAUPE",
+       "displayValue": "ZOEREA",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "YEAUPE Duschkopf mit Filter, 6 Strahlarten, Handbrause mit 1,6 m Schlauch | Handbrause mit 3-Schicht-Filter, 6 Strahlarten, Silikondüsen und 1,6-m-Schlauch für verschiedene Duschgewohnheiten",
+      "displayValue": "ZOEREA Mädchen Kleid Langarm Eckiger Ausschnitt A Linie Skaterkleid | Mädchen High Waist Kleid Falten Elastischer Bund Casual Geburtstag Festkleid Partykleid Einfarbig 122-128",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.04,
+         "currency": "EUR",
+         "displayAmount": "11,04 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 18.95,
+          "currency": "EUR",
+          "displayAmount": "18,95 €"
+         },
+         "percentage": 63
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GVJH1BT3",
+    "detailPageURL": "https://www.amazon.de/dp/B0GVJH1BT3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41MxMiN5cNL._SL500_.jpg",
+       "width": 421
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JACKETOWN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "JACKETOWN",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JACKETOWN Fleecejacke Kariert Kinder Sweatjacke Jungen mit Kapuze Gefüttert Kapuzenpullover mit Reißverschluss Winterjacke Dicke Warme Hoodie Jacket S-2XL",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,16 +109,85 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-26T23:00:00Z",
-        "percentClaimed": 37,
+        "endTime": "2027-01-03T22:59:59Z",
         "startTime": "2026-12-20T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 8.3,
+         "amount": 25.09,
          "currency": "EUR",
-         "displayAmount": "8,30 €"
+         "displayAmount": "25,09 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.99,
+          "currency": "EUR",
+          "displayAmount": "39,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.9,
+          "currency": "EUR",
+          "displayAmount": "14,90 €"
+         },
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H3TB9HSP",
+    "detailPageURL": "https://www.amazon.de/dp/B0H3TB9HSP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/410NI7Z8hQL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "FANCY WELL",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FANCY WELL",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "FANCY WELL Schal Damen Winter, Damen Schal Dicker Oversized Chenille, Weiche Lange Schals Warme Für Kalte Winter",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-17T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
         },
         "savingBasis": {
          "money": {
@@ -61,293 +200,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 7.69,
+          "amount": 6.0,
           "currency": "EUR",
-          "displayAmount": "7,69 €"
+          "displayAmount": "6,00 €"
          },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GGB3J8BP",
-    "detailPageURL": "https://www.amazon.de/dp/B0GGB3J8BP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41bTY+BtD0L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "KEMORELA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "KEMORELA",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "KEMORELA 2 Stück 600ml Glasbecher mit 2-in-1 Deckel & Bambusdeckel, 2 Edelstahl-Strohhalmen – Gerippte Trinkgläser für Eiskaffee, Latte, Smoothies & Bubble Tea",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.39,
-         "currency": "EUR",
-         "displayAmount": "14,39 €"
-        },
-        "pricePerUnit": {
-         "amount": 7.2,
-         "currency": "EUR",
-         "displayAmount": "7,20 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 23.99,
-          "currency": "EUR",
-          "displayAmount": "23,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.6,
-          "currency": "EUR",
-          "displayAmount": "9,60 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0D8HSPXDP",
-    "detailPageURL": "https://www.amazon.de/dp/B0D8HSPXDP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31c2AbynvNL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Ymmchy",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Ymmchy",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Ymmchy Bademantel mit Kapuze Damen Flauschig Morgenmantel Warm Lang Bademäntel Fleece Saunamantel Dunkelgrau L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 16.32,
-         "currency": "EUR",
-         "displayAmount": "16,32 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 32.99,
-          "currency": "EUR",
-          "displayAmount": "32,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 16.67,
-          "currency": "EUR",
-          "displayAmount": "16,67 €"
-         },
-         "percentage": 51
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GY4QHDN3",
-    "detailPageURL": "https://www.amazon.de/dp/B0GY4QHDN3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41L4hA75TcL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "KEMORELA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "KEMORELA",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "KEMORELA 4 Stück 600ml Glasbecher mit Deckel und Strohhalm, Trinkglas mit Deckel und Strohhalm, Auslaufsicherer Tumbler aus Glas, Eiskaffee Becher für Matcha, Smoothie, Saft, Cold Brew und Kaffee",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.19,
-         "currency": "EUR",
-         "displayAmount": "19,19 €"
-        },
-        "pricePerUnit": {
-         "amount": 4.8,
-         "currency": "EUR",
-         "displayAmount": "4,80 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 31.99,
-          "currency": "EUR",
-          "displayAmount": "31,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.8,
-          "currency": "EUR",
-          "displayAmount": "12,80 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 16.15,
-         "currency": "EUR",
-         "displayAmount": "16,15 €"
-        },
-        "pricePerUnit": {
-         "amount": 4.04,
-         "currency": "EUR",
-         "displayAmount": "4,04 € / Stück"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08LR39DVW",
-    "detailPageURL": "https://www.amazon.de/dp/B08LR39DVW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 443,
-       "url": "https://m.media-amazon.com/images/I/41kW5qN+xRL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Skechers",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Skechers",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Skechers Damen Flex Appeal 4.0 Trainer , Black Mesh/Trim, 38.5 EU",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 34.99,
-         "currency": "EUR",
-         "displayAmount": "34,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 69.95,
-          "currency": "EUR",
-          "displayAmount": "69,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 34.96,
-          "currency": "EUR",
-          "displayAmount": "34,96 €"
-         },
-         "percentage": 50
+         "percentage": 38
         }
        },
        "violatesMAP": false
