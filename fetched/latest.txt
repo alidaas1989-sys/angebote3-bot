@@ -1,12 +1,332 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B07D1RJBVQ is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
-  "items": []
+  "items": [
+   {
+    "asin": "B005A3XAEA",
+    "detailPageURL": "https://www.amazon.de/dp/B005A3XAEA?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/413NKnqwQ6L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ARKA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ARKA Biotechnologie GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Starterbakterien Aquarium 473 ml - Nite-Out II für Neustart Wasserwechsel | für schnellen Fischbesatz, gegen Ammonium und Nitrit, nach Wasserbehandlungsmitteln, Einfahrphase, Süß- und Meerwasser",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.9,
+          "currency": "EUR",
+          "displayAmount": "16,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.41,
+          "currency": "EUR",
+          "displayAmount": "7,41 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 8.54,
+         "currency": "EUR",
+         "displayAmount": "8,54 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.9,
+          "currency": "EUR",
+          "displayAmount": "16,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.36,
+          "currency": "EUR",
+          "displayAmount": "8,36 €"
+         },
+         "percentage": 49
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0084Y974E",
+    "detailPageURL": "https://www.amazon.de/dp/B0084Y974E?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 400,
+       "url": "https://m.media-amazon.com/images/I/41-lOeisM+L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Wahl",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Wahl",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Wahl Home Pro Herren-Haarschneidemaschine mit Kabel und Aufbewahrungskoffer | Komplettes Schneideset, präzisionsgeschliffene Klinge, leistungsstarker Motor, einstellbarer Konushebel, 8 Aufsteckkämme",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.99,
+         "currency": "EUR",
+         "displayAmount": "16,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.57,
+          "currency": "EUR",
+          "displayAmount": "24,57 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.58,
+          "currency": "EUR",
+          "displayAmount": "7,58 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0792W7HLD",
+    "detailPageURL": "https://www.amazon.de/dp/B0792W7HLD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51E51BRaZ2L._SL500_.jpg",
+       "width": 433
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Wahl",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Wahl Clipper Ningbo Limited",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Wahl Home Pro Haarschneidemaschine mit Kabel und einstellbarem Taper-Hebel | Komplettes Schneideset, präzisionsgeschliffene Klinge, leistungsstarker Motor, Mindestschneidelänge 1 mm, 8 Aufsteckkämme",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.99,
+         "currency": "EUR",
+         "displayAmount": "16,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.57,
+          "currency": "EUR",
+          "displayAmount": "24,57 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.58,
+          "currency": "EUR",
+          "displayAmount": "7,58 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 8.37,
+         "currency": "EUR",
+         "displayAmount": "8,37 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6ZLTGF3",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6ZLTGF3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31NzsKIArrL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "YERIOK",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "YERIOK",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "YERIOK 4er Pack Mädchen Schlaghose Leggings Mädchenhosen Baumwolle für Alltag Tanz Set B 7-8 Jahre",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.5,
+         "currency": "EUR",
+         "displayAmount": "2,50 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.0,
+          "currency": "EUR",
+          "displayAmount": "23,00 €"
+         },
+         "percentage": 70
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
  }
 }
