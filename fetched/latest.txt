@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B09V1NY66L",
-    "detailPageURL": "https://www.amazon.de/dp/B09V1NY66L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07VWTYGTN",
+    "detailPageURL": "https://www.amazon.de/dp/B07VWTYGTN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41nF-xqUmJL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41si6tRFdlL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,88 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Barilla",
+       "displayValue": "tectake",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Barilla G. E R. Fratelli S.P.A., Via Mantova 166, 43122 Parma, Italy",
+       "displayValue": "TecTake GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Barilla Pesto alla Genovese 12x190g | Glutenfreie Italienische Pasta-Sauce mit 100% italienischem Basilikum aus nachhaltiger Landwirtschaft und Parmigiano Reggiano, Nudel-Soße, grünes Pesto Verde",
+      "displayValue": "tectake® Bürostuhl, 360° drehbar, stufenlos höhenverstellbar, Kunstleder | mit gepolsterten Armlehnen, extradicke doppelte Polsterung, ergonomische Form, einstellbare Wippfunktion - schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 79.89,
+         "currency": "EUR",
+         "displayAmount": "79,89 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 94.79,
+          "currency": "EUR",
+          "displayAmount": "94,79 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.9,
+          "currency": "EUR",
+          "displayAmount": "14,90 €"
+         },
+         "percentage": 16
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B089Z7Q969",
+    "detailPageURL": "https://www.amazon.de/dp/B089Z7Q969?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31F9BkyCSyL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PUMA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PUMA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PUMA Unisex Kinder Teamrise Poly Training Pants Jogginghose, Black White, 152 EU",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -40,37 +110,178 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-26T23:00:00Z",
-        "percentClaimed": 56,
+        "percentClaimed": 31,
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.09,
+         "currency": "EUR",
+         "displayAmount": "13,09 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.95,
+          "currency": "EUR",
+          "displayAmount": "24,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.86,
+          "currency": "EUR",
+          "displayAmount": "11,86 €"
+         },
+         "percentage": 48
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B089Z7VF4H",
+    "detailPageURL": "https://www.amazon.de/dp/B089Z7VF4H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31F9BkyCSyL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PUMA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PUMA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PUMA Unisex Kinder Teamrise Poly Training Pants Jogginghose, Black White, 128 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T23:00:00Z",
+        "percentClaimed": 4,
         "startTime": "2026-12-20T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 26.1,
+         "amount": 12.97,
          "currency": "EUR",
-         "displayAmount": "26,10 €"
-        },
-        "pricePerUnit": {
-         "amount": 11.45,
-         "currency": "EUR",
-         "displayAmount": "11,45 € / kg"
+         "displayAmount": "12,97 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 34.68,
+          "amount": 24.95,
           "currency": "EUR",
-          "displayAmount": "34,68 €"
+          "displayAmount": "24,95 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.58,
+          "amount": 11.98,
           "currency": "EUR",
-          "displayAmount": "8,58 €"
+          "displayAmount": "11,98 €"
          },
-         "percentage": 25
+         "percentage": 48
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0971YC8W1",
+    "detailPageURL": "https://www.amazon.de/dp/B0971YC8W1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31DsBzfkPKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HARUHARU",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "GDK Cosmetics Co. Ltd.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "wonder Black Rice Hyaluronic Toner for Sensitive Skin, 150 ml, Vegan | Gesichtswasser, Alkoholfrei, Duftfrei, Glass Skin, Tiefenhydration, Ausgleichend, Beruhigend, K-Beauty",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T22:59:59Z",
+        "startTime": "2026-12-19T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.49,
+         "currency": "EUR",
+         "displayAmount": "8,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 56.6,
+         "currency": "EUR",
+         "displayAmount": "56,60 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.0,
+          "currency": "EUR",
+          "displayAmount": "21,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.51,
+          "currency": "EUR",
+          "displayAmount": "12,51 €"
+         },
+         "percentage": 60
         }
        },
        "violatesMAP": false
@@ -79,41 +290,261 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-26T23:00:00Z",
-        "percentClaimed": 56,
-        "startTime": "2026-12-20T23:00:00Z"
+        "endTime": "2027-01-02T22:59:59Z",
+        "startTime": "2026-12-19T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 23.49,
+         "amount": 7.64,
          "currency": "EUR",
-         "displayAmount": "23,49 €"
+         "displayAmount": "7,64 €"
         },
         "pricePerUnit": {
-         "amount": 10.3,
+         "amount": 50.93,
          "currency": "EUR",
-         "displayAmount": "10,30 € / kg"
+         "displayAmount": "50,93 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 34.68,
+          "amount": 21.0,
           "currency": "EUR",
-          "displayAmount": "34,68 €"
+          "displayAmount": "21,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.36,
+          "currency": "EUR",
+          "displayAmount": "13,36 €"
+         },
+         "percentage": 64
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07LH6X6VC",
+    "detailPageURL": "https://www.amazon.de/dp/B07LH6X6VC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41kYvpPN-NL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "WeightWorld",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Comfort Click Ltd",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vibrationsplatte - Fitnessgeräte für Zuhause - 99 Intensitätsstufen - 5 Trainingsprogramme - Massagegerät & Sportgerät mit Bluetooth für Home Workout - Mit Widerstandsbändern - WeightWorld",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 99.99,
+         "currency": "EUR",
+         "displayAmount": "99,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 129.99,
+          "currency": "EUR",
+          "displayAmount": "129,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 11.19,
+          "amount": 30.0,
           "currency": "EUR",
-          "displayAmount": "11,19 €"
+          "displayAmount": "30,00 €"
          },
-         "percentage": 32
+         "percentage": 23
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FC2VSX1R",
+    "detailPageURL": "https://www.amazon.de/dp/B0FC2VSX1R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41K6BS-f04L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Saros 10R Set Saugroboter mit Wischfunktion&angebbarem Wischmopp | 22.000 Pa HyperForce Saugkraft, 7,98cm Ultra-Slim Design, StarSight System 2.0, Zero-Tangle System (Mit 2 Wischmopps)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 549.0,
+         "currency": "EUR",
+         "displayAmount": "549,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 1049.0,
+          "currency": "EUR",
+          "displayAmount": "1.049,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 500.0,
+          "currency": "EUR",
+          "displayAmount": "500,00 €"
+         },
+         "percentage": 48
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 538.02,
+         "currency": "EUR",
+         "displayAmount": "538,02 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01B4EDOZI",
+    "detailPageURL": "https://www.amazon.de/dp/B01B4EDOZI?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/511kFlfMO5L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Deuba",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Deuba",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "DEUBA Basketballkorb Outdoor Indoor mit Rollen höhenverstellbar bis 305cm | robust, Low Rebound Board, Ringhöhe 205-305cm, rollbar, 70 kg Standfuß, für Kinder, Erwachsene, Basketball, Hoop",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 109.95,
+         "currency": "EUR",
+         "displayAmount": "109,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 149.95,
+          "currency": "EUR",
+          "displayAmount": "149,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 40.0,
+          "currency": "EUR",
+          "displayAmount": "40,00 €"
+         },
+         "percentage": 27
+        }
+       },
        "violatesMAP": false
       }
      ]
