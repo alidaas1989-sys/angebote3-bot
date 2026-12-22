@@ -1,0 +1,124 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B09V1NY66L",
+    "detailPageURL": "https://www.amazon.de/dp/B09V1NY66L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41nF-xqUmJL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Barilla",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Barilla G. E R. Fratelli S.P.A., Via Mantova 166, 43122 Parma, Italy",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Barilla Pesto alla Genovese 12x190g | Glutenfreie Italienische Pasta-Sauce mit 100% italienischem Basilikum aus nachhaltiger Landwirtschaft und Parmigiano Reggiano, Nudel-Soße, grünes Pesto Verde",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-26T23:00:00Z",
+        "percentClaimed": 56,
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.1,
+         "currency": "EUR",
+         "displayAmount": "26,10 €"
+        },
+        "pricePerUnit": {
+         "amount": 11.45,
+         "currency": "EUR",
+         "displayAmount": "11,45 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.68,
+          "currency": "EUR",
+          "displayAmount": "34,68 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.58,
+          "currency": "EUR",
+          "displayAmount": "8,58 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-26T23:00:00Z",
+        "percentClaimed": 56,
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 23.49,
+         "currency": "EUR",
+         "displayAmount": "23,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 10.3,
+         "currency": "EUR",
+         "displayAmount": "10,30 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.68,
+          "currency": "EUR",
+          "displayAmount": "34,68 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.19,
+          "currency": "EUR",
+          "displayAmount": "11,19 €"
+         },
+         "percentage": 32
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
