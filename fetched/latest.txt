@@ -1,16 +1,523 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0776XXJLV is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0GZP149XD is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
-  "items": []
+  "items": [
+   {
+    "asin": "B0FNKW47DS",
+    "detailPageURL": "https://www.amazon.de/dp/B0FNKW47DS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51zxpZraF8L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "King C. Gillette",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Procter & Gamble",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "King C. Gillette Barttrimmer Pro, Geschenkset, Kupfer | Bartschneider Herren, Trimmer mit Präzisionsrad, Kabelloser Bart Rasierer, Inkl. Bartshampoo 60ml Und Bartbalsam 25ml",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 33.99,
+         "currency": "EUR",
+         "displayAmount": "33,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 33.99,
+         "currency": "EUR",
+         "displayAmount": "33,99 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 59.99,
+          "currency": "EUR",
+          "displayAmount": "59,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 26.0,
+          "currency": "EUR",
+          "displayAmount": "26,00 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01MT60RIK",
+    "detailPageURL": "https://www.amazon.de/dp/B01MT60RIK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31TnkcH1kJL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Nilfisk",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Nilfisk",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Nilfisk Multi II 30L T Nass Trockensauger mit Steckdose (1400 W) | Gartenstaubsauger, ideal für Feste und flüssige Abfälle im Haushalt, in der Werkstatt oder im Auto",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 132.9,
+         "currency": "EUR",
+         "displayAmount": "132,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 219.0,
+          "currency": "EUR",
+          "displayAmount": "219,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 86.1,
+          "currency": "EUR",
+          "displayAmount": "86,10 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B016LKY9D6",
+    "detailPageURL": "https://www.amazon.de/dp/B016LKY9D6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41KQZfpUdkL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roba",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ROBA Baumann GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roba Schaukelschaf, Schaukeltier 'Schaf' mit weicher Stoff-Polsterung, Schaukelsitz für Kleinkinder, Schaukelspielzeug ab 18 Monate",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 36.49,
+         "currency": "EUR",
+         "displayAmount": "36,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 52.45,
+          "currency": "EUR",
+          "displayAmount": "52,45 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.96,
+          "currency": "EUR",
+          "displayAmount": "15,96 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B010S7UE5A",
+    "detailPageURL": "https://www.amazon.de/dp/B010S7UE5A?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41vwHp9kFpL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "tectake",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "TecTake GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "tectake® Massageliege klappbar mit 2 Zonen, Massagetisch tragbar mit 5cm Polsterung, höhenverstellbare, Mobile Massageliege, Massagebank mit Holzfüßen und Zubehör Tragetasche - beige",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 79.99,
+         "currency": "EUR",
+         "displayAmount": "79,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 94.79,
+          "currency": "EUR",
+          "displayAmount": "94,79 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.8,
+          "currency": "EUR",
+          "displayAmount": "14,80 €"
+         },
+         "percentage": 16
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DGGL3GF1",
+    "detailPageURL": "https://www.amazon.de/dp/B0DGGL3GF1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/515HCxBN6CL._SL500_.jpg",
+       "width": 482
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Wmcaps",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Wmcaps",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Wmcaps Mütze mit LED Licht, USB-C, wiederaufladbar, warmes Futter, Rosa | Dehnbar-weich, Freihändige Stirnlampe, Wintermütze für Herren, Ideal für Joggen, Hundespaziergänge und nächtliche Arbeiten.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.99,
+         "currency": "EUR",
+         "displayAmount": "8,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 14.24,
+          "currency": "EUR",
+          "displayAmount": "14,24 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.25,
+          "currency": "EUR",
+          "displayAmount": "5,25 €"
+         },
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07CXYN3DR",
+    "detailPageURL": "https://www.amazon.de/dp/B07CXYN3DR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51jhyuUdT2L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "STAEDTLER",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "STAEDTLER",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "STAEDTLER Noris colour 185 Buntstifte – 36er Etui, Farbstifte | Aus wiederaufbereiteten Holzspänen – für Kinder & Erwachsene – Art.-Nr. 185 CD36",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 6.49,
+         "currency": "EUR",
+         "displayAmount": "6,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.18,
+         "currency": "EUR",
+         "displayAmount": "0,18 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.7,
+          "currency": "EUR",
+          "displayAmount": "12,70 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.21,
+          "currency": "EUR",
+          "displayAmount": "6,21 €"
+         },
+         "percentage": 49
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 6.49,
+         "currency": "EUR",
+         "displayAmount": "6,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.18,
+         "currency": "EUR",
+         "displayAmount": "0,18 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.7,
+          "currency": "EUR",
+          "displayAmount": "12,70 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.21,
+          "currency": "EUR",
+          "displayAmount": "6,21 €"
+         },
+         "percentage": 49
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B089Z77BR3",
+    "detailPageURL": "https://www.amazon.de/dp/B089Z77BR3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 417,
+       "url": "https://m.media-amazon.com/images/I/312-W+AvFKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PUMA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PUMA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PUMA Unisex Teamrise Poly Træningsbukser Jogginghose, Puma Black-puma White, L EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-21T20:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.97,
+         "currency": "EUR",
+         "displayAmount": "14,97 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.95,
+          "currency": "EUR",
+          "displayAmount": "29,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.98,
+          "currency": "EUR",
+          "displayAmount": "14,98 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
  }
 }
