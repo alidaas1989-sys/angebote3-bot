@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0H8YBHGZW",
-    "detailPageURL": "https://www.amazon.de/dp/B0H8YBHGZW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HLG75WWV",
+    "detailPageURL": "https://www.amazon.de/dp/B0HLG75WWV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51fE2urvPdL._SL500_.jpg",
+       "height": 497,
+       "url": "https://m.media-amazon.com/images/I/41oYp-z4iJL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "LONGYI",
+       "displayValue": "Tapo",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "LONGYI",
+       "displayValue": "TP-Link",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "4K 64MP Digitalkamera mit WiFi und 180° Schwenkbarem Display,18X Zoom,32GB | Autofokus mit Anti-Shake,Objektivdeckel für Fotografie Vlogging-Kamera & Webcam für Teenager Erwachsene Anfänger",
+      "displayValue": "Tapo RV30 Max Turbo Saugroboter mit Wischfunktion, 25,000 Pa Saugkraft | verbessert von RV30 Max Plus, Absaugstation für bis zu 90 Tage, Anti-Tangle, dToF-LiDAR-Navigation, Matter",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,32 +39,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
+        "endTime": "2026-12-30T22:59:59Z",
+        "startTime": "2026-12-16T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 54.98,
+         "amount": 199.89,
          "currency": "EUR",
-         "displayAmount": "54,98 €"
+         "displayAmount": "199,89 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 99.99,
+          "amount": 299.99,
           "currency": "EUR",
-          "displayAmount": "99,99 €"
+          "displayAmount": "299,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 45.01,
+          "amount": 100.1,
           "currency": "EUR",
-          "displayAmount": "45,01 €"
+          "displayAmount": "100,10 €"
          },
-         "percentage": 45
+         "percentage": 33
         }
        },
        "violatesMAP": false
@@ -73,13 +73,94 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H2VR8HB3",
-    "detailPageURL": "https://www.amazon.de/dp/B0H2VR8HB3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FKNLB92T",
+    "detailPageURL": "https://www.amazon.de/dp/B0FKNLB92T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51YyreKDiML._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41qYTDm2dRL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cecotec",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cecotec",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cecotec Heißluftfritteuse und Ofen 18L Cecofry FoodCourt 18000 4Pizza+, 9L | 2700W, Pizzaofen 12\" Inklusive Stone, Heißluftfritteuse, Trennwand, Farbbildschirm, Edelstahl, Synchronisation der Körbe",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-16T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 109.46,
+         "currency": "EUR",
+         "displayAmount": "109,46 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 179.0,
+          "currency": "EUR",
+          "displayAmount": "179,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 69.54,
+          "currency": "EUR",
+          "displayAmount": "69,54 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 103.92,
+         "currency": "EUR",
+         "displayAmount": "103,92 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07W55TF2R",
+    "detailPageURL": "https://www.amazon.de/dp/B07W55TF2R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41RkWAwj3yL._SL500_.jpg",
        "width": 385
       }
      }
@@ -87,18 +168,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Cavva",
+       "displayValue": "KEFITEVD",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Cavva",
+       "displayValue": "KEFITEVD",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Cavva Flanellhemd Herren Übergangsjacke Holzfäller Jacken Arbeitsjacke | Robuste Verarbeitung, vielseitig kombinierbar, zeitloses Design für Alltag und Freizeit, Braun, L",
+      "displayValue": "KEFITEVD Winterjacke Herren Army Arbeitsjacke Fleece Gefüttert Feldjacke | Zeitloses Schwarz Geeignet für jeden Anlass, Fleece-Innenfutter, Rippstrickbündchen, 7 Taschen für Sichere Aufbewahrung, L",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -115,26 +196,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.99,
+         "amount": 39.99,
          "currency": "EUR",
-         "displayAmount": "19,99 €"
+         "displayAmount": "39,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 49.99,
+          "amount": 68.98,
           "currency": "EUR",
-          "displayAmount": "49,99 €"
+          "displayAmount": "68,98 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 30.0,
+          "amount": 28.99,
           "currency": "EUR",
-          "displayAmount": "30,00 €"
+          "displayAmount": "28,99 €"
          },
-         "percentage": 60
+         "percentage": 42
         }
        },
        "violatesMAP": false
@@ -143,181 +224,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0BTPLNNP3",
-    "detailPageURL": "https://www.amazon.de/dp/B0BTPLNNP3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DJ8X6V2X",
+    "detailPageURL": "https://www.amazon.de/dp/B0DJ8X6V2X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/4157+Ai4OGL._SL500_.jpg",
-       "width": 473
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MORELOCO",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Shenzhenshi Ezreal Technology Co., Ltd",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "2er-Pack 25W USB C Ladegerät für Samsung/iPhone mit 2M Super Fast Ladekabel | Netzteil Adapter für Samsung Galaxy S26/S25/S24/S23/S22/S21 Ultra/S21+/S20/Note20/S10/S9 für iPhone 18/17/16/15 Por max",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "PRIME_EXCLUSIVE",
-        "badge": "Begrenzt auf Prime",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.34,
-         "currency": "EUR",
-         "displayAmount": "12,34 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.65,
-          "currency": "EUR",
-          "displayAmount": "7,65 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 15.99,
-         "currency": "EUR",
-         "displayAmount": "15,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.0,
-          "currency": "EUR",
-          "displayAmount": "4,00 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GSQT9LCQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0GSQT9LCQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41yJqpKlVjL._SL500_.jpg",
-       "width": 386
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "COOFANDY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "COOFANDY",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "COOFANDY Hemd Herren Kurzarm Herrenhemden Sommer Freizeithemd Regular Fit Casual Strand Hemd Beach Urlaub Shirt Marineblau XL",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-13T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.99,
-         "currency": "EUR",
-         "displayAmount": "14,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 27.99,
-          "currency": "EUR",
-          "displayAmount": "27,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 13.0,
-          "currency": "EUR",
-          "displayAmount": "13,00 €"
-         },
-         "percentage": 46
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HCVNXTKK",
-    "detailPageURL": "https://www.amazon.de/dp/B0HCVNXTKK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41ld7nt5RlL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41i65tVLBpL._SL500_.jpg",
        "width": 500
       }
      }
@@ -325,146 +238,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Gribouillage",
+       "displayValue": "MQW",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "JINHUA JINNUO DUCAILEISURE PRODUCTS CO.,LTD",
+       "displayValue": "MQW",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Gribouillage Dampfreiniger Handgerät 2500W, 3 Bar, 1200ml Wassertank, 6 Stufen, 15 Sekunden Aufheizzeit, Handdampfreinige mit 12-teiliges Zubehör für Küche, Bad, Fenster & Boden,Weiß",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 23.99,
-         "currency": "EUR",
-         "displayAmount": "23,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.0,
-          "currency": "EUR",
-          "displayAmount": "39,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.01,
-          "currency": "EUR",
-          "displayAmount": "15,01 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HCN65HGM",
-    "detailPageURL": "https://www.amazon.de/dp/B0HCN65HGM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/318aHqv8ngL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Kssvzz",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cixi Hanque Electric Appliance Co., Ltd",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Kssvzz Heizlüfter Energiesparend Klein, 900W Heizlüfter mit Fernbedienung | PTC Keramik Heizung mit Überhitzungs- & Kippschutz, Leise,1-12H Timer, Tragbares Heizgerät für Büro, Schlafzimmer, Wohnzimmer",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.99,
-         "currency": "EUR",
-         "displayAmount": "19,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.99,
-          "currency": "EUR",
-          "displayAmount": "34,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.0,
-          "currency": "EUR",
-          "displayAmount": "15,00 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07DX18JHC",
-    "detailPageURL": "https://www.amazon.de/dp/B07DX18JHC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41HgxAsFG4L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Monzana",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Monzana",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "MONZANA 9in1 XXL Heißluftfritteuse LED Touch Display Timer Schwarz 6.5l | Airfryer, Heißluftofen, Fritteuse, 200 °C, Rezeptheft, Einfache Bedienung und Reinigung, Komponenten Spülmaschinengeeignet",
+      "displayValue": "MQW 60W LED Deckenleuchte Dimmbar, Moderne Deckenlampe Wohnzimmer 80cm | Rechteckige 2700-7000K Wohnzimmer Lampe Decke mit Fernbedienung, memory funktion, für Schlafzimmer, Küche, Schwarz CRI 90+",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -475,32 +260,237 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 39.99,
+         "amount": 59.66,
          "currency": "EUR",
-         "displayAmount": "39,99 €"
+         "displayAmount": "59,66 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 49.99,
+          "amount": 79.99,
           "currency": "EUR",
-          "displayAmount": "49,99 €"
+          "displayAmount": "79,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 10.0,
+          "amount": 20.33,
           "currency": "EUR",
-          "displayAmount": "10,00 €"
+          "displayAmount": "20,33 €"
          },
-         "percentage": 20
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CTTYRJJY",
+    "detailPageURL": "https://www.amazon.de/dp/B0CTTYRJJY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51FovkYLARL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "QUNREDA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "QUNREDA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "QUNREDA Ferngesteuertes Stunt Auto Pink 4WD 2.4GHz Mädchen RC Car Doppelseitig 360° Flip Rotation LED Licht Modularer Akku Robustes Outdoor Spielzeug 6‑12 Jahre Geburtstags Weihnachts Geschenk",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 25.49,
+         "currency": "EUR",
+         "displayAmount": "25,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.99,
+          "currency": "EUR",
+          "displayAmount": "39,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.5,
+          "currency": "EUR",
+          "displayAmount": "14,50 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09Z9G7YWX",
+    "detailPageURL": "https://www.amazon.de/dp/B09Z9G7YWX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51eRsJIIJ8L._SL500_.jpg",
+       "width": 356
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JACKETOWN",
+       "label": "Brand",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JACKETOWN Jungen Sweatjacke Gefüttert Kinder Hoodie Sweatshirt Kapuzenpullover Fleecejacke mit Kapuze Langarm Warme Winterjacke Classic Pullover mit Reißverschluss(Schwarz Grau-XL)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.54,
+         "currency": "EUR",
+         "displayAmount": "19,54 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 33.99,
+          "currency": "EUR",
+          "displayAmount": "33,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.45,
+          "currency": "EUR",
+          "displayAmount": "14,45 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6TWQRCH",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6TWQRCH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51PH5Ipe8pL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Camtryzine",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Camtryzine",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "6K Digitalkamera 64MP mit WLAN, 16X Digitalzoom, Weitwinkel/Makroobjektive | 3\" 180° Klappbildschirm, Autofokus, externes Mikrofon, 2 Akkus, 64GB Karte, Vlogging für Jugendliche und Erwachsene, Schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-28T22:59:59Z",
+        "startTime": "2026-12-14T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 125.99,
+         "currency": "EUR",
+         "displayAmount": "125,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 169.99,
+          "currency": "EUR",
+          "displayAmount": "169,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 44.0,
+          "currency": "EUR",
+          "displayAmount": "44,00 €"
+         },
+         "percentage": 26
         }
        },
        "violatesMAP": false
