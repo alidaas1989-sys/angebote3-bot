@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0B18RJ6CW",
+    "detailPageURL": "https://www.amazon.de/dp/B0B18RJ6CW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21P4OaIUUIL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Wella Professionals",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Wella Professionals",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Wella Professionals Shinefinity Activator - Brush & Bowl – 2% Entwickler für präzises Auftragen mit Schale & Pinsel – für Shinefinity Glaze demi-permanente Tönung– pH-kontrolliert & sanft – 1L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.77,
+         "currency": "EUR",
+         "displayAmount": "7,77 €"
+        },
+        "pricePerUnit": {
+         "amount": 7.77,
+         "currency": "EUR",
+         "displayAmount": "7,77 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 10.37,
+          "currency": "EUR",
+          "displayAmount": "10,37 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.6,
+          "currency": "EUR",
+          "displayAmount": "2,60 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 7.38,
+         "currency": "EUR",
+         "displayAmount": "7,38 €"
+        },
+        "pricePerUnit": {
+         "amount": 7.38,
+         "currency": "EUR",
+         "displayAmount": "7,38 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 10.37,
+          "currency": "EUR",
+          "displayAmount": "10,37 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.99,
+          "currency": "EUR",
+          "displayAmount": "2,99 €"
+         },
+         "percentage": 29
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
