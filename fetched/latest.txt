@@ -1,25 +1,79 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B002VVR374 is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0DMVSZYJJ is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0DKNW6SBG",
-    "detailPageURL": "https://www.amazon.de/dp/B0DKNW6SBG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F3WV2PS1",
+    "detailPageURL": "https://www.amazon.de/dp/B0F3WV2PS1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41F01hyzmtL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31FvmGL5YQL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "CEVING",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "CEVING",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tragbare Elektrische Kaffeemühle mit Mahlwerk, 1,7X Schnellere Mahlleistung mit 90 Externen Einstellmöglichkeiten, Keramikmahlwerk & 1800mAh Akku, Tragbar für Reisen, Camping",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 30.0,
+          "currency": "EUR",
+          "displayAmount": "30,00 €"
+         },
+         "percentage": 67
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H8YFY2VK",
+    "detailPageURL": "https://www.amazon.de/dp/B0H8YFY2VK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/516hvrAoezL._SL500_.jpg",
        "width": 500
       }
      }
@@ -27,18 +81,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "BEAUTYPEAK",
+       "displayValue": "Maestri House",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "BEAUTYPEAK",
+       "displayValue": "Maestri House",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "BEAUTYPEAK 50 cm Runder Spiegel, Wandspiegel mit Schwarz Aluminiumrahmen | Rund Bruchsicherer Badezimmer Spiegel zum Aufhängen und Anlehnen, Wandspiegel für Schlafzimmer, Bad, Wohnzimmer, Tischspiegel",
+      "displayValue": "Maestri House Warmhalteplatte 500W, 12 Stufen, 64×40 cm, rollbar | Rollbare Warmhaltematte aus lebensmittelechtem Silikon – ideal zum Warmhalten von Speisen bei Partys und Familienessen",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -49,26 +103,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 26.69,
+         "amount": 29.99,
          "currency": "EUR",
-         "displayAmount": "26,69 €"
+         "displayAmount": "29,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 45.99,
+          "amount": 49.99,
           "currency": "EUR",
-          "displayAmount": "45,99 €"
+          "displayAmount": "49,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 19.3,
+          "amount": 20.0,
           "currency": "EUR",
-          "displayAmount": "19,30 €"
+          "displayAmount": "20,00 €"
          },
-         "percentage": 42
+         "percentage": 40
         }
        },
        "violatesMAP": false
@@ -77,13 +131,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0BN47HBCN",
-    "detailPageURL": "https://www.amazon.de/dp/B0BN47HBCN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CCHNVQY8",
+    "detailPageURL": "https://www.amazon.de/dp/B0CCHNVQY8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31cKBTJ1L7L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31-AYNOEhpL._SL500_.jpg",
        "width": 500
       }
      }
@@ -91,147 +145,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Smith & Solo",
-       "label": "Brand",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Smith & Solo Hoodie Damen – Kapuzenpullover Frauen Baumwolle Long, mit Kapuze Pullover Sweatshirt Rundhals, Slim Fit Freizeit Sport Langarmshirt, Hoodies Training - Pulli (2XL, Rosa)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-22T22:59:59Z",
-        "startTime": "2026-12-18T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.39,
-         "currency": "EUR",
-         "displayAmount": "9,39 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 17.99,
-          "currency": "EUR",
-          "displayAmount": "17,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.6,
-          "currency": "EUR",
-          "displayAmount": "8,60 €"
-         },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FG2VH2S8",
-    "detailPageURL": "https://www.amazon.de/dp/B0FG2VH2S8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31WO1+lX6SL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "NAME IT",
+       "displayValue": "HOOBRO",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bestseller A/S",
+       "displayValue": "HOOBRO",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "NAME IT Nkfpolly X-Wide Jeans 3057-Fr Noos | Jeans",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 13.9,
-         "currency": "EUR",
-         "displayAmount": "13,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 29.99,
-          "currency": "EUR",
-          "displayAmount": "29,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 16.09,
-          "currency": "EUR",
-          "displayAmount": "16,09 €"
-         },
-         "percentage": 54
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FPG9NBTR",
-    "detailPageURL": "https://www.amazon.de/dp/B0FPG9NBTR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31lBbUewxqL._SL500_.jpg",
-       "width": 482
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Wmcaps",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Wmcaps",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Wmcaps Mütze mit LED Licht und Schal Set, Fleece Wintermütze mit Licht | Rundum-Wärme, Weiches Fleecefutter, Ultrahell LED-Leuchte, ideal für kalte Gassi-Runden, Geschenke für Männer Frauen",
+      "displayValue": "HOOBRO Schuhregal, vertikales Schuhablage, 7-lagiger Schuhschrank, schmale Schuhständer mit Zaun und Haken, platzsparend, für Flur, Wohnzimmer, Schlafzimmer, Dunkelbraun-Schwarz EBF61XJ01",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -248,26 +173,216 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 11.99,
+         "amount": 27.24,
          "currency": "EUR",
-         "displayAmount": "11,99 €"
+         "displayAmount": "27,24 €"
+        },
+        "pricePerUnit": {
+         "amount": 3.89,
+         "currency": "EUR",
+         "displayAmount": "3,89 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 18.99,
+          "amount": 45.99,
           "currency": "EUR",
-          "displayAmount": "18,99 €"
+          "displayAmount": "45,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.0,
+          "amount": 18.75,
           "currency": "EUR",
-          "displayAmount": "7,00 €"
+          "displayAmount": "18,75 €"
          },
-         "percentage": 37
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08G8VDPQB",
+    "detailPageURL": "https://www.amazon.de/dp/B08G8VDPQB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41HrNDv+EoL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ATOPINK",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ATOPINK (NON Canon OEM) für 540 541 540XL 541XL Tintenpatrone Schwarz Farbe",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PG-540XL CL-541XL kompatibel für Canon Druckerpatronen 540 541 für Druckerpatronen Canon 540 541, PG 540 XL CL 541 XL 540XL 541XL Multipack für Pixma MG3650s TS5150 TS5151 MG3600 MG3650 MX475",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 32.29,
+         "currency": "EUR",
+         "displayAmount": "32,29 €"
+        },
+        "pricePerUnit": {
+         "amount": 16.15,
+         "currency": "EUR",
+         "displayAmount": "16,15 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 57.19,
+          "currency": "EUR",
+          "displayAmount": "57,19 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 24.9,
+          "currency": "EUR",
+          "displayAmount": "24,90 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 32.29,
+         "currency": "EUR",
+         "displayAmount": "32,29 €"
+        },
+        "pricePerUnit": {
+         "amount": 16.15,
+         "currency": "EUR",
+         "displayAmount": "16,15 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 57.19,
+          "currency": "EUR",
+          "displayAmount": "57,19 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 24.9,
+          "currency": "EUR",
+          "displayAmount": "24,90 €"
+         },
+         "percentage": 44
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B089LWC5GR",
+    "detailPageURL": "https://www.amazon.de/dp/B089LWC5GR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/411vNQ1btJL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Adlersfeld",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Adlersfeld",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "20x Steckdosen Kindersicherung - \"SEHR GUT\" (Vergleich.org 01/2025)* Steckdosensicherung Drehmechanik - Schutz vor Stromschlägen im Haushalt für Babys & Kinder - Steckdosenschutz Kindersicherung -Weiß",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-22T22:59:59Z",
+        "startTime": "2026-12-08T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.59,
+         "currency": "EUR",
+         "displayAmount": "7,59 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 9.99,
+          "currency": "EUR",
+          "displayAmount": "9,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.4,
+          "currency": "EUR",
+          "displayAmount": "2,40 €"
+         },
+         "percentage": 24
         }
        },
        "violatesMAP": false
