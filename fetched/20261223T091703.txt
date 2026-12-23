@@ -1,0 +1,463 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0H7XCFGXN",
+    "detailPageURL": "https://www.amazon.de/dp/B0H7XCFGXN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/517t0JZULTL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HUGEAR",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "HUGEAR",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HUGEAR Weihnachtsteppich Teppich 140x200cm Rot Weihnachten Teppiche REH Weihnachtsbaum Waschbarer rutschfest Weihnachtsdeko Tepich Wohnzimmer Schlafzimmer Schneeflocken Kurzflor Carpet",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "PRIME_EXCLUSIVE"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.0,
+         "currency": "EUR",
+         "displayAmount": "15,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 34.99,
+          "currency": "EUR",
+          "displayAmount": "34,99 €"
+         },
+         "percentage": 70
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-30T22:59:59Z",
+        "startTime": "2026-12-16T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 29.99,
+         "currency": "EUR",
+         "displayAmount": "29,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H95FDY39",
+    "detailPageURL": "https://www.amazon.de/dp/B0H95FDY39?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/419OzFWCtcL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ninja",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Ninja",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ninja CRISPi Airfryer, 3,8 L & 2,3 L, 4-in-1: Heißluftfrittieren, Braten, Warmhalten, Aufknuspern, kompaktes Design, 6 Portionen, 2 abnehmbare Glasbehälter und Deckel, 1.700 W, Stone FN201EUSD2",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 111.0,
+         "currency": "EUR",
+         "displayAmount": "111,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 179.99,
+          "currency": "EUR",
+          "displayAmount": "179,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 68.99,
+          "currency": "EUR",
+          "displayAmount": "68,99 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H4TF1V98",
+    "detailPageURL": "https://www.amazon.de/dp/B0H4TF1V98?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Ru+lziUuL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MOSUNY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "MOSUNY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MOSUNY Vibrationsplatte, 2025 Verbesserte Vibrationsplatte mit Doppelmotoren für Abnehmen, Ganzkörpertraining, Muskelaufbau - Massagegerät, 450 LBS Kapazität Vibration Platte für Home Workout",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 43.99,
+         "currency": "EUR",
+         "displayAmount": "43,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 89.99,
+          "currency": "EUR",
+          "displayAmount": "89,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 46.0,
+          "currency": "EUR",
+          "displayAmount": "46,00 €"
+         },
+         "percentage": 51
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GDLVCNCK",
+    "detailPageURL": "https://www.amazon.de/dp/B0GDLVCNCK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 401,
+       "url": "https://m.media-amazon.com/images/I/41WxxduQL7L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Utopia Bedding",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Utopia Home",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Utopia Bedding Wasserdichter Matratzenbezug aus Viskose – Atmungsaktiver Matratzenschoner mit Reißverschluss, Oeko-TEX Zertifiziert",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 6.99,
+         "currency": "EUR",
+         "displayAmount": "6,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 10.99,
+          "currency": "EUR",
+          "displayAmount": "10,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.0,
+          "currency": "EUR",
+          "displayAmount": "4,00 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HMQYGWNH",
+    "detailPageURL": "https://www.amazon.de/dp/B0HMQYGWNH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/417E+hlqClL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ZBNMY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ZBNMY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ZBNMY Neuer Smart Ring für Damen Herren, 7 Tage Akkulaufzeit(Roségold, 8) | Keine Abonnementgebühr, IP68 wasserdicht, Aktivitätstracking, Herzfrequenz- und Schlafüberwachung, Android/iOS Kompatibel",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 46.99,
+         "currency": "EUR",
+         "displayAmount": "46,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.99,
+          "currency": "EUR",
+          "displayAmount": "99,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 53.0,
+          "currency": "EUR",
+          "displayAmount": "53,00 €"
+         },
+         "percentage": 53
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HN1WQYF3",
+    "detailPageURL": "https://www.amazon.de/dp/B0HN1WQYF3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51nUVa25RZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Witoshilye",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Yulai (Guangzhou) Health Technology Co., Ltd",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Coffee 2.0 Pilzkaffee Pulver mit Kollagen und L-Carnitin, 2026 New Instant-Kaffeemischung mit ausgewählten Pilzextrakten, aromatischer Kaffeegenuss,besondere Kaffeekomposition für den täglichen Genuss",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-29T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 149.9,
+         "currency": "EUR",
+         "displayAmount": "149,90 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 25.99,
+          "currency": "EUR",
+          "displayAmount": "25,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.0,
+          "currency": "EUR",
+          "displayAmount": "11,00 €"
+         },
+         "percentage": 42
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
