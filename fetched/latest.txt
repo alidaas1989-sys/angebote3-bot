@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B07MVH3RKQ",
-    "detailPageURL": "https://www.amazon.de/dp/B07MVH3RKQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GZZ4S8MB",
+    "detailPageURL": "https://www.amazon.de/dp/B0GZZ4S8MB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41P9zko26VL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51gfIjMr6bL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Monzana",
+       "displayValue": "BRO",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Monzana",
+       "displayValue": "BRO",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "MONZANA® 1050tlg Werkzeugtrolley CrV-Stahl Werkzeugkoffer Aluminiumkoffer mit Rollen Teleskopgriff Abschließbar Qualitätswerkzeug Werkzeugset Anthrazit",
+      "displayValue": "BRO Vintage Kurzflor Teppich, 80x150 cm Waschbar Teppich für Eingang, Küche | Pflegeleichter Weicher Teppich, rutschfest, Kinder- und Haustierfreundlich für Diele",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -36,35 +36,29 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 70.5,
+         "amount": 15.55,
          "currency": "EUR",
-         "displayAmount": "70,50 €"
+         "displayAmount": "15,55 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 83.95,
+          "amount": 25.49,
           "currency": "EUR",
-          "displayAmount": "83,95 €"
+          "displayAmount": "25,49 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 13.45,
+          "amount": 9.94,
           "currency": "EUR",
-          "displayAmount": "13,45 €"
+          "displayAmount": "9,94 €"
          },
-         "percentage": 16
+         "percentage": 39
         }
        },
        "violatesMAP": false
@@ -73,13 +67,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B06XBGFY9M",
-    "detailPageURL": "https://www.amazon.de/dp/B06XBGFY9M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HBQNTK6N",
+    "detailPageURL": "https://www.amazon.de/dp/B0HBQNTK6N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/5123+uvclmL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51pml3MMpUL._SL500_.jpg",
        "width": 500
       }
      }
@@ -87,320 +81,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Sportstech",
+       "displayValue": "Artlyfe",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Sportstech",
+       "displayValue": "Artlyfe",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Sportstech Heimtrainer Fahrrad klappbar, Ergometer bis 150 kg X150 | Gepolsterte Rückenlehne, Ergometer für zuhause, Magnetbremse mit 8 Stufen, Hometrainer, Fitnessbike für Senioren, bis 150 kg",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 152.62,
-         "currency": "EUR",
-         "displayAmount": "152,62 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 189.0,
-          "currency": "EUR",
-          "displayAmount": "189,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 36.38,
-          "currency": "EUR",
-          "displayAmount": "36,38 €"
-         },
-         "percentage": 19
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HD7JH8DR",
-    "detailPageURL": "https://www.amazon.de/dp/B0HD7JH8DR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/515H982q+tL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Aitsite",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Aitsite",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Adventskranz Modern Metall Schwarz, Advent Kerzenhalter | Kerzenhalter Adventskranz, 30cm Gestell, Kerzenständer für Stumpenkerzen, Weihnachtsdeko, Adventsgesteck, Kamin, Fenster",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.99,
-         "currency": "EUR",
-         "displayAmount": "12,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 28.99,
-          "currency": "EUR",
-          "displayAmount": "28,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 16.0,
-          "currency": "EUR",
-          "displayAmount": "16,00 €"
-         },
-         "percentage": 55
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GSVQPJ3W",
-    "detailPageURL": "https://www.amazon.de/dp/B0GSVQPJ3W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41GTZfWNXDL._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Briyat",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Briyat",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Briyat Boxershorts Unterhosen Damen Unterwäsche Baumwolle Slips Shorts Cotton Panties Hipster Weich Frauen Schwarz 3XL",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 4.99,
-         "currency": "EUR",
-         "displayAmount": "4,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 1.25,
-         "currency": "EUR",
-         "displayAmount": "1,25 € / Stück"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H2697BL4",
-    "detailPageURL": "https://www.amazon.de/dp/B0H2697BL4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41nIOaPZrgL._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Leversic",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Leversic",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Leversic Langarm Shirts Damen Gerippt Contrast Binding Shirt | Bequem Hautfreundlich Basic Rundhals Elegant Slim Fit mit Stretch Shirt Modisch Vielseitig Für alle Jahreszeiten",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 5.99,
-         "currency": "EUR",
-         "displayAmount": "5,99 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DH9V4X2Z",
-    "detailPageURL": "https://www.amazon.de/dp/B0DH9V4X2Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41mZZtB7r2L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "100%Mosel",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "100%Mosel",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "100%Mosel Musselin Tischläufer, in Bordeaux Rot (48 cm x 5 m), 66 g/m² | Sehr dünner Dekostoff, zarte Tischdeko für Geburtstage und Hochzeiten, Tischband als Bunte Dekoration",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.99,
-         "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 2.0,
-         "currency": "EUR",
-         "displayAmount": "2,00 € / Meter"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 18.99,
-          "currency": "EUR",
-          "displayAmount": "18,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.0,
-          "currency": "EUR",
-          "displayAmount": "9,00 €"
-         },
-         "percentage": 47
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0D6QXFCT9",
-    "detailPageURL": "https://www.amazon.de/dp/B0D6QXFCT9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51ZTJxpKEYL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MIULEE",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "MIULEE",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "MIULEE Weihnachten Kissenbezug Weihnachtstag 2er Set Kurz Wolle und Samt Kissenbezüge Deko Luxuriöses Winter Zierkissenbezug für Sofa Schlafzimmer Wohnzimmer, Runde Schneeflocken, Creme, 45x45cm",
+      "displayValue": "Artlyfe 2er Overnight Oats Gläser, Müslibecher to go, 480 ml+120ml | Doppelwandiger Glasbehälter mit Deckel,Joghurtbecher to go Und Müslibecher Geeignet für die Schule,die Arbeit oder Picknicks",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -422,20 +114,413 @@ HTTP 200
         },
         "savingBasis": {
          "money": {
-          "amount": 14.99,
+          "amount": 15.95,
           "currency": "EUR",
-          "displayAmount": "14,99 €"
+          "displayAmount": "15,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.0,
+          "amount": 7.96,
           "currency": "EUR",
-          "displayAmount": "7,00 €"
+          "displayAmount": "7,96 €"
          },
-         "percentage": 47
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CC2K42FS",
+    "detailPageURL": "https://www.amazon.de/dp/B0CC2K42FS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/512OtFHJwDL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "DXHOME",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "DXHOME",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "DXHOME Plüsch Bettwäsche Kuschelig 135x200cm Grau Einfarbig Winter Flauschig kuschelbettwäsche Flauschig Microfaser Wende Bettwäsche Bettbezug mit Reißverschluss + 1 Kissenbezug 80x80 cm",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.94,
+         "currency": "EUR",
+         "displayAmount": "19,94 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 20.99,
+          "currency": "EUR",
+          "displayAmount": "20,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 1.05,
+          "currency": "EUR",
+          "displayAmount": "1,05 €"
+         },
+         "percentage": 5
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HF7NPLK3",
+    "detailPageURL": "https://www.amazon.de/dp/B0HF7NPLK3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51mygNHKhWL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cabilock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cabilock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cabilock 12 Nussknacker zum Bemalen aus Holz, DIY Figuren für Weihnachten | Unbemalte Holzrohlinge mit Unterschiedlichen Hutformen für Eigene Adventsfiguren, Tischdeko",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.39,
+         "currency": "EUR",
+         "displayAmount": "18,39 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.53,
+         "currency": "EUR",
+         "displayAmount": "1,53 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.6,
+          "currency": "EUR",
+          "displayAmount": "11,60 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0037KVDXS",
+    "detailPageURL": "https://www.amazon.de/dp/B0037KVDXS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51xHftZ-MSL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Schoenenberger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Walther Schoenenberger Pflanzensaftwerk GmbH & Co. KG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Schoenenberger Brennnessel Heilpflanzensaft 3x 200 ml | Naturreiner Brennnesselsaft, bio, freiverkäufliches Arzneimittel für Harnwege und Gelenke",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-24T22:59:59Z",
+        "startTime": "2026-12-10T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.18,
+         "currency": "EUR",
+         "displayAmount": "18,18 €"
+        },
+        "pricePerUnit": {
+         "amount": 30.3,
+         "currency": "EUR",
+         "displayAmount": "30,30 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.99,
+          "currency": "EUR",
+          "displayAmount": "24,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.81,
+          "currency": "EUR",
+          "displayAmount": "6,81 €"
+         },
+         "percentage": 27
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-24T22:59:59Z",
+        "startTime": "2026-12-10T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 18.18,
+         "currency": "EUR",
+         "displayAmount": "18,18 €"
+        },
+        "pricePerUnit": {
+         "amount": 30.3,
+         "currency": "EUR",
+         "displayAmount": "30,30 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.99,
+          "currency": "EUR",
+          "displayAmount": "24,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.81,
+          "currency": "EUR",
+          "displayAmount": "6,81 €"
+         },
+         "percentage": 27
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CRYLRLRX",
+    "detailPageURL": "https://www.amazon.de/dp/B0CRYLRLRX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31cP9BW-AGL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "YouShow",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "YouShow",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "YouShow Boxershorts Herren 6er Pack Baumwolle Unterhosen Männer Stretch | 95% Baumwolle, weich und hautfreundlich, elastischer Bund, kein Hochrollen am Bein, etikettloses Design",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.5,
+         "currency": "EUR",
+         "displayAmount": "2,50 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 47.99,
+          "currency": "EUR",
+          "displayAmount": "47,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 33.0,
+          "currency": "EUR",
+          "displayAmount": "33,00 €"
+         },
+         "percentage": 69
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GZZTG9VS",
+    "detailPageURL": "https://www.amazon.de/dp/B0GZZTG9VS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/319XaFUyuYL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Qrevo 2 Pro Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Dual Anti-Tangle-System, Automatisches Entfernen des Mopps, 75°C Heißwasser-Moppwäsche, FlexiArm-Kantenwischsystem (Weiß)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 399.98,
+         "currency": "EUR",
+         "displayAmount": "399,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 689.99,
+          "currency": "EUR",
+          "displayAmount": "689,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 290.01,
+          "currency": "EUR",
+          "displayAmount": "290,01 €"
+         },
+         "percentage": 42
         }
        },
        "violatesMAP": false

@@ -1,0 +1,533 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0GZZ4S8MB",
+    "detailPageURL": "https://www.amazon.de/dp/B0GZZ4S8MB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51gfIjMr6bL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BRO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BRO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BRO Vintage Kurzflor Teppich, 80x150 cm Waschbar Teppich für Eingang, Küche | Pflegeleichter Weicher Teppich, rutschfest, Kinder- und Haustierfreundlich für Diele",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.55,
+         "currency": "EUR",
+         "displayAmount": "15,55 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 25.49,
+          "currency": "EUR",
+          "displayAmount": "25,49 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.94,
+          "currency": "EUR",
+          "displayAmount": "9,94 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HBQNTK6N",
+    "detailPageURL": "https://www.amazon.de/dp/B0HBQNTK6N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51pml3MMpUL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Artlyfe",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Artlyfe",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Artlyfe 2er Overnight Oats Gläser, Müslibecher to go, 480 ml+120ml | Doppelwandiger Glasbehälter mit Deckel,Joghurtbecher to go Und Müslibecher Geeignet für die Schule,die Arbeit oder Picknicks",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.99,
+         "currency": "EUR",
+         "displayAmount": "7,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 4.0,
+         "currency": "EUR",
+         "displayAmount": "4,00 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 15.95,
+          "currency": "EUR",
+          "displayAmount": "15,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.96,
+          "currency": "EUR",
+          "displayAmount": "7,96 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CC2K42FS",
+    "detailPageURL": "https://www.amazon.de/dp/B0CC2K42FS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/512OtFHJwDL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "DXHOME",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "DXHOME",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "DXHOME Plüsch Bettwäsche Kuschelig 135x200cm Grau Einfarbig Winter Flauschig kuschelbettwäsche Flauschig Microfaser Wende Bettwäsche Bettbezug mit Reißverschluss + 1 Kissenbezug 80x80 cm",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.94,
+         "currency": "EUR",
+         "displayAmount": "19,94 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 20.99,
+          "currency": "EUR",
+          "displayAmount": "20,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 1.05,
+          "currency": "EUR",
+          "displayAmount": "1,05 €"
+         },
+         "percentage": 5
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HF7NPLK3",
+    "detailPageURL": "https://www.amazon.de/dp/B0HF7NPLK3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51mygNHKhWL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cabilock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cabilock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cabilock 12 Nussknacker zum Bemalen aus Holz, DIY Figuren für Weihnachten | Unbemalte Holzrohlinge mit Unterschiedlichen Hutformen für Eigene Adventsfiguren, Tischdeko",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.39,
+         "currency": "EUR",
+         "displayAmount": "18,39 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.53,
+         "currency": "EUR",
+         "displayAmount": "1,53 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.6,
+          "currency": "EUR",
+          "displayAmount": "11,60 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0037KVDXS",
+    "detailPageURL": "https://www.amazon.de/dp/B0037KVDXS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51xHftZ-MSL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Schoenenberger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Walther Schoenenberger Pflanzensaftwerk GmbH & Co. KG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Schoenenberger Brennnessel Heilpflanzensaft 3x 200 ml | Naturreiner Brennnesselsaft, bio, freiverkäufliches Arzneimittel für Harnwege und Gelenke",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-24T22:59:59Z",
+        "startTime": "2026-12-10T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.18,
+         "currency": "EUR",
+         "displayAmount": "18,18 €"
+        },
+        "pricePerUnit": {
+         "amount": 30.3,
+         "currency": "EUR",
+         "displayAmount": "30,30 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.99,
+          "currency": "EUR",
+          "displayAmount": "24,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.81,
+          "currency": "EUR",
+          "displayAmount": "6,81 €"
+         },
+         "percentage": 27
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-24T22:59:59Z",
+        "startTime": "2026-12-10T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 18.18,
+         "currency": "EUR",
+         "displayAmount": "18,18 €"
+        },
+        "pricePerUnit": {
+         "amount": 30.3,
+         "currency": "EUR",
+         "displayAmount": "30,30 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.99,
+          "currency": "EUR",
+          "displayAmount": "24,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.81,
+          "currency": "EUR",
+          "displayAmount": "6,81 €"
+         },
+         "percentage": 27
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CRYLRLRX",
+    "detailPageURL": "https://www.amazon.de/dp/B0CRYLRLRX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31cP9BW-AGL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "YouShow",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "YouShow",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "YouShow Boxershorts Herren 6er Pack Baumwolle Unterhosen Männer Stretch | 95% Baumwolle, weich und hautfreundlich, elastischer Bund, kein Hochrollen am Bein, etikettloses Design",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.5,
+         "currency": "EUR",
+         "displayAmount": "2,50 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 47.99,
+          "currency": "EUR",
+          "displayAmount": "47,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 33.0,
+          "currency": "EUR",
+          "displayAmount": "33,00 €"
+         },
+         "percentage": 69
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GZZTG9VS",
+    "detailPageURL": "https://www.amazon.de/dp/B0GZZTG9VS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/319XaFUyuYL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Qrevo 2 Pro Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Dual Anti-Tangle-System, Automatisches Entfernen des Mopps, 75°C Heißwasser-Moppwäsche, FlexiArm-Kantenwischsystem (Weiß)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 399.98,
+         "currency": "EUR",
+         "displayAmount": "399,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 689.99,
+          "currency": "EUR",
+          "displayAmount": "689,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 290.01,
+          "currency": "EUR",
+          "displayAmount": "290,01 €"
+         },
+         "percentage": 42
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
