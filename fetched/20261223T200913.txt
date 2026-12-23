@@ -1,0 +1,6 @@
+HTTP 400
+{
+ "message": "1 validation error detected: Value '[B0HHHXZFVJ, B0H75BJSL5, B09671LH9M, B0GXB4644X, B0FIH3WOP]' at 'itemIds' failed to satisfy constraint: Member must satisfy constraint: [Member must satisfy regular expression pattern: [0-9]{9}[0-9X]|[A-Z][A-Z0-9]{9}]",
+ "reason": "FieldValidationFailed",
+ "type": "ValidationException"
+}
