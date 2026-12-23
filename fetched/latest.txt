@@ -1,16 +1,3 @@
-HTTP 200
-{
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0F9KS17QD is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B07YZPXBLY is not accessible through the Product Advertising API."
-  }
- ],
- "itemsResult": {
-  "items": []
- }
-}
+VARIANTS B0HCMZFCJD now=9.99 before=24.99 n=86
+VARIANTS B0GJ2XQ991 ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0GJ2XQ991 NO_PRICES
