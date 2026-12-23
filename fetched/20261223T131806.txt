@@ -1,0 +1,112 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0924PFYN9",
+    "detailPageURL": "https://www.amazon.de/dp/B0924PFYN9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/413Xw2TkCeL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "WeightWorld",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Comfort Click Ltd",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "WeightWorld Creatin Monohydrat Tabletten - 3000mg pro Portion für 3 Monate | 270 Kreatin Vegan Tablets, Laborgeprüft, 3 Kreatin Monohydrat Tabletten pro Tag, Glutenfrei",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-12T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.99,
+         "currency": "EUR",
+         "displayAmount": "16,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 26.99,
+          "currency": "EUR",
+          "displayAmount": "26,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-12T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 15.29,
+         "currency": "EUR",
+         "displayAmount": "15,29 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 26.99,
+          "currency": "EUR",
+          "displayAmount": "26,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.7,
+          "currency": "EUR",
+          "displayAmount": "11,70 €"
+         },
+         "percentage": 43
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
