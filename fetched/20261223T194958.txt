@@ -1,0 +1,287 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0H9LDHYBT",
+    "detailPageURL": "https://www.amazon.de/dp/B0H9LDHYBT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51tdvPHt8YL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "NexCyber",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "NexCyber",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "NexCyber Starthilfe Powerbank für Pkw 9000A 12L Diesel Kompressor 160 PSI | 12V, alle Benziner/Turbo/Hybrid & 12L Diesel, LCD, Dual-LED, 65W USB-C, 10 Schutzfunktionen, Eva-Case",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-29T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 79.99,
+         "currency": "EUR",
+         "displayAmount": "79,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.99,
+          "currency": "EUR",
+          "displayAmount": "99,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FC2VSX1R",
+    "detailPageURL": "https://www.amazon.de/dp/B0FC2VSX1R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41K6BS-f04L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Saros 10R Set Saugroboter mit Wischfunktion&angebbarem Wischmopp | 22.000 Pa HyperForce Saugkraft, 7,98cm Ultra-Slim Design, StarSight System 2.0, Zero-Tangle System (Mit 2 Wischmopps)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 549.0,
+         "currency": "EUR",
+         "displayAmount": "549,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 1049.0,
+          "currency": "EUR",
+          "displayAmount": "1.049,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 500.0,
+          "currency": "EUR",
+          "displayAmount": "500,00 €"
+         },
+         "percentage": 48
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GHN3V6BP",
+    "detailPageURL": "https://www.amazon.de/dp/B0GHN3V6BP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/3171CfemmWL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Qrevo S Pro Set Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigung, Anti-Tangle System, Hindernisvermeidung, All-in-One Dock (Schwarz)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 329.99,
+         "currency": "EUR",
+         "displayAmount": "329,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 599.99,
+          "currency": "EUR",
+          "displayAmount": "599,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 270.0,
+          "currency": "EUR",
+          "displayAmount": "270,00 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0G8DFNCLL",
+    "detailPageURL": "https://www.amazon.de/dp/B0G8DFNCLL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41MKJbAqLBL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Dong Cheng",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Dong Cheng",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "DongCheng Akku Kettensäge 20V, Brushless 900W, 25cm Schnittlänge, 2×4Ah | 25cc-Leistung, bis zu 80 Schnitte in 10×10cm Holz, 12m/s, werkzeuglose Kettenspannung, Auto-Ölung, 30cm Schwert/Kette",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-29T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 99.98,
+         "currency": "EUR",
+         "displayAmount": "99,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 129.98,
+          "currency": "EUR",
+          "displayAmount": "129,98 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 30.0,
+          "currency": "EUR",
+          "displayAmount": "30,00 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
