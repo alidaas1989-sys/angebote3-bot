@@ -1,0 +1,88 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0GXB4644X",
+    "detailPageURL": "https://www.amazon.de/dp/B0GXB4644X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31lIbalncHL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Shark",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Shark",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Shark PowerLite Akku-Staubsauger, 40 Min. Laufzeit, Anti Hair Wrap | Einfache Reinigung auf verschiedenen Oberflächen, Aufbewahrungsclip am Saugrohr, FloorDetect-Technologie - BU1623EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 169.99,
+         "currency": "EUR",
+         "displayAmount": "169,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 219.99,
+          "currency": "EUR",
+          "displayAmount": "219,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 50.0,
+          "currency": "EUR",
+          "displayAmount": "50,00 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 144.69,
+         "currency": "EUR",
+         "displayAmount": "144,69 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
