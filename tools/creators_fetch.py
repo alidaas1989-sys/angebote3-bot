@@ -53,6 +53,7 @@ def main() -> int:
             "images.primary.large",
             "offersV2.listings.price",
             "offersV2.listings.dealDetails",
+            "customerReviews.starRating",
         ],
     }
     if variants:
