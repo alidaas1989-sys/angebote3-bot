@@ -1,40 +1,34 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "InvalidParameterValue",
-   "message": "The ItemIds B0FHQT4B6M provided in the request is invalid."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B006ZXNCFQ",
-    "detailPageURL": "https://www.amazon.de/dp/B006ZXNCFQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B098B22J3W",
+    "detailPageURL": "https://www.amazon.de/dp/B098B22J3W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/418IyAQvpIL._SL500_.jpg",
-       "width": 442
+       "url": "https://m.media-amazon.com/images/I/51zi0As3fWL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Steens",
+       "displayValue": "Amonax",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Steens",
+       "displayValue": "Amonax",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Steens Manuka Honey MGO 263+ - 500 g rein roher 100% zertifizierter UMF 10+ Manuka Honig - abgefüllt und versiegelt in Neuseeland",
+      "displayValue": "Amonax Bauchroller, Liegestützgriffe und Springseil Fitness-Set für Zuhause | Mit Rutschfester, inkl Gut Gepolsterter Kniematte/Knieauflage, für Männer und Frauen, Bauchmuskeltraining, Fitnessgerät",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -42,17 +36,180 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 38.85,
+         "amount": 23.77,
          "currency": "EUR",
-         "displayAmount": "38,85 €"
+         "displayAmount": "23,77 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 28.99,
+          "currency": "EUR",
+          "displayAmount": "28,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.22,
+          "currency": "EUR",
+          "displayAmount": "5,22 €"
+         },
+         "percentage": 18
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01DT2DCZU",
+    "detailPageURL": "https://www.amazon.de/dp/B01DT2DCZU?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41ATUZ1ghFL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Lobome",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Enid store",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Enid Store Kinderschere ab 2 Jahre mit Sicherung und Feder Rosa | Kinderschere Rosa mit Sicherheitsklinge, Metallklinge mit Kunststoffhülle, ab 1 Jahr, Papier, Karton und Lernspiele",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T22:59:59Z",
+        "startTime": "2026-12-19T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 5.66,
+         "currency": "EUR",
+         "displayAmount": "5,66 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 7.97,
+          "currency": "EUR",
+          "displayAmount": "7,97 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.31,
+          "currency": "EUR",
+          "displayAmount": "2,31 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07T5DFR99",
+    "detailPageURL": "https://www.amazon.de/dp/B07T5DFR99?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41r06Ejv58L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "TerraTherm",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BGT GmbH & Co.KG",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "TerraTherm Fußwärmer Pads luftaktiviert, 8h warme Füße, 5, 10 oder 30 Paar | 10 Paar, Zehenwärmer selbstklebend, wohltuende Wärme, Wärmepads Füße",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:45:00Z",
+        "startTime": "2026-12-21T14:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.79,
+         "currency": "EUR",
+         "displayAmount": "12,79 €"
         },
         "pricePerUnit": {
-         "amount": 77.7,
+         "amount": 1.28,
          "currency": "EUR",
-         "displayAmount": "77,70 € / kg"
+         "displayAmount": "1,28 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 15.99,
+          "currency": "EUR",
+          "displayAmount": "15,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.2,
+          "currency": "EUR",
+          "displayAmount": "3,20 €"
+         },
+         "percentage": 20
         }
        },
        "violatesMAP": false
@@ -61,13 +218,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0G6T94RXT",
-    "detailPageURL": "https://www.amazon.de/dp/B0G6T94RXT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BFBMGR81",
+    "detailPageURL": "https://www.amazon.de/dp/B0BFBMGR81?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51aqDeqRuJL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41U63y3LB-L._SL500_.jpg",
        "width": 500
       }
      }
@@ -75,18 +232,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "2PM SPORTS",
+       "displayValue": "Sportstech",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "2PM SPORTS",
+       "displayValue": "Sportstech",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "2PM SPORTS Verstellbare Rollschuhe für Kinder Anfänger | 4 Größen verstellbar, ABEC-7 Kugellager, 82A PU-Rollen, Aluminiumrahmen, dreifacher Schutz",
+      "displayValue": "Sportstech F31s Laufband für Zuhause klappbar mit Steigung, 16 km/h, 150 kg | Profi-Gerät mit 20 Trainingsprogrammen, Bluetooth Pulsgurt kompatibel, Selbstschmiersystem und 6 Zonen Dämpfung",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -94,12 +251,36 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-20T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 49.99,
+         "amount": 645.19,
          "currency": "EUR",
-         "displayAmount": "49,99 €"
+         "displayAmount": "645,19 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 799.0,
+          "currency": "EUR",
+          "displayAmount": "799,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 153.81,
+          "currency": "EUR",
+          "displayAmount": "153,81 €"
+         },
+         "percentage": 19
         }
        },
        "violatesMAP": false
@@ -108,13 +289,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B08D6CR4N9",
-    "detailPageURL": "https://www.amazon.de/dp/B08D6CR4N9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09TZZXSK2",
+    "detailPageURL": "https://www.amazon.de/dp/B09TZZXSK2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41HwQ864kLL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41ScHWGvpUL._SL500_.jpg",
        "width": 500
       }
      }
@@ -122,18 +303,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PHILIPS",
+       "displayValue": "Govee",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Philips",
+       "displayValue": "Govee",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Philips Performer Compact Beutelstaubsauger 3000 Serie, Blau, 900W | 9m Aktionsradius, TriActive Düse, Fügendüse, HEPA-Filter, variable Saugleistung (XD3110/09)",
+      "displayValue": "Govee RGBIC LED Stehlampe Wohnzimmer, WiFi Stehlampe 1000lm Dimmbar Schwarz | Arbeiten mit Alexa und Matter, 16 Millionen Farben, 85 Szenenmodi, Musikmodi, DIY-Modus Standleuchte für Schlafzimmer Gaming",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -141,12 +322,220 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-30T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 82.32,
+         "amount": 53.98,
          "currency": "EUR",
-         "displayAmount": "82,32 €"
+         "displayAmount": "53,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 89.99,
+          "currency": "EUR",
+          "displayAmount": "89,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 36.01,
+          "currency": "EUR",
+          "displayAmount": "36,01 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0751BV3CP",
+    "detailPageURL": "https://www.amazon.de/dp/B0751BV3CP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51ohQESL7RL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Grüne Valerie Naturkosmetik",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Grüne Valerie Naturkosmetik",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Original Aleppo Seife Set 2 x 200g (400g) mit 60% Olivenöl 40% Lorbeeröl - über 6 Jahre gereift - Feste Seife - Naturseife aus Handarbeit - Haarseife Duschseife - Das Original aus Aleppo",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-05T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.99,
+         "currency": "EUR",
+         "displayAmount": "17,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 44.98,
+         "currency": "EUR",
+         "displayAmount": "44,98 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 22.99,
+          "currency": "EUR",
+          "displayAmount": "22,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.0,
+          "currency": "EUR",
+          "displayAmount": "5,00 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-05T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 16.19,
+         "currency": "EUR",
+         "displayAmount": "16,19 €"
+        },
+        "pricePerUnit": {
+         "amount": 40.48,
+         "currency": "EUR",
+         "displayAmount": "40,48 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 22.99,
+          "currency": "EUR",
+          "displayAmount": "22,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.8,
+          "currency": "EUR",
+          "displayAmount": "6,80 €"
+         },
+         "percentage": 30
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0819XVK92",
+    "detailPageURL": "https://www.amazon.de/dp/B0819XVK92?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41aSu0x5ODL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ACE2ACE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ACE2ACE",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ACE2ACE Tierhaarentferner Fusselrolle, Katzenhaarentferner | Fusselbürste Tierhaar Wiederverwendbar, Entfernen Hundehaare Katzenhaare, für Sofa, Bett, Teppich, Kratzbaum, Weiß",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.29,
+         "currency": "EUR",
+         "displayAmount": "15,29 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.99,
+          "currency": "EUR",
+          "displayAmount": "23,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.7,
+          "currency": "EUR",
+          "displayAmount": "8,70 €"
+         },
+         "percentage": 36
         }
        },
        "violatesMAP": false
