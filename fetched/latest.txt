@@ -1,2 +1,16 @@
-VARIANTS B0H996QHKC now=7.59 before=38.98 n=7
-VARIANTS B07YLVC4B9 now=23.96 before=39.95 n=2
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0F9KS17QD is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B07YZPXBLY is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": []
+ }
+}
