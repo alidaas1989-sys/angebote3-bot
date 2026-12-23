@@ -1,0 +1,401 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0BGG5LZ2C",
+    "detailPageURL": "https://www.amazon.de/dp/B0BGG5LZ2C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/418nlBraptL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "cloksh",
+       "label": "Brand",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LED Einbaustrahler 230V Flach Dimmbar LED Spots 6W IP44 Bad Einbauleuchten Deckenspots Deckenstrahler,Warmweiß 3000K Schwenkbar Einbauspots für Badezimmer Küche Wohnzimmer,6er Set",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.74,
+         "currency": "EUR",
+         "displayAmount": "27,74 €"
+        },
+        "pricePerUnit": {
+         "amount": 4.62,
+         "currency": "EUR",
+         "displayAmount": "4,62 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.25,
+          "currency": "EUR",
+          "displayAmount": "17,25 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07F6SVZW9",
+    "detailPageURL": "https://www.amazon.de/dp/B07F6SVZW9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41GsXdlp-rL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Warrior",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "KBF Enterprises",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Warrior Raw Proteinriegel 12 x 75 g – Schoko-Brownie 12 Riegel, ballaststoffreich, mit Protein & Hafer, als Snack oder vor dem Training, vegetarisch",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.39,
+         "currency": "EUR",
+         "displayAmount": "14,39 €"
+        },
+        "pricePerUnit": {
+         "amount": 15.99,
+         "currency": "EUR",
+         "displayAmount": "15,99 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.99,
+          "currency": "EUR",
+          "displayAmount": "17,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.6,
+          "currency": "EUR",
+          "displayAmount": "3,60 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 12.95,
+         "currency": "EUR",
+         "displayAmount": "12,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 14.39,
+         "currency": "EUR",
+         "displayAmount": "14,39 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.99,
+          "currency": "EUR",
+          "displayAmount": "17,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.04,
+          "currency": "EUR",
+          "displayAmount": "5,04 €"
+         },
+         "percentage": 28
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B015TKUPIC",
+    "detailPageURL": "https://www.amazon.de/dp/B015TKUPIC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41-vJ6b-rwL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "NOCO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "NOCO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "NOCO Boost GB40 1000A Starthilfe Powerbank bis 6,0L Benzin & 3,0L Diesel | UltraSafe-Technologie: funkenfrei & Verpolungsschutz – für 12V-Kfz: Pkw, Motorrad, SUV, Boot, Transporter, Wohnmobil u.v.m.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 96.24,
+         "currency": "EUR",
+         "displayAmount": "96,24 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 128.95,
+          "currency": "EUR",
+          "displayAmount": "128,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 32.71,
+          "currency": "EUR",
+          "displayAmount": "32,71 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GMH82CGG",
+    "detailPageURL": "https://www.amazon.de/dp/B0GMH82CGG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31wzPz0mdZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Qrevo Edge 2 Saugroboter mit Wischfunktion, 25.000Pa Saugkraft | 80 °C Heißwasser-Moppwäsche, FlexiArm-Technologie, Anti-Tangle, ultraflach 7,98 cm, Reactive AI-Hinderniserkennung(Weiß)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 499.99,
+         "currency": "EUR",
+         "displayAmount": "499,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 889.99,
+          "currency": "EUR",
+          "displayAmount": "889,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 390.0,
+          "currency": "EUR",
+          "displayAmount": "390,00 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07DHLXPMB",
+    "detailPageURL": "https://www.amazon.de/dp/B07DHLXPMB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 476,
+       "url": "https://m.media-amazon.com/images/I/412K-vU2dUL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "CONFU",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "CONFU",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "CONFU 2300W Profi Föhn Ionen Technologie Salon Haartrockner mit Diffusor StylingDüse Professional Fön AC Motor Schnell Trocken Leistungsstark 2 Geschwindigkeit und 3 Heizstufen Kalt Europäisch 220V",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 31.68,
+         "currency": "EUR",
+         "displayAmount": "31,68 €"
+        },
+        "pricePerUnit": {
+         "amount": 31680.0,
+         "currency": "EUR",
+         "displayAmount": "31.680,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 43.99,
+          "currency": "EUR",
+          "displayAmount": "43,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.31,
+          "currency": "EUR",
+          "displayAmount": "12,31 €"
+         },
+         "percentage": 28
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

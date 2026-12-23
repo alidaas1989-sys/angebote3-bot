@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0GZZ4S8MB",
-    "detailPageURL": "https://www.amazon.de/dp/B0GZZ4S8MB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BGG5LZ2C",
+    "detailPageURL": "https://www.amazon.de/dp/B0BGG5LZ2C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51gfIjMr6bL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/418nlBraptL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,284 +17,13 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "BRO",
+       "displayValue": "cloksh",
        "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "BRO",
-       "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "BRO Vintage Kurzflor Teppich, 80x150 cm Waschbar Teppich für Eingang, Küche | Pflegeleichter Weicher Teppich, rutschfest, Kinder- und Haustierfreundlich für Diele",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 15.55,
-         "currency": "EUR",
-         "displayAmount": "15,55 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 25.49,
-          "currency": "EUR",
-          "displayAmount": "25,49 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.94,
-          "currency": "EUR",
-          "displayAmount": "9,94 €"
-         },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HBQNTK6N",
-    "detailPageURL": "https://www.amazon.de/dp/B0HBQNTK6N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51pml3MMpUL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Artlyfe",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Artlyfe",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Artlyfe 2er Overnight Oats Gläser, Müslibecher to go, 480 ml+120ml | Doppelwandiger Glasbehälter mit Deckel,Joghurtbecher to go Und Müslibecher Geeignet für die Schule,die Arbeit oder Picknicks",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.99,
-         "currency": "EUR",
-         "displayAmount": "7,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 4.0,
-         "currency": "EUR",
-         "displayAmount": "4,00 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 15.95,
-          "currency": "EUR",
-          "displayAmount": "15,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.96,
-          "currency": "EUR",
-          "displayAmount": "7,96 €"
-         },
-         "percentage": 50
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CC2K42FS",
-    "detailPageURL": "https://www.amazon.de/dp/B0CC2K42FS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/512OtFHJwDL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "DXHOME",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "DXHOME",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "DXHOME Plüsch Bettwäsche Kuschelig 135x200cm Grau Einfarbig Winter Flauschig kuschelbettwäsche Flauschig Microfaser Wende Bettwäsche Bettbezug mit Reißverschluss + 1 Kissenbezug 80x80 cm",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.94,
-         "currency": "EUR",
-         "displayAmount": "19,94 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 20.99,
-          "currency": "EUR",
-          "displayAmount": "20,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 1.05,
-          "currency": "EUR",
-          "displayAmount": "1,05 €"
-         },
-         "percentage": 5
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HF7NPLK3",
-    "detailPageURL": "https://www.amazon.de/dp/B0HF7NPLK3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51mygNHKhWL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cabilock",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cabilock",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cabilock 12 Nussknacker zum Bemalen aus Holz, DIY Figuren für Weihnachten | Unbemalte Holzrohlinge mit Unterschiedlichen Hutformen für Eigene Adventsfiguren, Tischdeko",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 18.39,
-         "currency": "EUR",
-         "displayAmount": "18,39 €"
-        },
-        "pricePerUnit": {
-         "amount": 1.53,
-         "currency": "EUR",
-         "displayAmount": "1,53 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 29.99,
-          "currency": "EUR",
-          "displayAmount": "29,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 11.6,
-          "currency": "EUR",
-          "displayAmount": "11,60 €"
-         },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0037KVDXS",
-    "detailPageURL": "https://www.amazon.de/dp/B0037KVDXS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51xHftZ-MSL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Schoenenberger",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Walther Schoenenberger Pflanzensaftwerk GmbH & Co. KG",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Schoenenberger Brennnessel Heilpflanzensaft 3x 200 ml | Naturreiner Brennnesselsaft, bio, freiverkäufliches Arzneimittel für Harnwege und Gelenke",
+      "displayValue": "LED Einbaustrahler 230V Flach Dimmbar LED Spots 6W IP44 Bad Einbauleuchten Deckenspots Deckenstrahler,Warmweiß 3000K Schwenkbar Einbauspots für Badezimmer Küche Wohnzimmer,6er Set",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -305,37 +34,112 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-24T22:59:59Z",
-        "startTime": "2026-12-10T23:00:00Z"
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 18.18,
+         "amount": 27.74,
          "currency": "EUR",
-         "displayAmount": "18,18 €"
+         "displayAmount": "27,74 €"
         },
         "pricePerUnit": {
-         "amount": 30.3,
+         "amount": 4.62,
          "currency": "EUR",
-         "displayAmount": "30,30 € / l"
+         "displayAmount": "4,62 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 24.99,
+          "amount": 44.99,
           "currency": "EUR",
-          "displayAmount": "24,99 €"
+          "displayAmount": "44,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.81,
+          "amount": 17.25,
           "currency": "EUR",
-          "displayAmount": "6,81 €"
+          "displayAmount": "17,25 €"
          },
-         "percentage": 27
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07F6SVZW9",
+    "detailPageURL": "https://www.amazon.de/dp/B07F6SVZW9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41GsXdlp-rL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Warrior",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "KBF Enterprises",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Warrior Raw Proteinriegel 12 x 75 g – Schoko-Brownie 12 Riegel, ballaststoffreich, mit Protein & Hafer, als Snack oder vor dem Training, vegetarisch",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.39,
+         "currency": "EUR",
+         "displayAmount": "14,39 €"
+        },
+        "pricePerUnit": {
+         "amount": 15.99,
+         "currency": "EUR",
+         "displayAmount": "15,99 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.99,
+          "currency": "EUR",
+          "displayAmount": "17,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.6,
+          "currency": "EUR",
+          "displayAmount": "3,60 €"
+         },
+         "percentage": 20
         }
        },
        "violatesMAP": false
@@ -344,37 +148,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-24T22:59:59Z",
-        "startTime": "2026-12-10T23:00:00Z"
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 18.18,
+         "amount": 12.95,
          "currency": "EUR",
-         "displayAmount": "18,18 €"
+         "displayAmount": "12,95 €"
         },
         "pricePerUnit": {
-         "amount": 30.3,
+         "amount": 14.39,
          "currency": "EUR",
-         "displayAmount": "30,30 € / l"
+         "displayAmount": "14,39 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 24.99,
+          "amount": 17.99,
           "currency": "EUR",
-          "displayAmount": "24,99 €"
+          "displayAmount": "17,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 6.81,
+          "amount": 5.04,
           "currency": "EUR",
-          "displayAmount": "6,81 €"
+          "displayAmount": "5,04 €"
          },
-         "percentage": 27
+         "percentage": 28
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -384,13 +188,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CRYLRLRX",
-    "detailPageURL": "https://www.amazon.de/dp/B0CRYLRLRX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B015TKUPIC",
+    "detailPageURL": "https://www.amazon.de/dp/B015TKUPIC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31cP9BW-AGL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41-vJ6b-rwL._SL500_.jpg",
        "width": 500
       }
      }
@@ -398,18 +202,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "YouShow",
+       "displayValue": "NOCO",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "YouShow",
+       "displayValue": "NOCO",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "YouShow Boxershorts Herren 6er Pack Baumwolle Unterhosen Männer Stretch | 95% Baumwolle, weich und hautfreundlich, elastischer Bund, kein Hochrollen am Bein, etikettloses Design",
+      "displayValue": "NOCO Boost GB40 1000A Starthilfe Powerbank bis 6,0L Benzin & 3,0L Diesel | UltraSafe-Technologie: funkenfrei & Verpolungsschutz – für 12V-Kfz: Pkw, Motorrad, SUV, Boot, Transporter, Wohnmobil u.v.m.",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -417,40 +221,29 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.99,
+         "amount": 96.24,
          "currency": "EUR",
-         "displayAmount": "14,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 2.5,
-         "currency": "EUR",
-         "displayAmount": "2,50 € / Stück"
+         "displayAmount": "96,24 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 47.99,
+          "amount": 128.95,
           "currency": "EUR",
-          "displayAmount": "47,99 €"
+          "displayAmount": "128,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 33.0,
+          "amount": 32.71,
           "currency": "EUR",
-          "displayAmount": "33,00 €"
+          "displayAmount": "32,71 €"
          },
-         "percentage": 69
+         "percentage": 25
         }
        },
        "violatesMAP": false
@@ -459,13 +252,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GZZTG9VS",
-    "detailPageURL": "https://www.amazon.de/dp/B0GZZTG9VS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GMH82CGG",
+    "detailPageURL": "https://www.amazon.de/dp/B0GMH82CGG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/319XaFUyuYL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31wzPz0mdZL._SL500_.jpg",
        "width": 500
       }
      }
@@ -484,7 +277,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "roborock Qrevo 2 Pro Saugroboter mit Wischfunktion, 25.000 Pa Saugkraft | Dual Anti-Tangle-System, Automatisches Entfernen des Mopps, 75°C Heißwasser-Moppwäsche, FlexiArm-Kantenwischsystem (Weiß)",
+      "displayValue": "roborock Qrevo Edge 2 Saugroboter mit Wischfunktion, 25.000Pa Saugkraft | 80 °C Heißwasser-Moppwäsche, FlexiArm-Technologie, Anti-Tangle, ultraflach 7,98 cm, Reactive AI-Hinderniserkennung(Weiß)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -501,26 +294,101 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 399.98,
+         "amount": 499.99,
          "currency": "EUR",
-         "displayAmount": "399,98 €"
+         "displayAmount": "499,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 689.99,
+          "amount": 889.99,
           "currency": "EUR",
-          "displayAmount": "689,99 €"
+          "displayAmount": "889,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 290.01,
+          "amount": 390.0,
           "currency": "EUR",
-          "displayAmount": "290,01 €"
+          "displayAmount": "390,00 €"
          },
-         "percentage": 42
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07DHLXPMB",
+    "detailPageURL": "https://www.amazon.de/dp/B07DHLXPMB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 476,
+       "url": "https://m.media-amazon.com/images/I/412K-vU2dUL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "CONFU",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "CONFU",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "CONFU 2300W Profi Föhn Ionen Technologie Salon Haartrockner mit Diffusor StylingDüse Professional Fön AC Motor Schnell Trocken Leistungsstark 2 Geschwindigkeit und 3 Heizstufen Kalt Europäisch 220V",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 31.68,
+         "currency": "EUR",
+         "displayAmount": "31,68 €"
+        },
+        "pricePerUnit": {
+         "amount": 31680.0,
+         "currency": "EUR",
+         "displayAmount": "31.680,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 43.99,
+          "currency": "EUR",
+          "displayAmount": "43,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.31,
+          "currency": "EUR",
+          "displayAmount": "12,31 €"
+         },
+         "percentage": 28
         }
        },
        "violatesMAP": false
