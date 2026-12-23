@@ -1,0 +1,110 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B079KKGTDM",
+    "detailPageURL": "https://www.amazon.de/dp/B079KKGTDM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41RbijgilDL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Mammut Nutrition",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mammut",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Mammut Nutrition Weight Gainer Crash 5000 Kalorienpulver Chocolate, 1,4 kg | 80 % Kohlenhydrate aus Maltodextrin und Dextrose, 4-Komponenten-Protein, mit Creatin, gut mischbar, Geschmack Chocolate",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 21.99,
+         "currency": "EUR",
+         "displayAmount": "21,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 15.71,
+         "currency": "EUR",
+         "displayAmount": "15,71 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.0,
+          "currency": "EUR",
+          "displayAmount": "8,00 €"
+         },
+         "percentage": 27
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 20.89,
+         "currency": "EUR",
+         "displayAmount": "20,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 14.92,
+         "currency": "EUR",
+         "displayAmount": "14,92 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.1,
+          "currency": "EUR",
+          "displayAmount": "9,10 €"
+         },
+         "percentage": 30
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
