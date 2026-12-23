@@ -1,0 +1,112 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0CKFHG8NQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0CKFHG8NQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Ej4VR-ZTL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "WeightWorld",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Comfort Click Ltd",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "WeightWorld Magnesium Bisglycinat Kapseln - 1432 mg pro Portion | 200mg elementes Magnesium, Mit Vitamin B6, 180 vegane Kapseln, 3 Monate Vorrat, Frei von Magnesiumstearat",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-12T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.99,
+          "currency": "EUR",
+          "displayAmount": "16,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.0,
+          "currency": "EUR",
+          "displayAmount": "7,00 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-12T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 8.99,
+         "currency": "EUR",
+         "displayAmount": "8,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.99,
+          "currency": "EUR",
+          "displayAmount": "16,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.0,
+          "currency": "EUR",
+          "displayAmount": "8,00 €"
+         },
+         "percentage": 47
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

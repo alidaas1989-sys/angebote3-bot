@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B00TFVSIAE",
-    "detailPageURL": "https://www.amazon.de/dp/B00TFVSIAE?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CKFHG8NQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0CKFHG8NQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41YVRxbeOoL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41Ej4VR-ZTL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "vitabay",
+       "displayValue": "WeightWorld",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "vitabay",
+       "displayValue": "Comfort Click Ltd",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Vitabay Calcium – 630 mg pro Tag aus Calciumcitrat – 90 vegane Kapseln | 1.000 mg Calciumcitrat je Kapsel – 3 Kapseln täglich – laborgeprüft – Vorrat für 1 Monat",
+      "displayValue": "WeightWorld Magnesium Bisglycinat Kapseln - 1432 mg pro Portion | 200mg elementes Magnesium, Mit Vitamin B6, 180 vegane Kapseln, 3 Monate Vorrat, Frei von Magnesiumstearat",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -38,9 +38,9 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
+        "badge": "Endet in ",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-12T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
@@ -49,27 +49,22 @@ HTTP 200
          "currency": "EUR",
          "displayAmount": "9,99 €"
         },
-        "pricePerUnit": {
-         "amount": 0.11,
-         "currency": "EUR",
-         "displayAmount": "0,11 € / Stück"
-        },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 16.99,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "16,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 10.0,
+          "amount": 7.0,
           "currency": "EUR",
-          "displayAmount": "10,00 €"
+          "displayAmount": "7,00 €"
          },
-         "percentage": 50
+         "percentage": 41
         }
        },
        "violatesMAP": false
@@ -77,9 +72,9 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
+        "badge": "Endet in ",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-12T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
@@ -88,27 +83,22 @@ HTTP 200
          "currency": "EUR",
          "displayAmount": "8,99 €"
         },
-        "pricePerUnit": {
-         "amount": 0.1,
-         "currency": "EUR",
-         "displayAmount": "0,10 € / Stück"
-        },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 16.99,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "16,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 11.0,
+          "amount": 8.0,
           "currency": "EUR",
-          "displayAmount": "11,00 €"
+          "displayAmount": "8,00 €"
          },
-         "percentage": 55
+         "percentage": 47
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
