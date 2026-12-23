@@ -1,0 +1,1 @@
+VARIANTS B0723G8G2Y now=23.05 before=49.99 n=11
