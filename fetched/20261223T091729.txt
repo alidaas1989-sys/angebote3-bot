@@ -1,0 +1,433 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B01DM22PV4",
+    "detailPageURL": "https://www.amazon.de/dp/B01DM22PV4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/61MrK9FbTfL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "WENKO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "WENKO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "WENKO Kosmetikeimer 3 Liter, Stahl, herausnehmbarer Inneneimer mit Müllbeutelhalter, Mülleimer fürs Bad mit Deckel und Tretfunktion, ausklappbarer Tragegriff, Schwarz matt, Mod. Leman",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-23T22:59:59Z",
+        "startTime": "2026-12-10T08:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.39,
+         "currency": "EUR",
+         "displayAmount": "11,39 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.6,
+          "currency": "EUR",
+          "displayAmount": "8,60 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FVY4R8XN",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVY4R8XN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41IRc8ItVVL._SL500_.jpg",
+       "width": 485
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Wmcaps",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Wmcaps",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Wmcaps Mütze mit LED Licht, Type-C Wiederaufladbar mit Thermofleece Beanie, Wärmende Leuchtmütze mit Pom-Pom Für Damen, Grau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-25T22:59:59Z",
+        "startTime": "2026-12-11T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 5.99,
+         "currency": "EUR",
+         "displayAmount": "5,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.99,
+          "currency": "EUR",
+          "displayAmount": "18,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.0,
+          "currency": "EUR",
+          "displayAmount": "13,00 €"
+         },
+         "percentage": 68
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HJQ16R4B",
+    "detailPageURL": "https://www.amazon.de/dp/B0HJQ16R4B?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31i78lKLQDL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "AirEase",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Dongguan JHS Electrical Co., Ltd.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Luftentfeuchter Elektrisch 12L, Auto Raumentfeuchter Elektrisch 25m²/122m³,Dehumidifier Entfeuchtung mit LED Display und Wasserbehälter-Vollanzeige, Gegen Feuchtigkeit, Filter, Timer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 89.99,
+         "currency": "EUR",
+         "displayAmount": "89,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 149.99,
+          "currency": "EUR",
+          "displayAmount": "149,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 60.0,
+          "currency": "EUR",
+          "displayAmount": "60,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B083Y85X6F",
+    "detailPageURL": "https://www.amazon.de/dp/B083Y85X6F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31BvNo6K3bL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JACK & JONES",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Jack & Jones",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JACK & JONES Herren Jacoliver Trunks 5 Pack Boxershorts, Dark Grey Melange, XL EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-26T23:00:00Z",
+        "percentClaimed": 24,
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.9,
+         "currency": "EUR",
+         "displayAmount": "18,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 3.78,
+         "currency": "EUR",
+         "displayAmount": "3,78 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.99,
+          "currency": "EUR",
+          "displayAmount": "39,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 21.09,
+          "currency": "EUR",
+          "displayAmount": "21,09 €"
+         },
+         "percentage": 53
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07VZLQJSK",
+    "detailPageURL": "https://www.amazon.de/dp/B07VZLQJSK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31f47bhp6VL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "DiaryLook",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "DiaryLook",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Diarylook Schal Damen Winter , Geschenk FüR Frauen Oma Mama MäDchen | Kariert Weicher GroßEr Damenschal Mit Fransen,FüR Herbst Und Winter, Als Schultertuch Und Stola Tragbar, Geschenk FüR Frauen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-24T22:59:59Z",
+        "startTime": "2026-12-18T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.59,
+         "currency": "EUR",
+         "displayAmount": "7,59 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 14.99,
+          "currency": "EUR",
+          "displayAmount": "14,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.4,
+          "currency": "EUR",
+          "displayAmount": "7,40 €"
+         },
+         "percentage": 49
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H7HQ89Q2",
+    "detailPageURL": "https://www.amazon.de/dp/B0H7HQ89Q2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31M9LETMIvL._SL500_.jpg",
+       "width": 373
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Runcati",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Runcati",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Runcati Herren Jeans Regular Fit Straight Leg Denim, Blau, 34W/32L | Klassischer Schnitt, Taschen, bequem, langlebig, Reißverschluss, Freizeit, Alltag, Business",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-24T22:59:59Z",
+        "startTime": "2026-12-10T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.99,
+          "currency": "EUR",
+          "displayAmount": "34,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
