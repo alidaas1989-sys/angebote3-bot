@@ -1,0 +1,112 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B01N7LCMYQ",
+    "detailPageURL": "https://www.amazon.de/dp/B01N7LCMYQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41LIykkhGkL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Wellness CORE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PetSafe",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Wellness CORE Ocean 10 kg, Lachs & Thunfisch – Hundefutter Trocken | für mittelgroße bis große Hunderassen, getreidefrei, natürlich, hypoallergen, proteinreich, für gesunde Haut &glänzendes Fell",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-15T13:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.99,
+         "currency": "EUR",
+         "displayAmount": "59,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 75.49,
+          "currency": "EUR",
+          "displayAmount": "75,49 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.5,
+          "currency": "EUR",
+          "displayAmount": "15,50 €"
+         },
+         "percentage": 21
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-15T13:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 56.99,
+         "currency": "EUR",
+         "displayAmount": "56,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 75.49,
+          "currency": "EUR",
+          "displayAmount": "75,49 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 18.5,
+          "currency": "EUR",
+          "displayAmount": "18,50 €"
+         },
+         "percentage": 25
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
