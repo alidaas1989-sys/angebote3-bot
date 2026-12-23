@@ -1,0 +1,159 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "InvalidParameterValue",
+   "message": "The ItemIds B0FHQT4B6M provided in the request is invalid."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B006ZXNCFQ",
+    "detailPageURL": "https://www.amazon.de/dp/B006ZXNCFQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/418IyAQvpIL._SL500_.jpg",
+       "width": 442
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Steens",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Steens",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Steens Manuka Honey MGO 263+ - 500 g rein roher 100% zertifizierter UMF 10+ Manuka Honig - abgefüllt und versiegelt in Neuseeland",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 38.85,
+         "currency": "EUR",
+         "displayAmount": "38,85 €"
+        },
+        "pricePerUnit": {
+         "amount": 77.7,
+         "currency": "EUR",
+         "displayAmount": "77,70 € / kg"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0G6T94RXT",
+    "detailPageURL": "https://www.amazon.de/dp/B0G6T94RXT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51aqDeqRuJL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "2PM SPORTS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "2PM SPORTS",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "2PM SPORTS Verstellbare Rollschuhe für Kinder Anfänger | 4 Größen verstellbar, ABEC-7 Kugellager, 82A PU-Rollen, Aluminiumrahmen, dreifacher Schutz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 49.99,
+         "currency": "EUR",
+         "displayAmount": "49,99 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08D6CR4N9",
+    "detailPageURL": "https://www.amazon.de/dp/B08D6CR4N9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41HwQ864kLL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PHILIPS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Philips",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Philips Performer Compact Beutelstaubsauger 3000 Serie, Blau, 900W | 9m Aktionsradius, TriActive Düse, Fügendüse, HEPA-Filter, variable Saugleistung (XD3110/09)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 82.32,
+         "currency": "EUR",
+         "displayAmount": "82,32 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
