@@ -3,113 +3,38 @@ HTTP 200
  "errors": [
   {
    "code": "ItemNotAccessible",
-   "message": "The ItemId B0F9KS17QD is not accessible through the Product Advertising API."
+   "message": "The ItemId B07YZPXBLY is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FTTMW6YM",
-    "detailPageURL": "https://www.amazon.de/dp/B0FTTMW6YM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HCMZFCJD",
+    "detailPageURL": "https://www.amazon.de/dp/B0HCMZFCJD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31ssE7ryKoL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41ZBXxoXtwL._SL500_.jpg",
+       "width": 385
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Mirage Paris",
+       "displayValue": "Marvmys",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Mirage Paris",
+       "displayValue": "Marvmys",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Mirage Paris Citrus No.4 – Extrait de Parfum Unisex (30% Duftöl), mit Pheromonen, frischer Zitrusduft, elegant, 50 ml + gratis Duftprobe",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-24T22:59:59Z",
-        "startTime": "2026-12-10T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 64.95,
-         "currency": "EUR",
-         "displayAmount": "64,95 €"
-        },
-        "pricePerUnit": {
-         "amount": 1299.0,
-         "currency": "EUR",
-         "displayAmount": "1.299,00 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 79.95,
-          "currency": "EUR",
-          "displayAmount": "79,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.0,
-          "currency": "EUR",
-          "displayAmount": "15,00 €"
-         },
-         "percentage": 19
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H45LZJQJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0H45LZJQJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31G1nj0jTuL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Viproud",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Viproud",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Viproud Fieberthermometer, kontaktloses Stirnthermometer für Familie, sofortige Messung, Schwarz",
+      "displayValue": "Marvmys Damen Strickpullover V-Ausschnitt Rundhals Rippstrick Pulli | Rundhals, V-Neck U-Boot Garantiert Kratzfrei Ultraweich Formstabile Rippstrick-Bündchen Allrounder für Büro, Alltag Abend",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -121,20 +46,218 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-18T23:00:00Z"
+        "startTime": "2026-12-13T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 15.99,
+         "amount": 9.99,
          "currency": "EUR",
-         "displayAmount": "15,99 €"
+         "displayAmount": "9,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 25.99,
+          "amount": 24.99,
           "currency": "EUR",
-          "displayAmount": "25,99 €"
+          "displayAmount": "24,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
+         },
+         "percentage": 60
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C58B2CNS",
+    "detailPageURL": "https://www.amazon.de/dp/B0C58B2CNS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31uUL9ZPLWL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JACQUELINE de YONG",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Bestseller A/S",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JDY Damen leichte Jacke Blazer JDYGeggo Damensakko 15180572 Chinois Green XS",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.73,
+         "currency": "EUR",
+         "displayAmount": "13,73 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 19.26,
+          "currency": "EUR",
+          "displayAmount": "19,26 €"
+         },
+         "percentage": 58
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GJ2XQ991",
+    "detailPageURL": "https://www.amazon.de/dp/B0GJ2XQ991?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31fpQZipGyL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MAGCOMSEN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "MAGCOMSEN",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MAGCOMSEN Poloshirt Herren Kurzarm Golf Sport Tshirt Sommer Basic Polohemd | Atmungsaktives Wandershirt,Schnelltrocknend Funktionsshirt,Leicht Bequem Arbeitsshirt für Outdoor Sport&Freizeit,Schwarz XL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-30T22:59:59Z",
+        "startTime": "2026-12-16T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.98,
+         "currency": "EUR",
+         "displayAmount": "9,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 25.98,
+          "currency": "EUR",
+          "displayAmount": "25,98 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.0,
+          "currency": "EUR",
+          "displayAmount": "16,00 €"
+         },
+         "percentage": 62
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GZTX31CX",
+    "detailPageURL": "https://www.amazon.de/dp/B0GZTX31CX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41UVdHb1NyL._SL500_.jpg",
+       "width": 386
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "COOFANDY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "COOFANDY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "COOFANDY Polo Pullover Herren Strick Poloshirt Langarm Polo Creme Farbe XL | Versteckte Knopfleiste, Männer Pullover mit Polokragen, Strick Poloshirts Herren Langarm, Polo Sweater, Polo Pulli",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
@@ -145,7 +268,7 @@ HTTP 200
           "currency": "EUR",
           "displayAmount": "10,00 €"
          },
-         "percentage": 38
+         "percentage": 50
         }
        },
        "violatesMAP": false
@@ -154,32 +277,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CVX4SQDG",
-    "detailPageURL": "https://www.amazon.de/dp/B0CVX4SQDG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B013T38B3M",
+    "detailPageURL": "https://www.amazon.de/dp/B013T38B3M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/315Y4ABk3JL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/219dt4XR+eL._SL500_.jpg",
+       "width": 375
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Dyserbuy",
+       "displayValue": "Only & Sons",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Dyserbuy",
+       "displayValue": "ONLY & SONS",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Dyserbuy 4 Stück Müslischalen, Unzerbrechliche Plastikschüssel 655ml | Schüssel Kinder Kunststoff Camping Schüssel für Suppen, Müsli, Nudeln, Reis, Salat Mikrowelle & Spülmaschinenfest",
+      "displayValue": "ONLY & SONS Herren T-Shirt onsMATT LONGY SS TEE NOOS, Schwarz,XL | Lang geschnitten fit, Kurzarm, Basic, Bei max. 40 grad im schongang waschen",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -196,20 +319,20 @@ HTTP 200
         },
         "savingBasis": {
          "money": {
-          "amount": 12.99,
+          "amount": 14.99,
           "currency": "EUR",
-          "displayAmount": "12,99 €"
+          "displayAmount": "14,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.0,
+          "amount": 7.0,
           "currency": "EUR",
-          "displayAmount": "5,00 €"
+          "displayAmount": "7,00 €"
          },
-         "percentage": 38
+         "percentage": 47
         }
        },
        "violatesMAP": false
@@ -218,13 +341,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0G4376GB5",
-    "detailPageURL": "https://www.amazon.de/dp/B0G4376GB5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FGJGN9D7",
+    "detailPageURL": "https://www.amazon.de/dp/B0FGJGN9D7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41xpgpD7dQL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41RJhW1GVuL._SL500_.jpg",
        "width": 500
       }
      }
@@ -232,18 +355,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bohodiy",
+       "displayValue": "Pilipulu",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bohodiy",
+       "displayValue": "Pilipulu",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Bohodiy C-Tisch-Beistelltisch, höhenverstellbar, C-förmiger Beistelltisch für Couch, um 360° drehbar, TV-Tablett, Couchtische, die darunter geschoben Werden können (Rund – Original Holzfarbe)",
+      "displayValue": "Pilipulu Jungen Schlafanzug Langarm Baumwolle Winter Pyjama Set Dinosaurier Boys Nachtwäsche 6 Jahre alt Größe 116 Grün Dinosaurier",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -254,160 +377,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 17.97,
+         "amount": 10.99,
          "currency": "EUR",
-         "displayAmount": "17,97 €"
+         "displayAmount": "10,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 49.99,
+          "amount": 17.99,
           "currency": "EUR",
-          "displayAmount": "49,99 €"
+          "displayAmount": "17,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 32.02,
+          "amount": 7.0,
           "currency": "EUR",
-          "displayAmount": "32,02 €"
+          "displayAmount": "7,00 €"
          },
-         "percentage": 64
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HK6MX3P8",
-    "detailPageURL": "https://www.amazon.de/dp/B0HK6MX3P8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51uhoVH57DL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Dayacoco",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Dayacoco",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Dayacoco 6 Stück 90L Umzugstaschen, Aufbewahrungstasche Transparent | Transparent, seitlichen griffen und kartenfach, aufbewahrungstasche kleidung für decken, bettwäsche und saisonkleidung",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-17T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.98,
-         "currency": "EUR",
-         "displayAmount": "19,98 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 42.0,
-          "currency": "EUR",
-          "displayAmount": "42,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 22.02,
-          "currency": "EUR",
-          "displayAmount": "22,02 €"
-         },
-         "percentage": 52
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H44XQ9ZQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0H44XQ9ZQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41kMY4jMlCL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Viridux",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Viridux",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Badewannenkissen mit Saugnäpfen 134 x 41 cm, Ganzkörper Badekissen für Badewanne, hochelastisch & rutschfest, stützt Nacken, Rücken & Taille, Wabendesign, inkl. Waschbeutel",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.5,
-         "currency": "EUR",
-         "displayAmount": "11,50 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 35.99,
-          "currency": "EUR",
-          "displayAmount": "35,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 24.49,
-          "currency": "EUR",
-          "displayAmount": "24,49 €"
-         },
-         "percentage": 68
+         "percentage": 39
         }
        },
        "violatesMAP": false
