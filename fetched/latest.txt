@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B07F6SVZW9",
-    "detailPageURL": "https://www.amazon.de/dp/B07F6SVZW9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F9P9RKBF",
+    "detailPageURL": "https://www.amazon.de/dp/B0F9P9RKBF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41GsXdlp-rL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51HyieIEEAL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Warrior",
+       "displayValue": "FALKENWALD",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "KBF Enterprises",
+       "displayValue": "FALKENWALD",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Warrior Raw Proteinriegel 12 x 75 g – Schoko-Brownie 12 Riegel, ballaststoffreich, mit Protein & Hafer, als Snack oder vor dem Training, vegetarisch",
+      "displayValue": "FALKENWALD Einhandzwinge 2x FSN KZW - Bosch FSN Führungsschiene | FSN SZW & FSN SA für FSN 1600, FSN 800, FSN 1100 - Klemmzwinge Führungsschiene Handkreissäge, 68 kg",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,79 +39,179 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-22T23:00:00Z"
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.39,
+         "amount": 26.99,
          "currency": "EUR",
-         "displayAmount": "14,39 €"
+         "displayAmount": "26,99 €"
         },
         "pricePerUnit": {
-         "amount": 15.99,
+         "amount": 13.5,
          "currency": "EUR",
-         "displayAmount": "15,99 € / kg"
+         "displayAmount": "13,50 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.99,
+          "amount": 37.9,
           "currency": "EUR",
-          "displayAmount": "17,99 €"
+          "displayAmount": "37,90 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.6,
+          "amount": 10.91,
           "currency": "EUR",
-          "displayAmount": "3,60 €"
+          "displayAmount": "10,91 €"
          },
-         "percentage": 20
+         "percentage": 29
         }
        },
        "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GYFMD7P3",
+    "detailPageURL": "https://www.amazon.de/dp/B0GYFMD7P3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31QH7lDWjqL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Timberland",
+       "label": "Brand",
+       "locale": "de_DE"
       },
+      "manufacturer": {
+       "displayValue": "Timberland",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Timberland AUBURN FALLS 6 INCH LACE UP WATERPROOF BOOT RUST NUBUCK",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
       {
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-22T23:00:00Z"
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-21T09:00:00Z"
        },
-       "isBuyBoxWinner": false,
+       "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.95,
+         "amount": 105.99,
          "currency": "EUR",
-         "displayAmount": "12,95 €"
-        },
-        "pricePerUnit": {
-         "amount": 14.39,
-         "currency": "EUR",
-         "displayAmount": "14,39 € / kg"
+         "displayAmount": "105,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.99,
+          "amount": 180.0,
           "currency": "EUR",
-          "displayAmount": "17,99 €"
+          "displayAmount": "180,00 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.04,
+          "amount": 74.01,
           "currency": "EUR",
-          "displayAmount": "5,04 €"
+          "displayAmount": "74,01 €"
          },
-         "percentage": 28
+         "percentage": 41
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09JC86WNK",
+    "detailPageURL": "https://www.amazon.de/dp/B09JC86WNK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41mF43iV0NL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Sportneer",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Sportneer",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Sportneer Klimmzugstange Türrahmen, Pull Up Bar Reckstange Ohne Schrauben | 75-94 cm Ausziehbar, 200kg Traglast Doppelte Auswurfsicherung Türreck, Keine Schrauben, Klimmzüge, Dips, Beinheben",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-28T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 33.98,
+         "currency": "EUR",
+         "displayAmount": "33,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.01,
+          "currency": "EUR",
+          "displayAmount": "16,01 €"
+         },
+         "percentage": 32
+        }
+       },
        "violatesMAP": false
       }
      ]
