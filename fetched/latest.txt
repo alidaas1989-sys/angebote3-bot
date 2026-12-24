@@ -3,83 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B09MV35L3P",
-    "detailPageURL": "https://www.amazon.de/dp/B09MV35L3P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07F6SVZW9",
+    "detailPageURL": "https://www.amazon.de/dp/B07F6SVZW9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41ZkfQcUOGL._SL500_.jpg",
-       "width": 263
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "BEIBYE",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "BEIBYE",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "BEIBYE Handgepäck Koffer M 55 cm – Kabinenkoffer aus ABS, leicht, 360° Doppelrollen, Reisekoffer für Kurzreisen, Dunkelblau",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-28T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 21.16,
-         "currency": "EUR",
-         "displayAmount": "21,16 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 24.9,
-          "currency": "EUR",
-          "displayAmount": "24,90 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.74,
-          "currency": "EUR",
-          "displayAmount": "3,74 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B086MMHT7J",
-    "detailPageURL": "https://www.amazon.de/dp/B086MMHT7J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41NBy9YBOtL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41GsXdlp-rL._SL500_.jpg",
        "width": 500
       }
      }
@@ -87,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Ölmühle Schwarzkümmel",
+       "displayValue": "Warrior",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "PRIO Nigella Sativa Products UG (haftungsbeschränkt)",
+       "displayValue": "KBF Enterprises",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Premium BIO Schwarzkümmelöl – kaltgepresst & ungefiltert – hoher Thymochinongehalt - 100% Nigella sativa aus Ägypten – laborgeprüft & lichtgeschützt im Miron Violettglas (1x100 ml)",
+      "displayValue": "Warrior Raw Proteinriegel 12 x 75 g – Schoko-Brownie 12 Riegel, ballaststoffreich, mit Protein & Hafer, als Snack oder vor dem Training, vegetarisch",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -109,37 +39,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-02T22:59:59Z",
-        "startTime": "2026-12-19T23:00:00Z"
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.9,
+         "amount": 14.39,
          "currency": "EUR",
-         "displayAmount": "14,90 €"
+         "displayAmount": "14,39 €"
         },
         "pricePerUnit": {
-         "amount": 149.0,
+         "amount": 15.99,
          "currency": "EUR",
-         "displayAmount": "149,00 € / l"
+         "displayAmount": "15,99 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.9,
+          "amount": 17.99,
           "currency": "EUR",
-          "displayAmount": "19,90 €"
+          "displayAmount": "17,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 5.0,
+          "amount": 3.6,
           "currency": "EUR",
-          "displayAmount": "5,00 €"
+          "displayAmount": "3,60 €"
          },
-         "percentage": 25
+         "percentage": 20
         }
        },
        "violatesMAP": false
@@ -148,37 +78,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-02T22:59:59Z",
-        "startTime": "2026-12-19T23:00:00Z"
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 13.41,
+         "amount": 12.95,
          "currency": "EUR",
-         "displayAmount": "13,41 €"
+         "displayAmount": "12,95 €"
         },
         "pricePerUnit": {
-         "amount": 134.1,
+         "amount": 14.39,
          "currency": "EUR",
-         "displayAmount": "134,10 € / l"
+         "displayAmount": "14,39 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.9,
+          "amount": 17.99,
           "currency": "EUR",
-          "displayAmount": "19,90 €"
+          "displayAmount": "17,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 6.49,
+          "amount": 5.04,
           "currency": "EUR",
-          "displayAmount": "6,49 €"
+          "displayAmount": "5,04 €"
          },
-         "percentage": 33
+         "percentage": 28
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
