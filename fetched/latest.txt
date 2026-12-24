@@ -1,1 +1,12 @@
-VARIANTS B0HHFR34T1 now=19.99 before=29.99 n=14
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0D2DD6TKC is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": []
+ }
+}
