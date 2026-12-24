@@ -1,89 +1,15 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0D2DD6TKC is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0G395N9VH is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B076NNRSNQ",
-    "detailPageURL": "https://www.amazon.de/dp/B076NNRSNQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FDFR5GWM",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDFR5GWM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Sg6fAHzTL._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JACQUELINE de YONG",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "JDY",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JDYMIO L/S Shirt WVN NOOS | Normal geschnitten fit, Langarm, Casual, Bei max. 40 Grad waschen",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 10.99,
-         "currency": "EUR",
-         "displayAmount": "10,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 24.99,
-          "currency": "EUR",
-          "displayAmount": "24,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.0,
-          "currency": "EUR",
-          "displayAmount": "14,00 €"
-         },
-         "percentage": 56
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09ZP4N98S",
-    "detailPageURL": "https://www.amazon.de/dp/B09ZP4N98S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41E8a8IHIBL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31JxUzPfbrL._SL500_.jpg",
        "width": 500
       }
      }
@@ -91,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Vacmaster",
+       "displayValue": "Swoieltr",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Cleva",
+       "displayValue": "Swoieltr",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Vacmaster 3-in-1 Waschsauger 1300W 30L Doppeltank für Hartboden & Teppich | Nass Trockensauger mit Dual-Tank-Design Bodenreiniger Für Hartböden Teppiche,Teppich-Reinigungsmaschine VK1330PWR",
+      "displayValue": "LED Deckenleuchte Flach Deckenlampe Ø28cm 24W,6500K, LED Lampen 2000LM, IP44 Wasserfest Rund Wohnzimmerlampe Decke Schlafzimmer Modern Schlicht Ultra Dünn für Badezimmer/Balkon/Keller-Schwarzer Rand",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -113,164 +39,47 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-05T22:59:59Z",
-        "startTime": "2026-12-22T23:00:00Z"
+        "endTime": "2027-01-02T22:59:59Z",
+        "startTime": "2026-12-19T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 114.99,
+         "amount": 12.27,
          "currency": "EUR",
-         "displayAmount": "114,99 €"
+         "displayAmount": "12,27 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 199.99,
+          "amount": 18.99,
           "currency": "EUR",
-          "displayAmount": "199,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 85.0,
-          "currency": "EUR",
-          "displayAmount": "85,00 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B00IXJF29Y",
-    "detailPageURL": "https://www.amazon.de/dp/B00IXJF29Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 265,
-       "url": "https://m.media-amazon.com/images/I/41MlVd0qkrL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Dr. Oetker",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Dr. Oetker Germany - Ambient",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Dr. Oetker fertige kleine Zitronenkuchen 4er, 5 x 4 Stück à 35 g, Mini Zitronen-Rührkuchen mit Zitronen-Fettglasur, einzeln verpackt, sofort verzehrfertig, ideal für unterwegs",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "percentClaimed": 79,
-        "startTime": "2026-12-23T18:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 5.95,
-         "currency": "EUR",
-         "displayAmount": "5,95 €"
-        },
-        "pricePerUnit": {
-         "amount": 8.5,
-         "currency": "EUR",
-         "displayAmount": "8,50 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 9.95,
-          "currency": "EUR",
-          "displayAmount": "9,95 €"
+          "displayAmount": "18,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 4.0,
+          "amount": 6.72,
           "currency": "EUR",
-          "displayAmount": "4,00 €"
+          "displayAmount": "6,72 €"
          },
-         "percentage": 40
+         "percentage": 35
         }
        },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "percentClaimed": 79,
-        "startTime": "2026-12-23T18:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 5.65,
-         "currency": "EUR",
-         "displayAmount": "5,65 €"
-        },
-        "pricePerUnit": {
-         "amount": 8.07,
-         "currency": "EUR",
-         "displayAmount": "8,07 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 9.95,
-          "currency": "EUR",
-          "displayAmount": "9,95 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.3,
-          "currency": "EUR",
-          "displayAmount": "4,30 €"
-         },
-         "percentage": 43
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0HHFR34T1",
-    "detailPageURL": "https://www.amazon.de/dp/B0HHFR34T1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0G2534Z6W",
+    "detailPageURL": "https://www.amazon.de/dp/B0G2534Z6W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31W8PmI12XL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31qMpss9QZL._SL500_.jpg",
        "width": 500
       }
      }
@@ -278,18 +87,168 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Kemes",
+       "displayValue": "Caehomly",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Kemes",
+       "displayValue": "Caehomly",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Kemes Boxershorts Herren Baumwolle 10er Pack Ohne kratzenden Zettel Unterhosen Männer Unterwäsche(Gr. S - 4XL) (DE/NL/SE/PL, Alphanumerisch, L, Regular, Regular, Mix-1)",
+      "displayValue": "Reinigungslösung für ECOVACS Winbot Fensterputzroboter W1 PRO,W2,W2 OMNI,W2 PRO,W2 PRO OMNI,WINBOT MINI,W2S,W2S OMNI (1 Stück)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-24T22:59:59Z",
+        "startTime": "2026-12-10T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.99,
+         "currency": "EUR",
+         "displayAmount": "12,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 12990.0,
+         "currency": "EUR",
+         "displayAmount": "12.990,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 18.99,
+          "currency": "EUR",
+          "displayAmount": "18,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.0,
+          "currency": "EUR",
+          "displayAmount": "6,00 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BMTMX5SC",
+    "detailPageURL": "https://www.amazon.de/dp/B0BMTMX5SC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41sbaC1uKQL._SL500_.jpg",
+       "width": 313
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ProFuel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "mewell GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ashwagandha Kapseln hochdosiert 120x - 600 mg Ashwagandha KSM-66® pro Tag - Komplex mit Ashwagandha-Wurzelextrakt, Magnesium, Zink, Vitamin B6 und Piperin - laborgeprüft mit Zertifikat - 100% vegan",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.7,
+         "currency": "EUR",
+         "displayAmount": "12,70 €"
+        },
+        "pricePerUnit": {
+         "amount": 164.94,
+         "currency": "EUR",
+         "displayAmount": "164,94 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.95,
+          "currency": "EUR",
+          "displayAmount": "19,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.25,
+          "currency": "EUR",
+          "displayAmount": "7,25 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0B75DCPY3",
+    "detailPageURL": "https://www.amazon.de/dp/B0B75DCPY3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 372,
+       "url": "https://m.media-amazon.com/images/I/415m3vYSmhL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "EasyFishoil",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "easyfishoil",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "EasyFishoil Beta Omega 3 Kinder Jelly – Fischöl mit DHA & EPA – 30 Stück | Leicht zu kauen & zuckerfrei, Mit Vitaminen, Cholin & Folsäure, Aus Norwegen, Alu-Alu-Blister, Halal-zertifiziert",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -306,31 +265,216 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.99,
+         "amount": 9.99,
          "currency": "EUR",
-         "displayAmount": "19,99 €"
+         "displayAmount": "9,99 €"
         },
         "pricePerUnit": {
-         "amount": 2.0,
+         "amount": 208.13,
          "currency": "EUR",
-         "displayAmount": "2,00 € / Stück"
+         "displayAmount": "208,13 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.99,
+          "amount": 16.95,
           "currency": "EUR",
-          "displayAmount": "29,99 €"
+          "displayAmount": "16,95 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.96,
+          "currency": "EUR",
+          "displayAmount": "6,96 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 208.13,
+         "currency": "EUR",
+         "displayAmount": "208,13 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.95,
+          "currency": "EUR",
+          "displayAmount": "16,95 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.96,
+          "currency": "EUR",
+          "displayAmount": "6,96 €"
+         },
+         "percentage": 41
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DRLC94KD",
+    "detailPageURL": "https://www.amazon.de/dp/B0DRLC94KD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41B6NqHtT9L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cecotec",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cecotec",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cecotec Kabelloser Bartschneider PrecisionCare Barber. Akku-Bartrasierer mit Edelstahlklingen, Kamm von 1 bis 10 mm und ein weiterer von 11 bis 20 mm, 1 Stunde Akkulaufzeit.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 6.99,
+         "currency": "EUR",
+         "displayAmount": "6,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.9,
+          "currency": "EUR",
+          "displayAmount": "16,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.0,
+          "amount": 9.91,
           "currency": "EUR",
-          "displayAmount": "10,00 €"
+          "displayAmount": "9,91 €"
          },
-         "percentage": 33
+         "percentage": 59
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0D1FN6WSP",
+    "detailPageURL": "https://www.amazon.de/dp/B0D1FN6WSP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51JUWZc2vrL._SL500_.jpg",
+       "width": 443
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "COOLJOYA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "COOLJOYA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "COOLJOYA Magnetische Bausteine, Magnetbausteine Spielzeug ab 2 3 4 5 Jahre | Magnetspiel STEM Montessori Spielzeug ab 2 3 4 5 Jahre, Magnete Kinder, Ostern Geschenk Jungen Mädchen 50 Teile",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-25T22:59:59Z",
+        "startTime": "2026-12-17T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.88,
+         "currency": "EUR",
+         "displayAmount": "14,88 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.3,
+         "currency": "EUR",
+         "displayAmount": "0,30 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.99,
+          "currency": "EUR",
+          "displayAmount": "24,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.11,
+          "currency": "EUR",
+          "displayAmount": "10,11 €"
+         },
+         "percentage": 40
         }
        },
        "violatesMAP": false
