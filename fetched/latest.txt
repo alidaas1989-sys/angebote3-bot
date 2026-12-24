@@ -1,1 +1,12 @@
-VARIANTS B09GYL646V now=17.60 before=44.95 n=30
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0F9PJG7SH is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": []
+ }
+}
