@@ -1,0 +1,1 @@
+VARIANTS B0HHFR34T1 now=19.99 before=29.99 n=14
