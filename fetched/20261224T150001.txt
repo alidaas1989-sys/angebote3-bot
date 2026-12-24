@@ -1,0 +1,1 @@
+VARIANTS B076NNRSNQ now=10.99 before=25.99 n=12
