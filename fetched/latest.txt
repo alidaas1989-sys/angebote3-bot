@@ -3,128 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0CRRTP56F",
-    "detailPageURL": "https://www.amazon.de/dp/B0CRRTP56F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 400,
-       "url": "https://m.media-amazon.com/images/I/31s9EfmYJtL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Himalaya",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Himalaya Wellness Company",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Himalaya Rumalaya Beruhigendes Gel, schnell wirkendes Massagegel für erneuerte Vitalität 50 g",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-17T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 5.1,
-         "currency": "EUR",
-         "displayAmount": "5,10 €"
-        },
-        "pricePerUnit": {
-         "amount": 102.0,
-         "currency": "EUR",
-         "displayAmount": "102,00 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 8.49,
-          "currency": "EUR",
-          "displayAmount": "8,49 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.39,
-          "currency": "EUR",
-          "displayAmount": "3,39 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-17T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 4.59,
-         "currency": "EUR",
-         "displayAmount": "4,59 €"
-        },
-        "pricePerUnit": {
-         "amount": 91.8,
-         "currency": "EUR",
-         "displayAmount": "91,80 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 8.49,
-          "currency": "EUR",
-          "displayAmount": "8,49 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.9,
-          "currency": "EUR",
-          "displayAmount": "3,90 €"
-         },
-         "percentage": 46
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DHY24JBR",
-    "detailPageURL": "https://www.amazon.de/dp/B0DHY24JBR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BTJW6YJ7",
+    "detailPageURL": "https://www.amazon.de/dp/B0BTJW6YJ7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/518mTDKcphL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/417zDI8M6dL._SL500_.jpg",
        "width": 500
       }
      }
@@ -132,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PORTENTUM",
+       "displayValue": "LEBENSKOMPASS",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "PORTENTUM",
+       "displayValue": "Lebenskompass",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "PORTENTUM Professionelle Pinzette Augenbrauen Zupfen, Präzision, 4 Pinzetten Set aus Edelstahl zum Entfernen von Mitessern, eingewachsenen Haaren, Wimpern",
+      "displayValue": "Mein erstes Jahr Babyalbum - Lebenskompass® - Erinnerungsbuch Baby - PURE | Babybuch zum Eintragen - Geschenk zur Geburt",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -154,113 +39,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-26T23:00:00Z",
-        "percentClaimed": 60,
+        "endTime": "2027-01-03T22:59:59Z",
         "startTime": "2026-12-20T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 4.2,
+         "amount": 11.99,
          "currency": "EUR",
-         "displayAmount": "4,20 €"
+         "displayAmount": "11,99 €"
         },
         "pricePerUnit": {
-         "amount": 1.05,
+         "amount": 11.99,
          "currency": "EUR",
-         "displayAmount": "1,05 € / Stück"
+         "displayAmount": "11,99 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 7.99,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "7,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.79,
-          "currency": "EUR",
-          "displayAmount": "3,79 €"
-         },
-         "percentage": 47
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HCC2Y45Y",
-    "detailPageURL": "https://www.amazon.de/dp/B0HCC2Y45Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Bz+kuk3UL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "KACNON",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "KACNON",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "KACNON Geschenk für Opa, 2L Wärmflasche mit weichem Bezug, Kängurutasche | Opa Geschenk, Weihnachtsgeschenke für Opa, Bester Opa Geschenke, Flauschbezug mit Stickerei Bester Opa der Welt Grußkarte",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-25T22:59:59Z",
-        "startTime": "2026-12-11T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.99,
-         "currency": "EUR",
-         "displayAmount": "7,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 7.99,
-         "currency": "EUR",
-         "displayAmount": "7,99 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 14.99,
-          "currency": "EUR",
-          "displayAmount": "14,99 €"
+          "displayAmount": "19,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 7.0,
+          "amount": 8.0,
           "currency": "EUR",
-          "displayAmount": "7,00 €"
+          "displayAmount": "8,00 €"
          },
-         "percentage": 47
+         "percentage": 40
         }
        },
        "violatesMAP": false
@@ -269,13 +78,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FVRJDXHQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0FVRJDXHQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B00BZ19L94",
+    "detailPageURL": "https://www.amazon.de/dp/B00BZ19L94?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41-UYl+iEZL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/410sqCXCXzL._SL500_.jpg",
        "width": 500
       }
      }
@@ -283,18 +92,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "cotsoco",
+       "displayValue": "Gardebruk",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "cotsoco",
+       "displayValue": "Gardebruk",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "cotsoco Mini Massagepistole mit Wärme und Kälte, Tiefengewebe, 8 Std. Akku | 10 mm Hub, Vollmetall Faszienpistole, Muskelmassagegerät für Tiefenmassage, Sport & Büro, Geschenk für Männer, Frauen Eltern",
+      "displayValue": "GARDEBRUK® Rasenwalze 60 cm 50 L Gartenwalze | befüllbar mit Wasser & Sand Handwalze mit Schmutzabstreifer & gepolstertem Griff",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -304,21 +113,16 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-24T22:59:59Z",
-        "startTime": "2026-12-10T23:00:00Z"
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 42.49,
+         "amount": 49.99,
          "currency": "EUR",
-         "displayAmount": "42,49 €"
-        },
-        "pricePerUnit": {
-         "amount": 42.49,
-         "currency": "EUR",
-         "displayAmount": "42,49 € / Stück"
+         "displayAmount": "49,99 €"
         },
         "savingBasis": {
          "money": {
@@ -331,11 +135,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 27.46,
+          "amount": 19.96,
           "currency": "EUR",
-          "displayAmount": "27,46 €"
+          "displayAmount": "19,96 €"
          },
-         "percentage": 39
+         "percentage": 29
         }
        },
        "violatesMAP": false
@@ -344,13 +148,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0HLKNSTGJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0HLKNSTGJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HNK7K8TR",
+    "detailPageURL": "https://www.amazon.de/dp/B0HNK7K8TR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41T7ZfXPYZL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/416qcSh+GRL._SL500_.jpg",
        "width": 500
       }
      }
@@ -358,18 +162,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Krissake",
+       "displayValue": "Neosupps",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Krissake",
+       "displayValue": "Neosupps",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "3 in 1 Rückenmassagegerät Kabellos-Elektrisches Lendenwirbel Massagegerät mit Traktion, Vibration&Wärme, Ergonomische Rückenstütze & Massage Kissen Unterer Rücken gegen Ischias & Rückenschmerzen,USB-C",
+      "displayValue": "Neosupps Protein Bar Hazelnut Cream, 18x40g Proteinriegel Box mit 10g Protein & nur 180 kcal, cremiger Haselnussriegel mit Vollmilchschokolade, als süßer Protein Snack für unterwegs, Eiweiß Riegel",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -380,37 +184,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-06T22:59:59Z",
-        "startTime": "2026-12-23T23:00:00Z"
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 65.55,
+         "amount": 25.99,
          "currency": "EUR",
-         "displayAmount": "65,55 €"
+         "displayAmount": "25,99 €"
         },
         "pricePerUnit": {
-         "amount": 65.55,
+         "amount": 36.1,
          "currency": "EUR",
-         "displayAmount": "65,55 € / Stück"
+         "displayAmount": "36,10 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 99.0,
+          "amount": 33.99,
           "currency": "EUR",
-          "displayAmount": "99,00 €"
+          "displayAmount": "33,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 33.45,
+          "amount": 8.0,
           "currency": "EUR",
-          "displayAmount": "33,45 €"
+          "displayAmount": "8,00 €"
          },
-         "percentage": 34
+         "percentage": 24
         }
        },
        "violatesMAP": false
@@ -419,13 +223,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0F8HSTMH2",
-    "detailPageURL": "https://www.amazon.de/dp/B0F8HSTMH2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08XV3GQZ4",
+    "detailPageURL": "https://www.amazon.de/dp/B08XV3GQZ4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41A9I2nJG4L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41VSFPcMKzL._SL500_.jpg",
        "width": 500
       }
      }
@@ -433,18 +237,93 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "MAYJAM",
+       "displayValue": "seago",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "MAYJAM",
+       "displayValue": "seago",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "MAYJAM Pflanzliches Glycerin Flüssig für Haut, Haar, Körper, Massage 473ML | Trägeröl Rein und Natürlich, Pflegeöl Regenerierend und Feuchtigkeitsspendend, Vegetable Liquid Glycerin",
+      "displayValue": "Seago SG-513 Elektrische Zahnbürste Kinder Baby Kinderzahnbürste Elektrisch ab 0-3 Jahre mit LED Licht Smart Timer Babyzahnbürste Wasserdicht IPX7 Schallzahnbürste (Baby Blau)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.99,
+         "currency": "EUR",
+         "displayAmount": "13,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 13.99,
+         "currency": "EUR",
+         "displayAmount": "13,99 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.99,
+          "currency": "EUR",
+          "displayAmount": "16,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.0,
+          "currency": "EUR",
+          "displayAmount": "3,00 €"
+         },
+         "percentage": 18
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B077NC6RQ5",
+    "detailPageURL": "https://www.amazon.de/dp/B077NC6RQ5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41EQWd0Fe1L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Milka",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mondelez Deutschland GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Milka MMMAX Triolade Tafelschokolade, 280 g | Zartschmelzende Schokolade mit einer köstlichen Kombination aus Alpenmilch-, weißer und dunkler Schokolade",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -456,36 +335,36 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-17T23:00:00Z"
+        "startTime": "2026-12-22T17:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.99,
+         "amount": 3.74,
          "currency": "EUR",
-         "displayAmount": "9,99 €"
+         "displayAmount": "3,74 €"
         },
         "pricePerUnit": {
-         "amount": 21.12,
+         "amount": 13.36,
          "currency": "EUR",
-         "displayAmount": "21,12 € / l"
+         "displayAmount": "13,36 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 12.95,
+          "amount": 4.99,
           "currency": "EUR",
-          "displayAmount": "12,95 €"
+          "displayAmount": "4,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 2.96,
+          "amount": 1.25,
           "currency": "EUR",
-          "displayAmount": "2,96 €"
+          "displayAmount": "1,25 €"
          },
-         "percentage": 23
+         "percentage": 25
         }
        },
        "violatesMAP": false
@@ -495,36 +374,36 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-17T23:00:00Z"
+        "startTime": "2026-12-22T17:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 9.49,
+         "amount": 3.55,
          "currency": "EUR",
-         "displayAmount": "9,49 €"
+         "displayAmount": "3,55 €"
         },
         "pricePerUnit": {
-         "amount": 20.06,
+         "amount": 12.68,
          "currency": "EUR",
-         "displayAmount": "20,06 € / l"
+         "displayAmount": "12,68 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 12.95,
+          "amount": 4.99,
           "currency": "EUR",
-          "displayAmount": "12,95 €"
+          "displayAmount": "4,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.46,
+          "amount": 1.44,
           "currency": "EUR",
-          "displayAmount": "3,46 €"
+          "displayAmount": "1,44 €"
          },
-         "percentage": 27
+         "percentage": 29
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -534,13 +413,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0BQ1CRQ3L",
-    "detailPageURL": "https://www.amazon.de/dp/B0BQ1CRQ3L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09DSMGWHZ",
+    "detailPageURL": "https://www.amazon.de/dp/B09DSMGWHZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/415IGp0dZlL._SL500_.jpg",
+       "height": 490,
+       "url": "https://m.media-amazon.com/images/I/418hvW4dxfL._SL500_.jpg",
        "width": 500
       }
      }
@@ -548,18 +427,88 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Cecotec",
+       "displayValue": "litokam",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Cecotec",
+       "displayValue": "little smart",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Cecotec Zubehörset für 5 Bis 6,5L Heißluftfritteuse Cecofry Pack | Accessories, 8 Zubehörteile, Antihaftbeschichtung, Spülmaschinenfest, BPA - Frei",
+      "displayValue": "litokam Little elf Überwachungskamera, 2K Babyphone mit Kamera mit Bewegungserkennung, WLAN Kamera Überwachung Innen mit Nachtsicht, 360° Hundekamera mit APP 2-Wege-Audio, für SD &Cloud-Speicher",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-24T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.99,
+         "currency": "EUR",
+         "displayAmount": "26,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 35.99,
+          "currency": "EUR",
+          "displayAmount": "35,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.0,
+          "currency": "EUR",
+          "displayAmount": "9,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08JTP4RTT",
+    "detailPageURL": "https://www.amazon.de/dp/B08JTP4RTT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41mx1uWlPuL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ROCKBROS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ROCKBROS",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ROCKBROS Schlauchtuch Motorrad, Halbe Sturmhaube Balaclava | Atmungsaktiv und elastisch, weicher Gesichtsschutz für Fahrrad, Motorrad, Ski, Snowboard für Herren und Damen",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -571,31 +520,31 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-06T23:00:00Z"
+        "startTime": "2026-12-23T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 10.99,
+         "amount": 9.79,
          "currency": "EUR",
-         "displayAmount": "10,99 €"
+         "displayAmount": "9,79 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 26.69,
+          "amount": 13.99,
           "currency": "EUR",
-          "displayAmount": "26,69 €"
+          "displayAmount": "13,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 15.7,
+          "amount": 4.2,
           "currency": "EUR",
-          "displayAmount": "15,70 €"
+          "displayAmount": "4,20 €"
          },
-         "percentage": 59
+         "percentage": 30
         }
        },
        "violatesMAP": false
