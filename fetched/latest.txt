@@ -1,21 +1,86 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0F9PJG7SH is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0DHVJ6JNP",
-    "detailPageURL": "https://www.amazon.de/dp/B0DHVJ6JNP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09GYL646V",
+    "detailPageURL": "https://www.amazon.de/dp/B09GYL646V?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41q-N4vaVSL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/21eSGaZKZLL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "hummel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "hummel",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "hummel ACTUS JR, Black, Size 33",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-26T23:00:00Z",
+        "percentClaimed": 80,
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.6,
+         "currency": "EUR",
+         "displayAmount": "17,60 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.95,
+          "currency": "EUR",
+          "displayAmount": "39,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 22.35,
+          "currency": "EUR",
+          "displayAmount": "22,35 €"
+         },
+         "percentage": 56
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GJZ1LVH6",
+    "detailPageURL": "https://www.amazon.de/dp/B0GJZ1LVH6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51Mm5BdMXiL._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,18 +88,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "FlyFrost",
+       "displayValue": "MEIQIHOME",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "FlyFrost",
+       "displayValue": "MEIQIHOME",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Digitalkamera für Kinder, 44MP 1080P, 16X Zoom, Kompaktkamera ohne Karte | Kompakte Kamera mit Akku, 20 Filtern, Aufhelllicht, Selbstauslöser und Webcam-Modus für Kinder, Jugendliche und Einsteiger",
+      "displayValue": "MEIQIHOME 18 Reise-Vakuumbeutel mit kabelloser Pumpe | Für Kleidung und Reisegepäck. Wiederverwendbar für Zuhause und unterwegs; praktisch neben Umzugstaschen.",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -51,26 +116,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 45.94,
+         "amount": 19.98,
          "currency": "EUR",
-         "displayAmount": "45,94 €"
+         "displayAmount": "19,98 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.11,
+         "currency": "EUR",
+         "displayAmount": "1,11 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 80.4,
+          "amount": 29.99,
           "currency": "EUR",
-          "displayAmount": "80,40 €"
+          "displayAmount": "29,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 34.46,
+          "amount": 10.01,
           "currency": "EUR",
-          "displayAmount": "34,46 €"
+          "displayAmount": "10,01 €"
          },
-         "percentage": 43
+         "percentage": 33
         }
        },
        "violatesMAP": false
@@ -79,13 +149,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B09HGP4V9M",
-    "detailPageURL": "https://www.amazon.de/dp/B09HGP4V9M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HC6DSGZV",
+    "detailPageURL": "https://www.amazon.de/dp/B0HC6DSGZV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41HkCZFJq6L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41Zs7Uvdv3L._SL500_.jpg",
        "width": 500
       }
      }
@@ -93,18 +163,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Taurus",
+       "displayValue": "Lefant",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Taurus Group",
+       "displayValue": "Lefant",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Taurus Homeland Endless - 3-in-1 Staubsauger mit Zyklon | Handstaubsauger | Staubsauger | Stielstaubsauger | 6 m Kabel | 600 W | Aufsatz für alle Oberflächen geeignet | Schwarz",
+      "displayValue": "Lefant M280 Roller Complete Saugroboter mit Wischfunktion, 20.000Pa | 100% Verhedderungsfrei, Rollenmopp 5cm Ausfahrbarer & 10mm Hebbarer, Selbstreinigung, Intelligente Hindernisvermeidung",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -115,8 +185,78 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-09T22:59:59Z",
-        "startTime": "2026-12-22T23:00:00Z"
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-17T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 299.99,
+         "currency": "EUR",
+         "displayAmount": "299,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 699.99,
+          "currency": "EUR",
+          "displayAmount": "699,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 400.0,
+          "currency": "EUR",
+          "displayAmount": "400,00 €"
+         },
+         "percentage": 57
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HCYYNBT6",
+    "detailPageURL": "https://www.amazon.de/dp/B0HCYYNBT6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41eGpay8WUL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Lubluelu",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Lubluelu",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Lubluelu Milbensauger mit Einweg-Staubbeutel ideal für Allergiker, 5 Beutel | 20 kPa Matratzensauger mit UV-C-Licht, Metallwalze mit 65.000 Schlägen/min, 55 °C heiß, reduziert bis zu 99,99% der Allergene",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
@@ -127,20 +267,20 @@ HTTP 200
         },
         "savingBasis": {
          "money": {
-          "amount": 86.0,
+          "amount": 99.99,
           "currency": "EUR",
-          "displayAmount": "86,00 €"
+          "displayAmount": "99,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 26.01,
+          "amount": 40.0,
           "currency": "EUR",
-          "displayAmount": "26,01 €"
+          "displayAmount": "40,00 €"
          },
-         "percentage": 30
+         "percentage": 40
         }
        },
        "violatesMAP": false
@@ -149,13 +289,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B09GBK8XCH",
-    "detailPageURL": "https://www.amazon.de/dp/B09GBK8XCH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CZXXVKS7",
+    "detailPageURL": "https://www.amazon.de/dp/B0CZXXVKS7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41mz+RqJn9L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41Xb9VudXLL._SL500_.jpg",
        "width": 500
       }
      }
@@ -163,18 +303,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Forzueby",
+       "displayValue": "Ninja",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Forzueby",
+       "displayValue": "Ninja",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Forzueby Knieschoner, Ellbogenschützer und Handgelenkschützer für Erwachsene&Kinder Protektoren Set, 6 in 1 Schutzausrüstung zum Inliner Skaten, Skateboarden, Scooter Fahren, BMX usw.",
+      "displayValue": "Ninja Heißluftfritteuse MAX PRO, 6,2 L, ölfrei, Schwarz/Kupfer | Große Schublade, Rösten, Backen, Air Fry, antihaft, spülmaschinenfester Korb & Crisper-Gitter, Silikonzange - AF180EUCP",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -183,183 +323,45 @@ HTTP 200
      "listings": [
       {
        "dealDetails": {
-        "accessType": "PRIME_EARLY_ACCESS",
-        "badge": "Endet in ",
-        "earlyAccessDurationInMilliseconds": 1800000,
-        "endTime": "2026-12-24T17:40:00Z",
-        "percentClaimed": 1,
-        "startTime": "2026-12-24T06:10:00Z"
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 17.84,
+         "amount": 104.99,
          "currency": "EUR",
-         "displayAmount": "17,84 €"
+         "displayAmount": "104,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 23.99,
+          "amount": 149.99,
           "currency": "EUR",
-          "displayAmount": "23,99 €"
+          "displayAmount": "149,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.15,
+          "amount": 45.0,
           "currency": "EUR",
-          "displayAmount": "6,15 €"
+          "displayAmount": "45,00 €"
          },
-         "percentage": 26
+         "percentage": 30
         }
        },
-       "type": "LIGHTNING_DEAL",
        "violatesMAP": false
       },
       {
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 23.99,
+         "amount": 94.82,
          "currency": "EUR",
-         "displayAmount": "23,99 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F6D1XXMQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0F6D1XXMQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41fHJmx+s+L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "HAPPRUN",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "HAPPRUN",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "HAPPRUN Smart Beamer 4K Netflix offiziell lizenziert, Autofokus & Dolby Audio Beamer Heimkino, 1.000 ANSI Outdoor Projektor mit WiFi 6 & Bluetooth für Wohnzimmer & Schlafzimmer, kein TV-Stick nötig",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-28T22:59:59Z",
-        "startTime": "2026-12-14T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 189.99,
-         "currency": "EUR",
-         "displayAmount": "189,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 299.99,
-          "currency": "EUR",
-          "displayAmount": "299,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 110.0,
-          "currency": "EUR",
-          "displayAmount": "110,00 €"
-         },
-         "percentage": 37
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09Z9G7YWX",
-    "detailPageURL": "https://www.amazon.de/dp/B09Z9G7YWX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51eRsJIIJ8L._SL500_.jpg",
-       "width": 356
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JACKETOWN",
-       "label": "Brand",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JACKETOWN Jungen Sweatjacke Gefüttert Kinder Hoodie Sweatshirt Kapuzenpullover Fleecejacke mit Kapuze Langarm Warme Winterjacke Classic Pullover mit Reißverschluss(Schwarz Grau-XL)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.54,
-         "currency": "EUR",
-         "displayAmount": "19,54 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 33.99,
-          "currency": "EUR",
-          "displayAmount": "33,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.45,
-          "currency": "EUR",
-          "displayAmount": "14,45 €"
-         },
-         "percentage": 43
+         "displayAmount": "94,82 €"
         }
        },
        "violatesMAP": false
