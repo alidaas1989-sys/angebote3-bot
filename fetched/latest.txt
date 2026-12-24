@@ -1,40 +1,34 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0F9PJG7SH is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0BWMRZQT6",
-    "detailPageURL": "https://www.amazon.de/dp/B0BWMRZQT6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H7XP1HD2",
+    "detailPageURL": "https://www.amazon.de/dp/B0H7XP1HD2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/517BMWWVB7L._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31Gxv7wQbZL._SL500_.jpg",
+       "width": 385
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "MIULEE",
+       "displayValue": "Tuopuda",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "MIULEE",
+       "displayValue": "Tuopuda",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "MIULEE Gardinen mit Ösen Vorhänge Leinenoptik Wohnzimmer 140x245 cm Natur | Moderne Lichtdurchlässige Fensterschals für 2er Set, Küche & Schlafzimmer, Durchscheinende Dekorative Schlaufenschal",
+      "displayValue": "Tuopuda Winterjacke Damen Lang Steppjacke Wasserabweisend Warm Pufferjacke | Mit Stehkragen, Warm Wattiert, Lockerer Schnitt, SBS-Zip, Zip-Taschen, Innentasche, Alltag & Pendeln(BK,L)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -44,325 +38,34 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-13T23:00:00Z"
+        "badge": "Endet in ",
+        "endTime": "2026-12-24T22:59:59Z",
+        "percentClaimed": 84,
+        "startTime": "2026-12-18T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.99,
+         "amount": 31.63,
          "currency": "EUR",
-         "displayAmount": "19,99 €"
+         "displayAmount": "31,63 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 28.99,
+          "amount": 40.99,
           "currency": "EUR",
-          "displayAmount": "28,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.0,
-          "currency": "EUR",
-          "displayAmount": "9,00 €"
-         },
-         "percentage": 31
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BCVT1FH7",
-    "detailPageURL": "https://www.amazon.de/dp/B0BCVT1FH7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41t3GEhthXL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Phomemo",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Phomemo",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Phomemo D30 Etikettiergerät Bluetooth Etikettendrucker Selbstklebend Grau | Beschriftungsgerät für Zuhause Büro Zubehör Namensaufkleber,Mini Label Printer Kompatibel mit iOS & Android Mini Drucker",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-26T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 16.98,
-         "currency": "EUR",
-         "displayAmount": "16,98 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 21.98,
-          "currency": "EUR",
-          "displayAmount": "21,98 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.0,
-          "currency": "EUR",
-          "displayAmount": "5,00 €"
-         },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GR2TZS44",
-    "detailPageURL": "https://www.amazon.de/dp/B0GR2TZS44?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/317-V4yGWQL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Swiss+Tech",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Hang Zhou Great Star Industrial Co.,LTD",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Swiss+Tech Outdoor Messer, Jagdmesser Feststehende Klinge mit Scheide | 7Cr17 Edelstahl, Rutschfesten Griff, Gesamtlänge 22 cm, Klingenlänge 10,5 cm, Bushcraft Messer für Camping Wandern Abenteuer",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.99,
-         "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 12.99,
-          "currency": "EUR",
-          "displayAmount": "12,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.0,
-          "currency": "EUR",
-          "displayAmount": "3,00 €"
-         },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B078H242FN",
-    "detailPageURL": "https://www.amazon.de/dp/B078H242FN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41I4tzIcM+L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Einhell",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Einhell Germany AG",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Einhell City Akku-Rasenmäher GE-cm 18/30 Li Kit | PXC | 18 V | 30 cm Schnittbreite | bis 150 m² | Brushless | 25-L-Fangkorb | 3,0 Ah Akku & Ladegerät",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-26T23:00:00Z",
-        "percentClaimed": 32,
-        "startTime": "2026-12-13T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 110.07,
-         "currency": "EUR",
-         "displayAmount": "110,07 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 193.95,
-          "currency": "EUR",
-          "displayAmount": "193,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 83.88,
-          "currency": "EUR",
-          "displayAmount": "83,88 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 104.81,
-         "currency": "EUR",
-         "displayAmount": "104,81 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0C2444GP9",
-    "detailPageURL": "https://www.amazon.de/dp/B0C2444GP9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41iB+6TzbXL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "NativoDex",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "NativoDex",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "NativoDex Knöchelbandage & Sprunggelenkbandage – Verstauchung, Bänderriss | Fußbandage & Bandage Fußgelenk bei Achillessehne, Plantarfasziitis, Fersensporn | Verstellbare Riemen | Rechts & Links",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-06T22:59:59Z",
-        "startTime": "2026-12-23T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.99,
-         "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 14.99,
-          "currency": "EUR",
-          "displayAmount": "14,99 €"
+          "displayAmount": "40,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 5.0,
+          "amount": 9.36,
           "currency": "EUR",
-          "displayAmount": "5,00 €"
+          "displayAmount": "9,36 €"
          },
-         "percentage": 33
+         "percentage": 23
         }
        },
        "violatesMAP": false
@@ -371,13 +74,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B08D69FQH6",
-    "detailPageURL": "https://www.amazon.de/dp/B08D69FQH6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HKSHD3Z4",
+    "detailPageURL": "https://www.amazon.de/dp/B0HKSHD3Z4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41XJxnLA+iL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51ZDuMkWcjL._SL500_.jpg",
        "width": 500
       }
      }
@@ -385,18 +88,163 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Lächen",
+       "displayValue": "Mingdaln",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Lächen",
+       "displayValue": "Mingdaln",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Lächen elektrische Zahnbürste Schallzahnbürste 3 Modi & 3 Vibrationsstärken mit Reisetasche, mit 4 Aufsteckbürsten und Timer (Weiß)",
+      "displayValue": "Smartwatch Kinder für Jungen, 1.83''HD mit Taschenlampe Smart Gaming Watch | Smart Watch Kinder mit Herzfrequenz/Musik-Player/Taschenlampe/Schrittzähler/Storybook/Wecker, Geschenk für Jungen 4-12 Jahren",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 36.54,
+         "currency": "EUR",
+         "displayAmount": "36,54 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 129.99,
+          "currency": "EUR",
+          "displayAmount": "129,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 93.45,
+          "currency": "EUR",
+          "displayAmount": "93,45 €"
+         },
+         "percentage": 72
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HDSZC3Z3",
+    "detailPageURL": "https://www.amazon.de/dp/B0HDSZC3Z3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41JGflyJUIL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "LadyMisty",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "LadyMisty",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LadyMisty UV Lampe Für Gelnägel, UV Lampe Klein Mit Katzenauge | 20S/60S Timer | LCD Display | Wiederaufladbar | Tragbare | Augenschutz-Abdeckung | Mini UV Nagellampe für Gel Nagellack",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-30T22:59:59Z",
+        "startTime": "2026-12-16T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.49,
+         "currency": "EUR",
+         "displayAmount": "8,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 8.49,
+         "currency": "EUR",
+         "displayAmount": "8,49 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 15.99,
+          "currency": "EUR",
+          "displayAmount": "15,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.5,
+          "currency": "EUR",
+          "displayAmount": "7,50 €"
+         },
+         "percentage": 47
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01JLXU3ZS",
+    "detailPageURL": "https://www.amazon.de/dp/B01JLXU3ZS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41UlU9NKJ8L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tuc",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mondelez Deutschland GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "TUC Süß-Chili, Cracker, 100 g | Knusprige Süß-Chili Kekse, perfekt für Snacks, Mittagessen und Picknicks, vegetarisch",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -408,36 +256,205 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-17T23:00:00Z"
+        "startTime": "2026-12-22T17:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 35.62,
+         "amount": 0.97,
          "currency": "EUR",
-         "displayAmount": "35,62 €"
+         "displayAmount": "0,97 €"
         },
         "pricePerUnit": {
-         "amount": 35.62,
+         "amount": 9.7,
          "currency": "EUR",
-         "displayAmount": "35,62 € / Stück"
+         "displayAmount": "9,70 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 51.99,
+          "amount": 1.29,
           "currency": "EUR",
-          "displayAmount": "51,99 €"
+          "displayAmount": "1,29 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 16.37,
+          "amount": 0.32,
           "currency": "EUR",
-          "displayAmount": "16,37 €"
+          "displayAmount": "0,32 €"
          },
-         "percentage": 31
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-22T17:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 0.92,
+         "currency": "EUR",
+         "displayAmount": "0,92 €"
+        },
+        "pricePerUnit": {
+         "amount": 9.2,
+         "currency": "EUR",
+         "displayAmount": "9,20 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 1.29,
+          "currency": "EUR",
+          "displayAmount": "1,29 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 0.37,
+          "currency": "EUR",
+          "displayAmount": "0,37 €"
+         },
+         "percentage": 29
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H83J9FWG",
+    "detailPageURL": "https://www.amazon.de/dp/B0H83J9FWG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31KwJHFqM5L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Saros 20 Flow Complete Saugroboter mit Wischfunktion, 36.000 Pa | Frischwasserreinigung mit SpiraFlow 2.0, Dual Zero-Tangle-System, 100°C Heißwasser-Moppwäsche, AdaptiLift Traverse3.0,Schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 999.0,
+         "currency": "EUR",
+         "displayAmount": "999,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 1299.0,
+          "currency": "EUR",
+          "displayAmount": "1.299,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 300.0,
+          "currency": "EUR",
+          "displayAmount": "300,00 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08C74BLQ1",
+    "detailPageURL": "https://www.amazon.de/dp/B08C74BLQ1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41ubbSKtN-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "KVbabby",
+       "label": "Brand",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "KVbabby Hausschuhe Mädchen Kinder Pantoffeln Jungen,Pink,EU25-26=CN18-19 | Winter, Wärme, Plüsch Slippers, Weiche, Cartoon Katze, Leicht, Rutschfeste",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.99,
+         "currency": "EUR",
+         "displayAmount": "10,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.99,
+          "currency": "EUR",
+          "displayAmount": "27,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.0,
+          "currency": "EUR",
+          "displayAmount": "17,00 €"
+         },
+         "percentage": 61
         }
        },
        "violatesMAP": false
