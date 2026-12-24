@@ -1,6 +1,192 @@
-HTTP 400
+HTTP 200
 {
- "message": "1 validation error detected: Value '[B0FIH3WOP]' at 'itemIds' failed to satisfy constraint: Member must satisfy constraint: [Member must satisfy regular expression pattern: [0-9]{9}[0-9X]|[A-Z][A-Z0-9]{9}]",
- "reason": "FieldValidationFailed",
- "type": "ValidationException"
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B09MV35L3P",
+    "detailPageURL": "https://www.amazon.de/dp/B09MV35L3P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41ZkfQcUOGL._SL500_.jpg",
+       "width": 263
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BEIBYE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BEIBYE",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BEIBYE Handgepäck Koffer M 55 cm – Kabinenkoffer aus ABS, leicht, 360° Doppelrollen, Reisekoffer für Kurzreisen, Dunkelblau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-28T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 21.16,
+         "currency": "EUR",
+         "displayAmount": "21,16 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.9,
+          "currency": "EUR",
+          "displayAmount": "24,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.74,
+          "currency": "EUR",
+          "displayAmount": "3,74 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B086MMHT7J",
+    "detailPageURL": "https://www.amazon.de/dp/B086MMHT7J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41NBy9YBOtL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ölmühle Schwarzkümmel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PRIO Nigella Sativa Products UG (haftungsbeschränkt)",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Premium BIO Schwarzkümmelöl – kaltgepresst & ungefiltert – hoher Thymochinongehalt - 100% Nigella sativa aus Ägypten – laborgeprüft & lichtgeschützt im Miron Violettglas (1x100 ml)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T22:59:59Z",
+        "startTime": "2026-12-19T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.9,
+         "currency": "EUR",
+         "displayAmount": "14,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 149.0,
+         "currency": "EUR",
+         "displayAmount": "149,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.9,
+          "currency": "EUR",
+          "displayAmount": "19,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.0,
+          "currency": "EUR",
+          "displayAmount": "5,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T22:59:59Z",
+        "startTime": "2026-12-19T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 13.41,
+         "currency": "EUR",
+         "displayAmount": "13,41 €"
+        },
+        "pricePerUnit": {
+         "amount": 134.1,
+         "currency": "EUR",
+         "displayAmount": "134,10 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.9,
+          "currency": "EUR",
+          "displayAmount": "19,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.49,
+          "currency": "EUR",
+          "displayAmount": "6,49 €"
+         },
+         "percentage": 33
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
 }
