@@ -1,12 +1,608 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0G395N9VH is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
-  "items": []
+  "items": [
+   {
+    "asin": "B0CRRTP56F",
+    "detailPageURL": "https://www.amazon.de/dp/B0CRRTP56F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 400,
+       "url": "https://m.media-amazon.com/images/I/31s9EfmYJtL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Himalaya",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Himalaya Wellness Company",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Himalaya Rumalaya Beruhigendes Gel, schnell wirkendes Massagegel für erneuerte Vitalität 50 g",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-17T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 5.1,
+         "currency": "EUR",
+         "displayAmount": "5,10 €"
+        },
+        "pricePerUnit": {
+         "amount": 102.0,
+         "currency": "EUR",
+         "displayAmount": "102,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 8.49,
+          "currency": "EUR",
+          "displayAmount": "8,49 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.39,
+          "currency": "EUR",
+          "displayAmount": "3,39 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-17T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 4.59,
+         "currency": "EUR",
+         "displayAmount": "4,59 €"
+        },
+        "pricePerUnit": {
+         "amount": 91.8,
+         "currency": "EUR",
+         "displayAmount": "91,80 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 8.49,
+          "currency": "EUR",
+          "displayAmount": "8,49 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.9,
+          "currency": "EUR",
+          "displayAmount": "3,90 €"
+         },
+         "percentage": 46
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DHY24JBR",
+    "detailPageURL": "https://www.amazon.de/dp/B0DHY24JBR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/518mTDKcphL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PORTENTUM",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PORTENTUM",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PORTENTUM Professionelle Pinzette Augenbrauen Zupfen, Präzision, 4 Pinzetten Set aus Edelstahl zum Entfernen von Mitessern, eingewachsenen Haaren, Wimpern",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-26T23:00:00Z",
+        "percentClaimed": 60,
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 4.2,
+         "currency": "EUR",
+         "displayAmount": "4,20 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.05,
+         "currency": "EUR",
+         "displayAmount": "1,05 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 7.99,
+          "currency": "EUR",
+          "displayAmount": "7,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.79,
+          "currency": "EUR",
+          "displayAmount": "3,79 €"
+         },
+         "percentage": 47
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HCC2Y45Y",
+    "detailPageURL": "https://www.amazon.de/dp/B0HCC2Y45Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Bz+kuk3UL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "KACNON",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "KACNON",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "KACNON Geschenk für Opa, 2L Wärmflasche mit weichem Bezug, Kängurutasche | Opa Geschenk, Weihnachtsgeschenke für Opa, Bester Opa Geschenke, Flauschbezug mit Stickerei Bester Opa der Welt Grußkarte",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-25T22:59:59Z",
+        "startTime": "2026-12-11T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.99,
+         "currency": "EUR",
+         "displayAmount": "7,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 7.99,
+         "currency": "EUR",
+         "displayAmount": "7,99 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 14.99,
+          "currency": "EUR",
+          "displayAmount": "14,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.0,
+          "currency": "EUR",
+          "displayAmount": "7,00 €"
+         },
+         "percentage": 47
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FVRJDXHQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVRJDXHQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41-UYl+iEZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "cotsoco",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "cotsoco",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "cotsoco Mini Massagepistole mit Wärme und Kälte, Tiefengewebe, 8 Std. Akku | 10 mm Hub, Vollmetall Faszienpistole, Muskelmassagegerät für Tiefenmassage, Sport & Büro, Geschenk für Männer, Frauen Eltern",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-24T22:59:59Z",
+        "startTime": "2026-12-10T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 42.49,
+         "currency": "EUR",
+         "displayAmount": "42,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 42.49,
+         "currency": "EUR",
+         "displayAmount": "42,49 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.95,
+          "currency": "EUR",
+          "displayAmount": "69,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 27.46,
+          "currency": "EUR",
+          "displayAmount": "27,46 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HLKNSTGJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0HLKNSTGJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41T7ZfXPYZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Krissake",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Krissake",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "3 in 1 Rückenmassagegerät Kabellos-Elektrisches Lendenwirbel Massagegerät mit Traktion, Vibration&Wärme, Ergonomische Rückenstütze & Massage Kissen Unterer Rücken gegen Ischias & Rückenschmerzen,USB-C",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-06T22:59:59Z",
+        "startTime": "2026-12-23T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 65.55,
+         "currency": "EUR",
+         "displayAmount": "65,55 €"
+        },
+        "pricePerUnit": {
+         "amount": 65.55,
+         "currency": "EUR",
+         "displayAmount": "65,55 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.0,
+          "currency": "EUR",
+          "displayAmount": "99,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 33.45,
+          "currency": "EUR",
+          "displayAmount": "33,45 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F8HSTMH2",
+    "detailPageURL": "https://www.amazon.de/dp/B0F8HSTMH2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41A9I2nJG4L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MAYJAM",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "MAYJAM",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MAYJAM Pflanzliches Glycerin Flüssig für Haut, Haar, Körper, Massage 473ML | Trägeröl Rein und Natürlich, Pflegeöl Regenerierend und Feuchtigkeitsspendend, Vegetable Liquid Glycerin",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-17T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 21.12,
+         "currency": "EUR",
+         "displayAmount": "21,12 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.95,
+          "currency": "EUR",
+          "displayAmount": "12,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.96,
+          "currency": "EUR",
+          "displayAmount": "2,96 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-17T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 20.06,
+         "currency": "EUR",
+         "displayAmount": "20,06 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.95,
+          "currency": "EUR",
+          "displayAmount": "12,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.46,
+          "currency": "EUR",
+          "displayAmount": "3,46 €"
+         },
+         "percentage": 27
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BQ1CRQ3L",
+    "detailPageURL": "https://www.amazon.de/dp/B0BQ1CRQ3L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/415IGp0dZlL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cecotec",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cecotec",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cecotec Zubehörset für 5 Bis 6,5L Heißluftfritteuse Cecofry Pack | Accessories, 8 Zubehörteile, Antihaftbeschichtung, Spülmaschinenfest, BPA - Frei",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-06T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.99,
+         "currency": "EUR",
+         "displayAmount": "10,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 26.69,
+          "currency": "EUR",
+          "displayAmount": "26,69 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.7,
+          "currency": "EUR",
+          "displayAmount": "15,70 €"
+         },
+         "percentage": 59
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
  }
 }
