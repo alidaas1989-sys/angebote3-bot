@@ -1,34 +1,40 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0F9PJG7SH is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0H7XP1HD2",
-    "detailPageURL": "https://www.amazon.de/dp/B0H7XP1HD2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DHVJ6JNP",
+    "detailPageURL": "https://www.amazon.de/dp/B0DHVJ6JNP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Gxv7wQbZL._SL500_.jpg",
-       "width": 385
+       "url": "https://m.media-amazon.com/images/I/41q-N4vaVSL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Tuopuda",
+       "displayValue": "FlyFrost",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Tuopuda",
+       "displayValue": "FlyFrost",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Tuopuda Winterjacke Damen Lang Steppjacke Wasserabweisend Warm Pufferjacke | Mit Stehkragen, Warm Wattiert, Lockerer Schnitt, SBS-Zip, Zip-Taschen, Innentasche, Alltag & Pendeln(BK,L)",
+      "displayValue": "Digitalkamera für Kinder, 44MP 1080P, 16X Zoom, Kompaktkamera ohne Karte | Kompakte Kamera mit Akku, 20 Filtern, Aufhelllicht, Selbstauslöser und Webcam-Modus für Kinder, Jugendliche und Einsteiger",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -38,34 +44,33 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-24T22:59:59Z",
-        "percentClaimed": 84,
-        "startTime": "2026-12-18T23:00:00Z"
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-05T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 31.63,
+         "amount": 45.94,
          "currency": "EUR",
-         "displayAmount": "31,63 €"
+         "displayAmount": "45,94 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 40.99,
+          "amount": 80.4,
           "currency": "EUR",
-          "displayAmount": "40,99 €"
+          "displayAmount": "80,40 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 9.36,
+          "amount": 34.46,
           "currency": "EUR",
-          "displayAmount": "9,36 €"
+          "displayAmount": "34,46 €"
          },
-         "percentage": 23
+         "percentage": 43
         }
        },
        "violatesMAP": false
@@ -74,13 +79,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0HKSHD3Z4",
-    "detailPageURL": "https://www.amazon.de/dp/B0HKSHD3Z4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09HGP4V9M",
+    "detailPageURL": "https://www.amazon.de/dp/B09HGP4V9M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51ZDuMkWcjL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41HkCZFJq6L._SL500_.jpg",
        "width": 500
       }
      }
@@ -88,18 +93,237 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Mingdaln",
+       "displayValue": "Taurus",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Mingdaln",
+       "displayValue": "Taurus Group",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Smartwatch Kinder für Jungen, 1.83''HD mit Taschenlampe Smart Gaming Watch | Smart Watch Kinder mit Herzfrequenz/Musik-Player/Taschenlampe/Schrittzähler/Storybook/Wecker, Geschenk für Jungen 4-12 Jahren",
+      "displayValue": "Taurus Homeland Endless - 3-in-1 Staubsauger mit Zyklon | Handstaubsauger | Staubsauger | Stielstaubsauger | 6 m Kabel | 600 W | Aufsatz für alle Oberflächen geeignet | Schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-09T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.99,
+         "currency": "EUR",
+         "displayAmount": "59,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 86.0,
+          "currency": "EUR",
+          "displayAmount": "86,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 26.01,
+          "currency": "EUR",
+          "displayAmount": "26,01 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09GBK8XCH",
+    "detailPageURL": "https://www.amazon.de/dp/B09GBK8XCH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41mz+RqJn9L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Forzueby",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Forzueby",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Forzueby Knieschoner, Ellbogenschützer und Handgelenkschützer für Erwachsene&Kinder Protektoren Set, 6 in 1 Schutzausrüstung zum Inliner Skaten, Skateboarden, Scooter Fahren, BMX usw.",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "PRIME_EARLY_ACCESS",
+        "badge": "Endet in ",
+        "earlyAccessDurationInMilliseconds": 1800000,
+        "endTime": "2026-12-24T17:40:00Z",
+        "percentClaimed": 1,
+        "startTime": "2026-12-24T06:10:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.84,
+         "currency": "EUR",
+         "displayAmount": "17,84 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.99,
+          "currency": "EUR",
+          "displayAmount": "23,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.15,
+          "currency": "EUR",
+          "displayAmount": "6,15 €"
+         },
+         "percentage": 26
+        }
+       },
+       "type": "LIGHTNING_DEAL",
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 23.99,
+         "currency": "EUR",
+         "displayAmount": "23,99 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F6D1XXMQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0F6D1XXMQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41fHJmx+s+L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HAPPRUN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "HAPPRUN",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HAPPRUN Smart Beamer 4K Netflix offiziell lizenziert, Autofokus & Dolby Audio Beamer Heimkino, 1.000 ANSI Outdoor Projektor mit WiFi 6 & Bluetooth für Wohnzimmer & Schlafzimmer, kein TV-Stick nötig",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-28T22:59:59Z",
+        "startTime": "2026-12-14T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 189.99,
+         "currency": "EUR",
+         "displayAmount": "189,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 299.99,
+          "currency": "EUR",
+          "displayAmount": "299,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 110.0,
+          "currency": "EUR",
+          "displayAmount": "110,00 €"
+         },
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09Z9G7YWX",
+    "detailPageURL": "https://www.amazon.de/dp/B09Z9G7YWX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51eRsJIIJ8L._SL500_.jpg",
+       "width": 356
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JACKETOWN",
+       "label": "Brand",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JACKETOWN Jungen Sweatjacke Gefüttert Kinder Hoodie Sweatshirt Kapuzenpullover Fleecejacke mit Kapuze Langarm Warme Winterjacke Classic Pullover mit Reißverschluss(Schwarz Grau-XL)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -116,345 +340,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 36.54,
+         "amount": 19.54,
          "currency": "EUR",
-         "displayAmount": "36,54 €"
+         "displayAmount": "19,54 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 129.99,
+          "amount": 33.99,
           "currency": "EUR",
-          "displayAmount": "129,99 €"
+          "displayAmount": "33,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 93.45,
+          "amount": 14.45,
           "currency": "EUR",
-          "displayAmount": "93,45 €"
+          "displayAmount": "14,45 €"
          },
-         "percentage": 72
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HDSZC3Z3",
-    "detailPageURL": "https://www.amazon.de/dp/B0HDSZC3Z3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41JGflyJUIL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "LadyMisty",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "LadyMisty",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "LadyMisty UV Lampe Für Gelnägel, UV Lampe Klein Mit Katzenauge | 20S/60S Timer | LCD Display | Wiederaufladbar | Tragbare | Augenschutz-Abdeckung | Mini UV Nagellampe für Gel Nagellack",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-30T22:59:59Z",
-        "startTime": "2026-12-16T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 8.49,
-         "currency": "EUR",
-         "displayAmount": "8,49 €"
-        },
-        "pricePerUnit": {
-         "amount": 8.49,
-         "currency": "EUR",
-         "displayAmount": "8,49 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 15.99,
-          "currency": "EUR",
-          "displayAmount": "15,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.5,
-          "currency": "EUR",
-          "displayAmount": "7,50 €"
-         },
-         "percentage": 47
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B01JLXU3ZS",
-    "detailPageURL": "https://www.amazon.de/dp/B01JLXU3ZS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41UlU9NKJ8L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tuc",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Mondelez Deutschland GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "TUC Süß-Chili, Cracker, 100 g | Knusprige Süß-Chili Kekse, perfekt für Snacks, Mittagessen und Picknicks, vegetarisch",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-22T17:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 0.97,
-         "currency": "EUR",
-         "displayAmount": "0,97 €"
-        },
-        "pricePerUnit": {
-         "amount": 9.7,
-         "currency": "EUR",
-         "displayAmount": "9,70 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 1.29,
-          "currency": "EUR",
-          "displayAmount": "1,29 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 0.32,
-          "currency": "EUR",
-          "displayAmount": "0,32 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-22T17:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 0.92,
-         "currency": "EUR",
-         "displayAmount": "0,92 €"
-        },
-        "pricePerUnit": {
-         "amount": 9.2,
-         "currency": "EUR",
-         "displayAmount": "9,20 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 1.29,
-          "currency": "EUR",
-          "displayAmount": "1,29 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 0.37,
-          "currency": "EUR",
-          "displayAmount": "0,37 €"
-         },
-         "percentage": 29
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H83J9FWG",
-    "detailPageURL": "https://www.amazon.de/dp/B0H83J9FWG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31KwJHFqM5L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "roborock",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "roborock",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "roborock Saros 20 Flow Complete Saugroboter mit Wischfunktion, 36.000 Pa | Frischwasserreinigung mit SpiraFlow 2.0, Dual Zero-Tangle-System, 100°C Heißwasser-Moppwäsche, AdaptiLift Traverse3.0,Schwarz",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 999.0,
-         "currency": "EUR",
-         "displayAmount": "999,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 1299.0,
-          "currency": "EUR",
-          "displayAmount": "1.299,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 300.0,
-          "currency": "EUR",
-          "displayAmount": "300,00 €"
-         },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08C74BLQ1",
-    "detailPageURL": "https://www.amazon.de/dp/B08C74BLQ1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41ubbSKtN-L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "KVbabby",
-       "label": "Brand",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "KVbabby Hausschuhe Mädchen Kinder Pantoffeln Jungen,Pink,EU25-26=CN18-19 | Winter, Wärme, Plüsch Slippers, Weiche, Cartoon Katze, Leicht, Rutschfeste",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 10.99,
-         "currency": "EUR",
-         "displayAmount": "10,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 27.99,
-          "currency": "EUR",
-          "displayAmount": "27,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 17.0,
-          "currency": "EUR",
-          "displayAmount": "17,00 €"
-         },
-         "percentage": 61
+         "percentage": 43
         }
        },
        "violatesMAP": false
