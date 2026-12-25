@@ -1,16 +1,1 @@
-HTTP 200
-{
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0DX75PH7Q is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B085GZS7HN is not accessible through the Product Advertising API."
-  }
- ],
- "itemsResult": {
-  "items": []
- }
-}
+VARIANTS B0FF44Z3LP now=8.99 before=33.22 n=40
