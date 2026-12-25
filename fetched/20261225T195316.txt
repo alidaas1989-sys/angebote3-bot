@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0971YC8W1",
+    "detailPageURL": "https://www.amazon.de/dp/B0971YC8W1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31DsBzfkPKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HARUHARU",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "GDK Cosmetics Co. Ltd.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "wonder Black Rice Hyaluronic Toner for Sensitive Skin, 150 ml, Vegan | Gesichtswasser, Alkoholfrei, Duftfrei, Glass Skin, Tiefenhydration, Ausgleichend, Beruhigend, K-Beauty",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T22:59:59Z",
+        "startTime": "2026-12-19T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.49,
+         "currency": "EUR",
+         "displayAmount": "8,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 56.6,
+         "currency": "EUR",
+         "displayAmount": "56,60 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.0,
+          "currency": "EUR",
+          "displayAmount": "21,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.51,
+          "currency": "EUR",
+          "displayAmount": "12,51 €"
+         },
+         "percentage": 60
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T22:59:59Z",
+        "startTime": "2026-12-19T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 7.64,
+         "currency": "EUR",
+         "displayAmount": "7,64 €"
+        },
+        "pricePerUnit": {
+         "amount": 50.93,
+         "currency": "EUR",
+         "displayAmount": "50,93 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.0,
+          "currency": "EUR",
+          "displayAmount": "21,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.36,
+          "currency": "EUR",
+          "displayAmount": "13,36 €"
+         },
+         "percentage": 64
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

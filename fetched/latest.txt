@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0CRRTP56F",
-    "detailPageURL": "https://www.amazon.de/dp/B0CRRTP56F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0971YC8W1",
+    "detailPageURL": "https://www.amazon.de/dp/B0971YC8W1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 400,
-       "url": "https://m.media-amazon.com/images/I/31s9EfmYJtL._SL500_.jpg",
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31DsBzfkPKL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Himalaya",
+       "displayValue": "HARUHARU",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Himalaya Wellness Company",
+       "displayValue": "GDK Cosmetics Co. Ltd.",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Himalaya Rumalaya Beruhigendes Gel, schnell wirkendes Massagegel für erneuerte Vitalität 50 g",
+      "displayValue": "wonder Black Rice Hyaluronic Toner for Sensitive Skin, 150 ml, Vegan | Gesichtswasser, Alkoholfrei, Duftfrei, Glass Skin, Tiefenhydration, Ausgleichend, Beruhigend, K-Beauty",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,37 +39,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-17T23:00:00Z"
+        "endTime": "2027-01-02T22:59:59Z",
+        "startTime": "2026-12-19T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 5.1,
+         "amount": 8.49,
          "currency": "EUR",
-         "displayAmount": "5,10 €"
+         "displayAmount": "8,49 €"
         },
         "pricePerUnit": {
-         "amount": 102.0,
+         "amount": 56.6,
          "currency": "EUR",
-         "displayAmount": "102,00 € / kg"
+         "displayAmount": "56,60 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 8.49,
+          "amount": 21.0,
           "currency": "EUR",
-          "displayAmount": "8,49 €"
+          "displayAmount": "21,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.39,
+          "amount": 12.51,
           "currency": "EUR",
-          "displayAmount": "3,39 €"
+          "displayAmount": "12,51 €"
          },
-         "percentage": 40
+         "percentage": 60
         }
        },
        "violatesMAP": false
@@ -78,442 +78,40 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-17T23:00:00Z"
+        "endTime": "2027-01-02T22:59:59Z",
+        "startTime": "2026-12-19T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 4.59,
+         "amount": 7.64,
          "currency": "EUR",
-         "displayAmount": "4,59 €"
+         "displayAmount": "7,64 €"
         },
         "pricePerUnit": {
-         "amount": 91.8,
+         "amount": 50.93,
          "currency": "EUR",
-         "displayAmount": "91,80 € / kg"
+         "displayAmount": "50,93 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 8.49,
+          "amount": 21.0,
           "currency": "EUR",
-          "displayAmount": "8,49 €"
+          "displayAmount": "21,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.9,
+          "amount": 13.36,
           "currency": "EUR",
-          "displayAmount": "3,90 €"
+          "displayAmount": "13,36 €"
          },
-         "percentage": 46
+         "percentage": 64
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0B81L5W42",
-    "detailPageURL": "https://www.amazon.de/dp/B0B81L5W42?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41OtqfvdLmL._SL500_.jpg",
-       "width": 429
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "TENOCK",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "contributors": [
-       {
-        "locale": "de_DE",
-        "name": "TENOCK",
-        "role": "Designer",
-        "roleType": "designer"
-       }
-      ],
-      "manufacturer": {
-       "displayValue": "TENOCK",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "TENOCK Analoge Kinderuhren für Jungen Mädchen Kinderuhren Zeit Lernen 5ATM Wasserdicht Kinderuhr Leicht zu Lesen für Alter 4-12 Kinder Große Geburtstagsgeschenke",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-29T22:59:59Z",
-        "startTime": "2026-12-15T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.37,
-         "currency": "EUR",
-         "displayAmount": "12,37 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.62,
-          "currency": "EUR",
-          "displayAmount": "7,62 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GYW75KV5",
-    "detailPageURL": "https://www.amazon.de/dp/B0GYW75KV5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41e-hT8fGkL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MICEYLIVE",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Shenzhen Eyco Technology Co.,Ltd",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "MICEYLIVE LED Maske Gesicht mit 3 Modi LED Gesichtsmaske Matte White | 432 LED-Chips Gesichtsmaske, Timer, Wiederaufladbar, Reisetasche, Geschenk Frauen, Mütter und Ehefrauen",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 79.99,
-         "currency": "EUR",
-         "displayAmount": "79,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 79.99,
-         "currency": "EUR",
-         "displayAmount": "79,99 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 139.99,
-          "currency": "EUR",
-          "displayAmount": "139,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 60.0,
-          "currency": "EUR",
-          "displayAmount": "60,00 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BTPLNNP3",
-    "detailPageURL": "https://www.amazon.de/dp/B0BTPLNNP3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/4157+Ai4OGL._SL500_.jpg",
-       "width": 473
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MORELOCO",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Shenzhenshi Ezreal Technology Co., Ltd",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "2er-Pack 25W USB C Ladegerät für Samsung/iPhone mit 2M Super Fast Ladekabel | Netzteil Adapter für Samsung Galaxy S26/S25/S24/S23/S22/S21 Ultra/S21+/S20/Note20/S10/S9 für iPhone 18/17/16/15 Por max",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "PRIME_EXCLUSIVE",
-        "badge": "Begrenzt auf Prime",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.34,
-         "currency": "EUR",
-         "displayAmount": "12,34 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.65,
-          "currency": "EUR",
-          "displayAmount": "7,65 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 15.99,
-         "currency": "EUR",
-         "displayAmount": "15,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.0,
-          "currency": "EUR",
-          "displayAmount": "4,00 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FC2VSX1R",
-    "detailPageURL": "https://www.amazon.de/dp/B0FC2VSX1R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41K6BS-f04L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "roborock",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "roborock",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "roborock Saros 10R Set Saugroboter mit Wischfunktion&angebbarem Wischmopp | 22.000 Pa HyperForce Saugkraft, 7,98cm Ultra-Slim Design, StarSight System 2.0, Zero-Tangle System (Mit 2 Wischmopps)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 549.0,
-         "currency": "EUR",
-         "displayAmount": "549,00 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 1049.0,
-          "currency": "EUR",
-          "displayAmount": "1.049,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 500.0,
-          "currency": "EUR",
-          "displayAmount": "500,00 €"
-         },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 538.02,
-         "currency": "EUR",
-         "displayAmount": "538,02 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HKSHD3Z4",
-    "detailPageURL": "https://www.amazon.de/dp/B0HKSHD3Z4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51ZDuMkWcjL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Mingdaln",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Mingdaln",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Smartwatch Kinder für Jungen, 1.83''HD mit Taschenlampe Smart Gaming Watch | Smart Watch Kinder mit Herzfrequenz/Musik-Player/Taschenlampe/Schrittzähler/Storybook/Wecker, Geschenk für Jungen 4-12 Jahren",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 36.54,
-         "currency": "EUR",
-         "displayAmount": "36,54 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 129.99,
-          "currency": "EUR",
-          "displayAmount": "129,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 93.45,
-          "currency": "EUR",
-          "displayAmount": "93,45 €"
-         },
-         "percentage": 72
-        }
-       },
        "violatesMAP": false
       }
      ]
