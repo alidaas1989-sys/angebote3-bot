@@ -1,0 +1,489 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B01M2CASU5",
+    "detailPageURL": "https://www.amazon.de/dp/B01M2CASU5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51usMdbaBEL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "TK THERMALKING",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Thermal King",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "THERMALKING EC Cash Rollen Thermopapier 57mm x 35mm x 12mm - Thermorollen 57x35x12 für EC & Kredit-Kartenlesegeräte - Thermal Rolls for EC Device - Für Systeme bis 14m Papierbedarf (50 Stk)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T22:59:59Z",
+        "percentClaimed": 5,
+        "startTime": "2026-12-19T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 39.98,
+         "currency": "EUR",
+         "displayAmount": "39,98 € / Blätter"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.99,
+          "currency": "EUR",
+          "displayAmount": "27,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.0,
+          "currency": "EUR",
+          "displayAmount": "8,00 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T22:59:59Z",
+        "percentClaimed": 5,
+        "startTime": "2026-12-19T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 17.99,
+         "currency": "EUR",
+         "displayAmount": "17,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 35.98,
+         "currency": "EUR",
+         "displayAmount": "35,98 € / Blätter"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.99,
+          "currency": "EUR",
+          "displayAmount": "27,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 36
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0B7GWWN5D",
+    "detailPageURL": "https://www.amazon.de/dp/B0B7GWWN5D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41VazgGKAjL._SL500_.jpg",
+       "width": 371
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "STONE REEF",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "STONE REEF",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Stufenbohrer 4-32 mm HSS - Kegelbohrer Schälbohrer Blechbohrer Metall | 15 Stufen von 4 bis 32 mm - ein Bohrer statt 15 Einzelbohrer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.29,
+         "currency": "EUR",
+         "displayAmount": "13,29 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.7,
+          "currency": "EUR",
+          "displayAmount": "6,70 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09KV5DRH8",
+    "detailPageURL": "https://www.amazon.de/dp/B09KV5DRH8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/416UcGK3cPL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "4smile",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "4smile",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "4smile Türhaken Innenseite aus Edelstahl, 10er Set, Silber | Türhaken zum Einhängen, Robuste Kleiderhaken Tür - Türgarderobe Rückseite mit hoher Tragkraft, Handtuchhalter Tür Innen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.33,
+         "currency": "EUR",
+         "displayAmount": "9,33 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.93,
+         "currency": "EUR",
+         "displayAmount": "0,93 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.98,
+          "currency": "EUR",
+          "displayAmount": "12,98 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.65,
+          "currency": "EUR",
+          "displayAmount": "3,65 €"
+         },
+         "percentage": 28
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07ZDBT7R2",
+    "detailPageURL": "https://www.amazon.de/dp/B07ZDBT7R2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51DfUNZp1FL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "THE HEAT COMPANY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "THE HEAT COMPANY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "THE HEAT COMPANY Schulterwärmer - 8 Stunden wohlige Wärme - EXTRA WARM | 8 Stück, 100% natürlich, sofort einsatzbereit, Wärmepflaster für Rücken & Schultern, Rückenwärmer, luftaktiviert, klebend",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.78,
+         "currency": "EUR",
+         "displayAmount": "14,78 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.85,
+         "currency": "EUR",
+         "displayAmount": "1,85 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.9,
+          "currency": "EUR",
+          "displayAmount": "24,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.12,
+          "currency": "EUR",
+          "displayAmount": "10,12 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0G43WNX6Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0G43WNX6Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51f+No1bD-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Hot Wheels",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mattel",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Hot Wheels Racing Formel 1 Rennstrecke mit 3 Spielzeugautos | Strecken-Set mit 3 Autos im Maßstab 1:64 (McLaren F1 Team, Oracle Red Bull Racing, Atlassian Williams Racing), JNN32",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.99,
+         "currency": "EUR",
+         "displayAmount": "26,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.0,
+          "currency": "EUR",
+          "displayAmount": "23,00 €"
+         },
+         "percentage": 46
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FCSRC8BV",
+    "detailPageURL": "https://www.amazon.de/dp/B0FCSRC8BV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51-r5KS5ijL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "uandu",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "uandu",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "uandu Glasbehälter mit Deckel 5er Set – Meal Prep Boxen Glas | Borosilikatglas, Vorratsdosen Luftdicht, Mikrowellengeeignet, Gefriergeeignet, Auslaufsichere Frischhaltedosen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.98,
+         "currency": "EUR",
+         "displayAmount": "19,98 €"
+        },
+        "pricePerUnit": {
+         "amount": 4.0,
+         "currency": "EUR",
+         "displayAmount": "4,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.01,
+          "currency": "EUR",
+          "displayAmount": "10,01 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

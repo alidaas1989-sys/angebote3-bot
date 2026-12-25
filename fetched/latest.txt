@@ -3,83 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FLPKBFFB",
-    "detailPageURL": "https://www.amazon.de/dp/B0FLPKBFFB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B01M2CASU5",
+    "detailPageURL": "https://www.amazon.de/dp/B01M2CASU5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/518ACKBV78L._SL500_.jpg",
-       "width": 435
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "SPKPKEY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Shenzhen Aiweinuo Network Technology Co. LTD",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "SPKPKEY Herren Hawaii-Set Weihnachtsedition - Hemd & Shorts Freizeit-Outfit mit Bucket Hut Grün Größe S",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-25T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 17.99,
-         "currency": "EUR",
-         "displayAmount": "17,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 42.02,
-          "currency": "EUR",
-          "displayAmount": "42,02 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 24.03,
-          "currency": "EUR",
-          "displayAmount": "24,03 €"
-         },
-         "percentage": 57
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HN4LJW62",
-    "detailPageURL": "https://www.amazon.de/dp/B0HN4LJW62?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41UEVSZdFGL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51usMdbaBEL._SL500_.jpg",
        "width": 500
       }
      }
@@ -87,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "FANDLISS",
+       "displayValue": "TK THERMALKING",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "FANDLISS",
+       "displayValue": "Thermal King",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "FANDLISS Elektrischer Handwärmer 2er-Pack, 3 Temperaturstufen, Schwarz | 2-in-1 USB-Handwärmer, Schnell Aufheizend, Bis zu 10 Std. Wärme, Ideal für Pendler, Outdoor & als Adventskalender Füllung",
+      "displayValue": "THERMALKING EC Cash Rollen Thermopapier 57mm x 35mm x 12mm - Thermorollen 57x35x12 für EC & Kredit-Kartenlesegeräte - Thermal Rolls for EC Device - Für Systeme bis 14m Papierbedarf (50 Stk)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -109,216 +39,113 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-28T22:59:59Z",
-        "startTime": "2026-12-14T23:00:00Z"
+        "endTime": "2027-01-02T22:59:59Z",
+        "percentClaimed": 5,
+        "startTime": "2026-12-19T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.99,
+         "amount": 19.99,
          "currency": "EUR",
-         "displayAmount": "14,99 €"
+         "displayAmount": "19,99 €"
         },
         "pricePerUnit": {
-         "amount": 7.5,
+         "amount": 39.98,
          "currency": "EUR",
-         "displayAmount": "7,50 € / Stück"
+         "displayAmount": "39,98 € / Blätter"
         },
         "savingBasis": {
          "money": {
-          "amount": 24.99,
+          "amount": 27.99,
           "currency": "EUR",
-          "displayAmount": "24,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FM3WZZR9",
-    "detailPageURL": "https://www.amazon.de/dp/B0FM3WZZR9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41bEKpW508L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Orzbow",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Orzbow",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Toilettensitz Kinder mit Treppe, 2 in 1 Stabil Töpfchen für Kinder, Bär | Verlängerter Pedal- und Spritzschutz, Weich PVC-Polster, Rutschfest, Faltbar und Leicht, Einfach zu Bedienen, Grau",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-25T22:59:59Z",
-        "startTime": "2026-12-11T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 28.48,
-         "currency": "EUR",
-         "displayAmount": "28,48 €"
-        },
-        "pricePerUnit": {
-         "amount": 28.48,
-         "currency": "EUR",
-         "displayAmount": "28,48 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.99,
-          "currency": "EUR",
-          "displayAmount": "49,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 21.51,
-          "currency": "EUR",
-          "displayAmount": "21,51 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CP47FDJH",
-    "detailPageURL": "https://www.amazon.de/dp/B0CP47FDJH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/510wJ3Jw7LL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "QUNREDA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "QUNREDA",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "QUNREDA Ferngesteuertes Auto – RC‑Car‑Spielzeug für Jungen 6–12 Jahre, Offroad‑RC‑Stunt‑Auto 4WD mit 360°‑Rotation, Geschenk für Jungen und Mädchen zu Geburtstag und Weihnachten, Gelb",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 18.42,
-         "currency": "EUR",
-         "displayAmount": "18,42 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 29.99,
-          "currency": "EUR",
-          "displayAmount": "29,99 €"
+          "displayAmount": "27,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 11.57,
+          "amount": 8.0,
           "currency": "EUR",
-          "displayAmount": "11,57 €"
+          "displayAmount": "8,00 €"
          },
-         "percentage": 39
+         "percentage": 29
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T22:59:59Z",
+        "percentClaimed": 5,
+        "startTime": "2026-12-19T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 17.99,
+         "currency": "EUR",
+         "displayAmount": "17,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 35.98,
+         "currency": "EUR",
+         "displayAmount": "35,98 € / Blätter"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.99,
+          "currency": "EUR",
+          "displayAmount": "27,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 36
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0DH1XJ84P",
-    "detailPageURL": "https://www.amazon.de/dp/B0DH1XJ84P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0B7GWWN5D",
+    "detailPageURL": "https://www.amazon.de/dp/B0B7GWWN5D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41odYNrWDwL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41VazgGKAjL._SL500_.jpg",
+       "width": 371
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "BARFULKER",
+       "displayValue": "STONE REEF",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "BARFULKER",
+       "displayValue": "STONE REEF",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "BARFULKER Beanie Mütze Herren Damen, Warme Wintermütze Strickmütze, Schwarz | Strickmütze, doppellagig, winddicht, atmungsaktiv, elastisch, weich, für outdoor-arbeiten, geschenke für Papa und Ehemann",
+      "displayValue": "Stufenbohrer 4-32 mm HSS - Kegelbohrer Schälbohrer Blechbohrer Metall | 15 Stufen von 4 bis 32 mm - ein Bohrer statt 15 Einzelbohrer",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -335,26 +162,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 5.99,
+         "amount": 13.29,
          "currency": "EUR",
-         "displayAmount": "5,99 €"
+         "displayAmount": "13,29 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 15.99,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "15,99 €"
+          "displayAmount": "19,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 10.0,
+          "amount": 6.7,
           "currency": "EUR",
-          "displayAmount": "10,00 €"
+          "displayAmount": "6,70 €"
          },
-         "percentage": 63
+         "percentage": 34
         }
        },
        "violatesMAP": false
@@ -363,13 +190,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GTQ2PYTG",
-    "detailPageURL": "https://www.amazon.de/dp/B0GTQ2PYTG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09KV5DRH8",
+    "detailPageURL": "https://www.amazon.de/dp/B09KV5DRH8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41gVU2WaeOL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/416UcGK3cPL._SL500_.jpg",
        "width": 500
       }
      }
@@ -377,18 +204,168 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Lamicall",
+       "displayValue": "4smile",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Lamicall",
+       "displayValue": "4smile",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Lamicall 3 IN 1 Zigarettenanzünder USB C Auto Ladegerät Schnellladegerät | [Ultradünn - Um 75% Kleiner] 63W USB Adapter Auto mit einziehbar Typ-C Kabel/USB C/A, 24/12V KFZ Ladegerät für iPhone/Samsung",
+      "displayValue": "4smile Türhaken Innenseite aus Edelstahl, 10er Set, Silber | Türhaken zum Einhängen, Robuste Kleiderhaken Tür - Türgarderobe Rückseite mit hoher Tragkraft, Handtuchhalter Tür Innen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.33,
+         "currency": "EUR",
+         "displayAmount": "9,33 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.93,
+         "currency": "EUR",
+         "displayAmount": "0,93 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.98,
+          "currency": "EUR",
+          "displayAmount": "12,98 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.65,
+          "currency": "EUR",
+          "displayAmount": "3,65 €"
+         },
+         "percentage": 28
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07ZDBT7R2",
+    "detailPageURL": "https://www.amazon.de/dp/B07ZDBT7R2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51DfUNZp1FL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "THE HEAT COMPANY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "THE HEAT COMPANY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "THE HEAT COMPANY Schulterwärmer - 8 Stunden wohlige Wärme - EXTRA WARM | 8 Stück, 100% natürlich, sofort einsatzbereit, Wärmepflaster für Rücken & Schultern, Rückenwärmer, luftaktiviert, klebend",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.78,
+         "currency": "EUR",
+         "displayAmount": "14,78 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.85,
+         "currency": "EUR",
+         "displayAmount": "1,85 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.9,
+          "currency": "EUR",
+          "displayAmount": "24,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.12,
+          "currency": "EUR",
+          "displayAmount": "10,12 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0G43WNX6Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0G43WNX6Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51f+No1bD-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Hot Wheels",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mattel",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Hot Wheels Racing Formel 1 Rennstrecke mit 3 Spielzeugautos | Strecken-Set mit 3 Autos im Maßstab 1:64 (McLaren F1 Team, Oracle Red Bull Racing, Atlassian Williams Racing), JNN32",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -405,26 +382,101 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 18.97,
+         "amount": 26.99,
          "currency": "EUR",
-         "displayAmount": "18,97 €"
+         "displayAmount": "26,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 24.99,
+          "amount": 49.99,
           "currency": "EUR",
-          "displayAmount": "24,99 €"
+          "displayAmount": "49,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.02,
+          "amount": 23.0,
           "currency": "EUR",
-          "displayAmount": "6,02 €"
+          "displayAmount": "23,00 €"
          },
-         "percentage": 24
+         "percentage": 46
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FCSRC8BV",
+    "detailPageURL": "https://www.amazon.de/dp/B0FCSRC8BV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51-r5KS5ijL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "uandu",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "uandu",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "uandu Glasbehälter mit Deckel 5er Set – Meal Prep Boxen Glas | Borosilikatglas, Vorratsdosen Luftdicht, Mikrowellengeeignet, Gefriergeeignet, Auslaufsichere Frischhaltedosen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.98,
+         "currency": "EUR",
+         "displayAmount": "19,98 €"
+        },
+        "pricePerUnit": {
+         "amount": 4.0,
+         "currency": "EUR",
+         "displayAmount": "4,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.01,
+          "currency": "EUR",
+          "displayAmount": "10,01 €"
+         },
+         "percentage": 33
         }
        },
        "violatesMAP": false
