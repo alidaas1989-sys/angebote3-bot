@@ -1,1 +1,128 @@
-VARIANTS B0BDSS9TSJ now=14.99 before=20.99 n=17
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0GXT9CXT1 is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0GHP6NFCV",
+    "detailPageURL": "https://www.amazon.de/dp/B0GHP6NFCV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41IFRiTW8SL._SL500_.jpg",
+       "width": 396
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Vihado",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Vihado",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vihado Magnesium Komplex, 180 Kapseln, 5-in-1 Matrix, 668,7 mg Tagesdosis | 6 Monate Vorrat, vegan, laborgeprüft, hochdosiert",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-01T22:59:59Z",
+        "startTime": "2026-12-24T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.9,
+         "currency": "EUR",
+         "displayAmount": "9,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 61.53,
+         "currency": "EUR",
+         "displayAmount": "61,53 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.9,
+          "currency": "EUR",
+          "displayAmount": "12,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.0,
+          "currency": "EUR",
+          "displayAmount": "3,00 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-01T22:59:59Z",
+        "startTime": "2026-12-24T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 9.4,
+         "currency": "EUR",
+         "displayAmount": "9,40 €"
+        },
+        "pricePerUnit": {
+         "amount": 58.42,
+         "currency": "EUR",
+         "displayAmount": "58,42 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.9,
+          "currency": "EUR",
+          "displayAmount": "12,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.5,
+          "currency": "EUR",
+          "displayAmount": "3,50 €"
+         },
+         "percentage": 27
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
