@@ -1,0 +1,16 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0DX75PH7Q is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B085GZS7HN is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": []
+ }
+}
