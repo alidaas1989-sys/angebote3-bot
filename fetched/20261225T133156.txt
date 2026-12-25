@@ -1,0 +1,480 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0F142P5PP",
+    "detailPageURL": "https://www.amazon.de/dp/B0F142P5PP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51TugNo4NxL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Milka",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mondelez Deutschland GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Milka Alpenmilch-Schokolade, 90 g (25er-Pack) | Klassische Tafelschokolade aus zarter Alpenmilch im Vorratspack",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-22T17:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 28.24,
+         "currency": "EUR",
+         "displayAmount": "28,24 €"
+        },
+        "pricePerUnit": {
+         "amount": 12.55,
+         "currency": "EUR",
+         "displayAmount": "12,55 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.75,
+          "currency": "EUR",
+          "displayAmount": "49,75 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 21.51,
+          "currency": "EUR",
+          "displayAmount": "21,51 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-22T17:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 26.83,
+         "currency": "EUR",
+         "displayAmount": "26,83 €"
+        },
+        "pricePerUnit": {
+         "amount": 11.92,
+         "currency": "EUR",
+         "displayAmount": "11,92 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.75,
+          "currency": "EUR",
+          "displayAmount": "49,75 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 22.92,
+          "currency": "EUR",
+          "displayAmount": "22,92 €"
+         },
+         "percentage": 46
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6MMLHGS",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6MMLHGS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31wWu8HTtEL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Uniexcosm",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Uniexcosm",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Uniexcosm Jogginganzug Damen Set Lang Activewear Orange M | Zweiteiler Frauen Farbkontrast Freizeitanzug mit Reißverschluss-Jacke, Taschen und Jogginghose für Sport und Alltag",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 21.67,
+         "currency": "EUR",
+         "displayAmount": "21,67 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.24,
+          "currency": "EUR",
+          "displayAmount": "29,24 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.57,
+          "currency": "EUR",
+          "displayAmount": "7,57 €"
+         },
+         "percentage": 26
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H2B1Q5PR",
+    "detailPageURL": "https://www.amazon.de/dp/B0H2B1Q5PR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41xnYkGgltL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ZENACROSS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BMS International",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ZENACROSS Sporthandtuch Fitnessstudio aus Mikrofaser, Reißverschluss Tasche und Magnet | Gym Handtuch Kompakt, rutschfest & Schnelltrocknend | Fitness Handtuch Hellrosa, 130 x 48 cm",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.99,
+         "currency": "EUR",
+         "displayAmount": "13,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 22.99,
+          "currency": "EUR",
+          "displayAmount": "22,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.0,
+          "currency": "EUR",
+          "displayAmount": "9,00 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B077MMTBMW",
+    "detailPageURL": "https://www.amazon.de/dp/B077MMTBMW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21qe9R0kyNL._SL500_.jpg",
+       "width": 417
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PUMA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Puma",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
+      "manufacturer": {
+       "displayValue": "Puma",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PUMA Unisex ST Runner v2 Full L Sneaker, White-White, 39 EU | Geschmeidiges Echtleder und durchgehende Gummisohle, Fersenclip für Stabilität bei jedem Schritt",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-21T20:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 30.95,
+         "currency": "EUR",
+         "displayAmount": "30,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 59.95,
+          "currency": "EUR",
+          "displayAmount": "59,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 29.0,
+          "currency": "EUR",
+          "displayAmount": "29,00 €"
+         },
+         "percentage": 48
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C4L59NLJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0C4L59NLJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51THWVhPfRL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Blukar",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Blukar",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Blukar Taschenlampe LED Aufladbar, Extrem Hell Zoombar Taschenlampen | Hohe Helligkeit, 5 Lichtmodi,Starke, IP67 Wasserdichte Flashlight Torch für Camping, Wandern, Outdoor, Angeln, Notfäll",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-25T22:59:59Z",
+        "startTime": "2026-12-11T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.99,
+         "currency": "EUR",
+         "displayAmount": "10,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.0,
+          "currency": "EUR",
+          "displayAmount": "9,00 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HPLCQZSW",
+    "detailPageURL": "https://www.amazon.de/dp/B0HPLCQZSW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/412ezcjTfLL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Piarhlie",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "SIA A-Z invest LV",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Piarhlie 30kPa Handstaubsauger Akku Kabellos Mini Stark Autostaubsauger Auto Staubsauger Handsauger mit Bürstenloser Motor für Autos, Büros, Küche, Schlafzimmer, Wohnzimmer, Tierhaare",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.0,
+          "currency": "EUR",
+          "displayAmount": "99,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 79.01,
+          "currency": "EUR",
+          "displayAmount": "79,01 €"
+         },
+         "percentage": 80
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
