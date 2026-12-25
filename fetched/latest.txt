@@ -1,12 +1,1 @@
-HTTP 200
-{
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0GXT9CXT1 is not accessible through the Product Advertising API."
-  }
- ],
- "itemsResult": {
-  "items": []
- }
-}
+VARIANTS B09M8ZVZW9 now=24.98 before=77.98 n=13
