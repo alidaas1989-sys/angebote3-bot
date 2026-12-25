@@ -1,0 +1,514 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0CNCYJHBR",
+    "detailPageURL": "https://www.amazon.de/dp/B0CNCYJHBR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41bZ7ifLiRL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HSSNS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "LD062",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HSSNS 90W USB C Ladegerät, 2-Pack 2 Port Schnellladegerät mit Kabel, GaN PD Charger für iPhone 17/16/15 Series, MacBook Pro, iPad, Galaxy, Pixel und mehr",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 23.99,
+         "currency": "EUR",
+         "displayAmount": "23,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.99,
+          "currency": "EUR",
+          "displayAmount": "39,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.0,
+          "currency": "EUR",
+          "displayAmount": "16,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07QLTKD26",
+    "detailPageURL": "https://www.amazon.de/dp/B07QLTKD26?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31mBk0YHPKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "wansview",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "huiyan",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "wansview 2K Hundekamera/Haustierkamera mit App, Überwachungskamera Innen | 2,4GHz WLAN Hundekamera Nachtsicht, Kamera Hundeüberwachung mit Bewegungserkennung, 2-Wege-Audio, kein ABO-Zwang, Q5, Schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-17T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.18,
+         "currency": "EUR",
+         "displayAmount": "16,18 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.99,
+          "currency": "EUR",
+          "displayAmount": "21,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.81,
+          "currency": "EUR",
+          "displayAmount": "5,81 €"
+         },
+         "percentage": 26
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B004GWUPOE",
+    "detailPageURL": "https://www.amazon.de/dp/B004GWUPOE?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31nVxaoL68L._SL500_.jpg",
+       "width": 194
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Liqui Moly",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "LIQUI MOLY GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LIQUI MOLY Vollsynthetisches Getriebeöl (GL5) SAE 75W-90 | 1 L | Getriebeöl | Hydrauliköl | Art.-Nr.: 1414",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-26T23:00:00Z",
+        "percentClaimed": 41,
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.28,
+         "currency": "EUR",
+         "displayAmount": "14,28 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.49,
+          "currency": "EUR",
+          "displayAmount": "24,49 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.21,
+          "currency": "EUR",
+          "displayAmount": "10,21 €"
+         },
+         "percentage": 42
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-26T23:00:00Z",
+        "percentClaimed": 41,
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 14.28,
+         "currency": "EUR",
+         "displayAmount": "14,28 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.49,
+          "currency": "EUR",
+          "displayAmount": "24,49 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.21,
+          "currency": "EUR",
+          "displayAmount": "10,21 €"
+         },
+         "percentage": 42
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H4VGNJ2K",
+    "detailPageURL": "https://www.amazon.de/dp/B0H4VGNJ2K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31QiOakjE0L._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "SIEGENTHAL",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Siegenthal",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "SIEGENTHAL Saunakilt Damen aus 100% Baumwolle, Dunkelgrau | OneSize mit Reißverschlusstasche – waschbar bei 60 °C",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.99,
+          "currency": "EUR",
+          "displayAmount": "24,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B00JKXAE2M",
+    "detailPageURL": "https://www.amazon.de/dp/B00JKXAE2M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51U2i1YhQPL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Oreo",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mondelez Deutschland GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "OREO Original Kakaokekse mit Vanillecremefüllung, 154 g (16er-Pack) | Knusprige Schokoladenkekse gefüllt mit glatter Vanillecreme für ein klassisches Geschmackserlebnis",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-22T17:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.52,
+         "currency": "EUR",
+         "displayAmount": "16,52 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.03,
+         "currency": "EUR",
+         "displayAmount": "1,03 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 30.24,
+          "currency": "EUR",
+          "displayAmount": "30,24 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.72,
+          "currency": "EUR",
+          "displayAmount": "13,72 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-22T17:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 14.87,
+         "currency": "EUR",
+         "displayAmount": "14,87 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.93,
+         "currency": "EUR",
+         "displayAmount": "0,93 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 30.24,
+          "currency": "EUR",
+          "displayAmount": "30,24 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.37,
+          "currency": "EUR",
+          "displayAmount": "15,37 €"
+         },
+         "percentage": 51
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FZT9D21Y",
+    "detailPageURL": "https://www.amazon.de/dp/B0FZT9D21Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/311aqLi-59L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "truefree",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Truefree",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "truefree HD-100 In Ear Kopfhörer, Magnetische Nackenbügel Sportkopfhörer | Bluetooth 6.0 Kopfhörer, Spatial Audio, IP67 Wasserdicht, 20 Std.Doppelverbindung, KI-Anruf-Rauschunterdrückung, App",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-28T22:59:59Z",
+        "startTime": "2026-12-14T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 34.99,
+         "currency": "EUR",
+         "displayAmount": "34,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 25.99,
+         "currency": "EUR",
+         "displayAmount": "25,99 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
