@@ -1,0 +1,1 @@
+VARIANTS B0FLPKBFFB now=17.99 before=51.02 n=82
