@@ -1,34 +1,109 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0GXT9CXT1 is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FG9CRFW3",
-    "detailPageURL": "https://www.amazon.de/dp/B0FG9CRFW3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B071R7Q45Y",
+    "detailPageURL": "https://www.amazon.de/dp/B071R7Q45Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21nUPHtFyUL._SL500_.jpg",
-       "width": 335
+       "url": "https://m.media-amazon.com/images/I/41Zv69YD5KL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "BOSS",
+       "displayValue": "Lamora",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Hugo Boss",
+       "displayValue": "Lamora Beauty",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "VEST",
+      "displayValue": "Lamora Exposed Lidschatten Palette, 16 Warme Nudetöne Schimmer & Matt | Vegane Augen Makeup Palette, Eyeshadow Kosmetik, Butterige Textur, Natürliche Braune bis Rose Farben, Kompakt, Geschenkidee",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.99,
+         "currency": "EUR",
+         "displayAmount": "8,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 89.9,
+         "currency": "EUR",
+         "displayAmount": "89,90 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.99,
+          "currency": "EUR",
+          "displayAmount": "12,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.0,
+          "currency": "EUR",
+          "displayAmount": "4,00 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0017RXSU4",
+    "detailPageURL": "https://www.amazon.de/dp/B0017RXSU4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/511UhN0VjKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bounty",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mars GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Bounty Schokoriegel Kokos Milchschokolade Vorratspackung 24 Riegel 24x57g | Zartschmelzende Milchschokolade mit leckerer Kokosfüllung — der beliebte Genussriegel fürs Büro, zum Teilen oder als",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -38,136 +113,77 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-26T23:00:00Z",
-        "percentClaimed": 70,
-        "startTime": "2026-12-20T23:00:00Z"
+        "badge": "Endet in ",
+        "endTime": "2026-12-25T22:59:59Z",
+        "startTime": "2026-12-21T13:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 16.1,
+         "amount": 16.14,
          "currency": "EUR",
-         "displayAmount": "16,10 €"
+         "displayAmount": "16,14 €"
+        },
+        "pricePerUnit": {
+         "amount": 11.89,
+         "currency": "EUR",
+         "displayAmount": "11,89 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.3,
+          "amount": 18.99,
           "currency": "EUR",
-          "displayAmount": "19,30 €"
+          "displayAmount": "18,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 3.2,
+          "amount": 2.85,
           "currency": "EUR",
-          "displayAmount": "3,20 €"
+          "displayAmount": "2,85 €"
          },
-         "percentage": 17
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BZSW5TMJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0BZSW5TMJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41hsAx2P3VL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "BRITA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "BRITA GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "BRITA Wasserfilter-Kartuschen MAXTRA PRO Pure Performance - 6er-Pack | Original Ersatz-Filter kompatibel mit BRITA-Kannen reduziert Mikroschadstoffe, PFAS, Chlor, Kalk & Metalle (Halbjahrespack)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 27.99,
-         "currency": "EUR",
-         "displayAmount": "27,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 4.67,
-         "currency": "EUR",
-         "displayAmount": "4,67 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 47.69,
-          "currency": "EUR",
-          "displayAmount": "47,69 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 19.7,
-          "currency": "EUR",
-          "displayAmount": "19,70 €"
-         },
-         "percentage": 41
+         "percentage": 15
         }
        },
        "violatesMAP": false
       },
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-25T22:59:59Z",
+        "startTime": "2026-12-21T13:00:00Z"
+       },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 26.59,
+         "amount": 14.53,
          "currency": "EUR",
-         "displayAmount": "26,59 €"
+         "displayAmount": "14,53 €"
         },
         "pricePerUnit": {
-         "amount": 4.43,
+         "amount": 10.7,
          "currency": "EUR",
-         "displayAmount": "4,43 € / Stück"
+         "displayAmount": "10,70 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 47.69,
+          "amount": 18.99,
           "currency": "EUR",
-          "displayAmount": "47,69 €"
+          "displayAmount": "18,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 21.1,
+          "amount": 4.46,
           "currency": "EUR",
-          "displayAmount": "21,10 €"
+          "displayAmount": "4,46 €"
          },
-         "percentage": 44
+         "percentage": 23
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -177,141 +193,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B09M8ZVZW9",
-    "detailPageURL": "https://www.amazon.de/dp/B09M8ZVZW9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09S3XSRMN",
+    "detailPageURL": "https://www.amazon.de/dp/B09S3XSRMN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41rUOUo98ML._SL500_.jpg",
-       "width": 390
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MAGCOMSEN",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "MAGCOMSEN",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "MAGCOMSEN Warme Jacke Herren Übergangsjacke Militär Jagdjacke Stehkragen Fliegerjacke Herren Winterjacke Baumwolle Mantel US Armee Feldjacke mit Innenfleece Schwarz M",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 24.98,
-         "currency": "EUR",
-         "displayAmount": "24,98 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 77.98,
-          "currency": "EUR",
-          "displayAmount": "77,98 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 53.0,
-          "currency": "EUR",
-          "displayAmount": "53,00 €"
-         },
-         "percentage": 68
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BDSS9TSJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0BDSS9TSJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41DrW4yfARL._SL500_.jpg",
-       "width": 400
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "FM London",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "FM London",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "FM London Herren (2er-pack) Pyjama Für Bottom, Marineblau/Burgunderrot, M EU",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.99,
-         "currency": "EUR",
-         "displayAmount": "14,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 20.99,
-          "currency": "EUR",
-          "displayAmount": "20,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.0,
-          "currency": "EUR",
-          "displayAmount": "6,00 €"
-         },
-         "percentage": 29
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07FN8CFRZ",
-    "detailPageURL": "https://www.amazon.de/dp/B07FN8CFRZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41mpN4VMRCL._SL500_.jpg",
+       "height": 387,
+       "url": "https://m.media-amazon.com/images/I/51UepdSbGDL._SL500_.jpg",
        "width": 500
       }
      }
@@ -319,18 +207,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "ALPINA",
+       "displayValue": "Schleich",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ALPINA SPORTS GmbH",
+       "displayValue": "Schleich",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "ALPINA Ximo L.E. Kinderfahrradhelm, deeprose-Violet matt, 49-54 cm | individuelle Größenanpassung - optimale Belüftung - besonders leicht",
+      "displayValue": "Schleich Farm World | Gehege für Kaninchen und Meerschweinchen 42500 | Spielset ab 3 Jahren | Set mit Figuren, vielen Funktionen und zahlreichem Zubehör | schleich Bauernhof Spielfigur | 14 Teile",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -341,24 +229,24 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 31.33,
+         "amount": 11.89,
          "currency": "EUR",
-         "displayAmount": "31,33 €"
+         "displayAmount": "11,89 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 44.95,
+          "amount": 16.99,
           "currency": "EUR",
-          "displayAmount": "44,95 €"
+          "displayAmount": "16,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 13.62,
+          "amount": 5.1,
           "currency": "EUR",
-          "displayAmount": "13,62 €"
+          "displayAmount": "5,10 €"
          },
          "percentage": 30
         }
@@ -369,13 +257,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B09YLSFZFJ",
-    "detailPageURL": "https://www.amazon.de/dp/B09YLSFZFJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FRS9974Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0FRS9974Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51FThLzxqoL._SL500_.jpg",
+       "height": 444,
+       "url": "https://m.media-amazon.com/images/I/41h4Idb3EsL._SL500_.jpg",
        "width": 500
       }
      }
@@ -383,18 +271,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Ollny",
+       "displayValue": "Acer",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Ollny",
+       "displayValue": "Acer",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Ollny Eisregen Lichterkette außen 12m 504LEDs 84 Saiten Weihnachtsbeleuchtung außen Kaltweiß IP44 wasserdicht 8 Modi mit Fernbedienung Timer EU Stecker für Pavillon Balkon",
+      "displayValue": "Acer Predator XB253QF3 Gaming Monitor 25 Zoll (62,2 cm) Full HD, 320Hz IUM | 25 Zoll (62,2 cm Bildschirm) Full HD, 320Hz, 1ms(VRB), HDMI 2.0, DP 1.4, höhenverstellbar, Pivot, VESA",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -403,42 +291,109 @@ HTTP 200
      "listings": [
       {
        "dealDetails": {
-        "accessType": "PRIME_EXCLUSIVE"
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.99,
+         "amount": 119.9,
          "currency": "EUR",
-         "displayAmount": "19,99 €"
+         "displayAmount": "119,90 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.99,
+          "amount": 198.0,
           "currency": "EUR",
-          "displayAmount": "29,99 €"
+          "displayAmount": "198,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.0,
+          "amount": 78.1,
           "currency": "EUR",
-          "displayAmount": "10,00 €"
+          "displayAmount": "78,10 €"
          },
-         "percentage": 33
+         "percentage": 39
         }
        },
        "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DHD9TD1Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0DHD9TD1Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 372,
+       "url": "https://m.media-amazon.com/images/I/417n1cFd-XL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "EasyFishoil",
+       "label": "Brand",
+       "locale": "de_DE"
       },
+      "manufacturer": {
+       "displayValue": "easyfishoil",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "EasyFishoil Omega 3 Jelly Für Kinder mit D3 für 30 Tage Soft Jelly | Leicht zu kauen & zuckerfrei, Mit Vitaminen, Cholin & Folsäure, Aus Norwegen, Alu-Alu-Blister, Halal-zertifiziert",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
       {
-       "isBuyBoxWinner": false,
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 29.99,
+         "amount": 9.99,
          "currency": "EUR",
-         "displayAmount": "29,99 €"
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 208.13,
+         "currency": "EUR",
+         "displayAmount": "208,13 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 17.95,
+          "currency": "EUR",
+          "displayAmount": "17,95 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.96,
+          "currency": "EUR",
+          "displayAmount": "7,96 €"
+         },
+         "percentage": 44
         }
        },
        "violatesMAP": false
