@@ -1,0 +1,437 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0H6MFQ9PW",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6MFQ9PW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51O0uObhRzL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "NexCyber",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "NexCyber",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "NexCyber Starthilfe Powerbank für PKW 6000A 12V bis 10L Benzin/8L Diesel | 10.0L Benzin & 8.0L Diesel, Intelligente Polschutz-Klemmen, LED Kompass, USB & Type-C Powerbank, 10 Schutzfunktionen Schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-29T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 33.99,
+         "currency": "EUR",
+         "displayAmount": "33,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.99,
+          "currency": "EUR",
+          "displayAmount": "49,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.0,
+          "currency": "EUR",
+          "displayAmount": "16,00 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07JM56TD6",
+    "detailPageURL": "https://www.amazon.de/dp/B07JM56TD6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41baooLnfCL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MIULEE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "MIULEE",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MIULEE Voile Vorhänge mit Ösen transparent 140x225 cm 2er Set Weiß | Leichte Voile Gardinen aus Polyester, transparenter Ösenschal und Dekoschal für Wohnzimmer, Schlafzimmer und Büro",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-07T22:59:59Z",
+        "startTime": "2026-12-24T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.59,
+         "currency": "EUR",
+         "displayAmount": "7,59 €"
+        },
+        "pricePerUnit": {
+         "amount": 3.8,
+         "currency": "EUR",
+         "displayAmount": "3,80 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 14.95,
+          "currency": "EUR",
+          "displayAmount": "14,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.36,
+          "currency": "EUR",
+          "displayAmount": "7,36 €"
+         },
+         "percentage": 49
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GCDB6DR8",
+    "detailPageURL": "https://www.amazon.de/dp/B0GCDB6DR8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/419czbsoGEL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "KidBloom",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "KidBloom",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "KidBloom Kinder Werkzeug, Rasentrimmer Kinder mit Geräusch & Licht | Garten Spielzeug Kinder mit Verstellbares Design, Werkzeug Kinder ab 3 4 5 Jahre, Geschenk Junge 3 4 5 Jahre Geburtstag",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.99,
+         "currency": "EUR",
+         "displayAmount": "13,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 28.99,
+          "currency": "EUR",
+          "displayAmount": "28,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
+         },
+         "percentage": 52
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H82C3XWP",
+    "detailPageURL": "https://www.amazon.de/dp/B0H82C3XWP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41WN4pOp7WL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "KidBloom",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "shantoushichengdakejiyouxiangongsi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "KidBloom Kinder Werkzeug, Rasenmäher Kinder mit Geräusch & Licht, Grün | Garten Spielzeug Kinder mit Verstellbares Design, Werkzeug Kinder ab 3 4 5 Jahre, Geschenk Junge 3 4 5 Jahre Geburtstag",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.99,
+         "currency": "EUR",
+         "displayAmount": "12,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.99,
+          "currency": "EUR",
+          "displayAmount": "27,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
+         },
+         "percentage": 54
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HM6WY13N",
+    "detailPageURL": "https://www.amazon.de/dp/B0HM6WY13N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/510XU97m0aL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Jowenchii",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Nanyang Linuo Pharmaceutical co., Ltd.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Grüne Entgiftungspulver, 200g Superfood Helfer Pulver mit Spirulina, Gerstengras, Chlorella, Inulin, Cholin, Probiotika & Heidelbeere für Verdauung, Energiestoffwechsel, Fettstoffwechsel & Leber",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-29T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 49.95,
+         "currency": "EUR",
+         "displayAmount": "49,95 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.99,
+          "currency": "EUR",
+          "displayAmount": "23,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.0,
+          "currency": "EUR",
+          "displayAmount": "14,00 €"
+         },
+         "percentage": 58
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H956N8X3",
+    "detailPageURL": "https://www.amazon.de/dp/B0H956N8X3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41FIGT3fKdL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ninja",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Ninja",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ninja CRISPi Airfryer, 1x 3,8-Liter- und 2x 2,3-Liter-Glasbehälter, Deckel | 4-in-1: Heißluftfrittieren, Braten, Warmhalten, Aufbacken, kompaktes Design, 6 Portionen, Grün-Gold - FN203EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 139.99,
+         "currency": "EUR",
+         "displayAmount": "139,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 199.99,
+          "currency": "EUR",
+          "displayAmount": "199,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 60.0,
+          "currency": "EUR",
+          "displayAmount": "60,00 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

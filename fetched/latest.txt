@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0BJK81CGV",
-    "detailPageURL": "https://www.amazon.de/dp/B0BJK81CGV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H6MFQ9PW",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6MFQ9PW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41HFQ1WZ1fL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51O0uObhRzL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "AnyFace",
+       "displayValue": "NexCyber",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "AnyFace",
+       "displayValue": "NexCyber",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Augenbrauen Trimmer, 2 in 1 USB Augenbrauenrasierer Elektrisch und Gesichtshaarentferner für Frauen, Schmerzfreie Augenbrauen Epilierer Damen Für Körper Gesichtshaare Lippen Kinn, mit LED-Licht",
+      "displayValue": "NexCyber Starthilfe Powerbank für PKW 6000A 12V bis 10L Benzin/8L Diesel | 10.0L Benzin & 8.0L Diesel, Intelligente Polschutz-Klemmen, LED Kompass, USB & Type-C Powerbank, 10 Schutzfunktionen Schwarz",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,37 +39,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-28T22:59:59Z",
-        "startTime": "2026-12-14T23:00:00Z"
+        "endTime": "2026-12-29T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.99,
+         "amount": 33.99,
          "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 9.99,
-         "currency": "EUR",
-         "displayAmount": "9,99 € / Stück"
+         "displayAmount": "33,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 16.99,
+          "amount": 49.99,
           "currency": "EUR",
-          "displayAmount": "16,99 €"
+          "displayAmount": "49,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.0,
+          "amount": 16.0,
           "currency": "EUR",
-          "displayAmount": "7,00 €"
+          "displayAmount": "16,00 €"
          },
-         "percentage": 41
+         "percentage": 32
         }
        },
        "violatesMAP": false
@@ -78,32 +73,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H9SM9DTH",
-    "detailPageURL": "https://www.amazon.de/dp/B0H9SM9DTH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07JM56TD6",
+    "detailPageURL": "https://www.amazon.de/dp/B07JM56TD6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41MxMiN5cNL._SL500_.jpg",
-       "width": 421
+       "url": "https://m.media-amazon.com/images/I/41baooLnfCL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "ZITY",
+       "displayValue": "MIULEE",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ZITY",
+       "displayValue": "MIULEE",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "ZITY Sweatjacke Jungen Mit Gefüttert Winter Fleecejacke Warm Kapuzenpullover Karierts Winterjacke Mit Kapuze",
+      "displayValue": "MIULEE Voile Vorhänge mit Ösen transparent 140x225 cm 2er Set Weiß | Leichte Voile Gardinen aus Polyester, transparenter Ösenschal und Dekoschal für Wohnzimmer, Schlafzimmer und Büro",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -114,21 +109,96 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-05T22:59:59Z",
-        "startTime": "2026-12-22T23:00:00Z"
+        "endTime": "2027-01-07T22:59:59Z",
+        "startTime": "2026-12-24T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 24.99,
+         "amount": 7.59,
          "currency": "EUR",
-         "displayAmount": "24,99 €"
+         "displayAmount": "7,59 €"
+        },
+        "pricePerUnit": {
+         "amount": 3.8,
+         "currency": "EUR",
+         "displayAmount": "3,80 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.99,
+          "amount": 14.95,
           "currency": "EUR",
-          "displayAmount": "39,99 €"
+          "displayAmount": "14,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.36,
+          "currency": "EUR",
+          "displayAmount": "7,36 €"
+         },
+         "percentage": 49
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GCDB6DR8",
+    "detailPageURL": "https://www.amazon.de/dp/B0GCDB6DR8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/419czbsoGEL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "KidBloom",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "KidBloom",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "KidBloom Kinder Werkzeug, Rasentrimmer Kinder mit Geräusch & Licht | Garten Spielzeug Kinder mit Verstellbares Design, Werkzeug Kinder ab 3 4 5 Jahre, Geschenk Junge 3 4 5 Jahre Geburtstag",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.99,
+         "currency": "EUR",
+         "displayAmount": "13,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 28.99,
+          "currency": "EUR",
+          "displayAmount": "28,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
@@ -139,7 +209,7 @@ HTTP 200
           "currency": "EUR",
           "displayAmount": "15,00 €"
          },
-         "percentage": 38
+         "percentage": 52
         }
        },
        "violatesMAP": false
@@ -148,32 +218,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H9576SMS",
-    "detailPageURL": "https://www.amazon.de/dp/B0H9576SMS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H82C3XWP",
+    "detailPageURL": "https://www.amazon.de/dp/B0H82C3XWP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41vDy2EmeaL._SL500_.jpg",
-       "width": 400
+       "url": "https://m.media-amazon.com/images/I/41WN4pOp7WL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "ZITY",
+       "displayValue": "KidBloom",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ZITY",
+       "displayValue": "shantoushichengdakejiyouxiangongsi",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "ZITY Herren Daunenjacke mit Sherpa-Futter Steppjacke Herren Winter Reißverschluss Kapuzen-Pufferjacke Leichte Winterjacken Herrenmantel M-3XL",
+      "displayValue": "KidBloom Kinder Werkzeug, Rasenmäher Kinder mit Geräusch & Licht, Grün | Garten Spielzeug Kinder mit Verstellbares Design, Werkzeug Kinder ab 3 4 5 Jahre, Geschenk Junge 3 4 5 Jahre Geburtstag",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -184,91 +254,21 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-28T22:59:59Z",
-        "startTime": "2026-12-14T23:00:00Z"
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 29.99,
+         "amount": 12.99,
          "currency": "EUR",
-         "displayAmount": "29,99 €"
+         "displayAmount": "12,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 52.24,
+          "amount": 27.99,
           "currency": "EUR",
-          "displayAmount": "52,24 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 22.25,
-          "currency": "EUR",
-          "displayAmount": "22,25 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H9SNFR3D",
-    "detailPageURL": "https://www.amazon.de/dp/B0H9SNFR3D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41rtO9BHpZL._SL500_.jpg",
-       "width": 421
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "ZITY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "ZITY",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "ZITY Sweatjacke Jungen Mit Gefüttert Winter Fleecejacke Warm Kapuzenpullover Karierts Winterjacke Mit Kapuze",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-05T22:59:59Z",
-        "startTime": "2026-12-22T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 24.99,
-         "currency": "EUR",
-         "displayAmount": "24,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.99,
-          "currency": "EUR",
-          "displayAmount": "39,99 €"
+          "displayAmount": "27,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
@@ -279,7 +279,7 @@ HTTP 200
           "currency": "EUR",
           "displayAmount": "15,00 €"
          },
-         "percentage": 38
+         "percentage": 54
         }
        },
        "violatesMAP": false
@@ -288,13 +288,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B00067AEQ2",
-    "detailPageURL": "https://www.amazon.de/dp/B00067AEQ2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HM6WY13N",
+    "detailPageURL": "https://www.amazon.de/dp/B0HM6WY13N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41d3PznNQEL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/510XU97m0aL._SL500_.jpg",
        "width": 500
       }
      }
@@ -302,18 +302,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "roba",
+       "displayValue": "Jowenchii",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ROBA Baumann GmbH",
+       "displayValue": "Nanyang Linuo Pharmaceutical co., Ltd.",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "roba Tafel, Standtafel drehbar mit Schreibtafel liniert, Maltafel magnetisch, Uhr, ABC, Holz, natur",
+      "displayValue": "Grüne Entgiftungspulver, 200g Superfood Helfer Pulver mit Spirulina, Gerstengras, Chlorella, Inulin, Cholin, Probiotika & Heidelbeere für Verdauung, Energiestoffwechsel, Fettstoffwechsel & Leber",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -321,75 +321,12 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 44.9,
-         "currency": "EUR",
-         "displayAmount": "44,90 €"
-        },
-        "pricePerUnit": {
-         "amount": 44.9,
-         "currency": "EUR",
-         "displayAmount": "44,90 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 74.9,
-          "currency": "EUR",
-          "displayAmount": "74,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 30.0,
-          "currency": "EUR",
-          "displayAmount": "30,00 €"
-         },
-         "percentage": 40
-        }
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-29T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
        },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H9MK45G2",
-    "detailPageURL": "https://www.amazon.de/dp/B0H9MK45G2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51eUh9nhL8L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "GEANUP",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Geanup",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "GEANUP Niedlicher Hunde Waschbarer Wohnzimmer Teppich, 120×180cm, Rosa | Vintage Kurzflor Teppich rutschfest, WeicherTeppich für Kinderzimmer Schlafzimmer Esszimmer, Winterliche Weihnachtsdeko",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
        "isBuyBoxWinner": true,
        "price": {
         "money": {
@@ -397,22 +334,97 @@ HTTP 200
          "currency": "EUR",
          "displayAmount": "9,99 €"
         },
+        "pricePerUnit": {
+         "amount": 49.95,
+         "currency": "EUR",
+         "displayAmount": "49,95 € / kg"
+        },
         "savingBasis": {
          "money": {
-          "amount": 39.99,
+          "amount": 23.99,
           "currency": "EUR",
-          "displayAmount": "39,99 €"
+          "displayAmount": "23,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 30.0,
+          "amount": 14.0,
           "currency": "EUR",
-          "displayAmount": "30,00 €"
+          "displayAmount": "14,00 €"
          },
-         "percentage": 75
+         "percentage": 58
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H956N8X3",
+    "detailPageURL": "https://www.amazon.de/dp/B0H956N8X3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41FIGT3fKdL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ninja",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Ninja",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ninja CRISPi Airfryer, 1x 3,8-Liter- und 2x 2,3-Liter-Glasbehälter, Deckel | 4-in-1: Heißluftfrittieren, Braten, Warmhalten, Aufbacken, kompaktes Design, 6 Portionen, Grün-Gold - FN203EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 139.99,
+         "currency": "EUR",
+         "displayAmount": "139,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 199.99,
+          "currency": "EUR",
+          "displayAmount": "199,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 60.0,
+          "currency": "EUR",
+          "displayAmount": "60,00 €"
+         },
+         "percentage": 30
         }
        },
        "violatesMAP": false
