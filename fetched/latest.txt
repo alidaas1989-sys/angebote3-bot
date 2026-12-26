@@ -1,21 +1,15 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0F9PJG7SH is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0D7MMJ5TQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0D7MMJ5TQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CZN1CBF5",
+    "detailPageURL": "https://www.amazon.de/dp/B0CZN1CBF5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/519xAMFv8YL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/513xEEiTijL._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,18 +17,93 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Doritos",
+       "displayValue": "GONGSHI",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "PepsiCo Deutschland GmbH",
+       "displayValue": "GONGSHI",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Doritos Nacho Cheese -Tortilla Nachos mit Käse Geschmack - Herzhafter Snack zum Knabbern aus Mais (20 x 44g)",
+      "displayValue": "Vakuumbeutel für Kleidung, Bettdecken, Kissen & Matratzen | Platzsparende Aufbewahrungsbeutel, Luftdicht & Wiederverwendbar | Ideal für Reise, Lagerung und Haushalt,6 Large",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-06T22:59:59Z",
+        "startTime": "2026-12-23T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.58,
+         "currency": "EUR",
+         "displayAmount": "1,58 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.99,
+          "currency": "EUR",
+          "displayAmount": "13,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.5,
+          "currency": "EUR",
+          "displayAmount": "4,50 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B085S2147W",
+    "detailPageURL": "https://www.amazon.de/dp/B085S2147W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41LqVJZW0XL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cudy",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Shenzhen Cudy Technology Co., Ltd.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cudy 4G LTE N300 WLAN Router, SIM-Slot, 4 LAN-Ports, LT400 | MiFi für Wohnmobil, Mobiles WLAN, 4× 100M Ports, Nano-SIM-Slot, Mehrere VPN-Server/Clients, App-Steuerung",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -46,93 +115,47 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-31T22:59:59Z",
-        "percentClaimed": 32,
-        "startTime": "2026-12-23T18:00:00Z"
+        "percentClaimed": 4,
+        "startTime": "2026-12-21T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 10.63,
+         "amount": 37.9,
          "currency": "EUR",
-         "displayAmount": "10,63 €"
-        },
-        "pricePerUnit": {
-         "amount": 12.08,
-         "currency": "EUR",
-         "displayAmount": "12,08 € / kg"
+         "displayAmount": "37,90 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.8,
+          "amount": 54.9,
           "currency": "EUR",
-          "displayAmount": "19,80 €"
+          "displayAmount": "54,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 9.17,
+          "amount": 17.0,
           "currency": "EUR",
-          "displayAmount": "9,17 €"
+          "displayAmount": "17,00 €"
          },
-         "percentage": 46
+         "percentage": 31
         }
        },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "percentClaimed": 32,
-        "startTime": "2026-12-23T18:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 10.63,
-         "currency": "EUR",
-         "displayAmount": "10,63 €"
-        },
-        "pricePerUnit": {
-         "amount": 12.08,
-         "currency": "EUR",
-         "displayAmount": "12,08 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.8,
-          "currency": "EUR",
-          "displayAmount": "19,80 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.17,
-          "currency": "EUR",
-          "displayAmount": "9,17 €"
-         },
-         "percentage": 46
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0G5HZ8BP9",
-    "detailPageURL": "https://www.amazon.de/dp/B0G5HZ8BP9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0819XVK92",
+    "detailPageURL": "https://www.amazon.de/dp/B0819XVK92?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51F9k5GKD4L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41aSu0x5ODL._SL500_.jpg",
        "width": 500
       }
      }
@@ -140,18 +163,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "TK Gruppe Timo Klingler",
+       "displayValue": "ACE2ACE",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "TK Gruppe GmbH",
+       "displayValue": "ACE2ACE",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "2 in 1 - Raclette Set für 8 Personen mit heißer Steinplatte mit Pfännchen & Schaber - Rostfrei & Regulierbar (Eckig)",
+      "displayValue": "ACE2ACE Tierhaarentferner Fusselrolle, Katzenhaarentferner | Fusselbürste Tierhaar Wiederverwendbar, Entfernen Hundehaare Katzenhaare, für Sofa, Bett, Teppich, Kratzbaum, Weiß",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -162,100 +185,30 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-30T22:59:59Z",
-        "startTime": "2026-12-16T23:00:00Z"
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 44.99,
+         "amount": 15.29,
          "currency": "EUR",
-         "displayAmount": "44,99 €"
+         "displayAmount": "15,29 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 79.99,
+          "amount": 23.99,
           "currency": "EUR",
-          "displayAmount": "79,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 35.0,
-          "currency": "EUR",
-          "displayAmount": "35,00 €"
-         },
-         "percentage": 44
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GZW9B97V",
-    "detailPageURL": "https://www.amazon.de/dp/B0GZW9B97V?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41NEPQYRCyL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Nothing",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Nothing",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Nothing Ear (3a) Noise-Cancelling-Buds, 45 dB Hybrid ANC Hi-Res Audio | 12-mm-Treiber und kräftigerem Bass, 6 Mikrofone für klare Anrufe und Aufnahmen, Dual Connection für Sport, Reisen und Arbeit",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 63.2,
-         "currency": "EUR",
-         "displayAmount": "63,20 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 99.0,
-          "currency": "EUR",
-          "displayAmount": "99,00 €"
+          "displayAmount": "23,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 35.8,
+          "amount": 8.7,
           "currency": "EUR",
-          "displayAmount": "35,80 €"
+          "displayAmount": "8,70 €"
          },
          "percentage": 36
         }
@@ -266,32 +219,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FXB6HSGQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0FXB6HSGQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0B5LGZCDB",
+    "detailPageURL": "https://www.amazon.de/dp/B0B5LGZCDB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41azRIgok9L._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41Xg1ZlmZ2L._SL500_.jpg",
+       "width": 375
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Lubluelu",
+       "displayValue": "YEAUPE",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Lubluelu",
+       "displayValue": "YEAUPE",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Lubluelu Akku Staubsauger kabellos, 55 kPa, 600 W, knickbar, Hellviolett | 2-in-1-Ladestation, selbststehend, bis 65 Min. Laufzeit, 7-stufige Filterung für Tierhaare, Hartböden und Teppiche.",
+      "displayValue": "YEAUPE Duschkopf mit Filter, 6 Strahlarten, Handbrause mit 1,6 m Schlauch | Handbrause mit 3-Schicht-Filter, 6 Strahlarten, Silikondüsen und 1,6-m-Schlauch für verschiedene Duschgewohnheiten",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -299,105 +252,12 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:45:00Z",
-        "startTime": "2026-12-13T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 99.99,
+         "amount": 18.02,
          "currency": "EUR",
-         "displayAmount": "99,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 139.99,
-          "currency": "EUR",
-          "displayAmount": "139,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 40.0,
-          "currency": "EUR",
-          "displayAmount": "40,00 €"
-         },
-         "percentage": 29
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09P61VNHR",
-    "detailPageURL": "https://www.amazon.de/dp/B09P61VNHR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41y7KhzAuBL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "DIWANGUS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "DIWANGUS",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "DIWANGUS Faltbarer Lenkradständer, Falthöhe ca. 10 cm, Pedalplatte neigbar | Für Logitech, Thrustmaster & MOZA; Modell prüfen; auch Fanatec, PXN & SIMAGIC; Lenkrad anpassbar; Shifter links/rechts",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-28T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 74.99,
-         "currency": "EUR",
-         "displayAmount": "74,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 99.99,
-          "currency": "EUR",
-          "displayAmount": "99,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 25.0,
-          "currency": "EUR",
-          "displayAmount": "25,00 €"
-         },
-         "percentage": 25
+         "displayAmount": "18,02 €"
         }
        },
        "violatesMAP": false
