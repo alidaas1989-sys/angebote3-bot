@@ -1,0 +1,110 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B017A5HTGA",
+    "detailPageURL": "https://www.amazon.de/dp/B017A5HTGA?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Wu8DVuYSL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Red Bull",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Red Bull",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Red Bull Energy Drink 24-Pack EINWEG | beinhaltet Koffein, Taurin, B-Vitamine, Zucker und Wasser, 250 ml, 24-Pack",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.99,
+         "currency": "EUR",
+         "displayAmount": "27,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 4.67,
+         "currency": "EUR",
+         "displayAmount": "4,67 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 35.76,
+          "currency": "EUR",
+          "displayAmount": "35,76 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.77,
+          "currency": "EUR",
+          "displayAmount": "7,77 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 25.19,
+         "currency": "EUR",
+         "displayAmount": "25,19 €"
+        },
+        "pricePerUnit": {
+         "amount": 4.2,
+         "currency": "EUR",
+         "displayAmount": "4,20 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 35.76,
+          "currency": "EUR",
+          "displayAmount": "35,76 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.57,
+          "currency": "EUR",
+          "displayAmount": "10,57 €"
+         },
+         "percentage": 30
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

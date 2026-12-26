@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0HKNG6HCR",
-    "detailPageURL": "https://www.amazon.de/dp/B0HKNG6HCR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B017A5HTGA",
+    "detailPageURL": "https://www.amazon.de/dp/B017A5HTGA?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31DdZ6N2hWL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41Wu8DVuYSL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Acjohtin",
+       "displayValue": "Red Bull",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Acjohtin",
+       "displayValue": "Red Bull",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Schlafkopfhörer Bequem Seitenschläfer BT6.4 In Ear Noise Cancelling 40Std | S/M/L Ohrstöpsel zum Schlafe Unsichtbare Mini Kopfhörer Smart Touch mit LED Ladebox für die Nacht Schlaf/Arbeit/Reisen",
+      "displayValue": "Red Bull Energy Drink 24-Pack EINWEG | beinhaltet Koffein, Taurin, B-Vitamine, Zucker und Wasser, 250 ml, 24-Pack",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -36,37 +36,70 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-08T22:59:59Z",
-        "startTime": "2026-12-25T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 25.99,
+         "amount": 27.99,
          "currency": "EUR",
-         "displayAmount": "25,99 €"
+         "displayAmount": "27,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 4.67,
+         "currency": "EUR",
+         "displayAmount": "4,67 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 129.99,
+          "amount": 35.76,
           "currency": "EUR",
-          "displayAmount": "129,99 €"
+          "displayAmount": "35,76 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 104.0,
+          "amount": 7.77,
           "currency": "EUR",
-          "displayAmount": "104,00 €"
+          "displayAmount": "7,77 €"
          },
-         "percentage": 80
+         "percentage": 22
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 25.19,
+         "currency": "EUR",
+         "displayAmount": "25,19 €"
+        },
+        "pricePerUnit": {
+         "amount": 4.2,
+         "currency": "EUR",
+         "displayAmount": "4,20 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 35.76,
+          "currency": "EUR",
+          "displayAmount": "35,76 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.57,
+          "currency": "EUR",
+          "displayAmount": "10,57 €"
+         },
+         "percentage": 30
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
