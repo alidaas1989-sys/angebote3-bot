@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FVB5NWVQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0FVB5NWVQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09X9R453G",
+    "detailPageURL": "https://www.amazon.de/dp/B09X9R453G?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31S5qrdd8xL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41kulZPuuyL._SL500_.jpg",
+       "width": 442
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Mirage Paris",
+       "displayValue": "Steens",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Mirage Paris",
+       "displayValue": "Steens",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Mirage Paris Vanilla Wood No.2 – Extrait de Parfum Unisex (30% Duftöl), mit Pheromonen, warmer Vanille-Holz-Duft, langanhaltend & sinnlich, 50 ml + gratis 2 ml Duftprobe",
+      "displayValue": "Steens Manuka Honey MGO 400 + - 500 g rein roher 100% zertifizierter UMF 13+ Manuka Honig - abgefüllt und versiegelt in Neuseeland - 500 g",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -36,79 +36,57 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-07T22:59:59Z",
-        "startTime": "2026-12-24T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 64.95,
+         "amount": 44.95,
          "currency": "EUR",
-         "displayAmount": "64,95 €"
-        },
-        "pricePerUnit": {
-         "amount": 1299.0,
-         "currency": "EUR",
-         "displayAmount": "1.299,00 € / l"
+         "displayAmount": "44,95 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 79.95,
+          "amount": 54.95,
           "currency": "EUR",
-          "displayAmount": "79,95 €"
+          "displayAmount": "54,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 15.0,
+          "amount": 10.0,
           "currency": "EUR",
-          "displayAmount": "15,00 €"
+          "displayAmount": "10,00 €"
          },
-         "percentage": 19
+         "percentage": 18
         }
        },
        "violatesMAP": false
       },
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-07T22:59:59Z",
-        "startTime": "2026-12-24T23:00:00Z"
-       },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 58.45,
+         "amount": 40.45,
          "currency": "EUR",
-         "displayAmount": "58,45 €"
-        },
-        "pricePerUnit": {
-         "amount": 1169.0,
-         "currency": "EUR",
-         "displayAmount": "1.169,00 € / l"
+         "displayAmount": "40,45 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 79.95,
+          "amount": 54.95,
           "currency": "EUR",
-          "displayAmount": "79,95 €"
+          "displayAmount": "54,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 21.5,
+          "amount": 14.5,
           "currency": "EUR",
-          "displayAmount": "21,50 €"
+          "displayAmount": "14,50 €"
          },
-         "percentage": 27
+         "percentage": 26
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
