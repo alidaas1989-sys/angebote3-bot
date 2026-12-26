@@ -1,0 +1,110 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0FTTMCF2Z",
+    "detailPageURL": "https://www.amazon.de/dp/B0FTTMCF2Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/319szLh7I8L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Mirage Paris",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mirage Paris",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Mirage Paris Sandal Musk No.1 – Extrait de Parfum Unisex (30% Duftöl), mit Pheromonen, elegant, Sandelholz & Moschus, 50 ml + gratis Duftprobe",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.95,
+         "currency": "EUR",
+         "displayAmount": "59,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 1199.0,
+         "currency": "EUR",
+         "displayAmount": "1.199,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.95,
+          "currency": "EUR",
+          "displayAmount": "79,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 53.95,
+         "currency": "EUR",
+         "displayAmount": "53,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 1079.0,
+         "currency": "EUR",
+         "displayAmount": "1.079,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.95,
+          "currency": "EUR",
+          "displayAmount": "79,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 26.0,
+          "currency": "EUR",
+          "displayAmount": "26,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

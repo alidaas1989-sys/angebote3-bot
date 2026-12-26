@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B017A5HTGA",
-    "detailPageURL": "https://www.amazon.de/dp/B017A5HTGA?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FTTMCF2Z",
+    "detailPageURL": "https://www.amazon.de/dp/B0FTTMCF2Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Wu8DVuYSL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/319szLh7I8L._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Red Bull",
+       "displayValue": "Mirage Paris",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Red Bull",
+       "displayValue": "Mirage Paris",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Red Bull Energy Drink 24-Pack EINWEG | beinhaltet Koffein, Taurin, B-Vitamine, Zucker und Wasser, 250 ml, 24-Pack",
+      "displayValue": "Mirage Paris Sandal Musk No.1 – Extrait de Parfum Unisex (30% Duftöl), mit Pheromonen, elegant, Sandelholz & Moschus, 50 ml + gratis Duftprobe",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,31 +39,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 27.99,
+         "amount": 59.95,
          "currency": "EUR",
-         "displayAmount": "27,99 €"
+         "displayAmount": "59,95 €"
         },
         "pricePerUnit": {
-         "amount": 4.67,
+         "amount": 1199.0,
          "currency": "EUR",
-         "displayAmount": "4,67 € / l"
+         "displayAmount": "1.199,00 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 35.76,
+          "amount": 79.95,
           "currency": "EUR",
-          "displayAmount": "35,76 €"
+          "displayAmount": "79,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.77,
+          "amount": 20.0,
           "currency": "EUR",
-          "displayAmount": "7,77 €"
+          "displayAmount": "20,00 €"
          },
-         "percentage": 22
+         "percentage": 25
         }
        },
        "violatesMAP": false
@@ -72,31 +72,31 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 25.19,
+         "amount": 53.95,
          "currency": "EUR",
-         "displayAmount": "25,19 €"
+         "displayAmount": "53,95 €"
         },
         "pricePerUnit": {
-         "amount": 4.2,
+         "amount": 1079.0,
          "currency": "EUR",
-         "displayAmount": "4,20 € / l"
+         "displayAmount": "1.079,00 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 35.76,
+          "amount": 79.95,
           "currency": "EUR",
-          "displayAmount": "35,76 €"
+          "displayAmount": "79,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.57,
+          "amount": 26.0,
           "currency": "EUR",
-          "displayAmount": "10,57 €"
+          "displayAmount": "26,00 €"
          },
-         "percentage": 30
+         "percentage": 33
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
