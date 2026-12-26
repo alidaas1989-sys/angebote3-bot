@@ -3,19 +3,19 @@ HTTP 200
  "errors": [
   {
    "code": "ItemNotAccessible",
-   "message": "The ItemId B07KG2RTW1 is not accessible through the Product Advertising API."
+   "message": "The ItemId B0DK51QZ2Q is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B08DJ3YH9J",
-    "detailPageURL": "https://www.amazon.de/dp/B08DJ3YH9J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B003HKYACO",
+    "detailPageURL": "https://www.amazon.de/dp/B003HKYACO?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41CJwkGwhdL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41KaRQqHVIL._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,18 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "HYCHIKA BETTER TOOLS FOR BETTER LIFE",
+       "displayValue": "Artdeco",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "HYCHIKA BETTER TOOLS FOR BETTER LIFE",
+       "displayValue": "ARTDECO",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "HYCHIKA Multischleifer, Deltaschleifer 200W, mit 12 Schleifblätter (Körnung 80/120/240), 14000 U/min, Klettfix-System, Staubsaugbeutel, Schleifmaschine für Ecke & Kante, Metal & Holz",
+      "displayValue": "ARTDECO Blusher | Schimmernder Rouge langanhaltend, 1 x 5 g",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,26 +45,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 22.99,
+         "amount": 4.85,
          "currency": "EUR",
-         "displayAmount": "22,99 €"
+         "displayAmount": "4,85 €"
+        },
+        "pricePerUnit": {
+         "amount": 970.0,
+         "currency": "EUR",
+         "displayAmount": "970,00 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 32.99,
+          "amount": 8.95,
           "currency": "EUR",
-          "displayAmount": "32,99 €"
+          "displayAmount": "8,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.0,
+          "amount": 4.1,
           "currency": "EUR",
-          "displayAmount": "10,00 €"
+          "displayAmount": "4,10 €"
          },
-         "percentage": 30
+         "percentage": 46
         }
        },
        "violatesMAP": false
@@ -73,26 +78,96 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 21.9,
+         "amount": 4.36,
          "currency": "EUR",
-         "displayAmount": "21,90 €"
+         "displayAmount": "4,36 €"
+        },
+        "pricePerUnit": {
+         "amount": 872.0,
+         "currency": "EUR",
+         "displayAmount": "872,00 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 32.99,
+          "amount": 8.95,
           "currency": "EUR",
-          "displayAmount": "32,99 €"
+          "displayAmount": "8,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 11.09,
+          "amount": 4.59,
           "currency": "EUR",
-          "displayAmount": "11,09 €"
+          "displayAmount": "4,59 €"
          },
-         "percentage": 34
+         "percentage": 51
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FR9B3Q5R",
+    "detailPageURL": "https://www.amazon.de/dp/B0FR9B3Q5R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Ppf2Geu9L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "The Super Mario Galaxy Movie",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Spin Master",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Super Mario Galaxy Movie Hatchin' Yoshi im Ei, ab 4 Jahren | Schlüpft selbst aus dem Ei | Spricht & antwortet | Licht & Sound | Reagiert auf Berührungen | Interaktive Sammelfigur",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.99,
+          "currency": "EUR",
+          "displayAmount": "69,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 50.0,
+          "currency": "EUR",
+          "displayAmount": "50,00 €"
+         },
+         "percentage": 71
         }
        },
        "violatesMAP": false
@@ -101,13 +176,116 @@ HTTP 200
     }
    },
    {
-    "asin": "B075HRMR8S",
-    "detailPageURL": "https://www.amazon.de/dp/B075HRMR8S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B002N5MKLW",
+    "detailPageURL": "https://www.amazon.de/dp/B002N5MKLW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 433,
-       "url": "https://m.media-amazon.com/images/I/310BzjnvoLL._SL500_.jpg",
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31eh3LArqUL._SL500_.jpg",
+       "width": 148
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Moroccanoil",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Moroccanoil",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Moroccanoil Regenerierendes Shampoo",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.34,
+         "currency": "EUR",
+         "displayAmount": "12,34 €"
+        },
+        "pricePerUnit": {
+         "amount": 49.36,
+         "currency": "EUR",
+         "displayAmount": "49,36 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.0,
+          "currency": "EUR",
+          "displayAmount": "29,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.66,
+          "currency": "EUR",
+          "displayAmount": "16,66 €"
+         },
+         "percentage": 57
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 11.72,
+         "currency": "EUR",
+         "displayAmount": "11,72 €"
+        },
+        "pricePerUnit": {
+         "amount": 46.88,
+         "currency": "EUR",
+         "displayAmount": "46,88 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.0,
+          "currency": "EUR",
+          "displayAmount": "29,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.28,
+          "currency": "EUR",
+          "displayAmount": "17,28 €"
+         },
+         "percentage": 60
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B085W46M83",
+    "detailPageURL": "https://www.amazon.de/dp/B085W46M83?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/61n0zLY9lTL._SL500_.jpg",
        "width": 500
       }
      }
@@ -115,18 +293,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Gresonic",
+       "displayValue": "etm",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Gresonic",
+       "displayValue": "etm",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Gresonic 400er LED 10m+10m lang Eisregen Lichterkette Lichtervorhang Eiszapfen Außen Innen Deko Strombetrieben[Energieklasse A+] (400LED 10m, Warmweiß)",
+      "displayValue": "etm® Schmutzfangmatte - Fußmatte in vielen Größen - Türmatte Fußabstreifer für Haustür innen und außen (Schwarz, 40x60 cm)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -143,26 +321,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 13.58,
+         "amount": 7.71,
          "currency": "EUR",
-         "displayAmount": "13,58 €"
+         "displayAmount": "7,71 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 32.99,
+          "amount": 10.24,
           "currency": "EUR",
-          "displayAmount": "32,99 €"
+          "displayAmount": "10,24 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 19.41,
+          "amount": 2.53,
           "currency": "EUR",
-          "displayAmount": "19,41 €"
+          "displayAmount": "2,53 €"
          },
-         "percentage": 59
+         "percentage": 25
         }
        },
        "violatesMAP": false
@@ -171,13 +349,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B071L3FC1P",
-    "detailPageURL": "https://www.amazon.de/dp/B071L3FC1P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07TMHT3JJ",
+    "detailPageURL": "https://www.amazon.de/dp/B07TMHT3JJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41ura6f5QjL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51Umtds81YL._SL500_.jpg",
        "width": 500
       }
      }
@@ -185,121 +363,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "NKlaus",
+       "displayValue": "Livabliss",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "NKlaus",
+       "displayValue": "Surya",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "NKlaus Weihrauch zum Räuchern aus Eritrea, naturreines Harz, 100g Granulat | Frisches Olibanum-Räucherharz stammt von Boswellia papyrifera; ohne Zusatzstoffe",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 8.9,
-         "currency": "EUR",
-         "displayAmount": "8,90 €"
-        },
-        "pricePerUnit": {
-         "amount": 89.0,
-         "currency": "EUR",
-         "displayAmount": "89,00 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 13.69,
-          "currency": "EUR",
-          "displayAmount": "13,69 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.79,
-          "currency": "EUR",
-          "displayAmount": "4,79 €"
-         },
-         "percentage": 35
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 8.45,
-         "currency": "EUR",
-         "displayAmount": "8,45 €"
-        },
-        "pricePerUnit": {
-         "amount": 84.5,
-         "currency": "EUR",
-         "displayAmount": "84,50 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 13.69,
-          "currency": "EUR",
-          "displayAmount": "13,69 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.24,
-          "currency": "EUR",
-          "displayAmount": "5,24 €"
-         },
-         "percentage": 38
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B08GCDYC89",
-    "detailPageURL": "https://www.amazon.de/dp/B08GCDYC89?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41fVctsKe0L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Rowenta",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Rowenta",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Rowenta Optiliss, Haarglätter, schnelles Aufheizen, Keramikplatten, SF3210 | 10 Temperaturstufen bis 230 °C, bewegliche Platten, 25-mm-Format, sichere Plattenverriegelung, Farbe: Weiß",
+      "displayValue": "Livabliss Rodas Vintage Teppich 160x220 cm – Orange, Braun, Blau",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -310,103 +385,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
+        "endTime": "2027-01-08T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 19.53,
+         "amount": 64.79,
          "currency": "EUR",
-         "displayAmount": "19,53 €"
+         "displayAmount": "64,79 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 27.99,
+          "amount": 107.99,
           "currency": "EUR",
-          "displayAmount": "27,99 €"
+          "displayAmount": "107,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.46,
+          "amount": 43.2,
           "currency": "EUR",
-          "displayAmount": "8,46 €"
+          "displayAmount": "43,20 €"
          },
-         "percentage": 30
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B089Z7K5NL",
-    "detailPageURL": "https://www.amazon.de/dp/B089Z7K5NL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31F9BkyCSyL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PUMA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "PUMA",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "PUMA Unisex Kinder Teamrise Poly Training Pants Jogginghose, Black White, 140 EU",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-26T23:00:00Z",
-        "percentClaimed": 33,
-        "startTime": "2026-12-13T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.97,
-         "currency": "EUR",
-         "displayAmount": "12,97 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 24.95,
-          "currency": "EUR",
-          "displayAmount": "24,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 11.98,
-          "currency": "EUR",
-          "displayAmount": "11,98 €"
-         },
-         "percentage": 48
+         "percentage": 40
         }
        },
        "violatesMAP": false

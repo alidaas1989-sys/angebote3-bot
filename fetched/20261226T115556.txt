@@ -1,0 +1,423 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0DK51QZ2Q is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B003HKYACO",
+    "detailPageURL": "https://www.amazon.de/dp/B003HKYACO?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41KaRQqHVIL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Artdeco",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ARTDECO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ARTDECO Blusher | Schimmernder Rouge langanhaltend, 1 x 5 g",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 4.85,
+         "currency": "EUR",
+         "displayAmount": "4,85 €"
+        },
+        "pricePerUnit": {
+         "amount": 970.0,
+         "currency": "EUR",
+         "displayAmount": "970,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 8.95,
+          "currency": "EUR",
+          "displayAmount": "8,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.1,
+          "currency": "EUR",
+          "displayAmount": "4,10 €"
+         },
+         "percentage": 46
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 4.36,
+         "currency": "EUR",
+         "displayAmount": "4,36 €"
+        },
+        "pricePerUnit": {
+         "amount": 872.0,
+         "currency": "EUR",
+         "displayAmount": "872,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 8.95,
+          "currency": "EUR",
+          "displayAmount": "8,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.59,
+          "currency": "EUR",
+          "displayAmount": "4,59 €"
+         },
+         "percentage": 51
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FR9B3Q5R",
+    "detailPageURL": "https://www.amazon.de/dp/B0FR9B3Q5R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Ppf2Geu9L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "The Super Mario Galaxy Movie",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Spin Master",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Super Mario Galaxy Movie Hatchin' Yoshi im Ei, ab 4 Jahren | Schlüpft selbst aus dem Ei | Spricht & antwortet | Licht & Sound | Reagiert auf Berührungen | Interaktive Sammelfigur",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.99,
+          "currency": "EUR",
+          "displayAmount": "69,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 50.0,
+          "currency": "EUR",
+          "displayAmount": "50,00 €"
+         },
+         "percentage": 71
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B002N5MKLW",
+    "detailPageURL": "https://www.amazon.de/dp/B002N5MKLW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31eh3LArqUL._SL500_.jpg",
+       "width": 148
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Moroccanoil",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Moroccanoil",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Moroccanoil Regenerierendes Shampoo",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.34,
+         "currency": "EUR",
+         "displayAmount": "12,34 €"
+        },
+        "pricePerUnit": {
+         "amount": 49.36,
+         "currency": "EUR",
+         "displayAmount": "49,36 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.0,
+          "currency": "EUR",
+          "displayAmount": "29,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.66,
+          "currency": "EUR",
+          "displayAmount": "16,66 €"
+         },
+         "percentage": 57
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 11.72,
+         "currency": "EUR",
+         "displayAmount": "11,72 €"
+        },
+        "pricePerUnit": {
+         "amount": 46.88,
+         "currency": "EUR",
+         "displayAmount": "46,88 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.0,
+          "currency": "EUR",
+          "displayAmount": "29,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.28,
+          "currency": "EUR",
+          "displayAmount": "17,28 €"
+         },
+         "percentage": 60
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B085W46M83",
+    "detailPageURL": "https://www.amazon.de/dp/B085W46M83?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/61n0zLY9lTL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "etm",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "etm",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "etm® Schmutzfangmatte - Fußmatte in vielen Größen - Türmatte Fußabstreifer für Haustür innen und außen (Schwarz, 40x60 cm)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.71,
+         "currency": "EUR",
+         "displayAmount": "7,71 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 10.24,
+          "currency": "EUR",
+          "displayAmount": "10,24 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.53,
+          "currency": "EUR",
+          "displayAmount": "2,53 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07TMHT3JJ",
+    "detailPageURL": "https://www.amazon.de/dp/B07TMHT3JJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51Umtds81YL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Livabliss",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Surya",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Livabliss Rodas Vintage Teppich 160x220 cm – Orange, Braun, Blau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-08T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 64.79,
+         "currency": "EUR",
+         "displayAmount": "64,79 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 107.99,
+          "currency": "EUR",
+          "displayAmount": "107,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 43.2,
+          "currency": "EUR",
+          "displayAmount": "43,20 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
