@@ -1,2 +1,77 @@
-VARIANTS B0DPB7C5NX ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
-VARIANTS B0DPB7C5NX now=22.76 before=53.05 n=6
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0HKNG6HCR",
+    "detailPageURL": "https://www.amazon.de/dp/B0HKNG6HCR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31DdZ6N2hWL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Acjohtin",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Acjohtin",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Schlafkopfhörer Bequem Seitenschläfer BT6.4 In Ear Noise Cancelling 40Std | S/M/L Ohrstöpsel zum Schlafe Unsichtbare Mini Kopfhörer Smart Touch mit LED Ladebox für die Nacht Schlaf/Arbeit/Reisen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-08T22:59:59Z",
+        "startTime": "2026-12-25T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 25.99,
+         "currency": "EUR",
+         "displayAmount": "25,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 129.99,
+          "currency": "EUR",
+          "displayAmount": "129,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 104.0,
+          "currency": "EUR",
+          "displayAmount": "104,00 €"
+         },
+         "percentage": 80
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
