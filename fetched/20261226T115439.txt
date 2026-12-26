@@ -1,0 +1,402 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0FDF4XNFF",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDF4XNFF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41xMR7ddC5L._SL500_.jpg",
+       "width": 297
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Jeans",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Jeans",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Jeans Damen Hemd Poplin Oversized Fit, Rosa (Tropical Blush/Stripe), M",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 34.01,
+         "currency": "EUR",
+         "displayAmount": "34,01 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C5Y6ZTDC",
+    "detailPageURL": "https://www.amazon.de/dp/B0C5Y6ZTDC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31-2CVVFfuL._SL500_.jpg",
+       "width": 299
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Levi's",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Levi's",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Levi's Damen Halsey 3/4 Sleeve Woven Blouses Blouse, Tech Tricks No Damage, S",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.15,
+         "currency": "EUR",
+         "displayAmount": "16,15 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DFLYY2H7",
+    "detailPageURL": "https://www.amazon.de/dp/B0DFLYY2H7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41n21y5gWdL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Vacmaster",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cleva",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vacmaster Teppichreiniger | Professionelle Ergebnisse | Entfernt Schmutz und Flecken | Leistungsstarker 750W Motor | 3,2L Tankkapazität | Für Teppiche, Treppen und Polster",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-05T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 161.49,
+         "currency": "EUR",
+         "displayAmount": "161,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 189.99,
+          "currency": "EUR",
+          "displayAmount": "189,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 28.5,
+          "currency": "EUR",
+          "displayAmount": "28,50 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B00AVQ35PA",
+    "detailPageURL": "https://www.amazon.de/dp/B00AVQ35PA?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41uZD0V6aqL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tork",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "SCA Tork",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tork Zickzack-Papierhandtücher Premium, 2-lagig, extra weich, kompatibel mit H3-Spender, FSC-zertifiziert, 15 x 200 Tücher (3.000 Blatt), weiß, 23 x 22,6 cm (100278)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 44.06,
+         "currency": "EUR",
+         "displayAmount": "44,06 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.47,
+         "currency": "EUR",
+         "displayAmount": "1,47 € / Blätter"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.99,
+          "currency": "EUR",
+          "displayAmount": "69,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 25.93,
+          "currency": "EUR",
+          "displayAmount": "25,93 €"
+         },
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 44.06,
+         "currency": "EUR",
+         "displayAmount": "44,06 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.47,
+         "currency": "EUR",
+         "displayAmount": "1,47 € / Blätter"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.99,
+          "currency": "EUR",
+          "displayAmount": "69,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 25.93,
+          "currency": "EUR",
+          "displayAmount": "25,93 €"
+         },
+         "percentage": 37
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01LZUSF8H",
+    "detailPageURL": "https://www.amazon.de/dp/B01LZUSF8H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 334,
+       "url": "https://m.media-amazon.com/images/I/61jqv-I9j0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ZWILLING",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ZWILLING",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ZWILLING Vitality Kochtopf-Set 5-teilig, Induktion, Rostfreier Edelstahl | Glas-Deckel, Ergonomische Griffe, Schüttrand, Innenskala",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 149.0,
+         "currency": "EUR",
+         "displayAmount": "149,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 329.0,
+          "currency": "EUR",
+          "displayAmount": "329,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 180.0,
+          "currency": "EUR",
+          "displayAmount": "180,00 €"
+         },
+         "percentage": 55
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B002QAXC1Q",
+    "detailPageURL": "https://www.amazon.de/dp/B002QAXC1Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31hmHVUwJTL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HUDORA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "HUDORA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HUDORA 14764/01 BigWheel 205-Das Original mit RX Pro Technologie-Tret-Roller klappbar-City-Scooter, Magenta/Silber",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 80.28,
+         "currency": "EUR",
+         "displayAmount": "80,28 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.95,
+          "currency": "EUR",
+          "displayAmount": "99,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 19.67,
+          "currency": "EUR",
+          "displayAmount": "19,67 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
