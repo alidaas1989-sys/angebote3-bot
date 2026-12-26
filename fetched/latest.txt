@@ -1,15 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B07KG2RTW1 is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B097D4NTBN",
-    "detailPageURL": "https://www.amazon.de/dp/B097D4NTBN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B08DJ3YH9J",
+    "detailPageURL": "https://www.amazon.de/dp/B08DJ3YH9J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41cCq4oaxSL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41CJwkGwhdL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "ALLJOY",
+       "displayValue": "HYCHIKA BETTER TOOLS FOR BETTER LIFE",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ALLJOY",
+       "displayValue": "HYCHIKA BETTER TOOLS FOR BETTER LIFE",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Nackenmassagegerät mit Wärme, 3D Neck Massager Shiatsu Massagegerät für Rücken Schulter, Weihnachtsgeschenke für Papa Mama, Rückenmassagegerät für Frauen Männer(Keine Handtasche)",
+      "displayValue": "HYCHIKA Multischleifer, Deltaschleifer 200W, mit 12 Schleifblätter (Körnung 80/120/240), 14000 U/min, Klettfix-System, Staubsaugbeutel, Schleifmaschine für Ecke & Kante, Metal & Holz",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,100 +45,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 39.99,
+         "amount": 22.99,
          "currency": "EUR",
-         "displayAmount": "39,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 39.99,
-         "currency": "EUR",
-         "displayAmount": "39,99 € / Stück"
+         "displayAmount": "22,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 50.98,
+          "amount": 32.99,
           "currency": "EUR",
-          "displayAmount": "50,98 €"
+          "displayAmount": "32,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.99,
+          "amount": 10.0,
           "currency": "EUR",
-          "displayAmount": "10,99 €"
+          "displayAmount": "10,00 €"
          },
-         "percentage": 22
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BP7Y4T1D",
-    "detailPageURL": "https://www.amazon.de/dp/B0BP7Y4T1D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41bS1NRN7lL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "flint Med",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Kyberg Pharma Vertriebs-GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "flint Med Narbengel – Silikongel zur Narbenpflege mit Narbenroller, 17 ml | Transparentes Silikongel für frische & ältere Narben; macht Narben geschmeidiger & glatter",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.93,
-         "currency": "EUR",
-         "displayAmount": "9,93 €"
-        },
-        "pricePerUnit": {
-         "amount": 584.12,
-         "currency": "EUR",
-         "displayAmount": "584,12 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 14.99,
-          "currency": "EUR",
-          "displayAmount": "14,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.06,
-          "currency": "EUR",
-          "displayAmount": "5,06 €"
-         },
-         "percentage": 34
+         "percentage": 30
         }
        },
        "violatesMAP": false
@@ -141,66 +73,60 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 9.43,
+         "amount": 21.9,
          "currency": "EUR",
-         "displayAmount": "9,43 €"
-        },
-        "pricePerUnit": {
-         "amount": 554.71,
-         "currency": "EUR",
-         "displayAmount": "554,71 € / l"
+         "displayAmount": "21,90 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 14.99,
+          "amount": 32.99,
           "currency": "EUR",
-          "displayAmount": "14,99 €"
+          "displayAmount": "32,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.56,
+          "amount": 11.09,
           "currency": "EUR",
-          "displayAmount": "5,56 €"
+          "displayAmount": "11,09 €"
          },
-         "percentage": 37
+         "percentage": 34
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0156TMRTG",
-    "detailPageURL": "https://www.amazon.de/dp/B0156TMRTG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B075HRMR8S",
+    "detailPageURL": "https://www.amazon.de/dp/B075HRMR8S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41sAxD7pSaL._SL500_.jpg",
-       "width": 333
+       "height": 433,
+       "url": "https://m.media-amazon.com/images/I/310BzjnvoLL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "BEIBYE",
+       "displayValue": "Gresonic",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "BEIBYE",
+       "displayValue": "Gresonic",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "BEIBYE Zwillingsrollen 2066 Hartschale Trolley Koffer Reisekoffer Gepäck M-L-XL-Set (Schwarz, M)",
+      "displayValue": "Gresonic 400er LED 10m+10m lang Eisregen Lichterkette Lichtervorhang Eiszapfen Außen Innen Deko Strombetrieben[Energieklasse A+] (400LED 10m, Warmweiß)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -211,32 +137,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-28T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 23.14,
+         "amount": 13.58,
          "currency": "EUR",
-         "displayAmount": "23,14 €"
+         "displayAmount": "13,58 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.9,
+          "amount": 32.99,
           "currency": "EUR",
-          "displayAmount": "39,90 €"
+          "displayAmount": "32,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 16.76,
+          "amount": 19.41,
           "currency": "EUR",
-          "displayAmount": "16,76 €"
+          "displayAmount": "19,41 €"
          },
-         "percentage": 42
+         "percentage": 59
         }
        },
        "violatesMAP": false
@@ -245,32 +171,205 @@ HTTP 200
     }
    },
    {
-    "asin": "B002RX2KFG",
-    "detailPageURL": "https://www.amazon.de/dp/B002RX2KFG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B071L3FC1P",
+    "detailPageURL": "https://www.amazon.de/dp/B071L3FC1P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41C7W-t6F6L._SL500_.jpg",
-       "width": 263
+       "url": "https://m.media-amazon.com/images/I/41ura6f5QjL._SL500_.jpg",
+       "width": 500
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Levi's",
+       "displayValue": "NKlaus",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "LEVI STRAUSS GERMANY GMBH",
+       "displayValue": "NKlaus",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Levi's Herren 501 Original Fit Jeans Jeans, Stonewash, 40W / 32L",
+      "displayValue": "NKlaus Weihrauch zum Räuchern aus Eritrea, naturreines Harz, 100g Granulat | Frisches Olibanum-Räucherharz stammt von Boswellia papyrifera; ohne Zusatzstoffe",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.9,
+         "currency": "EUR",
+         "displayAmount": "8,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 89.0,
+         "currency": "EUR",
+         "displayAmount": "89,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.69,
+          "currency": "EUR",
+          "displayAmount": "13,69 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.79,
+          "currency": "EUR",
+          "displayAmount": "4,79 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 8.45,
+         "currency": "EUR",
+         "displayAmount": "8,45 €"
+        },
+        "pricePerUnit": {
+         "amount": 84.5,
+         "currency": "EUR",
+         "displayAmount": "84,50 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.69,
+          "currency": "EUR",
+          "displayAmount": "13,69 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.24,
+          "currency": "EUR",
+          "displayAmount": "5,24 €"
+         },
+         "percentage": 38
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08GCDYC89",
+    "detailPageURL": "https://www.amazon.de/dp/B08GCDYC89?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41fVctsKe0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Rowenta",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Rowenta",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Rowenta Optiliss, Haarglätter, schnelles Aufheizen, Keramikplatten, SF3210 | 10 Temperaturstufen bis 230 °C, bewegliche Platten, 25-mm-Format, sichere Plattenverriegelung, Farbe: Weiß",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.53,
+         "currency": "EUR",
+         "displayAmount": "19,53 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.99,
+          "currency": "EUR",
+          "displayAmount": "27,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.46,
+          "currency": "EUR",
+          "displayAmount": "8,46 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B089Z7K5NL",
+    "detailPageURL": "https://www.amazon.de/dp/B089Z7K5NL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31F9BkyCSyL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PUMA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PUMA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PUMA Unisex Kinder Teamrise Poly Training Pants Jogginghose, Black White, 140 EU",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -282,166 +381,32 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Endet in ",
         "endTime": "2026-12-26T23:00:00Z",
-        "percentClaimed": 41,
-        "startTime": "2026-12-20T23:00:00Z"
+        "percentClaimed": 33,
+        "startTime": "2026-12-13T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 48.2,
+         "amount": 12.97,
          "currency": "EUR",
-         "displayAmount": "48,20 €"
+         "displayAmount": "12,97 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 63.6,
+          "amount": 24.95,
           "currency": "EUR",
-          "displayAmount": "63,60 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.4,
-          "currency": "EUR",
-          "displayAmount": "15,40 €"
-         },
-         "percentage": 24
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B000VZAENC",
-    "detailPageURL": "https://www.amazon.de/dp/B000VZAENC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31HfLwsIztL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Ingersoll-Rand",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Ingersoll Rand",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Ingersoll Rand Drucklufthammer & 3-teiliges Meißelset, .401 Schaft | 3.500 Schläge/min, 67 mm Hub, Schnellwechselhalter – Spitzmeißel, Blechschneider & Flachmeißel",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-28T22:59:59Z",
-        "startTime": "2026-12-14T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 58.09,
-         "currency": "EUR",
-         "displayAmount": "58,09 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 82.99,
-          "currency": "EUR",
-          "displayAmount": "82,99 €"
+          "displayAmount": "24,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 24.9,
+          "amount": 11.98,
           "currency": "EUR",
-          "displayAmount": "24,90 €"
+          "displayAmount": "11,98 €"
          },
-         "percentage": 30
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07Y7FS7WN",
-    "detailPageURL": "https://www.amazon.de/dp/B07Y7FS7WN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41+D8d87twL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Eagsouni",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Eagsouni",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Eagsouni Winterschuhe Herren Damen | Wasserdicht, Rutschfeste, Stiefel Boots, Outdoor",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 42.99,
-         "currency": "EUR",
-         "displayAmount": "42,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 59.99,
-          "currency": "EUR",
-          "displayAmount": "59,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 17.0,
-          "currency": "EUR",
-          "displayAmount": "17,00 €"
-         },
-         "percentage": 28
+         "percentage": 48
         }
        },
        "violatesMAP": false

@@ -1,0 +1,419 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B07KG2RTW1 is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B08DJ3YH9J",
+    "detailPageURL": "https://www.amazon.de/dp/B08DJ3YH9J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41CJwkGwhdL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HYCHIKA BETTER TOOLS FOR BETTER LIFE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "HYCHIKA BETTER TOOLS FOR BETTER LIFE",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HYCHIKA Multischleifer, Deltaschleifer 200W, mit 12 Schleifblätter (Körnung 80/120/240), 14000 U/min, Klettfix-System, Staubsaugbeutel, Schleifmaschine für Ecke & Kante, Metal & Holz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 22.99,
+         "currency": "EUR",
+         "displayAmount": "22,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 21.9,
+         "currency": "EUR",
+         "displayAmount": "21,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.09,
+          "currency": "EUR",
+          "displayAmount": "11,09 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B075HRMR8S",
+    "detailPageURL": "https://www.amazon.de/dp/B075HRMR8S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 433,
+       "url": "https://m.media-amazon.com/images/I/310BzjnvoLL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Gresonic",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Gresonic",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Gresonic 400er LED 10m+10m lang Eisregen Lichterkette Lichtervorhang Eiszapfen Außen Innen Deko Strombetrieben[Energieklasse A+] (400LED 10m, Warmweiß)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 13.58,
+         "currency": "EUR",
+         "displayAmount": "13,58 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 19.41,
+          "currency": "EUR",
+          "displayAmount": "19,41 €"
+         },
+         "percentage": 59
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B071L3FC1P",
+    "detailPageURL": "https://www.amazon.de/dp/B071L3FC1P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41ura6f5QjL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "NKlaus",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "NKlaus",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "NKlaus Weihrauch zum Räuchern aus Eritrea, naturreines Harz, 100g Granulat | Frisches Olibanum-Räucherharz stammt von Boswellia papyrifera; ohne Zusatzstoffe",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.9,
+         "currency": "EUR",
+         "displayAmount": "8,90 €"
+        },
+        "pricePerUnit": {
+         "amount": 89.0,
+         "currency": "EUR",
+         "displayAmount": "89,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.69,
+          "currency": "EUR",
+          "displayAmount": "13,69 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.79,
+          "currency": "EUR",
+          "displayAmount": "4,79 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 8.45,
+         "currency": "EUR",
+         "displayAmount": "8,45 €"
+        },
+        "pricePerUnit": {
+         "amount": 84.5,
+         "currency": "EUR",
+         "displayAmount": "84,50 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.69,
+          "currency": "EUR",
+          "displayAmount": "13,69 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.24,
+          "currency": "EUR",
+          "displayAmount": "5,24 €"
+         },
+         "percentage": 38
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08GCDYC89",
+    "detailPageURL": "https://www.amazon.de/dp/B08GCDYC89?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41fVctsKe0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Rowenta",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Rowenta",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Rowenta Optiliss, Haarglätter, schnelles Aufheizen, Keramikplatten, SF3210 | 10 Temperaturstufen bis 230 °C, bewegliche Platten, 25-mm-Format, sichere Plattenverriegelung, Farbe: Weiß",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.53,
+         "currency": "EUR",
+         "displayAmount": "19,53 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.99,
+          "currency": "EUR",
+          "displayAmount": "27,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.46,
+          "currency": "EUR",
+          "displayAmount": "8,46 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B089Z7K5NL",
+    "detailPageURL": "https://www.amazon.de/dp/B089Z7K5NL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31F9BkyCSyL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PUMA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PUMA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PUMA Unisex Kinder Teamrise Poly Training Pants Jogginghose, Black White, 140 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-26T23:00:00Z",
+        "percentClaimed": 33,
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.97,
+         "currency": "EUR",
+         "displayAmount": "12,97 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.95,
+          "currency": "EUR",
+          "displayAmount": "24,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.98,
+          "currency": "EUR",
+          "displayAmount": "11,98 €"
+         },
+         "percentage": 48
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
