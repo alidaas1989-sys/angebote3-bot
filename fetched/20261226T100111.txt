@@ -1,0 +1,2 @@
+VARIANTS B0DPB7C5NX ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0DPB7C5NX now=22.76 before=53.05 n=6
