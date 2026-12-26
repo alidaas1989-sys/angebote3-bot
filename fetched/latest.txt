@@ -3,107 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FDF4XNFF",
-    "detailPageURL": "https://www.amazon.de/dp/B0FDF4XNFF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B097D4NTBN",
+    "detailPageURL": "https://www.amazon.de/dp/B097D4NTBN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41xMR7ddC5L._SL500_.jpg",
-       "width": 297
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Jeans",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Jeans",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Jeans Damen Hemd Poplin Oversized Fit, Rosa (Tropical Blush/Stripe), M",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 34.01,
-         "currency": "EUR",
-         "displayAmount": "34,01 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0C5Y6ZTDC",
-    "detailPageURL": "https://www.amazon.de/dp/B0C5Y6ZTDC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31-2CVVFfuL._SL500_.jpg",
-       "width": 299
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Levi's",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Levi's",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Levi's Damen Halsey 3/4 Sleeve Woven Blouses Blouse, Tech Tricks No Damage, S",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 16.15,
-         "currency": "EUR",
-         "displayAmount": "16,15 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DFLYY2H7",
-    "detailPageURL": "https://www.amazon.de/dp/B0DFLYY2H7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41n21y5gWdL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41cCq4oaxSL._SL500_.jpg",
        "width": 500
       }
      }
@@ -111,88 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Vacmaster",
+       "displayValue": "ALLJOY",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Cleva",
+       "displayValue": "ALLJOY",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Vacmaster Teppichreiniger | Professionelle Ergebnisse | Entfernt Schmutz und Flecken | Leistungsstarker 750W Motor | 3,2L Tankkapazität | Für Teppiche, Treppen und Polster",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-05T22:59:59Z",
-        "startTime": "2026-12-22T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 161.49,
-         "currency": "EUR",
-         "displayAmount": "161,49 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 189.99,
-          "currency": "EUR",
-          "displayAmount": "189,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 28.5,
-          "currency": "EUR",
-          "displayAmount": "28,50 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B00AVQ35PA",
-    "detailPageURL": "https://www.amazon.de/dp/B00AVQ35PA?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41uZD0V6aqL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tork",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "SCA Tork",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tork Zickzack-Papierhandtücher Premium, 2-lagig, extra weich, kompatibel mit H3-Spender, FSC-zertifiziert, 15 x 200 Tücher (3.000 Blatt), weiß, 23 x 22,6 cm (100278)",
+      "displayValue": "Nackenmassagegerät mit Wärme, 3D Neck Massager Shiatsu Massagegerät für Rücken Schulter, Weihnachtsgeschenke für Papa Mama, Rückenmassagegerät für Frauen Männer(Keine Handtasche)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -203,31 +39,100 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 44.06,
+         "amount": 39.99,
          "currency": "EUR",
-         "displayAmount": "44,06 €"
+         "displayAmount": "39,99 €"
         },
         "pricePerUnit": {
-         "amount": 1.47,
+         "amount": 39.99,
          "currency": "EUR",
-         "displayAmount": "1,47 € / Blätter"
+         "displayAmount": "39,99 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 69.99,
+          "amount": 50.98,
           "currency": "EUR",
-          "displayAmount": "69,99 €"
+          "displayAmount": "50,98 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 25.93,
+          "amount": 10.99,
           "currency": "EUR",
-          "displayAmount": "25,93 €"
+          "displayAmount": "10,99 €"
          },
-         "percentage": 37
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BP7Y4T1D",
+    "detailPageURL": "https://www.amazon.de/dp/B0BP7Y4T1D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41bS1NRN7lL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "flint Med",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Kyberg Pharma Vertriebs-GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "flint Med Narbengel – Silikongel zur Narbenpflege mit Narbenroller, 17 ml | Transparentes Silikongel für frische & ältere Narben; macht Narben geschmeidiger & glatter",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.93,
+         "currency": "EUR",
+         "displayAmount": "9,93 €"
+        },
+        "pricePerUnit": {
+         "amount": 584.12,
+         "currency": "EUR",
+         "displayAmount": "584,12 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 14.99,
+          "currency": "EUR",
+          "displayAmount": "14,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.06,
+          "currency": "EUR",
+          "displayAmount": "5,06 €"
+         },
+         "percentage": 34
         }
        },
        "violatesMAP": false
@@ -236,29 +141,29 @@ HTTP 200
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 44.06,
+         "amount": 9.43,
          "currency": "EUR",
-         "displayAmount": "44,06 €"
+         "displayAmount": "9,43 €"
         },
         "pricePerUnit": {
-         "amount": 1.47,
+         "amount": 554.71,
          "currency": "EUR",
-         "displayAmount": "1,47 € / Blätter"
+         "displayAmount": "554,71 € / l"
         },
         "savingBasis": {
          "money": {
-          "amount": 69.99,
+          "amount": 14.99,
           "currency": "EUR",
-          "displayAmount": "69,99 €"
+          "displayAmount": "14,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 25.93,
+          "amount": 5.56,
           "currency": "EUR",
-          "displayAmount": "25,93 €"
+          "displayAmount": "5,56 €"
          },
          "percentage": 37
         }
@@ -270,32 +175,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B01LZUSF8H",
-    "detailPageURL": "https://www.amazon.de/dp/B01LZUSF8H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0156TMRTG",
+    "detailPageURL": "https://www.amazon.de/dp/B0156TMRTG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 334,
-       "url": "https://m.media-amazon.com/images/I/61jqv-I9j0L._SL500_.jpg",
-       "width": 500
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41sAxD7pSaL._SL500_.jpg",
+       "width": 333
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "ZWILLING",
+       "displayValue": "BEIBYE",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "ZWILLING",
+       "displayValue": "BEIBYE",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "ZWILLING Vitality Kochtopf-Set 5-teilig, Induktion, Rostfreier Edelstahl | Glas-Deckel, Ergonomische Griffe, Schüttrand, Innenskala",
+      "displayValue": "BEIBYE Zwillingsrollen 2066 Hartschale Trolley Koffer Reisekoffer Gepäck M-L-XL-Set (Schwarz, M)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -303,29 +208,35 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-28T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 149.0,
+         "amount": 23.14,
          "currency": "EUR",
-         "displayAmount": "149,00 €"
+         "displayAmount": "23,14 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 329.0,
+          "amount": 39.9,
           "currency": "EUR",
-          "displayAmount": "329,00 €"
+          "displayAmount": "39,90 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 180.0,
+          "amount": 16.76,
           "currency": "EUR",
-          "displayAmount": "180,00 €"
+          "displayAmount": "16,76 €"
          },
-         "percentage": 55
+         "percentage": 42
         }
        },
        "violatesMAP": false
@@ -334,13 +245,84 @@ HTTP 200
     }
    },
    {
-    "asin": "B002QAXC1Q",
-    "detailPageURL": "https://www.amazon.de/dp/B002QAXC1Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B002RX2KFG",
+    "detailPageURL": "https://www.amazon.de/dp/B002RX2KFG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31hmHVUwJTL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41C7W-t6F6L._SL500_.jpg",
+       "width": 263
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Levi's",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "LEVI STRAUSS GERMANY GMBH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Levi's Herren 501 Original Fit Jeans Jeans, Stonewash, 40W / 32L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-26T23:00:00Z",
+        "percentClaimed": 41,
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 48.2,
+         "currency": "EUR",
+         "displayAmount": "48,20 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 63.6,
+          "currency": "EUR",
+          "displayAmount": "63,60 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.4,
+          "currency": "EUR",
+          "displayAmount": "15,40 €"
+         },
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B000VZAENC",
+    "detailPageURL": "https://www.amazon.de/dp/B000VZAENC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31HfLwsIztL._SL500_.jpg",
        "width": 500
       }
      }
@@ -348,18 +330,88 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "HUDORA",
+       "displayValue": "Ingersoll-Rand",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "HUDORA",
+       "displayValue": "Ingersoll Rand",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "HUDORA 14764/01 BigWheel 205-Das Original mit RX Pro Technologie-Tret-Roller klappbar-City-Scooter, Magenta/Silber",
+      "displayValue": "Ingersoll Rand Drucklufthammer & 3-teiliges Meißelset, .401 Schaft | 3.500 Schläge/min, 67 mm Hub, Schnellwechselhalter – Spitzmeißel, Blechschneider & Flachmeißel",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-28T22:59:59Z",
+        "startTime": "2026-12-14T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 58.09,
+         "currency": "EUR",
+         "displayAmount": "58,09 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 82.99,
+          "currency": "EUR",
+          "displayAmount": "82,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 24.9,
+          "currency": "EUR",
+          "displayAmount": "24,90 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07Y7FS7WN",
+    "detailPageURL": "https://www.amazon.de/dp/B07Y7FS7WN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41+D8d87twL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Eagsouni",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Eagsouni",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Eagsouni Winterschuhe Herren Damen | Wasserdicht, Rutschfeste, Stiefel Boots, Outdoor",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -370,26 +422,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 80.28,
+         "amount": 42.99,
          "currency": "EUR",
-         "displayAmount": "80,28 €"
+         "displayAmount": "42,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 99.95,
+          "amount": 59.99,
           "currency": "EUR",
-          "displayAmount": "99,95 €"
+          "displayAmount": "59,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 19.67,
+          "amount": 17.0,
           "currency": "EUR",
-          "displayAmount": "19,67 €"
+          "displayAmount": "17,00 €"
          },
-         "percentage": 20
+         "percentage": 28
         }
        },
        "violatesMAP": false
