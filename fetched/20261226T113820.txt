@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0FVB5NWVQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVB5NWVQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31S5qrdd8xL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Mirage Paris",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mirage Paris",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Mirage Paris Vanilla Wood No.2 – Extrait de Parfum Unisex (30% Duftöl), mit Pheromonen, warmer Vanille-Holz-Duft, langanhaltend & sinnlich, 50 ml + gratis 2 ml Duftprobe",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-07T22:59:59Z",
+        "startTime": "2026-12-24T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 64.95,
+         "currency": "EUR",
+         "displayAmount": "64,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 1299.0,
+         "currency": "EUR",
+         "displayAmount": "1.299,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.95,
+          "currency": "EUR",
+          "displayAmount": "79,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
+         },
+         "percentage": 19
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-07T22:59:59Z",
+        "startTime": "2026-12-24T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 58.45,
+         "currency": "EUR",
+         "displayAmount": "58,45 €"
+        },
+        "pricePerUnit": {
+         "amount": 1169.0,
+         "currency": "EUR",
+         "displayAmount": "1.169,00 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.95,
+          "currency": "EUR",
+          "displayAmount": "79,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 21.5,
+          "currency": "EUR",
+          "displayAmount": "21,50 €"
+         },
+         "percentage": 27
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0FTTMCF2Z",
-    "detailPageURL": "https://www.amazon.de/dp/B0FTTMCF2Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FVB5NWVQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVB5NWVQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/319szLh7I8L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31S5qrdd8xL._SL500_.jpg",
        "width": 500
       }
      }
@@ -28,7 +28,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Mirage Paris Sandal Musk No.1 – Extrait de Parfum Unisex (30% Duftöl), mit Pheromonen, elegant, Sandelholz & Moschus, 50 ml + gratis Duftprobe",
+      "displayValue": "Mirage Paris Vanilla Wood No.2 – Extrait de Parfum Unisex (30% Duftöl), mit Pheromonen, warmer Vanille-Holz-Duft, langanhaltend & sinnlich, 50 ml + gratis 2 ml Duftprobe",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -36,17 +36,23 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-07T22:59:59Z",
+        "startTime": "2026-12-24T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 59.95,
+         "amount": 64.95,
          "currency": "EUR",
-         "displayAmount": "59,95 €"
+         "displayAmount": "64,95 €"
         },
         "pricePerUnit": {
-         "amount": 1199.0,
+         "amount": 1299.0,
          "currency": "EUR",
-         "displayAmount": "1.199,00 € / l"
+         "displayAmount": "1.299,00 € / l"
         },
         "savingBasis": {
          "money": {
@@ -59,27 +65,33 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 20.0,
+          "amount": 15.0,
           "currency": "EUR",
-          "displayAmount": "20,00 €"
+          "displayAmount": "15,00 €"
          },
-         "percentage": 25
+         "percentage": 19
         }
        },
        "violatesMAP": false
       },
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-07T22:59:59Z",
+        "startTime": "2026-12-24T23:00:00Z"
+       },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 53.95,
+         "amount": 58.45,
          "currency": "EUR",
-         "displayAmount": "53,95 €"
+         "displayAmount": "58,45 €"
         },
         "pricePerUnit": {
-         "amount": 1079.0,
+         "amount": 1169.0,
          "currency": "EUR",
-         "displayAmount": "1.079,00 € / l"
+         "displayAmount": "1.169,00 € / l"
         },
         "savingBasis": {
          "money": {
@@ -92,11 +104,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 26.0,
+          "amount": 21.5,
           "currency": "EUR",
-          "displayAmount": "26,00 €"
+          "displayAmount": "21,50 €"
          },
-         "percentage": 33
+         "percentage": 27
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
