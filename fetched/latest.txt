@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0GHN3V6BP",
-    "detailPageURL": "https://www.amazon.de/dp/B0GHN3V6BP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DPB7C5NX",
+    "detailPageURL": "https://www.amazon.de/dp/B0DPB7C5NX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/3171CfemmWL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31y1RvcjL1L._SL500_.jpg",
+       "width": 319
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "roborock",
+       "displayValue": "Levi's",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "roborock",
+       "displayValue": "Levi's",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "roborock Qrevo S Pro Set Saugroboter mit Wischfunktion, 18.500 Pa Saugkraft | verbessert von QV 35A, 75 °C Heißwasser-Moppreinigung, Anti-Tangle System, Hindernisvermeidung, All-in-One Dock (Schwarz)",
+      "displayValue": "The Classic Bw Shirt Tangled Up In The B",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -36,35 +36,29 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-13T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 329.99,
+         "amount": 19.16,
          "currency": "EUR",
-         "displayAmount": "329,99 €"
+         "displayAmount": "19,16 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 599.99,
+          "amount": 29.94,
           "currency": "EUR",
-          "displayAmount": "599,99 €"
+          "displayAmount": "29,94 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 270.0,
+          "amount": 10.78,
           "currency": "EUR",
-          "displayAmount": "270,00 €"
+          "displayAmount": "10,78 €"
          },
-         "percentage": 45
+         "percentage": 36
         }
        },
        "violatesMAP": false
