@@ -1,15 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0F9PJG7SH is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0CZN1CBF5",
-    "detailPageURL": "https://www.amazon.de/dp/B0CZN1CBF5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07P2D25CW",
+    "detailPageURL": "https://www.amazon.de/dp/B07P2D25CW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/513xEEiTijL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/315eAXVtnxS._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +23,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "GONGSHI",
+       "displayValue": "SINOPHANT",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "GONGSHI",
+       "displayValue": "SINOPHANT",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Vakuumbeutel für Kleidung, Bettdecken, Kissen & Matratzen | Platzsparende Aufbewahrungsbeutel, Luftdicht & Wiederverwendbar | Ideal für Reise, Lagerung und Haushalt,6 Large",
+      "displayValue": "SINOPHANT Leggings Damen High Waist Leggins für Sport Schwarz SM | Blickdicht Bauchkontrolle Sporthose Damen Yoga Gym",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,225 +45,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-06T22:59:59Z",
-        "startTime": "2026-12-23T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.49,
-         "currency": "EUR",
-         "displayAmount": "9,49 €"
-        },
-        "pricePerUnit": {
-         "amount": 1.58,
-         "currency": "EUR",
-         "displayAmount": "1,58 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 13.99,
-          "currency": "EUR",
-          "displayAmount": "13,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.5,
-          "currency": "EUR",
-          "displayAmount": "4,50 €"
-         },
-         "percentage": 32
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B085S2147W",
-    "detailPageURL": "https://www.amazon.de/dp/B085S2147W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41LqVJZW0XL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Cudy",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Shenzhen Cudy Technology Co., Ltd.",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Cudy 4G LTE N300 WLAN Router, SIM-Slot, 4 LAN-Ports, LT400 | MiFi für Wohnmobil, Mobiles WLAN, 4× 100M Ports, Nano-SIM-Slot, Mehrere VPN-Server/Clients, App-Steuerung",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "percentClaimed": 4,
+        "endTime": "2027-01-04T22:59:59Z",
         "startTime": "2026-12-21T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 37.9,
+         "amount": 6.57,
          "currency": "EUR",
-         "displayAmount": "37,90 €"
+         "displayAmount": "6,57 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 54.9,
+          "amount": 10.99,
           "currency": "EUR",
-          "displayAmount": "54,90 €"
+          "displayAmount": "10,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 17.0,
+          "amount": 4.42,
           "currency": "EUR",
-          "displayAmount": "17,00 €"
+          "displayAmount": "4,42 €"
          },
-         "percentage": 31
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0819XVK92",
-    "detailPageURL": "https://www.amazon.de/dp/B0819XVK92?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41aSu0x5ODL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "ACE2ACE",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "ACE2ACE",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "ACE2ACE Tierhaarentferner Fusselrolle, Katzenhaarentferner | Fusselbürste Tierhaar Wiederverwendbar, Entfernen Hundehaare Katzenhaare, für Sofa, Bett, Teppich, Kratzbaum, Weiß",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 15.29,
-         "currency": "EUR",
-         "displayAmount": "15,29 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 23.99,
-          "currency": "EUR",
-          "displayAmount": "23,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.7,
-          "currency": "EUR",
-          "displayAmount": "8,70 €"
-         },
-         "percentage": 36
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0B5LGZCDB",
-    "detailPageURL": "https://www.amazon.de/dp/B0B5LGZCDB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Xg1ZlmZ2L._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "YEAUPE",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "YEAUPE",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "YEAUPE Duschkopf mit Filter, 6 Strahlarten, Handbrause mit 1,6 m Schlauch | Handbrause mit 3-Schicht-Filter, 6 Strahlarten, Silikondüsen und 1,6-m-Schlauch für verschiedene Duschgewohnheiten",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 18.02,
-         "currency": "EUR",
-         "displayAmount": "18,02 €"
+         "percentage": 40
         }
        },
        "violatesMAP": false
