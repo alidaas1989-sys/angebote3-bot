@@ -1,15 +1,25 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B07KG2RTW1 is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0DK51QZ2Q is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B09BW4241F",
-    "detailPageURL": "https://www.amazon.de/dp/B09BW4241F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DRLC94KD",
+    "detailPageURL": "https://www.amazon.de/dp/B0DRLC94KD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51C3hYYK7iL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41B6NqHtT9L._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +27,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Hot Wheels",
+       "displayValue": "Cecotec",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Mattel",
+       "displayValue": "Cecotec",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Hot Wheels Unlimited Benzinkanister Stunt-Box Spielset & Auto | Tragbare Autorennbahn im Benzinkanister-Look mit 14 Teilen & Fahrzeug im Maßstab 1:64, HDX78",
+      "displayValue": "Cecotec Kabelloser Bartschneider PrecisionCare Barber. Akku-Bartrasierer mit Edelstahlklingen, Kamm von 1 bis 10 mm und ein weiterer von 11 bis 20 mm, 1 Stunde Akkulaufzeit.",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -37,241 +47,6 @@ HTTP 200
      "listings": [
       {
        "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 24.99,
-         "currency": "EUR",
-         "displayAmount": "24,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.99,
-          "currency": "EUR",
-          "displayAmount": "34,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
-         },
-         "percentage": 29
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H6B938PQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6B938PQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31UFkTsU2mL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "HP",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "HP",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "HP Envy 6120, Multifunktionsdrucker, 3 Monate gratis drucken Instant Ink inklusive, Drucken, Kopieren, Scannen, Mobiler Faxversand, Wi-Fi, Beidseitiger Druck",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 73.91,
-         "currency": "EUR",
-         "displayAmount": "73,91 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 109.9,
-          "currency": "EUR",
-          "displayAmount": "109,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 35.99,
-          "currency": "EUR",
-          "displayAmount": "35,99 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B084G8WZFS",
-    "detailPageURL": "https://www.amazon.de/dp/B084G8WZFS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31P5QzDU01L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Calvin Klein",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "contributors": [
-       {
-        "locale": "de_DE",
-        "name": "Calvin Klein Everyone Eau De Toilette 50 ml Vapo",
-        "role": "Designer",
-        "roleType": "designer"
-       }
-      ],
-      "manufacturer": {
-       "displayValue": "Coty Beauty Germany GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Calvin Klein CK EVERYONE Eau de Toilette",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.95,
-         "currency": "EUR",
-         "displayAmount": "19,95 €"
-        },
-        "pricePerUnit": {
-         "amount": 399.0,
-         "currency": "EUR",
-         "displayAmount": "399,00 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 46.0,
-          "currency": "EUR",
-          "displayAmount": "46,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 26.05,
-          "currency": "EUR",
-          "displayAmount": "26,05 €"
-         },
-         "percentage": 57
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FMRW68TM",
-    "detailPageURL": "https://www.amazon.de/dp/B0FMRW68TM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41TFIAjqv+L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "FlyFrost",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "FlyFrost",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Digitalkamera für Kinder, 44MP 1080P, 16X Zoom, 32GB Kompaktkamera, Schwarz | Kompakte Kamera mit Akku, 20 Filtern, Aufhelllicht, Selbstauslöser und Webcam-Modus für Kinder, Jugendliche und Einsteiger",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-05T22:59:59Z",
-        "startTime": "2026-12-22T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 39.99,
-         "currency": "EUR",
-         "displayAmount": "39,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 69.99,
-          "currency": "EUR",
-          "displayAmount": "69,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 30.0,
-          "currency": "EUR",
-          "displayAmount": "30,00 €"
-         },
-         "percentage": 43
-        }
-       },
        "violatesMAP": false
       }
      ]
