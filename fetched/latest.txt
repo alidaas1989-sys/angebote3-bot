@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0H9HGXCQP",
-    "detailPageURL": "https://www.amazon.de/dp/B0H9HGXCQP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GZMCVVZM",
+    "detailPageURL": "https://www.amazon.de/dp/B0GZMCVVZM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31-APVJ87zL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51tYBRgFkLL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "BreezyPeak",
+       "displayValue": "PureCozy",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "BreezyPeak",
+       "displayValue": "PureCozy",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Winterjacke Damen Warm mit Kapuze, Mittlere Puffer Jacke Damen Winter | Wasserabweisend & winddicht, Kapuze Abnehmbar, Große Taschen mit Samtfutter, Pflegeleicht, 3 Farben, Größen XS-XL",
+      "displayValue": "PureCozy Vintage Teppich Wohnzimmer 200x300cm Grün Wohnzimmerteppich Waschbarer rutschfest Weich Kurzflor Teppiche Kinderzimmer Schlafzimmer Esszimmer Carpet BüRo Bettvorlege Rug",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -37,65 +37,39 @@ HTTP 200
      "listings": [
       {
        "dealDetails": {
-        "accessType": "PRIME_EARLY_ACCESS",
-        "badge": "Endet in ",
-        "earlyAccessDurationInMilliseconds": 1800000,
-        "endTime": "2026-12-27T18:00:00Z",
-        "percentClaimed": 2,
-        "startTime": "2026-12-27T06:30:00Z"
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-05T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 39.99,
+         "amount": 65.99,
          "currency": "EUR",
-         "displayAmount": "39,99 €"
+         "displayAmount": "65,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.08,
+         "currency": "EUR",
+         "displayAmount": "1,08 € / Quadratmeter"
         },
         "savingBasis": {
          "money": {
-          "amount": 59.99,
+          "amount": 109.99,
           "currency": "EUR",
-          "displayAmount": "59,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP"
-        },
-        "savings": {
-         "money": {
-          "amount": 20.0,
-          "currency": "EUR",
-          "displayAmount": "20,00 €"
-         },
-         "percentage": 33
-        }
-       },
-       "type": "LIGHTNING_DEAL",
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 49.99,
-         "currency": "EUR",
-         "displayAmount": "49,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 59.99,
-          "currency": "EUR",
-          "displayAmount": "59,99 €"
+          "displayAmount": "109,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.0,
+          "amount": 44.0,
           "currency": "EUR",
-          "displayAmount": "10,00 €"
+          "displayAmount": "44,00 €"
          },
-         "percentage": 17
+         "percentage": 40
         }
        },
        "violatesMAP": false
@@ -104,13 +78,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GJTBKGDV",
-    "detailPageURL": "https://www.amazon.de/dp/B0GJTBKGDV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BTYBT8Y9",
+    "detailPageURL": "https://www.amazon.de/dp/B0BTYBT8Y9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41e+FAeWR5L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51CcCH+ZhAL._SL500_.jpg",
        "width": 500
       }
      }
@@ -118,18 +92,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Epson",
+       "displayValue": "Topfinel",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Epson",
+       "displayValue": "Topfinel",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Epson EcoTank ET-2955 Tintentankdrucker | für vielbeschäftigte Haushalte | WLAN | A4 | Drucken, Kopieren, Scannen | 3.7 cm LCD-Display | Duplexdruck | inkl. Tinte für bis zu 3 Jahre",
+      "displayValue": "Topfinel Kissenbezug 40x40 creme Kordsamt 2er Set gestreiftes Muster Kissenbezüge Kissenhülle Dekokissen Sofakissen Couchkissen Dekokissen Zierkissenbezug Deko Kissenhüllen Wohnzimmer",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -141,31 +115,36 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T19:00:00Z"
+        "startTime": "2026-12-21T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 199.6,
+         "amount": 7.58,
          "currency": "EUR",
-         "displayAmount": "199,60 €"
+         "displayAmount": "7,58 €"
+        },
+        "pricePerUnit": {
+         "amount": 3.79,
+         "currency": "EUR",
+         "displayAmount": "3,79 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 359.99,
+          "amount": 12.99,
           "currency": "EUR",
-          "displayAmount": "359,99 €"
+          "displayAmount": "12,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 160.39,
+          "amount": 5.41,
           "currency": "EUR",
-          "displayAmount": "160,39 €"
+          "displayAmount": "5,41 €"
          },
-         "percentage": 45
+         "percentage": 42
         }
        },
        "violatesMAP": false
@@ -174,102 +153,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B09N2V3KR6",
-    "detailPageURL": "https://www.amazon.de/dp/B09N2V3KR6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HCVQFY1H",
+    "detailPageURL": "https://www.amazon.de/dp/B0HCVQFY1H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/61O-GkwAd-L._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41OJ12tRtwL._SL500_.jpg",
+       "width": 467
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "TK Gruppe Timo Klingler",
+       "displayValue": "SLUNSE FITNESS",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "TK Gruppe Timo Klingler",
+       "displayValue": "SLUNSE FITNESS",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "TK Gruppe Timo Klingler 1x XXL Set 180 Teile Kuddelmudel - für Partys & Silvester für Jugendlichen & Kinder 2027",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-30T22:59:59Z",
-        "startTime": "2026-12-16T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 21.22,
-         "currency": "EUR",
-         "displayAmount": "21,22 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 24.99,
-          "currency": "EUR",
-          "displayAmount": "24,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.77,
-          "currency": "EUR",
-          "displayAmount": "3,77 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FN3PT817",
-    "detailPageURL": "https://www.amazon.de/dp/B0FN3PT817?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41A029YSukL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "YONSLY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "YONSLY",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "YONSLY Trolley Reisekoffer Set, Rollkoffer Handgepäck, Kofferset, Gepäckset Travel Suitcase Hartschalenreisekoffer mit 4 Rollen 360°, Zahlenschloss, Weicher Gummigriff (4er Set, S,M,L&XL, Dunkelgrün)",
+      "displayValue": "SLUNSE FITNESS Heimtrainer Fahrrad mit App, Einstellbarer Magnetischer Widerstand Hometrainer Fahrrad, Leise & Bequem Ergometer Heimtrainer mit Hantelablage, LCD-Display, Tablet-Halterung, Bis 180KG",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -286,26 +195,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 84.14,
+         "amount": 149.99,
          "currency": "EUR",
-         "displayAmount": "84,14 €"
+         "displayAmount": "149,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 98.99,
+          "amount": 249.99,
           "currency": "EUR",
-          "displayAmount": "98,99 €"
+          "displayAmount": "249,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 14.85,
+          "amount": 100.0,
           "currency": "EUR",
-          "displayAmount": "14,85 €"
+          "displayAmount": "100,00 €"
          },
-         "percentage": 15
+         "percentage": 40
         }
        },
        "violatesMAP": false
@@ -314,88 +223,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FH7DJJTJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0FH7DJJTJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DHD9TD1Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0DHD9TD1Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41cwqEMHvUL._SL500_.jpg",
-       "width": 398
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "TK Gruppe Timo Klingler",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "TK Gruppe Timo Klingler",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "60x XXL Wunderkerzen 30 cm - Sternspritzer & Geburtstagskerzen Fontäne für Partys & Geburtstag & Hochzeit Silvester für Jugendliche & Kinder (60)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-30T22:59:59Z",
-        "startTime": "2026-12-16T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 17.99,
-         "currency": "EUR",
-         "displayAmount": "17,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.3,
-         "currency": "EUR",
-         "displayAmount": "0,30 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.99,
-          "currency": "EUR",
-          "displayAmount": "34,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 17.0,
-          "currency": "EUR",
-          "displayAmount": "17,00 €"
-         },
-         "percentage": 49
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09V7V45XP",
-    "detailPageURL": "https://www.amazon.de/dp/B09V7V45XP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41xZ3jS8nxL._SL500_.jpg",
+       "height": 372,
+       "url": "https://m.media-amazon.com/images/I/417n1cFd-XL._SL500_.jpg",
        "width": 500
       }
      }
@@ -403,18 +237,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Polar",
+       "displayValue": "EasyFishoil",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Polar",
+       "displayValue": "easyfishoil",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Polar Pacer GPS Hardloophorloge met Polshartslag | Ultraleichtes Design, Schneller Prozessor, Trainingsprogramme, Musiksteuerung",
+      "displayValue": "EasyFishoil Omega 3 Jelly Für Kinder mit D3 für 30 Tage Soft Jelly | Leicht zu kauen & zuckerfrei, Mit Vitaminen, Cholin & Folsäure, Aus Norwegen, Alu-Alu-Blister, Halal-zertifiziert",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -425,43 +259,177 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-17T10:00:00Z"
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 117.0,
+         "amount": 9.99,
          "currency": "EUR",
-         "displayAmount": "117,00 €"
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 208.13,
+         "currency": "EUR",
+         "displayAmount": "208,13 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 239.9,
+          "amount": 17.95,
           "currency": "EUR",
-          "displayAmount": "239,90 €"
+          "displayAmount": "17,95 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.96,
+          "currency": "EUR",
+          "displayAmount": "7,96 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0156TMRTG",
+    "detailPageURL": "https://www.amazon.de/dp/B0156TMRTG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41sAxD7pSaL._SL500_.jpg",
+       "width": 333
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BEIBYE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BEIBYE",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BEIBYE Zwillingsrollen 2066 Hartschale Trolley Koffer Reisekoffer Gepäck M-L-XL-Set (Schwarz, M)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-28T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 23.14,
+         "currency": "EUR",
+         "displayAmount": "23,14 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.9,
+          "currency": "EUR",
+          "displayAmount": "39,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.76,
+          "currency": "EUR",
+          "displayAmount": "16,76 €"
+         },
+         "percentage": 42
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CP429HCH",
+    "detailPageURL": "https://www.amazon.de/dp/B0CP429HCH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41PXUI9WESL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Play-Doh",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Hasbro",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Play-Doh Werkbank Spielset, 5 x 56 g Dosen Modelliermasse in bunten Farben, mit Kreissäge-Spielzeug, Werkzeug und Stempel, kreatives für Kinder ab 3 Jahren",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-08T22:59:59Z",
+        "startTime": "2026-12-25T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.99,
+         "currency": "EUR",
+         "displayAmount": "10,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.99,
+          "currency": "EUR",
+          "displayAmount": "21,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 122.9,
+          "amount": 11.0,
           "currency": "EUR",
-          "displayAmount": "122,90 €"
+          "displayAmount": "11,00 €"
          },
-         "percentage": 51
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 104.7,
-         "currency": "EUR",
-         "displayAmount": "104,70 €"
+         "percentage": 50
         }
        },
        "violatesMAP": false
