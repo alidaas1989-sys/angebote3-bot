@@ -1,0 +1,1 @@
+VARIANTS B0GXB2PRCW now=11.39 before=22.99 n=18
