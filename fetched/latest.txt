@@ -1,34 +1,40 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0H4T9PCNV is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B082PK9BVQ",
-    "detailPageURL": "https://www.amazon.de/dp/B082PK9BVQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0C7VLBKL8",
+    "detailPageURL": "https://www.amazon.de/dp/B0C7VLBKL8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31YEHiChekL._SL500_.jpg",
-       "width": 346
+       "url": "https://m.media-amazon.com/images/I/51b26MpDbIL._SL500_.jpg",
+       "width": 365
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "hummel",
+       "displayValue": "Tankaneo",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "hummel",
+       "displayValue": "Tankaneo",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "hummel Damen hmlAuthentic Poly Hoodie, Grau, S",
+      "displayValue": "Tankaneo Damen Pullover Colorblock Langarm Rundhals Strickpullover Minze S | Langarmshirts,Häkelpullover,Gestreift,Slim Fit,Strickwaren,Tops,Casual,Sweatshirt,Obertiele,longpullover",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -36,123 +42,35 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.99,
-         "currency": "EUR",
-         "displayAmount": "14,99 €"
-        }
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
        },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09MKTGW8S",
-    "detailPageURL": "https://www.amazon.de/dp/B09MKTGW8S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31oa0VuW7uL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "hummel",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "hummel",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Hummel Kids Camden High Sneaker, White, Size 30",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 17.95,
+         "amount": 17.08,
          "currency": "EUR",
-         "displayAmount": "17,95 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BQJMS4XQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0BQJMS4XQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41XX8g-PHRL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "[en.casa]",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "[en.casa]",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "[en.casa] Schuhkipper Sokndal mit 3 Klappen 104x50x15 cm Weiß | Schuhschrank, Metall, Schuhkommode für 6 Paar Schuhe, Flur, Kippfächer",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 72.99,
-         "currency": "EUR",
-         "displayAmount": "72,99 €"
+         "displayAmount": "17,08 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 98.99,
+          "amount": 25.99,
           "currency": "EUR",
-          "displayAmount": "98,99 €"
+          "displayAmount": "25,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 26.0,
+          "amount": 8.91,
           "currency": "EUR",
-          "displayAmount": "26,00 €"
+          "displayAmount": "8,91 €"
          },
-         "percentage": 26
+         "percentage": 34
         }
        },
        "violatesMAP": false
@@ -161,32 +79,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CWP6KQ4D",
-    "detailPageURL": "https://www.amazon.de/dp/B0CWP6KQ4D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FDK81YP4",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDK81YP4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31P2PGqx-IL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/414uXIUeK0L._SL500_.jpg",
+       "width": 385
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PHILIPS",
+       "displayValue": "Kistore",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Philips",
+       "displayValue": "Kistore EU",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Philips Airfryer 2000 Serie Heißluftfritteuse, Schwarz, 4,2L | RapidAir Technologie, Touchscreen, 13 Kochfunktionen, HomeID App (NA229/00)",
+      "displayValue": "Kistore Damen Pullover Lange Ärmel Langarmshirt Damen V-Ausschnitt Pullover | Einfarbig Pullover Herbst,Rosa Pulli,Longpullover",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -194,29 +112,35 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-08T22:59:59Z",
+        "startTime": "2026-12-25T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 69.99,
+         "amount": 16.98,
          "currency": "EUR",
-         "displayAmount": "69,99 €"
+         "displayAmount": "16,98 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 89.0,
+          "amount": 24.99,
           "currency": "EUR",
-          "displayAmount": "89,00 €"
+          "displayAmount": "24,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 19.01,
+          "amount": 8.01,
           "currency": "EUR",
-          "displayAmount": "19,01 €"
+          "displayAmount": "8,01 €"
          },
-         "percentage": 21
+         "percentage": 32
         }
        },
        "violatesMAP": false
@@ -225,32 +149,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0F45835F8",
-    "detailPageURL": "https://www.amazon.de/dp/B0F45835F8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H3Q3KLMX",
+    "detailPageURL": "https://www.amazon.de/dp/B0H3Q3KLMX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41PtKqeY-+L._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41sCL-SQz9L._SL500_.jpg",
+       "width": 386
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Xiaomi",
+       "displayValue": "COOFANDY",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Xiaomi",
+       "displayValue": "COOFANDY",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Xiaomi TV F Pro 50 (127 cm), 4K UHD QLED, Smart TV, Fire OS8, MEMC | Triple Tuner DVB-C/S/S2/T/T2, HDR10.60Hz with 120Hz Game Boost Mode, Voice Control with Alexa, 2GB + 32GB",
+      "displayValue": "COOFANDY Pullover Für Herren Business Elegant Strickpullover Khaki 2XL | Herren Pullover Rundhals,Herren Leichter Sweater,Winterpulli,Warm",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -258,27 +182,33 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-28T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 333.0,
+         "amount": 14.24,
          "currency": "EUR",
-         "displayAmount": "333,00 €"
+         "displayAmount": "14,24 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 399.0,
+          "amount": 17.09,
           "currency": "EUR",
-          "displayAmount": "399,00 €"
+          "displayAmount": "17,09 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 66.0,
+          "amount": 2.85,
           "currency": "EUR",
-          "displayAmount": "66,00 €"
+          "displayAmount": "2,85 €"
          },
          "percentage": 17
         }
@@ -289,32 +219,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0D2KPCTWT",
-    "detailPageURL": "https://www.amazon.de/dp/B0D2KPCTWT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H2VHSHB9",
+    "detailPageURL": "https://www.amazon.de/dp/B0H2VHSHB9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31903fhOzfL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41YjBRHDp6L._SL500_.jpg",
+       "width": 385
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PUMA",
+       "displayValue": "Kistore",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "PUMA",
+       "displayValue": "Kistore EU",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Puma Carina 3.0 Damen-Sneaker, Puma Schwarz, Puma Gold, 8 UK",
+      "displayValue": "Kistore V Ausschnitt Damen Pullover Lange Strickpullover Elegant Herbst XXL | Soft Elegant,Leichter Pulli Langarm,für Herbst Winter,Größe Pullover",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -322,27 +252,238 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-09T22:59:59Z",
+        "startTime": "2026-12-26T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 36.95,
+         "amount": 19.53,
          "currency": "EUR",
-         "displayAmount": "36,95 €"
+         "displayAmount": "19,53 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 59.95,
+          "amount": 22.98,
           "currency": "EUR",
-          "displayAmount": "59,95 €"
+          "displayAmount": "22,98 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 23.0,
+          "amount": 3.45,
           "currency": "EUR",
-          "displayAmount": "23,00 €"
+          "displayAmount": "3,45 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FFH7HMYK",
+    "detailPageURL": "https://www.amazon.de/dp/B0FFH7HMYK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41erftCNc8L._SL500_.jpg",
+       "width": 384
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Zeagoo",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ZEAGOO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Pullover Damen Winter Strickpullover V-Ausschnitt Feinstrickpullover S | Elegant Pullover,Winter Strickpulli,Fashion Striken Pulli",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.0,
+          "currency": "EUR",
+          "displayAmount": "5,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CZ94NLQ7",
+    "detailPageURL": "https://www.amazon.de/dp/B0CZ94NLQ7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41R6EbY3pTL._SL500_.jpg",
+       "width": 270
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Runcati",
+       "label": "Brand",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Runcati Herren Hemd Leinenhemd Langarm Sommer Strand Hemd Casual Regular Fit Freizeithemd Shirts Blau L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.0,
+          "currency": "EUR",
+          "displayAmount": "5,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0D6G2K9P7",
+    "detailPageURL": "https://www.amazon.de/dp/B0D6G2K9P7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51X1so46vrL._SL500_.jpg",
+       "width": 386
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "COOFANDY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "COOFANDY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "COOFANDY Kariertes Hemd Langarm Flanellhemd Karohemd Navy blau & Weiß XXL | Hemd Herren Langarm, Klassisch & Basic, Vielseitig Regular Fit, Weiche Baumwolle für Winter, Umlegekragen Casual",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-28T22:59:59Z",
+        "startTime": "2026-12-14T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.89,
+         "currency": "EUR",
+         "displayAmount": "17,89 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 28.99,
+          "currency": "EUR",
+          "displayAmount": "28,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.1,
+          "currency": "EUR",
+          "displayAmount": "11,10 €"
          },
          "percentage": 38
         }
@@ -353,32 +494,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0BLCWRN2Q",
-    "detailPageURL": "https://www.amazon.de/dp/B0BLCWRN2Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FVVFMRBC",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVVFMRBC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31LPsKQZ4nL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41vUeLvCEAL._SL500_.jpg",
+       "width": 386
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PUMA",
+       "displayValue": "COOFANDY",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "PUMA",
+       "displayValue": "COOFANDY",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "PUMA Rebound V6 Low Unisex Sneaker , Puma White Puma Black Puma Black, 40.5 EU",
+      "displayValue": "COOFANDY Herren Hemd Langarm Freizeithemd Regular Fit Casual Sommerhemd Kariertes Herrenhemden Khaki L",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -386,29 +527,35 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 30.95,
+         "amount": 14.99,
          "currency": "EUR",
-         "displayAmount": "30,95 €"
+         "displayAmount": "14,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 64.95,
+          "amount": 26.99,
           "currency": "EUR",
-          "displayAmount": "64,95 €"
+          "displayAmount": "26,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 34.0,
+          "amount": 12.0,
           "currency": "EUR",
-          "displayAmount": "34,00 €"
+          "displayAmount": "12,00 €"
          },
-         "percentage": 52
+         "percentage": 44
         }
        },
        "violatesMAP": false
@@ -417,13 +564,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B089Z7K5SJ",
-    "detailPageURL": "https://www.amazon.de/dp/B089Z7K5SJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BLSPCVK5",
+    "detailPageURL": "https://www.amazon.de/dp/B0BLSPCVK5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 417,
-       "url": "https://m.media-amazon.com/images/I/31EfwCNKU7L._SL500_.jpg",
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41NRGruJs0L._SL500_.jpg",
        "width": 500
       }
      }
@@ -431,18 +578,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PUMA",
+       "displayValue": "BANDINI",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "PUMA",
+       "displayValue": "Bandini",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "PUMA Unisex Teamrise Poly Training Pants Jogginghose, Peacoat-puma White, XXL EU",
+      "displayValue": "Bandini® Vitamin B Komplex Hochdosiert, 365 Tabletten für 12 Monate | B-Komplex mit alle 8 B-Vitamine B1, B2, B3, B5, B6, B7, B9, B12, Nervensystem, Stoffwechsel, Psychische Funktion, GVO-frei",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -453,182 +600,81 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-21T20:00:00Z"
+        "endTime": "2027-01-08T22:59:59Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-25T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 15.64,
+         "amount": 12.65,
          "currency": "EUR",
-         "displayAmount": "15,64 €"
+         "displayAmount": "12,65 €"
+        },
+        "pricePerUnit": {
+         "amount": 86.64,
+         "currency": "EUR",
+         "displayAmount": "86,64 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.95,
+          "amount": 19.9,
           "currency": "EUR",
-          "displayAmount": "29,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 14.31,
-          "currency": "EUR",
-          "displayAmount": "14,31 €"
-         },
-         "percentage": 48
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07JGHHVS8",
-    "detailPageURL": "https://www.amazon.de/dp/B07JGHHVS8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21jcwMB-DyL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PUMA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "contributors": [
-       {
-        "locale": "de_DE",
-        "name": "Puma",
-        "role": "Designer",
-        "roleType": "designer"
-       }
-      ],
-      "manufacturer": {
-       "displayValue": "Puma",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "PUMA Damen Carina L Sneakers, Puma White-Puma White-Puma Silver, 39 EU | Perforiertes Leder und griffige Gummisohle, lässiger Look der kalifornischen 80er für jeden Tag",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-21T20:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 28.78,
-         "currency": "EUR",
-         "displayAmount": "28,78 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 64.95,
-          "currency": "EUR",
-          "displayAmount": "64,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 36.17,
-          "currency": "EUR",
-          "displayAmount": "36,17 €"
-         },
-         "percentage": 56
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B082SBWXT5",
-    "detailPageURL": "https://www.amazon.de/dp/B082SBWXT5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21gOAVxuxFL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PUMA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "PUMA",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "PUMA Unisex Shuffle Sneaker, White-Black-Team Gold, 41 EU | SoftFoam+ Innensohle, perforierte Zehenpartie und Fersenklappe aus Wildleder für klassischen Komfort",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-21T20:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 27.99,
-         "currency": "EUR",
-         "displayAmount": "27,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.99,
-          "currency": "EUR",
-          "displayAmount": "34,99 €"
+          "displayAmount": "19,90 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 7.0,
+          "amount": 7.25,
           "currency": "EUR",
-          "displayAmount": "7,00 €"
+          "displayAmount": "7,25 €"
          },
-         "percentage": 20
+         "percentage": 36
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-08T22:59:59Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-25T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 12.02,
+         "currency": "EUR",
+         "displayAmount": "12,02 €"
+        },
+        "pricePerUnit": {
+         "amount": 82.33,
+         "currency": "EUR",
+         "displayAmount": "82,33 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.9,
+          "currency": "EUR",
+          "displayAmount": "19,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.88,
+          "currency": "EUR",
+          "displayAmount": "7,88 €"
+         },
+         "percentage": 40
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
