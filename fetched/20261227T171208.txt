@@ -1,0 +1,110 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0GZ3DJ7K7",
+    "detailPageURL": "https://www.amazon.de/dp/B0GZ3DJ7K7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41tDNaqQudL._SL500_.jpg",
+       "width": 338
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bloom Naturals Beauty Supplements",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Supplement Hub GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vitamin C hochdosiert gepuffert mit 1000 mg* - 365 Kapseln - vegan | * Pro 2 Kapseln, aus 500g Calcium-L-Ascorbat pro Kapsel, abgefüllt in Deutschland & Laborgeprüft",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.95,
+         "currency": "EUR",
+         "displayAmount": "9,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 38.87,
+         "currency": "EUR",
+         "displayAmount": "38,87 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 11.95,
+          "currency": "EUR",
+          "displayAmount": "11,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 2.0,
+          "currency": "EUR",
+          "displayAmount": "2,00 €"
+         },
+         "percentage": 17
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 8.95,
+         "currency": "EUR",
+         "displayAmount": "8,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 34.96,
+         "currency": "EUR",
+         "displayAmount": "34,96 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 11.95,
+          "currency": "EUR",
+          "displayAmount": "11,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.0,
+          "currency": "EUR",
+          "displayAmount": "3,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
