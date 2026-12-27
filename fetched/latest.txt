@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0CY3TMG9K",
-    "detailPageURL": "https://www.amazon.de/dp/B0CY3TMG9K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H9HGXCQP",
+    "detailPageURL": "https://www.amazon.de/dp/B0H9HGXCQP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51KB+9MAKvL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31-APVJ87zL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,119 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Warrior",
+       "displayValue": "BreezyPeak",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "KBF Enterprises",
+       "displayValue": "BreezyPeak",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Warrior Raw Proteinriegel 12 x 75 g – Red Velvet Brownie",
+      "displayValue": "Winterjacke Damen Warm mit Kapuze, Mittlere Puffer Jacke Damen Winter | Wasserabweisend & winddicht, Kapuze Abnehmbar, Große Taschen mit Samtfutter, Pflegeleicht, 3 Farben, Größen XS-XL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "PRIME_EARLY_ACCESS",
+        "badge": "Endet in ",
+        "earlyAccessDurationInMilliseconds": 1800000,
+        "endTime": "2026-12-27T18:00:00Z",
+        "percentClaimed": 2,
+        "startTime": "2026-12-27T06:30:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 39.99,
+         "currency": "EUR",
+         "displayAmount": "39,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 59.99,
+          "currency": "EUR",
+          "displayAmount": "59,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "type": "LIGHTNING_DEAL",
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 49.99,
+         "currency": "EUR",
+         "displayAmount": "49,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 59.99,
+          "currency": "EUR",
+          "displayAmount": "59,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 17
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GJTBKGDV",
+    "detailPageURL": "https://www.amazon.de/dp/B0GJTBKGDV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41e+FAeWR5L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Epson",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Epson",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Epson EcoTank ET-2955 Tintentankdrucker | für vielbeschäftigte Haushalte | WLAN | A4 | Drucken, Kopieren, Scannen | 3.7 cm LCD-Display | Duplexdruck | inkl. Tinte für bis zu 3 Jahre",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -40,78 +141,329 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-22T23:00:00Z"
+        "startTime": "2026-12-21T19:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.39,
+         "amount": 199.6,
          "currency": "EUR",
-         "displayAmount": "14,39 €"
-        },
-        "pricePerUnit": {
-         "amount": 14.39,
-         "currency": "EUR",
-         "displayAmount": "14,39 € / Stück"
+         "displayAmount": "199,60 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 17.99,
+          "amount": 359.99,
           "currency": "EUR",
-          "displayAmount": "17,99 €"
+          "displayAmount": "359,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.6,
+          "amount": 160.39,
           "currency": "EUR",
-          "displayAmount": "3,60 €"
+          "displayAmount": "160,39 €"
          },
-         "percentage": 20
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09N2V3KR6",
+    "detailPageURL": "https://www.amazon.de/dp/B09N2V3KR6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/61O-GkwAd-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "TK Gruppe Timo Klingler",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "TK Gruppe Timo Klingler",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "TK Gruppe Timo Klingler 1x XXL Set 180 Teile Kuddelmudel - für Partys & Silvester für Jugendlichen & Kinder 2027",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-30T22:59:59Z",
+        "startTime": "2026-12-16T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 21.22,
+         "currency": "EUR",
+         "displayAmount": "21,22 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 24.99,
+          "currency": "EUR",
+          "displayAmount": "24,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.77,
+          "currency": "EUR",
+          "displayAmount": "3,77 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FN3PT817",
+    "detailPageURL": "https://www.amazon.de/dp/B0FN3PT817?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41A029YSukL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "YONSLY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "YONSLY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "YONSLY Trolley Reisekoffer Set, Rollkoffer Handgepäck, Kofferset, Gepäckset Travel Suitcase Hartschalenreisekoffer mit 4 Rollen 360°, Zahlenschloss, Weicher Gummigriff (4er Set, S,M,L&XL, Dunkelgrün)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-27T22:59:59Z",
+        "startTime": "2026-12-13T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 84.14,
+         "currency": "EUR",
+         "displayAmount": "84,14 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 98.99,
+          "currency": "EUR",
+          "displayAmount": "98,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.85,
+          "currency": "EUR",
+          "displayAmount": "14,85 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FH7DJJTJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0FH7DJJTJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41cwqEMHvUL._SL500_.jpg",
+       "width": 398
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "TK Gruppe Timo Klingler",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "TK Gruppe Timo Klingler",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "60x XXL Wunderkerzen 30 cm - Sternspritzer & Geburtstagskerzen Fontäne für Partys & Geburtstag & Hochzeit Silvester für Jugendliche & Kinder (60)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-30T22:59:59Z",
+        "startTime": "2026-12-16T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.99,
+         "currency": "EUR",
+         "displayAmount": "17,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.3,
+         "currency": "EUR",
+         "displayAmount": "0,30 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 34.99,
+          "currency": "EUR",
+          "displayAmount": "34,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.0,
+          "currency": "EUR",
+          "displayAmount": "17,00 €"
+         },
+         "percentage": 49
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09V7V45XP",
+    "detailPageURL": "https://www.amazon.de/dp/B09V7V45XP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41xZ3jS8nxL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Polar",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Polar",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Polar Pacer GPS Hardloophorloge met Polshartslag | Ultraleichtes Design, Schneller Prozessor, Trainingsprogramme, Musiksteuerung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-17T10:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 117.0,
+         "currency": "EUR",
+         "displayAmount": "117,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 239.9,
+          "currency": "EUR",
+          "displayAmount": "239,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 122.9,
+          "currency": "EUR",
+          "displayAmount": "122,90 €"
+         },
+         "percentage": 51
         }
        },
        "violatesMAP": false
       },
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-22T23:00:00Z"
-       },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 12.95,
+         "amount": 104.7,
          "currency": "EUR",
-         "displayAmount": "12,95 €"
-        },
-        "pricePerUnit": {
-         "amount": 12.95,
-         "currency": "EUR",
-         "displayAmount": "12,95 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 17.99,
-          "currency": "EUR",
-          "displayAmount": "17,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.04,
-          "currency": "EUR",
-          "displayAmount": "5,04 €"
-         },
-         "percentage": 28
+         "displayAmount": "104,70 €"
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
