@@ -1,0 +1,77 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0DWK8GJZX",
+    "detailPageURL": "https://www.amazon.de/dp/B0DWK8GJZX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/318U9CYf4DL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "roborock",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "roborock",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "roborock Q7 L5+ Saugroboter mit Wischfunktion, 8.000 Pa Saugkraft | Dual Anti-Tangle System, LiDAR-Navigation, Elektronischer Wassertank, Ideal für Teppiche und Tierhaare, APP Steuerung, Weiß",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 169.99,
+         "currency": "EUR",
+         "displayAmount": "169,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 249.99,
+          "currency": "EUR",
+          "displayAmount": "249,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 80.0,
+          "currency": "EUR",
+          "displayAmount": "80,00 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
