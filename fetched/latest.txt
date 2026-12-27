@@ -3,38 +3,38 @@ HTTP 200
  "errors": [
   {
    "code": "ItemNotAccessible",
-   "message": "The ItemId B0H4T9PCNV is not accessible through the Product Advertising API."
+   "message": "The ItemId B0BLCV2VRL is not accessible through the Product Advertising API."
   }
  ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0C7VLBKL8",
-    "detailPageURL": "https://www.amazon.de/dp/B0C7VLBKL8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B077VC6DG4",
+    "detailPageURL": "https://www.amazon.de/dp/B077VC6DG4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51b26MpDbIL._SL500_.jpg",
-       "width": 365
+       "url": "https://m.media-amazon.com/images/I/31stc11Ul+L._SL500_.jpg",
+       "width": 346
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Tankaneo",
+       "displayValue": "Indicode",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Tankaneo",
+       "displayValue": "Indicode",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Tankaneo Damen Pullover Colorblock Langarm Rundhals Strickpullover Minze S | Langarmshirts,Häkelpullover,Gestreift,Slim Fit,Strickwaren,Tops,Casual,Sweatshirt,Obertiele,longpullover",
+      "displayValue": "Indicode Herren August Cargohose mit 6 Taschen Raven, M | Robuste Funktionshose aus Baumwollmix für Outdoor, Herrenhose, Outdoorhose, Freizeithose, Arbeitshose, Stoffhose für Männer",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -42,35 +42,29 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 17.08,
+         "amount": 39.99,
          "currency": "EUR",
-         "displayAmount": "17,08 €"
+         "displayAmount": "39,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 25.99,
+          "amount": 59.99,
           "currency": "EUR",
-          "displayAmount": "25,99 €"
+          "displayAmount": "59,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.91,
+          "amount": 20.0,
           "currency": "EUR",
-          "displayAmount": "8,91 €"
+          "displayAmount": "20,00 €"
          },
-         "percentage": 34
+         "percentage": 33
         }
        },
        "violatesMAP": false
@@ -79,498 +73,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FDK81YP4",
-    "detailPageURL": "https://www.amazon.de/dp/B0FDK81YP4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GCMWQ4WK",
+    "detailPageURL": "https://www.amazon.de/dp/B0GCMWQ4WK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/414uXIUeK0L._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Kistore",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Kistore EU",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Kistore Damen Pullover Lange Ärmel Langarmshirt Damen V-Ausschnitt Pullover | Einfarbig Pullover Herbst,Rosa Pulli,Longpullover",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-08T22:59:59Z",
-        "startTime": "2026-12-25T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 16.98,
-         "currency": "EUR",
-         "displayAmount": "16,98 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 24.99,
-          "currency": "EUR",
-          "displayAmount": "24,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.01,
-          "currency": "EUR",
-          "displayAmount": "8,01 €"
-         },
-         "percentage": 32
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H3Q3KLMX",
-    "detailPageURL": "https://www.amazon.de/dp/B0H3Q3KLMX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41sCL-SQz9L._SL500_.jpg",
-       "width": 386
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "COOFANDY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "COOFANDY",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "COOFANDY Pullover Für Herren Business Elegant Strickpullover Khaki 2XL | Herren Pullover Rundhals,Herren Leichter Sweater,Winterpulli,Warm",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-28T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.24,
-         "currency": "EUR",
-         "displayAmount": "14,24 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 17.09,
-          "currency": "EUR",
-          "displayAmount": "17,09 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 2.85,
-          "currency": "EUR",
-          "displayAmount": "2,85 €"
-         },
-         "percentage": 17
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H2VHSHB9",
-    "detailPageURL": "https://www.amazon.de/dp/B0H2VHSHB9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41YjBRHDp6L._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Kistore",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Kistore EU",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Kistore V Ausschnitt Damen Pullover Lange Strickpullover Elegant Herbst XXL | Soft Elegant,Leichter Pulli Langarm,für Herbst Winter,Größe Pullover",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-09T22:59:59Z",
-        "startTime": "2026-12-26T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.53,
-         "currency": "EUR",
-         "displayAmount": "19,53 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 22.98,
-          "currency": "EUR",
-          "displayAmount": "22,98 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 3.45,
-          "currency": "EUR",
-          "displayAmount": "3,45 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FFH7HMYK",
-    "detailPageURL": "https://www.amazon.de/dp/B0FFH7HMYK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41erftCNc8L._SL500_.jpg",
-       "width": 384
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Zeagoo",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "ZEAGOO",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Pullover Damen Winter Strickpullover V-Ausschnitt Feinstrickpullover S | Elegant Pullover,Winter Strickpulli,Fashion Striken Pulli",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.99,
-         "currency": "EUR",
-         "displayAmount": "14,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.0,
-          "currency": "EUR",
-          "displayAmount": "5,00 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CZ94NLQ7",
-    "detailPageURL": "https://www.amazon.de/dp/B0CZ94NLQ7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41R6EbY3pTL._SL500_.jpg",
-       "width": 270
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Runcati",
-       "label": "Brand",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Runcati Herren Hemd Leinenhemd Langarm Sommer Strand Hemd Casual Regular Fit Freizeithemd Shirts Blau L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.99,
-         "currency": "EUR",
-         "displayAmount": "14,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.0,
-          "currency": "EUR",
-          "displayAmount": "5,00 €"
-         },
-         "percentage": 25
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0D6G2K9P7",
-    "detailPageURL": "https://www.amazon.de/dp/B0D6G2K9P7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51X1so46vrL._SL500_.jpg",
-       "width": 386
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "COOFANDY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "COOFANDY",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "COOFANDY Kariertes Hemd Langarm Flanellhemd Karohemd Navy blau & Weiß XXL | Hemd Herren Langarm, Klassisch & Basic, Vielseitig Regular Fit, Weiche Baumwolle für Winter, Umlegekragen Casual",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-28T22:59:59Z",
-        "startTime": "2026-12-14T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 17.89,
-         "currency": "EUR",
-         "displayAmount": "17,89 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 28.99,
-          "currency": "EUR",
-          "displayAmount": "28,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 11.1,
-          "currency": "EUR",
-          "displayAmount": "11,10 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FVVFMRBC",
-    "detailPageURL": "https://www.amazon.de/dp/B0FVVFMRBC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41vUeLvCEAL._SL500_.jpg",
-       "width": 386
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "COOFANDY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "COOFANDY",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "COOFANDY Herren Hemd Langarm Freizeithemd Regular Fit Casual Sommerhemd Kariertes Herrenhemden Khaki L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Endet in ",
-        "endTime": "2026-12-27T22:59:59Z",
-        "startTime": "2026-12-13T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.99,
-         "currency": "EUR",
-         "displayAmount": "14,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 26.99,
-          "currency": "EUR",
-          "displayAmount": "26,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.0,
-          "currency": "EUR",
-          "displayAmount": "12,00 €"
-         },
-         "percentage": 44
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BLSPCVK5",
-    "detailPageURL": "https://www.amazon.de/dp/B0BLSPCVK5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41NRGruJs0L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41KW0BeAwuL._SL500_.jpg",
        "width": 500
       }
      }
@@ -578,18 +87,285 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "BANDINI",
+       "displayValue": "Xiaomi",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bandini",
+       "displayValue": "Xiaomi",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Bandini® Vitamin B Komplex Hochdosiert, 365 Tabletten für 12 Monate | B-Komplex mit alle 8 B-Vitamine B1, B2, B3, B5, B6, B7, B9, B12, Nervensystem, Stoffwechsel, Psychische Funktion, GVO-frei",
+      "displayValue": "Xiaomi Pad 8 Tablet 11.2 Zoll, 8+128GB Speicher, 9200mAh Akku, Blau | Snapdragon® 8s Gen 4, 3.2K 144Hz Display, HyperAI, 3 Jahre Garantie",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 349.9,
+         "currency": "EUR",
+         "displayAmount": "349,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 449.9,
+          "currency": "EUR",
+          "displayAmount": "449,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 100.0,
+          "currency": "EUR",
+          "displayAmount": "100,00 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GVJN1HSX",
+    "detailPageURL": "https://www.amazon.de/dp/B0GVJN1HSX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41yxAMYHNuL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Poco C81 Pro Smartphone, 4 GB + 128 GB, Handy, 6000 mAh Akku, 120 Hz Bildschirm, 6,9 Zoll Display, 13 MP AI-Doppelkamera, Gold, zusätzliche 1 Jahr Garantie",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 139.9,
+         "currency": "EUR",
+         "displayAmount": "139,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 199.9,
+          "currency": "EUR",
+          "displayAmount": "199,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 60.0,
+          "currency": "EUR",
+          "displayAmount": "60,00 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H4H6P325",
+    "detailPageURL": "https://www.amazon.de/dp/B0H4H6P325?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41+7rWS79JL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Xiaomi",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Xiaomi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Xiaomi REDMI Note 17 Pro Max 5G, Smartphone 8+256 GB, Black, 9210 mAh Akku | Snapdragon® 6 Gen 5, 50MP Kamera mit OIS, 100W HyperCharge, Staub und Wasserschutz nach IP66/IP68, Xiaomi HyperAI",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 388.02,
+         "currency": "EUR",
+         "displayAmount": "388,02 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 599.9,
+          "currency": "EUR",
+          "displayAmount": "599,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 211.88,
+          "currency": "EUR",
+          "displayAmount": "211,88 €"
+         },
+         "percentage": 35
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 360.86,
+         "currency": "EUR",
+         "displayAmount": "360,86 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09CH3JZL3",
+    "detailPageURL": "https://www.amazon.de/dp/B09CH3JZL3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31ffNJQP1vL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "SIMIYA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "SIMIYA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "SIMIYA Damen Thermounterwäsche Set Innenfleece Ultraleicht Winter 1er 2er | Warme Thermounterwäsche langes Oberteil U Ausschnitt Skiunterwäsche(Schwarz,M)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01M2CASU5",
+    "detailPageURL": "https://www.amazon.de/dp/B01M2CASU5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51usMdbaBEL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "TK THERMALKING",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Thermal King",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "THERMALKING EC Cash Rollen Thermopapier 57mm x 35mm x 12mm - Thermorollen 57x35x12 für EC & Kredit-Kartenlesegeräte - Thermal Rolls for EC Device - Für Systeme bis 14m Papierbedarf (50 Stk)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -600,38 +376,38 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-08T22:59:59Z",
-        "percentClaimed": 0,
-        "startTime": "2026-12-25T23:00:00Z"
+        "endTime": "2027-01-02T22:59:59Z",
+        "percentClaimed": 7,
+        "startTime": "2026-12-19T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.65,
+         "amount": 19.99,
          "currency": "EUR",
-         "displayAmount": "12,65 €"
+         "displayAmount": "19,99 €"
         },
         "pricePerUnit": {
-         "amount": 86.64,
+         "amount": 39.98,
          "currency": "EUR",
-         "displayAmount": "86,64 € / kg"
+         "displayAmount": "39,98 € / Blätter"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.9,
+          "amount": 27.99,
           "currency": "EUR",
-          "displayAmount": "19,90 €"
+          "displayAmount": "27,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 7.25,
+          "amount": 8.0,
           "currency": "EUR",
-          "displayAmount": "7,25 €"
+          "displayAmount": "8,00 €"
          },
-         "percentage": 36
+         "percentage": 29
         }
        },
        "violatesMAP": false
@@ -640,41 +416,112 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-08T22:59:59Z",
-        "percentClaimed": 0,
-        "startTime": "2026-12-25T23:00:00Z"
+        "endTime": "2027-01-02T22:59:59Z",
+        "percentClaimed": 7,
+        "startTime": "2026-12-19T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 12.02,
+         "amount": 17.99,
          "currency": "EUR",
-         "displayAmount": "12,02 €"
+         "displayAmount": "17,99 €"
         },
         "pricePerUnit": {
-         "amount": 82.33,
+         "amount": 35.98,
          "currency": "EUR",
-         "displayAmount": "82,33 € / kg"
+         "displayAmount": "35,98 € / Blätter"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.9,
+          "amount": 27.99,
           "currency": "EUR",
-          "displayAmount": "19,90 €"
+          "displayAmount": "27,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 7.88,
+          "amount": 10.0,
           "currency": "EUR",
-          "displayAmount": "7,88 €"
+          "displayAmount": "10,00 €"
          },
-         "percentage": 40
+         "percentage": 36
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BFBMGR81",
+    "detailPageURL": "https://www.amazon.de/dp/B0BFBMGR81?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41U63y3LB-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Sportstech",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Sportstech",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Sportstech F31s Laufband für Zuhause klappbar mit Steigung, 16 km/h, 150 kg | Profi-Gerät mit 20 Trainingsprogrammen, Bluetooth Pulsgurt kompatibel, Selbstschmiersystem und 6 Zonen Dämpfung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-27T22:59:59Z",
+        "percentClaimed": 4,
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 645.19,
+         "currency": "EUR",
+         "displayAmount": "645,19 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 799.0,
+          "currency": "EUR",
+          "displayAmount": "799,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 153.81,
+          "currency": "EUR",
+          "displayAmount": "153,81 €"
+         },
+         "percentage": 19
+        }
+       },
        "violatesMAP": false
       }
      ]
