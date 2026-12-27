@@ -1,1 +1,110 @@
-VARIANTS B091T7NFXN now=69.00 before=89.98 n=36
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0BM837Q6Z",
+    "detailPageURL": "https://www.amazon.de/dp/B0BM837Q6Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41NL0tkBnYL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Gym Nutrition",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Gym Nutrition",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "L-Citrullin Malat Pulver 2:1 hochdosiert – 500g - 3.000mg pro Portion | Aus pflanzlicher Fermentation, Aminosäure – vegan, abgefüllt in Deutschland",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.95,
+         "currency": "EUR",
+         "displayAmount": "14,95 €"
+        },
+        "pricePerUnit": {
+         "amount": 29.9,
+         "currency": "EUR",
+         "displayAmount": "29,90 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.95,
+          "currency": "EUR",
+          "displayAmount": "19,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.0,
+          "currency": "EUR",
+          "displayAmount": "5,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 13.45,
+         "currency": "EUR",
+         "displayAmount": "13,45 €"
+        },
+        "pricePerUnit": {
+         "amount": 26.9,
+         "currency": "EUR",
+         "displayAmount": "26,90 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.95,
+          "currency": "EUR",
+          "displayAmount": "19,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.5,
+          "currency": "EUR",
+          "displayAmount": "6,50 €"
+         },
+         "percentage": 33
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
