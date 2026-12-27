@@ -1,0 +1,1 @@
+VARIANTS B074CTBGT2 now=8.49 before=18.99 n=12
