@@ -59,6 +59,123 @@ HTTP 200
       }
      ]
     }
+   },
+   {
+    "asin": "B0H9SM9DTH",
+    "detailPageURL": "https://www.amazon.de/dp/B0H9SM9DTH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41MxMiN5cNL._SL500_.jpg",
+       "width": 421
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "ZITY",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "ZITY",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "ZITY Sweatjacke Jungen Mit Gefüttert Winter Fleecejacke Warm Kapuzenpullover Karierts Winterjacke Mit Kapuze",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-05T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 24.99,
+         "currency": "EUR",
+         "displayAmount": "24,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.99,
+          "currency": "EUR",
+          "displayAmount": "39,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 15.0,
+          "currency": "EUR",
+          "displayAmount": "15,00 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0B5LGZCDB",
+    "detailPageURL": "https://www.amazon.de/dp/B0B5LGZCDB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Xg1ZlmZ2L._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "YEAUPE",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "YEAUPE",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "YEAUPE Duschkopf mit Filter, 6 Strahlarten, Handbrause mit 1,6 m Schlauch | Handbrause mit 3-Schicht-Filter, 6 Strahlarten, Silikondüsen und 1,6-m-Schlauch für verschiedene Duschgewohnheiten",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.02,
+         "currency": "EUR",
+         "displayAmount": "18,02 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
    }
   ]
  }
