@@ -1,11 +1,15 @@
-VARIANTS B07DD51LF2 now=50.99 before=119.99 n=45
-VARIANTS B07XW42P9Q now=33.99 before=54.99 n=15
-VARIANTS B08L9WCMT6 now=17.99 before=49.99 n=27
-VARIANTS B0BKNF1H1M now=54.99 before=89.99 n=36
-VARIANTS B097Z4JVNH ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
-VARIANTS B097Z4JVNH now=15.99 before=30.99 n=18
-VARIANTS B0BMG4CYN2 now=9.98 before=24.95 n=61
-VARIANTS B01M4P3F5N now=19.67 before=69.95 n=60
-VARIANTS B0D2KPCTWT now=25.70 before=222.24 n=200
-VARIANTS B0BLCWRN2Q now=27.72 before=98.92 n=248
-VARIANTS B089Z7K5SJ now=14.97 before=29.95 n=8
+VARIANTS B07JGHHVS8 now=25.70 before=222.24 n=200
+VARIANTS B082SBWXT5 now=19.12 before=59.95 n=93
+VARIANTS B0C7VLBKL8 now=14.98 before=25.99 n=78
+VARIANTS B0FDK81YP4 ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0FDK81YP4 now=16.28 before=26.99 n=43
+VARIANTS B0H3Q3KLMX ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0H3Q3KLMX NO_PRICES
+VARIANTS B0H2VHSHB9 ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0H2VHSHB9 NO_PRICES
+VARIANTS B0FFH7HMYK ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0FFH7HMYK now=12.74 before=28.99 n=9
+VARIANTS B0CZ94NLQ7 ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0CZ94NLQ7 NO_PRICES
+VARIANTS B0D6G2K9P7 now=13.27 before=28.99 n=26
+VARIANTS B0FVVFMRBC now=14.99 before=26.99 n=17
