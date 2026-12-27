@@ -1,0 +1,59 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0BW16MGQ5",
+    "detailPageURL": "https://www.amazon.de/dp/B0BW16MGQ5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/414BgMyNiLL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "IBUFLAM",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "A. Nattermann & Cie. GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ibuflam Akut 400 mg Schmerztabletten - 2x50 Stk bei Fieber & Erkältung | Schnelle Wirkung zur Linderung von Schmerzen, Fieber & Erkältung mit Ibuprofen 400 mg",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.45,
+         "currency": "EUR",
+         "displayAmount": "16,45 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.16,
+         "currency": "EUR",
+         "displayAmount": "0,16 € / Stück"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
