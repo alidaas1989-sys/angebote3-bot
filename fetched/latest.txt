@@ -1,15 +1,21 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0H4H2DC7H is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B093TFRP4L",
-    "detailPageURL": "https://www.amazon.de/dp/B093TFRP4L?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0D1VRV1YW",
+    "detailPageURL": "https://www.amazon.de/dp/B0D1VRV1YW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51vxdnN3mgL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41WSgLguowL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +23,157 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "1E",
+       "displayValue": "PHILIPS",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "1E",
+       "displayValue": "Philips",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "2er Filter-Set für Philips Luftreiniger AC2882, AC2887, AC2889 | Ersetzt FY2422 & FY2420 · 1 HEPA + 1 Aktivkohlefilter · auch AC3829 · gegen Allergene & Gerüche",
+      "displayValue": "PHILIPS Kaffeevollautomat LatteGo 2300 Serie, Weiß/Chrom, 4 Spezialitäten | Espressomaschine, LatteGo Milchsystem, einfache Reinigung, SilentBrew, Farb-Touch-Display, Keramikmahlwerk (EP2333/40)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 329.0,
+         "currency": "EUR",
+         "displayAmount": "329,00 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 469.99,
+          "currency": "EUR",
+          "displayAmount": "469,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 140.99,
+          "currency": "EUR",
+          "displayAmount": "140,99 €"
+         },
+         "percentage": 30
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 305.97,
+         "currency": "EUR",
+         "displayAmount": "305,97 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07DD51LF2",
+    "detailPageURL": "https://www.amazon.de/dp/B07DD51LF2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41cgHESmuFL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Indicode",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Indicode",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Indicode Herren Marlon Steppjacke mit Kapuze Cub, S | Warme Herrenjacke in Daunenjacken-Optik, Winterjacke, Freizeitjacke, Steppjacke, modische Pufferjacke für Männer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 53.99,
+         "currency": "EUR",
+         "displayAmount": "53,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 119.99,
+          "currency": "EUR",
+          "displayAmount": "119,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 66.0,
+          "currency": "EUR",
+          "displayAmount": "66,00 €"
+         },
+         "percentage": 55
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DZVMGHX5",
+    "detailPageURL": "https://www.amazon.de/dp/B0DZVMGHX5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51HB39wmsRL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Rabano Art",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Rabano Art",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Rabano Pantomime Spiel Kinder | l Kinderspiel ab 4 für Mädchen und Junge | Pantomime Spiel Kinder | 50 illustrierte Karten | Lustiges Ratespiel für Familie, Freunde & Kindergeburtstag | Spiel ab 4",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,32 +184,107 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
+        "endTime": "2027-01-10T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 26.72,
+         "amount": 9.49,
          "currency": "EUR",
-         "displayAmount": "26,72 €"
+         "displayAmount": "9,49 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.99,
+          "amount": 14.99,
           "currency": "EUR",
-          "displayAmount": "39,99 €"
+          "displayAmount": "14,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 13.27,
+          "amount": 5.5,
           "currency": "EUR",
-          "displayAmount": "13,27 €"
+          "displayAmount": "5,50 €"
          },
-         "percentage": 33
+         "percentage": 37
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07HGCFTKD",
+    "detailPageURL": "https://www.amazon.de/dp/B07HGCFTKD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/514ldyO7jlL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cosphera",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cosphera",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cosphera Biotin Tabletten - 10.000 µg pro Tablette, vegan, 365 Stück | Vitamin B7 pur als D-Biotin (10.000 mcg), nur 2 Zutaten, 1 Tablette täglich, 1 Jahr, gluten- & laktosefrei, Made in Germany",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-10T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.89,
+         "currency": "EUR",
+         "displayAmount": "15,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 174.62,
+         "currency": "EUR",
+         "displayAmount": "174,62 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.9,
+          "currency": "EUR",
+          "displayAmount": "21,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.01,
+          "currency": "EUR",
+          "displayAmount": "6,01 €"
+         },
+         "percentage": 27
         }
        },
        "violatesMAP": false
@@ -73,32 +293,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
+        "endTime": "2027-01-10T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 24.05,
+         "amount": 15.1,
          "currency": "EUR",
-         "displayAmount": "24,05 €"
+         "displayAmount": "15,10 €"
+        },
+        "pricePerUnit": {
+         "amount": 165.93,
+         "currency": "EUR",
+         "displayAmount": "165,93 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.99,
+          "amount": 21.9,
           "currency": "EUR",
-          "displayAmount": "39,99 €"
+          "displayAmount": "21,90 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 15.94,
+          "amount": 6.8,
           "currency": "EUR",
-          "displayAmount": "15,94 €"
+          "displayAmount": "6,80 €"
          },
-         "percentage": 40
+         "percentage": 31
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
@@ -108,160 +333,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GZND7HMJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0GZND7HMJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BRRP352N",
+    "detailPageURL": "https://www.amazon.de/dp/B0BRRP352N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31PzmIo6QRL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31Coi+ObkRL._SL500_.jpg",
+       "width": 315
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Xiaomi",
+       "displayValue": "GAGAKU",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Xiaomi",
+       "displayValue": "Brandworl",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Xiaomi Mijia 4C Akku-Staubsauger, 20kPa/170AW, bis zu 75 Min. | Anti-Tangle-Kamm, Weißlichtbeleuchtung, Auswaschbarer Filter, Wandhalterung zur Aufbewahrung",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 114.11,
-         "currency": "EUR",
-         "displayAmount": "114,11 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 159.99,
-          "currency": "EUR",
-          "displayAmount": "159,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 45.88,
-          "currency": "EUR",
-          "displayAmount": "45,88 €"
-         },
-         "percentage": 29
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B000KGIBQO",
-    "detailPageURL": "https://www.amazon.de/dp/B000KGIBQO?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41-UjJdHNNL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "THERABAND",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "THERABAND",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "THERABAND FlexBar Trainingsstab gegen Tennisarm & Golferellenbogen – 30cm Widerstandsstab zur Schmerzlinderung, Griffkraft & Unterarmtraining – Tragbar, Robust, Verschiedene Stärken",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 20.17,
-         "currency": "EUR",
-         "displayAmount": "20,17 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 32.95,
-          "currency": "EUR",
-          "displayAmount": "32,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.78,
-          "currency": "EUR",
-          "displayAmount": "12,78 €"
-         },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DXFZ65BB",
-    "detailPageURL": "https://www.amazon.de/dp/B0DXFZ65BB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41NTQgfFKtL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Floordirekt",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Floordirekt",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Floordirekt Mülleimer 50 Liter, gelber Deckel, Abfalleimer für Küche und Büro, Mülltrennsystem, Tretmülleimer mit Step-On-Mechanismus, Papierkorb, Mülltonne Olaf",
+      "displayValue": "GAGAKU Weiche Stoffpuppe 40cm Einhorn Schutzengel Puppen, Taufe Geschenk Taufgeschenke für Mädchen Baby mit Flügeln Kuschelpuppe Glücksbringer für Kinder von 0-5 Jahren - Rosa",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -272,289 +369,21 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-27T23:00:00Z"
+        "endTime": "2027-01-09T22:59:59Z",
+        "startTime": "2026-12-26T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 29.65,
+         "amount": 11.99,
          "currency": "EUR",
-         "displayAmount": "29,65 €"
+         "displayAmount": "11,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 39.9,
+          "amount": 19.99,
           "currency": "EUR",
-          "displayAmount": "39,90 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.25,
-          "currency": "EUR",
-          "displayAmount": "10,25 €"
-         },
-         "percentage": 26
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FXH2SV6Y",
-    "detailPageURL": "https://www.amazon.de/dp/B0FXH2SV6Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41epP-BWioL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Ninja",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Ninja",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Ninja Blast Max Mixer & Smoothie Maker, 2 x 570 ml, Lavendel/Silber | Tragbar, wiederaufladbar, Mixbecher & auslaufsicherer Deckel, 3 Funktionen, Smoothies & Proteinshakes - BC251EULS",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-27T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 99.99,
-         "currency": "EUR",
-         "displayAmount": "99,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 149.99,
-          "currency": "EUR",
-          "displayAmount": "149,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 50.0,
-          "currency": "EUR",
-          "displayAmount": "50,00 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B082L27H1T",
-    "detailPageURL": "https://www.amazon.de/dp/B082L27H1T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31OID2ai7vL._SL500_.jpg",
-       "width": 400
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "DANISH ENDURANCE",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "DANISH ENDURANCE",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "DANISH ENDURANCE Bio-Baumwolle Tennissocken, Herren & Damen, 3 & 6 Paar, Weiß Mehrfarbig Retro (1 x Roter/blauer Streifen, 1 x Schwarzer Streifen, 1 x Grüner/gelber Streifen), 39-42",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-27T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.95,
-         "currency": "EUR",
-         "displayAmount": "19,95 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 32.95,
-          "currency": "EUR",
-          "displayAmount": "32,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 13.0,
-          "currency": "EUR",
-          "displayAmount": "13,00 €"
-         },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CWP6KQ4D",
-    "detailPageURL": "https://www.amazon.de/dp/B0CWP6KQ4D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31P2PGqx-IL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Philips Airfryer 2000 Serie Heißluftfritteuse, Schwarz, 4,2L | RapidAir Technologie, Touchscreen, 13 Kochfunktionen, HomeID App (NA229/00)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 69.99,
-         "currency": "EUR",
-         "displayAmount": "69,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 89.0,
-          "currency": "EUR",
-          "displayAmount": "89,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 19.01,
-          "currency": "EUR",
-          "displayAmount": "19,01 €"
-         },
-         "percentage": 21
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0D9Y31H13",
-    "detailPageURL": "https://www.amazon.de/dp/B0D9Y31H13?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41d39KmdAjL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "PHILIPS",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Philips",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Philips Dampfbügeleisen 2000 Serie, Grau, 2000 W | 25 g/min Dauerdampf, 110 g Dampfstoß, Keramik Bügelsohle, 250 ml Wassertank (DST2020/80)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 26.99,
-         "currency": "EUR",
-         "displayAmount": "26,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.99,
-          "currency": "EUR",
-          "displayAmount": "34,99 €"
+          "displayAmount": "19,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
@@ -565,146 +394,7 @@ HTTP 200
           "currency": "EUR",
           "displayAmount": "8,00 €"
          },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BSXDLXC4",
-    "detailPageURL": "https://www.amazon.de/dp/B0BSXDLXC4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/415eJk5AM5L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "BRITA",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "BRITA SE",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "BRITA Wasserfilter-Kanne MAXTRA Marella, 3x Pure Performance Kartusche | Blau (2,4l) kühlschrankgeeignete Kanne mit Filterwechselanzeige, Klappdeckel, reduziert PFAS, Kalk, Metalle & mehr",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 21.41,
-         "currency": "EUR",
-         "displayAmount": "21,41 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 31.39,
-          "currency": "EUR",
-          "displayAmount": "31,39 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.98,
-          "currency": "EUR",
-          "displayAmount": "9,98 €"
-         },
-         "percentage": 32
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0071BIZG2",
-    "detailPageURL": "https://www.amazon.de/dp/B0071BIZG2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/314FUEPSUgL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Hama",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Hama",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Hama TV Wandhalterung, starr, extra flach, 32-65 Zoll, bis 30kg | TV Wandhalterung schwarz, VESA 50x50 bis VESA 400x400, mit Fischer-Dübeln",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 15.99,
-         "currency": "EUR",
-         "displayAmount": "15,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 23.99,
-          "currency": "EUR",
-          "displayAmount": "23,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.0,
-          "currency": "EUR",
-          "displayAmount": "8,00 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 12.79,
-         "currency": "EUR",
-         "displayAmount": "12,79 €"
+         "percentage": 40
         }
        },
        "violatesMAP": false
