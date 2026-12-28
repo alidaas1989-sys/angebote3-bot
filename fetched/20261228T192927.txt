@@ -1,0 +1,212 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0CNCYJHBR",
+    "detailPageURL": "https://www.amazon.de/dp/B0CNCYJHBR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41bZ7ifLiRL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HSSNS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "LD062",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "HSSNS 90W USB C Ladegerät, 2-Pack 2 Port Schnellladegerät mit Kabel, GaN PD Charger für iPhone 17/16/15 Series, MacBook Pro, iPad, Galaxy, Pixel und mehr",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 23.99,
+         "currency": "EUR",
+         "displayAmount": "23,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.99,
+          "currency": "EUR",
+          "displayAmount": "39,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.0,
+          "currency": "EUR",
+          "displayAmount": "16,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HKRXX327",
+    "detailPageURL": "https://www.amazon.de/dp/B0HKRXX327?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51kNlCkv18L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Mingtawn",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mingtawn",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Mingtawn 4G Smartwatch mit SIM-Kartensteckplatz – App Download, Videoanrufe, SMS, Aktivitäts und Gesundheits-Tracking",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Endet in ",
+        "endTime": "2026-12-28T22:59:59Z",
+        "startTime": "2026-12-14T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 123.49,
+         "currency": "EUR",
+         "displayAmount": "123,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 185.99,
+          "currency": "EUR",
+          "displayAmount": "185,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 62.5,
+          "currency": "EUR",
+          "displayAmount": "62,50 €"
+         },
+         "percentage": 34
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08C74BLQ1",
+    "detailPageURL": "https://www.amazon.de/dp/B08C74BLQ1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41ubbSKtN-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "KVbabby",
+       "label": "Brand",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "KVbabby Hausschuhe Mädchen Kinder Pantoffeln Jungen,Pink,EU25-26=CN18-19 | Winter, Wärme, Plüsch Slippers, Weiche, Cartoon Katze, Leicht, Rutschfeste",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-06T22:59:59Z",
+        "startTime": "2026-12-23T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.98,
+         "currency": "EUR",
+         "displayAmount": "10,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.99,
+          "currency": "EUR",
+          "displayAmount": "27,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.01,
+          "currency": "EUR",
+          "displayAmount": "17,01 €"
+         },
+         "percentage": 61
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
