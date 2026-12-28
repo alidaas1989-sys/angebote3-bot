@@ -1,3 +1,12 @@
-VARIANTS B00VLN9DKS now=10.95 before=25.00 n=21
-VARIANTS B07DD51LF2 now=50.99 before=119.99 n=46
-VARIANTS B082L27H1T now=19.90 before=47.95 n=28
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0H4H2DC7H is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": []
+ }
+}
