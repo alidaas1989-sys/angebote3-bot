@@ -1,0 +1,722 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B07YP4LRW3",
+    "detailPageURL": "https://www.amazon.de/dp/B07YP4LRW3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31rgFDl9wpL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "LACOR",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "LACOR",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Lacor 60500 – Set aus 3 doppelseitigen Schneidebrettern, Polypropylen, frei | Langlebiges Profi-Utensil; entwickelt für optimale Leistung und schnelle, unkomplizierte Reinigung in der Spülmaschine",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T23:00:00Z",
+        "percentClaimed": 5,
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.6,
+         "currency": "EUR",
+         "displayAmount": "10,60 €"
+        },
+        "pricePerUnit": {
+         "amount": 3.53,
+         "currency": "EUR",
+         "displayAmount": "3,53 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.9,
+          "currency": "EUR",
+          "displayAmount": "13,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.3,
+          "currency": "EUR",
+          "displayAmount": "3,30 €"
+         },
+         "percentage": 24
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DRTYTS1W",
+    "detailPageURL": "https://www.amazon.de/dp/B0DRTYTS1W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/313fDad-YyL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Yaheetech",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Yaheetech",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Yaheetech Zweisitzer-Sofa mit Armlehnen & Metallbeinen, Rosa | Polstersofa mit 2 Lendenkissen, Weiches Doppelsofa 71,5 × 43,5 × 75,5 cm, Loveseat aus Samtstoff fürs Wohnzimmer/Heimbüro",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-10T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 122.99,
+         "currency": "EUR",
+         "displayAmount": "122,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 149.99,
+          "currency": "EUR",
+          "displayAmount": "149,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 27.0,
+          "currency": "EUR",
+          "displayAmount": "27,00 €"
+         },
+         "percentage": 18
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HMLC1Z4P",
+    "detailPageURL": "https://www.amazon.de/dp/B0HMLC1Z4P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41MH8J1ZdQL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Kryvoth",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Kryvoth",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Haartrockner 1800W, kompakter Ionen-Föhn mit klappbarem Griff, 3 Temperaturstufen, schnelles Trocknen & Anti-Frizz, Magnetfilter, inkl. Aufbewahrungsbeutel und Wandhalterung, Grau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-08T22:59:59Z",
+        "startTime": "2026-12-25T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 23.99,
+         "currency": "EUR",
+         "displayAmount": "23,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 23.99,
+         "currency": "EUR",
+         "displayAmount": "23,99 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 95.99,
+          "currency": "EUR",
+          "displayAmount": "95,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 72.0,
+          "currency": "EUR",
+          "displayAmount": "72,00 €"
+         },
+         "percentage": 75
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FDGHHHXK",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDGHHHXK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31zDpEUgKfL._SL500_.jpg",
+       "width": 234
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Herren Hemd Linen Blend Solid Kurzarm, Grün (Crushed Mint), XXL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T23:00:00Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 23.8,
+         "currency": "EUR",
+         "displayAmount": "23,80 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 89.9,
+          "currency": "EUR",
+          "displayAmount": "89,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 66.1,
+          "currency": "EUR",
+          "displayAmount": "66,10 €"
+         },
+         "percentage": 74
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FKBTGSC2",
+    "detailPageURL": "https://www.amazon.de/dp/B0FKBTGSC2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41EUEo0fKlL._SL500_.jpg",
+       "width": 258
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "LTB",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cak Textil",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LTB Jeans Roden Herren Jeans hergestellt aus Baumwollmischung - Größe 33-34",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T23:00:00Z",
+        "percentClaimed": 25,
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 21.6,
+         "currency": "EUR",
+         "displayAmount": "21,60 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.95,
+          "currency": "EUR",
+          "displayAmount": "69,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 48.35,
+          "currency": "EUR",
+          "displayAmount": "48,35 €"
+         },
+         "percentage": 69
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FVPGBM3Y",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVPGBM3Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41sqxSBqyML._SL500_.jpg",
+       "width": 221
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Jeans",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Jeans",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Jeans Damen Jeans Hose Mom Tapered Fit, Blau (Denim Light), 25W/28L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 23.72,
+         "currency": "EUR",
+         "displayAmount": "23,72 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 109.9,
+          "currency": "EUR",
+          "displayAmount": "109,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 86.18,
+          "currency": "EUR",
+          "displayAmount": "86,18 €"
+         },
+         "percentage": 78
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F93P2GJQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0F93P2GJQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31hRBmmzpZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Under Armour",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Under Armour",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Under Armour Damen Turbulence 3 Shoes Schwarz 37.5",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T23:00:00Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 24.3,
+         "currency": "EUR",
+         "displayAmount": "24,30 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 95.0,
+          "currency": "EUR",
+          "displayAmount": "95,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 70.7,
+          "currency": "EUR",
+          "displayAmount": "70,70 €"
+         },
+         "percentage": 74
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HD6NTT5X",
+    "detailPageURL": "https://www.amazon.de/dp/B0HD6NTT5X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21Ko7LlACWL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Bilitase",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "shenzhenhaiyuyangdianzishangmaoyouxiangongsi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Nasenhaartrimmer, wiederaufladbare kabellose Ohr Augenbrauen Trimmen Werkzeug Dual-Edge-Klingen Rasierapparat einfache Reinigung mit Anzeigelampe für Mann Frau (Rosa)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 9.99,
+         "currency": "EUR",
+         "displayAmount": "9,99 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.0,
+          "currency": "EUR",
+          "displayAmount": "44,00 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 34.01,
+          "currency": "EUR",
+          "displayAmount": "34,01 €"
+         },
+         "percentage": 77
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FH2RCDJH",
+    "detailPageURL": "https://www.amazon.de/dp/B0FH2RCDJH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31CZUXURHzL._SL500_.jpg",
+       "width": 169
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Wrangler",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "WRANGLER",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "WRANGLER - Gürtel Herren - 100% Leder - Easy Belt - Schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T23:00:00Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.8,
+         "currency": "EUR",
+         "displayAmount": "11,80 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 49.95,
+          "currency": "EUR",
+          "displayAmount": "49,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 38.15,
+          "currency": "EUR",
+          "displayAmount": "38,15 €"
+         },
+         "percentage": 76
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0F62YND3V",
+    "detailPageURL": "https://www.amazon.de/dp/B0F62YND3V?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31sfqUto2ZL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PUMA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PUMA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PUMA Leadcat Unisex Duschsandalen 2.0 Snow Mountain Blue 39 Blue Jewel Snow Mountain Blue, 39 EU, Blue Jewel Snow Mountain Blue, 39/39.5 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T23:00:00Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.5,
+         "currency": "EUR",
+         "displayAmount": "7,50 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.95,
+          "currency": "EUR",
+          "displayAmount": "27,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.45,
+          "currency": "EUR",
+          "displayAmount": "20,45 €"
+         },
+         "percentage": 73
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
