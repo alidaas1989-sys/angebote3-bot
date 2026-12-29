@@ -1,0 +1,597 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B07ZJ3V5J3 is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0BRRP352N",
+    "detailPageURL": "https://www.amazon.de/dp/B0BRRP352N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31Coi+ObkRL._SL500_.jpg",
+       "width": 315
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "GAGAKU",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Brandworl",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "GAGAKU Weiche Stoffpuppe 40cm Einhorn Schutzengel Puppen, Taufe Geschenk Taufgeschenke für Mädchen Baby mit Flügeln Kuschelpuppe Glücksbringer für Kinder von 0-5 Jahren - Rosa",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-09T22:59:59Z",
+        "startTime": "2026-12-26T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.99,
+         "currency": "EUR",
+         "displayAmount": "11,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.99,
+          "currency": "EUR",
+          "displayAmount": "21,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B086Z6C262",
+    "detailPageURL": "https://www.amazon.de/dp/B086Z6C262?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51h7J67Cb8L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Zenacolor",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BMS International",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Zenacolor - 72 Buntstifte für Erwachsene und Kinder - Mit Transporttasche | Farbstifte mit Reißverschlusstasche · Langlebig & Nummerierte Holzstifte · Malstifte zum Zeichnen & Ausmalen · Mine 3,3 mm",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.99,
+         "currency": "EUR",
+         "displayAmount": "14,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.21,
+         "currency": "EUR",
+         "displayAmount": "0,21 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.0,
+          "currency": "EUR",
+          "displayAmount": "5,00 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09KS4MSGM",
+    "detailPageURL": "https://www.amazon.de/dp/B09KS4MSGM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51DwR14PR7L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "LOBENSWERK",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "LOBENSWERK",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "LOBENSWERK 30g Silikonfett für Kaffeevollautomaten [inkl. Milchschlauchbürsten] Schmierfett für Armaturen, Dichtungen, O-Ringe - Armaturenfett - universell anwendbar",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.99,
+         "currency": "EUR",
+         "displayAmount": "8,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 299.67,
+         "currency": "EUR",
+         "displayAmount": "299,67 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.99,
+          "currency": "EUR",
+          "displayAmount": "12,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.0,
+          "currency": "EUR",
+          "displayAmount": "4,00 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01CUHWEJ0",
+    "detailPageURL": "https://www.amazon.de/dp/B01CUHWEJ0?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41O7l3scuyL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Monzana",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Monzana",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Monzana® 3tlg. Kofferset Baseline Hartschalen Koffer M-L-XL Gel-Griffe 4 Rollen Kantenschutz Schloss Standfüße Trolley Rollkoffer Reisekoffer schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 76.75,
+         "currency": "EUR",
+         "displayAmount": "76,75 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 99.95,
+          "currency": "EUR",
+          "displayAmount": "99,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 23.2,
+          "currency": "EUR",
+          "displayAmount": "23,20 €"
+         },
+         "percentage": 23
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07TPT9F43",
+    "detailPageURL": "https://www.amazon.de/dp/B07TPT9F43?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/511e1cggy0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "GONGSHI",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "GONGSHI",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vakuumbeutel für Kleidung, Bettdecken, Kissen & Matratzen | Platzsparende Aufbewahrungsbeutel, Luftdicht & Wiederverwendbar | Ideal für Reise, Lagerung und Haushalt,5 Jumbo 5 Large",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-06T22:59:59Z",
+        "startTime": "2026-12-23T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.42,
+         "currency": "EUR",
+         "displayAmount": "14,42 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.57,
+          "currency": "EUR",
+          "displayAmount": "5,57 €"
+         },
+         "percentage": 28
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01NABCQJ6",
+    "detailPageURL": "https://www.amazon.de/dp/B01NABCQJ6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41m6O5YjQtL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "contributors": [
+       {
+        "locale": "de_DE",
+        "name": "Tommy Hilfiger",
+        "role": "Designer",
+        "roleType": "designer"
+       }
+      ],
+      "manufacturer": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger|Herren|H2285Arlow 1D Fm0Fm00596|Shoes, Grey (Steel Grey), 43 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T23:00:00Z",
+        "percentClaimed": 18,
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 31.6,
+         "currency": "EUR",
+         "displayAmount": "31,60 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.9,
+          "currency": "EUR",
+          "displayAmount": "69,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 38.3,
+          "currency": "EUR",
+          "displayAmount": "38,30 €"
+         },
+         "percentage": 55
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B01IRE2IIW",
+    "detailPageURL": "https://www.amazon.de/dp/B01IRE2IIW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51h3JBtRT7L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Deuba",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Deuba",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Deuba® hydraulischer Wagenheber 2 Tonnen Hubhöhe 135-330mm inkl. Koffer inkl. Gummiauflage KFZ Auto Rangierwagenheber Hydraulik Roll- und Lenkbar",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 36.95,
+         "currency": "EUR",
+         "displayAmount": "36,95 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 54.95,
+          "currency": "EUR",
+          "displayAmount": "54,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 18.0,
+          "currency": "EUR",
+          "displayAmount": "18,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08D69FQH6",
+    "detailPageURL": "https://www.amazon.de/dp/B08D69FQH6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41XJxnLA+iL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Lächen",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Lächen",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Lächen elektrische Zahnbürste Schallzahnbürste 3 Modi & 3 Vibrationsstärken mit Reisetasche, mit 4 Aufsteckbürsten und Timer (Weiß)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-17T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 35.62,
+         "currency": "EUR",
+         "displayAmount": "35,62 €"
+        },
+        "pricePerUnit": {
+         "amount": 35.62,
+         "currency": "EUR",
+         "displayAmount": "35,62 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 51.99,
+          "currency": "EUR",
+          "displayAmount": "51,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.37,
+          "currency": "EUR",
+          "displayAmount": "16,37 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
