@@ -3,32 +3,160 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B07YP4LRW3",
-    "detailPageURL": "https://www.amazon.de/dp/B07YP4LRW3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FYDTGDW8",
+    "detailPageURL": "https://www.amazon.de/dp/B0FYDTGDW8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31rgFDl9wpL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/11IHS-cg0SL._SL500_.jpg",
+       "width": 354
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "LACOR",
+       "displayValue": "s.Oliver",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "LACOR",
+       "displayValue": "s.Oliver",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Lacor 60500 – Set aus 3 doppelseitigen Schneidebrettern, Polypropylen, frei | Langlebiges Profi-Utensil; entwickelt für optimale Leistung und schnelle, unkomplizierte Reinigung in der Spülmaschine",
+      "displayValue": "s.Oliver Herren Sneaker – Leder-Optik, Schnürung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.52,
+         "currency": "EUR",
+         "displayAmount": "16,52 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.99,
+          "currency": "EUR",
+          "displayAmount": "69,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 53.47,
+          "currency": "EUR",
+          "displayAmount": "53,47 €"
+         },
+         "percentage": 76
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FDL7L7KR",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDL7L7KR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31KudD7sDxL._SL500_.jpg",
+       "width": 251
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Tommy Hilfiger",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Tommy Hilfiger Herren Hemd Seersucker Solid Regular Fit, Weiß (White), M",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 24.3,
+         "currency": "EUR",
+         "displayAmount": "24,30 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 89.9,
+          "currency": "EUR",
+          "displayAmount": "89,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 65.6,
+          "currency": "EUR",
+          "displayAmount": "65,60 €"
+         },
+         "percentage": 73
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FYDSSVXJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0FYDSSVXJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21wr-ehCtQL._SL500_.jpg",
+       "width": 354
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "s.Oliver",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "s.Oliver",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "s.Oliver Sneaker – Leder-Optik",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -40,37 +168,32 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2027-01-02T23:00:00Z",
-        "percentClaimed": 5,
+        "percentClaimed": 0,
         "startTime": "2026-12-27T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 10.6,
+         "amount": 19.3,
          "currency": "EUR",
-         "displayAmount": "10,60 €"
-        },
-        "pricePerUnit": {
-         "amount": 3.53,
-         "currency": "EUR",
-         "displayAmount": "3,53 € / kg"
+         "displayAmount": "19,30 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 13.9,
+          "amount": 79.99,
           "currency": "EUR",
-          "displayAmount": "13,90 €"
+          "displayAmount": "79,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.3,
+          "amount": 60.69,
           "currency": "EUR",
-          "displayAmount": "3,30 €"
+          "displayAmount": "60,69 €"
          },
-         "percentage": 24
+         "percentage": 76
         }
        },
        "violatesMAP": false
@@ -79,13 +202,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0DRTYTS1W",
-    "detailPageURL": "https://www.amazon.de/dp/B0DRTYTS1W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0F4RSCT1P",
+    "detailPageURL": "https://www.amazon.de/dp/B0F4RSCT1P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/313fDad-YyL._SL500_.jpg",
+       "height": 199,
+       "url": "https://m.media-amazon.com/images/I/31hgOC66lQL._SL500_.jpg",
        "width": 500
       }
      }
@@ -93,18 +216,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Yaheetech",
+       "displayValue": "Tommy Jeans",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Yaheetech",
+       "displayValue": "Tommy Jeans",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Yaheetech Zweisitzer-Sofa mit Armlehnen & Metallbeinen, Rosa | Polstersofa mit 2 Lendenkissen, Weiches Doppelsofa 71,5 × 43,5 × 75,5 cm, Loveseat aus Samtstoff fürs Wohnzimmer/Heimbüro",
+      "displayValue": "Tommy Jeans Herren Cupsole Sneaker Long Lace zum Schnüren, Schwarz (Black), 42",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -115,32 +238,33 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-10T22:59:59Z",
+        "endTime": "2027-01-02T23:00:00Z",
+        "percentClaimed": 0,
         "startTime": "2026-12-27T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 122.99,
+         "amount": 28.1,
          "currency": "EUR",
-         "displayAmount": "122,99 €"
+         "displayAmount": "28,10 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 149.99,
+          "amount": 99.9,
           "currency": "EUR",
-          "displayAmount": "149,99 €"
+          "displayAmount": "99,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 27.0,
+          "amount": 71.8,
           "currency": "EUR",
-          "displayAmount": "27,00 €"
+          "displayAmount": "71,80 €"
          },
-         "percentage": 18
+         "percentage": 72
         }
        },
        "violatesMAP": false
@@ -149,13 +273,84 @@ HTTP 200
     }
    },
    {
-    "asin": "B0HMLC1Z4P",
-    "detailPageURL": "https://www.amazon.de/dp/B0HMLC1Z4P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CB19SKP7",
+    "detailPageURL": "https://www.amazon.de/dp/B0CB19SKP7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41MH8J1ZdQL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31M8Lz1yEcL._SL500_.jpg",
+       "width": 376
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "TOM TAILOR",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "TOM TAILOR GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "TOM TAILOR Herren Basic Piqué Poloshirt, 32245 - Washed Out Middle Blue, M",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T23:00:00Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.9,
+         "currency": "EUR",
+         "displayAmount": "8,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.99,
+          "currency": "EUR",
+          "displayAmount": "39,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 31.09,
+          "currency": "EUR",
+          "displayAmount": "31,09 €"
+         },
+         "percentage": 78
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HGQM3FJH",
+    "detailPageURL": "https://www.amazon.de/dp/B0HGQM3FJH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51JjJIsd4WL._SL500_.jpg",
        "width": 500
       }
      }
@@ -163,18 +358,88 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Kryvoth",
+       "displayValue": "Heliovance",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Kryvoth",
+       "displayValue": "Heliovance",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Haartrockner 1800W, kompakter Ionen-Föhn mit klappbarem Griff, 3 Temperaturstufen, schnelles Trocknen & Anti-Frizz, Magnetfilter, inkl. Aufbewahrungsbeutel und Wandhalterung, Grau",
+      "displayValue": "Zinngießen Set Silvester Deko 2027 mit 14 Glücksbringer und Löffel | Silvester Spiele Zinn Gießen Gesunde Alternative zum Bleigießen für Neujahrsgeschenke Kinder Erwachsene, Partyspiele Familie",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-09T22:59:59Z",
+        "startTime": "2026-12-26T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 6.99,
+         "currency": "EUR",
+         "displayAmount": "6,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 13.99,
+          "currency": "EUR",
+          "displayAmount": "13,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.0,
+          "currency": "EUR",
+          "displayAmount": "7,00 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0CM28H7B5",
+    "detailPageURL": "https://www.amazon.de/dp/B0CM28H7B5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41opU5EbCCL._SL500_.jpg",
+       "width": 333
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "KAISER PLASTIC",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Kaiser plastic GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "KAISER plastic® Akustikpaneele | Farbe: Eiche | Wandpaneele in verschiedenen Formaten | Deko Wohnzimmer | Wanddeko in Holz | Akustik Paneele Wand | Lamellenwand (240 x 60 cm - 2STK.)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -191,31 +456,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 23.99,
+         "amount": 94.05,
          "currency": "EUR",
-         "displayAmount": "23,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 23.99,
-         "currency": "EUR",
-         "displayAmount": "23,99 € / Stück"
+         "displayAmount": "94,05 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 95.99,
+          "amount": 189.95,
           "currency": "EUR",
-          "displayAmount": "95,99 €"
+          "displayAmount": "189,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 72.0,
+          "amount": 95.9,
           "currency": "EUR",
-          "displayAmount": "72,00 €"
+          "displayAmount": "95,90 €"
          },
-         "percentage": 75
+         "percentage": 50
         }
        },
        "violatesMAP": false
@@ -224,309 +484,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0FDGHHHXK",
-    "detailPageURL": "https://www.amazon.de/dp/B0FDGHHHXK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0007OEG7M",
+    "detailPageURL": "https://www.amazon.de/dp/B0007OEG7M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31zDpEUgKfL._SL500_.jpg",
-       "width": 234
+       "url": "https://m.media-amazon.com/images/I/41xL4bautBL._SL500_.jpg",
+       "width": 494
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Tommy Hilfiger",
+       "displayValue": "Leitz",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Tommy Hilfiger",
+       "displayValue": "ACCO Brands",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Tommy Hilfiger Herren Hemd Linen Blend Solid Kurzarm, Grün (Crushed Mint), XXL",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-02T23:00:00Z",
-        "percentClaimed": 0,
-        "startTime": "2026-12-27T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 23.8,
-         "currency": "EUR",
-         "displayAmount": "23,80 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 89.9,
-          "currency": "EUR",
-          "displayAmount": "89,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 66.1,
-          "currency": "EUR",
-          "displayAmount": "66,10 €"
-         },
-         "percentage": 74
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FKBTGSC2",
-    "detailPageURL": "https://www.amazon.de/dp/B0FKBTGSC2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41EUEo0fKlL._SL500_.jpg",
-       "width": 258
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "LTB",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Cak Textil",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "LTB Jeans Roden Herren Jeans hergestellt aus Baumwollmischung - Größe 33-34",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-02T23:00:00Z",
-        "percentClaimed": 25,
-        "startTime": "2026-12-27T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 21.6,
-         "currency": "EUR",
-         "displayAmount": "21,60 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 69.95,
-          "currency": "EUR",
-          "displayAmount": "69,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 48.35,
-          "currency": "EUR",
-          "displayAmount": "48,35 €"
-         },
-         "percentage": 69
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FVPGBM3Y",
-    "detailPageURL": "https://www.amazon.de/dp/B0FVPGBM3Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41sqxSBqyML._SL500_.jpg",
-       "width": 221
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Tommy Jeans",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Tommy Jeans",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Tommy Jeans Damen Jeans Hose Mom Tapered Fit, Blau (Denim Light), 25W/28L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 23.72,
-         "currency": "EUR",
-         "displayAmount": "23,72 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 109.9,
-          "currency": "EUR",
-          "displayAmount": "109,90 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 86.18,
-          "currency": "EUR",
-          "displayAmount": "86,18 €"
-         },
-         "percentage": 78
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F93P2GJQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0F93P2GJQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31hRBmmzpZL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Under Armour",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Under Armour",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Under Armour Damen Turbulence 3 Shoes Schwarz 37.5",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-02T23:00:00Z",
-        "percentClaimed": 0,
-        "startTime": "2026-12-27T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 24.3,
-         "currency": "EUR",
-         "displayAmount": "24,30 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 95.0,
-          "currency": "EUR",
-          "displayAmount": "95,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 70.7,
-          "currency": "EUR",
-          "displayAmount": "70,70 €"
-         },
-         "percentage": 74
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HD6NTT5X",
-    "detailPageURL": "https://www.amazon.de/dp/B0HD6NTT5X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21Ko7LlACWL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Bilitase",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "shenzhenhaiyuyangdianzishangmaoyouxiangongsi",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Nasenhaartrimmer, wiederaufladbare kabellose Ohr Augenbrauen Trimmen Werkzeug Dual-Edge-Klingen Rasierapparat einfache Reinigung mit Anzeigelampe für Mann Frau (Rosa)",
+      "displayValue": "Leitz Büro Locher aus Metall, Für 30 Blatt, Anschlagschiene mit Formatangaben, Die Nummer 1 am Markt, Ergonomisches Design, schwarz, 50080095",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -538,70 +521,100 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-22T23:00:00Z"
+        "startTime": "2026-11-30T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.99,
+         "amount": 6.65,
          "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 9.99,
-         "currency": "EUR",
-         "displayAmount": "9,99 € / Stück"
+         "displayAmount": "6,65 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 44.0,
+          "amount": 12.99,
           "currency": "EUR",
-          "displayAmount": "44,00 €"
+          "displayAmount": "12,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 34.01,
+          "amount": 6.34,
           "currency": "EUR",
-          "displayAmount": "34,01 €"
+          "displayAmount": "6,34 €"
          },
-         "percentage": 77
+         "percentage": 49
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-11-30T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 6.32,
+         "currency": "EUR",
+         "displayAmount": "6,32 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 12.99,
+          "currency": "EUR",
+          "displayAmount": "12,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.67,
+          "currency": "EUR",
+          "displayAmount": "6,67 €"
+         },
+         "percentage": 51
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0FH2RCDJH",
-    "detailPageURL": "https://www.amazon.de/dp/B0FH2RCDJH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FDF3DSG6",
+    "detailPageURL": "https://www.amazon.de/dp/B0FDF3DSG6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31CZUXURHzL._SL500_.jpg",
-       "width": 169
+       "url": "https://m.media-amazon.com/images/I/31tJbF0UpzL._SL500_.jpg",
+       "width": 230
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Wrangler",
+       "displayValue": "Tommy Jeans",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "WRANGLER",
+       "displayValue": "Tommy Jeans",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "WRANGLER - Gürtel Herren - 100% Leder - Easy Belt - Schwarz",
+      "displayValue": "Tommy Jeans Herren Poloshirt Tipped Regular Fit, Grau (Ice Grey Heather), XL",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -613,32 +626,32 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2027-01-02T23:00:00Z",
-        "percentClaimed": 0,
+        "percentClaimed": 50,
         "startTime": "2026-12-27T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 11.8,
+         "amount": 20.0,
          "currency": "EUR",
-         "displayAmount": "11,80 €"
+         "displayAmount": "20,00 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 49.95,
+          "amount": 74.9,
           "currency": "EUR",
-          "displayAmount": "49,95 €"
+          "displayAmount": "74,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 38.15,
+          "amount": 54.9,
           "currency": "EUR",
-          "displayAmount": "38,15 €"
+          "displayAmount": "54,90 €"
          },
-         "percentage": 76
+         "percentage": 73
         }
        },
        "violatesMAP": false
@@ -647,13 +660,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0F62YND3V",
-    "detailPageURL": "https://www.amazon.de/dp/B0F62YND3V?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0HMR6XKRK",
+    "detailPageURL": "https://www.amazon.de/dp/B0HMR6XKRK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31sfqUto2ZL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/4155Ls7efjL._SL500_.jpg",
        "width": 500
       }
      }
@@ -661,18 +674,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "PUMA",
+       "displayValue": "LOLBOX",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "PUMA",
+       "displayValue": "LOLBOX",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "PUMA Leadcat Unisex Duschsandalen 2.0 Snow Mountain Blue 39 Blue Jewel Snow Mountain Blue, 39 EU, Blue Jewel Snow Mountain Blue, 39/39.5 EU",
+      "displayValue": "LOLBOX Musik-Boxmaschine mit LED & Bluetooth | Touchscreen, Lautstärke 0–30, Punch-Zähler bis 99, 5–6 h Betriebszeit, bohrfreie Montage",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -682,34 +695,33 @@ HTTP 200
       {
        "dealDetails": {
         "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-02T23:00:00Z",
-        "percentClaimed": 0,
-        "startTime": "2026-12-27T23:00:00Z"
+        "badge": "Endet in ",
+        "endTime": "2026-12-29T22:59:59Z",
+        "startTime": "2026-12-15T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 7.5,
+         "amount": 29.99,
          "currency": "EUR",
-         "displayAmount": "7,50 €"
+         "displayAmount": "29,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 27.95,
+          "amount": 99.99,
           "currency": "EUR",
-          "displayAmount": "27,95 €"
+          "displayAmount": "99,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 20.45,
+          "amount": 70.0,
           "currency": "EUR",
-          "displayAmount": "20,45 €"
+          "displayAmount": "70,00 €"
          },
-         "percentage": 73
+         "percentage": 70
         }
        },
        "violatesMAP": false
