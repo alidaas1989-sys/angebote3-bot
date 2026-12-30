@@ -1,44 +1,34 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0GVJJ9HTC is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0FWCBB3RM is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B07V43TD87",
-    "detailPageURL": "https://www.amazon.de/dp/B07V43TD87?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H5P3C6PG",
+    "detailPageURL": "https://www.amazon.de/dp/B0H5P3C6PG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41gnlEhd1AL._SL500_.jpg",
-       "width": 385
+       "url": "https://m.media-amazon.com/images/I/41m1xAQfL3L._SL500_.jpg",
+       "width": 386
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "EKLENTSON",
+       "displayValue": "JMIERR",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "EKLENTSON",
+       "displayValue": "JMIERR",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "EKLENTSON Gym Hose Herren Atmungsaktiv Mesh-Futter Fitnesshose | Polyester, Open Leg, Netzfutter, Spaziergang, Schnell trocknend, Fitness, Bodybuilding, Basketball, Schwarz Grau, XL",
+      "displayValue": "JMIERR Herren Lederjacke 2026 Casual Zip Leder Jacke Loose Fit Braun,M | Kunstleder, Metall Reißverschluss, abgefallene Schulter, Seitentaschen, Knopf Manschetten",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -55,26 +45,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.96,
+         "amount": 19.99,
          "currency": "EUR",
-         "displayAmount": "14,96 €"
+         "displayAmount": "19,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 32.98,
+          "amount": 49.99,
           "currency": "EUR",
-          "displayAmount": "32,98 €"
+          "displayAmount": "49,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 18.02,
+          "amount": 30.0,
           "currency": "EUR",
-          "displayAmount": "18,02 €"
+          "displayAmount": "30,00 €"
          },
-         "percentage": 55
+         "percentage": 60
         }
        },
        "violatesMAP": false
@@ -83,13 +73,153 @@ HTTP 200
     }
    },
    {
-    "asin": "B0BLZ523HP",
-    "detailPageURL": "https://www.amazon.de/dp/B0BLZ523HP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FLP2MGSP",
+    "detailPageURL": "https://www.amazon.de/dp/B0FLP2MGSP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51lcX3w+dEL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31DkRTCNKvL._SL500_.jpg",
+       "width": 367
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JMIERR",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "JMIERR",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JMIERR Herren 2 Pcs Sweatsuit Outfits Hoodie Sweatpants Set,Schwarz 2XL | Textur Sweatshirt & Joggers, Fall Sportanzug, Elastische Manschettiert Hoodie Sweatpants",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 27.38,
+         "currency": "EUR",
+         "displayAmount": "27,38 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.88,
+          "currency": "EUR",
+          "displayAmount": "39,88 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.5,
+          "currency": "EUR",
+          "displayAmount": "12,50 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FLP84V1H",
+    "detailPageURL": "https://www.amazon.de/dp/B0FLP84V1H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31cN7yt9yRL._SL500_.jpg",
+       "width": 367
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JMIERR",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "JMIERR",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JMIERR Herren 2 Pcs Sweatsuit Outfits Hoodie Sweatpants Set,Rot M | Textur Sweatshirt & Joggers, Fall Sportanzug, Elastische Manschettiert Hoodie Sweatpants",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 23.43,
+         "currency": "EUR",
+         "displayAmount": "23,43 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.57,
+          "currency": "EUR",
+          "displayAmount": "27,57 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.14,
+          "currency": "EUR",
+          "displayAmount": "4,14 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GFD4C1CJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0GFD4C1CJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51z81lSL0hL._SL500_.jpg",
        "width": 500
       }
      }
@@ -97,18 +227,203 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "EMEMA",
+       "displayValue": "Jowenchii",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "EMEMA",
+       "displayValue": "GUANGZHOU WEIXIN BIOLOGICAL TECHNOLOGY CO., LTD.",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "EMEMA Kissenbezug 40x40 Kordsamt Kissenbezüge Beige Dekokissen | Sofakissen Cord Kissenhülle Zierkissenbezug Kord Dekorative Weiche für Sofa Wohnzimmer Schlafzimmer 2er Set",
+      "displayValue": "Oregano Öl Kapseln 6000 mg, 180 Weichkapseln – 2-in-1 Oreganoöl mit Schwarzkümmelöl – Pflanzliche Ölkombination mit Carvacrol & Thymochinon – Ohne Gentechnik – Für tägliche Ernährungsroutine",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.29,
+         "currency": "EUR",
+         "displayAmount": "11,29 €"
+        },
+        "pricePerUnit": {
+         "amount": 112.9,
+         "currency": "EUR",
+         "displayAmount": "112,90 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 20.99,
+          "currency": "EUR",
+          "displayAmount": "20,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.7,
+          "currency": "EUR",
+          "displayAmount": "9,70 €"
+         },
+         "percentage": 46
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 11.29,
+         "currency": "EUR",
+         "displayAmount": "11,29 €"
+        },
+        "pricePerUnit": {
+         "amount": 112.9,
+         "currency": "EUR",
+         "displayAmount": "112,90 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 20.99,
+          "currency": "EUR",
+          "displayAmount": "20,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.7,
+          "currency": "EUR",
+          "displayAmount": "9,70 €"
+         },
+         "percentage": 46
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6X11X86",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6X11X86?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41GaDrJemoL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "LUXVANO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "LUXVANO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "2000W Heizlüfter Energiesparend - Leiser PTC Keramik Elektrische Heizung mit 3 Modi,Fernbedienung & 12h Timer,mit ECO Modus,70° Oszillation,Mobiler Heizstrahler Bad für Schlafzimmer,Büro und Zuhause",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 53.99,
+         "currency": "EUR",
+         "displayAmount": "53,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 89.99,
+          "currency": "EUR",
+          "displayAmount": "89,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 36.0,
+          "currency": "EUR",
+          "displayAmount": "36,00 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BQRJ6Y5P",
+    "detailPageURL": "https://www.amazon.de/dp/B0BQRJ6Y5P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41iIpST4yBL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Lamicall",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Lamicall",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Lamicall Handyhalterung Auto für MagSafe Autohalterung Handyhalter Auto | [Ultra Stabil] Universal Lüftung Magnetische KFZ Handyhalterung für iPhone 18 17 16 15 Pro Max Duo Magsafe Hülle Smartphone",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -125,31 +440,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 7.58,
+         "amount": 11.99,
          "currency": "EUR",
-         "displayAmount": "7,58 €"
-        },
-        "pricePerUnit": {
-         "amount": 3.79,
-         "currency": "EUR",
-         "displayAmount": "3,79 € / Stück"
+         "displayAmount": "11,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 10.99,
+          "amount": 17.99,
           "currency": "EUR",
-          "displayAmount": "10,99 €"
+          "displayAmount": "17,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 3.41,
+          "amount": 6.0,
           "currency": "EUR",
-          "displayAmount": "3,41 €"
+          "displayAmount": "6,00 €"
          },
-         "percentage": 31
+         "percentage": 33
         }
        },
        "violatesMAP": false
@@ -158,13 +468,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B07WMR2PCT",
-    "detailPageURL": "https://www.amazon.de/dp/B07WMR2PCT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GY84XRQ7",
+    "detailPageURL": "https://www.amazon.de/dp/B0GY84XRQ7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41kcw3JCwxL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41rhN+2jNFL._SL500_.jpg",
        "width": 500
       }
      }
@@ -172,18 +482,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "EVERSPRING",
+       "displayValue": "MALOL",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "YUNDA",
+       "displayValue": "MALOL",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "EVERSPRING Wasserfilter für Brita Maxtra+ & Mavea, 6er Pack | Kompatibel mit Brita Maxtra+, Maxtra Plus, Mavea & Anna Duomax – reduziert Kalk und Verunreinigungen für sauberes Wasser",
+      "displayValue": "MALOL Esszimmerstühle 4er Set, Mid-Century Modern Stühle, Stoff-Polsterstühle mit Stabiler Rückenlehne und schwarzen Holzbeinen, Kamel – Ideal für Esszimmer, Küche und Gastronomie, Kamel",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -194,92 +504,68 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-28T23:00:00Z"
+        "endTime": "2027-01-08T22:59:59Z",
+        "startTime": "2026-12-25T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 16.28,
+         "amount": 288.99,
          "currency": "EUR",
-         "displayAmount": "16,28 €"
+         "displayAmount": "288,99 €"
         },
         "pricePerUnit": {
-         "amount": 2.71,
+         "amount": 144.5,
          "currency": "EUR",
-         "displayAmount": "2,71 € / Stück"
+         "displayAmount": "144,50 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 21.99,
+          "amount": 339.99,
           "currency": "EUR",
-          "displayAmount": "21,99 €"
+          "displayAmount": "339,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.71,
+          "amount": 51.0,
           "currency": "EUR",
-          "displayAmount": "5,71 €"
+          "displayAmount": "51,00 €"
          },
-         "percentage": 26
+         "percentage": 15
         }
        },
        "violatesMAP": false
       },
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-28T23:00:00Z"
-       },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 15.47,
+         "amount": 277.43,
          "currency": "EUR",
-         "displayAmount": "15,47 €"
+         "displayAmount": "277,43 €"
         },
         "pricePerUnit": {
-         "amount": 2.58,
+         "amount": 138.72,
          "currency": "EUR",
-         "displayAmount": "2,58 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 21.99,
-          "currency": "EUR",
-          "displayAmount": "21,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.52,
-          "currency": "EUR",
-          "displayAmount": "6,52 €"
-         },
-         "percentage": 30
+         "displayAmount": "138,72 € / Stück"
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0FCFG8C1R",
-    "detailPageURL": "https://www.amazon.de/dp/B0FCFG8C1R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0H1PPZBRW",
+    "detailPageURL": "https://www.amazon.de/dp/B0H1PPZBRW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41+kL+H57SL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51Oed-Il7lL._SL500_.jpg",
        "width": 500
       }
      }
@@ -287,18 +573,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Ekouaer",
+       "displayValue": "Nadolig",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Ekouaer",
+       "displayValue": "Nadolig",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Ekouaer Damen 2 Pack Langarmshirt Thermo Tops Schwarz+Weiß M | figurbetont, dehnbar, weicher Thermostoff mit Micro-Fleece, ausreichend lang zur Bauchabdeckung",
+      "displayValue": "Bastelset Kinder ab 6-10 Jahre Mädchen Geschenk Malen Nach Zahlen Spielzeug | Basteln Mädchen 7 8 9 11 Jahre Malen Nach Zahlen Kinder Spielzeug Junge 5-12 Jahre Schmetterlings Paint by Number Zimmer Deko",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -309,35 +595,105 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-24T23:00:00Z"
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 17.59,
+         "amount": 8.54,
          "currency": "EUR",
-         "displayAmount": "17,59 €"
-        },
-        "pricePerUnit": {
-         "amount": 8.8,
-         "currency": "EUR",
-         "displayAmount": "8,80 € / Stück"
+         "displayAmount": "8,54 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.99,
+          "amount": 13.99,
           "currency": "EUR",
-          "displayAmount": "29,99 €"
+          "displayAmount": "13,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 12.4,
+          "amount": 5.45,
           "currency": "EUR",
-          "displayAmount": "12,40 €"
+          "displayAmount": "5,45 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BBB76WYQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0BBB76WYQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41aUB9iRSdL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Nourished Bodynskin",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Nourished Bodynskin",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Nourished Bodynskin LED Lichttherapie Gesichts- & Halsmaske - Gesichtspflegegerät - 7 Farben Rot & Blau - Verjüngung, Anti-Aging-Produkt gegen Falten",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 117.55,
+         "currency": "EUR",
+         "displayAmount": "117,55 €"
+        },
+        "pricePerUnit": {
+         "amount": 117.55,
+         "currency": "EUR",
+         "displayAmount": "117,55 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 199.99,
+          "currency": "EUR",
+          "displayAmount": "199,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 82.44,
+          "currency": "EUR",
+          "displayAmount": "82,44 €"
          },
          "percentage": 41
         }
@@ -348,13 +704,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B07T2ZZDSH",
-    "detailPageURL": "https://www.amazon.de/dp/B07T2ZZDSH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07TJG9VB2",
+    "detailPageURL": "https://www.amazon.de/dp/B07TJG9VB2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31fm3cdFNYL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51j9GBz7nRL._SL500_.jpg",
        "width": 500
       }
      }
@@ -362,18 +718,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Falechay",
+       "displayValue": "OZERO",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Falechay",
+       "displayValue": "OZERO",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Falechay Sneaker Socken Damen 39-42 Füsslinge Herren 8 Paar Schwarz Weiß | Unsichtbare Socken,No Show Socken,Anti Rutsch,Invisible,Unisex,Footies,mit Silikonpad Verhindert Verrutschen",
+      "displayValue": "OZERO Winter Beanie Mütze,Thermo Strickmütze Laufmützen Wintermütze für Herren und Damen, Grau(Dicker Faden), 2",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -384,252 +740,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-28T23:00:00Z"
+        "endTime": "2027-01-05T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 10.97,
+         "amount": 9.99,
          "currency": "EUR",
-         "displayAmount": "10,97 €"
-        },
-        "pricePerUnit": {
-         "amount": 1.37,
-         "currency": "EUR",
-         "displayAmount": "1,37 € / Stück"
+         "displayAmount": "9,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.99,
+          "amount": 14.99,
           "currency": "EUR",
-          "displayAmount": "29,99 €"
+          "displayAmount": "14,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 19.02,
+          "amount": 5.0,
           "currency": "EUR",
-          "displayAmount": "19,02 €"
+          "displayAmount": "5,00 €"
          },
-         "percentage": 63
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DJR4ZJ2T",
-    "detailPageURL": "https://www.amazon.de/dp/B0DJR4ZJ2T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21ddYMkGANL._SL500_.jpg",
-       "width": 400
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Haier",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Haier",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Haier French Door Kühl-Gefrierkombination FD 70 Serie 3 HFR3718ENMM | 402 L French Door Kühlschrank, Freistehend, Doppeltür Kühlschrank mit Gefrierfach, No Frost, LED, Touch-Display",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-17T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 629.99,
-         "currency": "EUR",
-         "displayAmount": "629,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 759.0,
-          "currency": "EUR",
-          "displayAmount": "759,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 129.01,
-          "currency": "EUR",
-          "displayAmount": "129,01 €"
-         },
-         "percentage": 17
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HHTHPWNP",
-    "detailPageURL": "https://www.amazon.de/dp/B0HHTHPWNP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41NYsQz9VBL._SL500_.jpg",
-       "width": 333
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JKR Spices",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "JKR GmbH",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JKR Supplements Myo-Inositol Pulver 200g, 100% rein, vegan, aus Mais | 50 Tagesportionen à 4g, laborgeprüft, geschmacksneutral, wasserlöslich, mit Dosierlöffel und in Deutschland abgefüllt",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-02T22:59:59Z",
-        "startTime": "2026-12-28T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.99,
-         "currency": "EUR",
-         "displayAmount": "7,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 39.95,
-         "currency": "EUR",
-         "displayAmount": "39,95 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 13.5,
-          "currency": "EUR",
-          "displayAmount": "13,50 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.51,
-          "currency": "EUR",
-          "displayAmount": "5,51 €"
-         },
-         "percentage": 41
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H6PSX5LW",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6PSX5LW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41+DkaRzNLL._SL500_.jpg",
-       "width": 375
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JMIERR",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "JMIERR",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JMIERR Herren Jogginganzug Set Trainingsanzug Sweatsuit Hellkhaki,L | Polo Kragen Tracksuit,1/4 Reißverschluss,2-Teiliger Sportanzug,Kordelzug Taille Jogger,freizeit,Streatwear",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-11T22:59:59Z",
-        "startTime": "2026-12-28T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 28.89,
-         "currency": "EUR",
-         "displayAmount": "28,89 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 44.99,
-          "currency": "EUR",
-          "displayAmount": "44,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 16.1,
-          "currency": "EUR",
-          "displayAmount": "16,10 €"
-         },
-         "percentage": 36
+         "percentage": 33
         }
        },
        "violatesMAP": false
