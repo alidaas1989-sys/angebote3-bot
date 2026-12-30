@@ -3,714 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0H5P3C6PG",
-    "detailPageURL": "https://www.amazon.de/dp/B0H5P3C6PG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09F65FNJB",
+    "detailPageURL": "https://www.amazon.de/dp/B09F65FNJB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41m1xAQfL3L._SL500_.jpg",
-       "width": 386
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JMIERR",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "JMIERR",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JMIERR Herren Lederjacke 2026 Casual Zip Leder Jacke Loose Fit Braun,M | Kunstleder, Metall Reißverschluss, abgefallene Schulter, Seitentaschen, Knopf Manschetten",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-11T22:59:59Z",
-        "startTime": "2026-12-28T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 19.99,
-         "currency": "EUR",
-         "displayAmount": "19,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.99,
-          "currency": "EUR",
-          "displayAmount": "49,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 30.0,
-          "currency": "EUR",
-          "displayAmount": "30,00 €"
-         },
-         "percentage": 60
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FLP2MGSP",
-    "detailPageURL": "https://www.amazon.de/dp/B0FLP2MGSP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31DkRTCNKvL._SL500_.jpg",
-       "width": 367
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JMIERR",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "JMIERR",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JMIERR Herren 2 Pcs Sweatsuit Outfits Hoodie Sweatpants Set,Schwarz 2XL | Textur Sweatshirt & Joggers, Fall Sportanzug, Elastische Manschettiert Hoodie Sweatpants",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-11T22:59:59Z",
-        "startTime": "2026-12-28T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 27.38,
-         "currency": "EUR",
-         "displayAmount": "27,38 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.88,
-          "currency": "EUR",
-          "displayAmount": "39,88 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.5,
-          "currency": "EUR",
-          "displayAmount": "12,50 €"
-         },
-         "percentage": 31
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FLP84V1H",
-    "detailPageURL": "https://www.amazon.de/dp/B0FLP84V1H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31cN7yt9yRL._SL500_.jpg",
-       "width": 367
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JMIERR",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "JMIERR",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JMIERR Herren 2 Pcs Sweatsuit Outfits Hoodie Sweatpants Set,Rot M | Textur Sweatshirt & Joggers, Fall Sportanzug, Elastische Manschettiert Hoodie Sweatpants",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-11T22:59:59Z",
-        "startTime": "2026-12-28T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 23.43,
-         "currency": "EUR",
-         "displayAmount": "23,43 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 27.57,
-          "currency": "EUR",
-          "displayAmount": "27,57 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.14,
-          "currency": "EUR",
-          "displayAmount": "4,14 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GFD4C1CJ",
-    "detailPageURL": "https://www.amazon.de/dp/B0GFD4C1CJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51z81lSL0hL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Jowenchii",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "GUANGZHOU WEIXIN BIOLOGICAL TECHNOLOGY CO., LTD.",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Oregano Öl Kapseln 6000 mg, 180 Weichkapseln – 2-in-1 Oreganoöl mit Schwarzkümmelöl – Pflanzliche Ölkombination mit Carvacrol & Thymochinon – Ohne Gentechnik – Für tägliche Ernährungsroutine",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.29,
-         "currency": "EUR",
-         "displayAmount": "11,29 €"
-        },
-        "pricePerUnit": {
-         "amount": 112.9,
-         "currency": "EUR",
-         "displayAmount": "112,90 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 20.99,
-          "currency": "EUR",
-          "displayAmount": "20,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.7,
-          "currency": "EUR",
-          "displayAmount": "9,70 €"
-         },
-         "percentage": 46
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 11.29,
-         "currency": "EUR",
-         "displayAmount": "11,29 €"
-        },
-        "pricePerUnit": {
-         "amount": 112.9,
-         "currency": "EUR",
-         "displayAmount": "112,90 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 20.99,
-          "currency": "EUR",
-          "displayAmount": "20,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.7,
-          "currency": "EUR",
-          "displayAmount": "9,70 €"
-         },
-         "percentage": 46
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H6X11X86",
-    "detailPageURL": "https://www.amazon.de/dp/B0H6X11X86?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41GaDrJemoL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "LUXVANO",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "LUXVANO",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "2000W Heizlüfter Energiesparend - Leiser PTC Keramik Elektrische Heizung mit 3 Modi,Fernbedienung & 12h Timer,mit ECO Modus,70° Oszillation,Mobiler Heizstrahler Bad für Schlafzimmer,Büro und Zuhause",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-20T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 53.99,
-         "currency": "EUR",
-         "displayAmount": "53,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 89.99,
-          "currency": "EUR",
-          "displayAmount": "89,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 36.0,
-          "currency": "EUR",
-          "displayAmount": "36,00 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BQRJ6Y5P",
-    "detailPageURL": "https://www.amazon.de/dp/B0BQRJ6Y5P?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41iIpST4yBL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Lamicall",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Lamicall",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Lamicall Handyhalterung Auto für MagSafe Autohalterung Handyhalter Auto | [Ultra Stabil] Universal Lüftung Magnetische KFZ Handyhalterung für iPhone 18 17 16 15 Pro Max Duo Magsafe Hülle Smartphone",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-10T22:59:59Z",
-        "startTime": "2026-12-27T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.99,
-         "currency": "EUR",
-         "displayAmount": "11,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 17.99,
-          "currency": "EUR",
-          "displayAmount": "17,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.0,
-          "currency": "EUR",
-          "displayAmount": "6,00 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GY84XRQ7",
-    "detailPageURL": "https://www.amazon.de/dp/B0GY84XRQ7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41rhN+2jNFL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "MALOL",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "MALOL",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "MALOL Esszimmerstühle 4er Set, Mid-Century Modern Stühle, Stoff-Polsterstühle mit Stabiler Rückenlehne und schwarzen Holzbeinen, Kamel – Ideal für Esszimmer, Küche und Gastronomie, Kamel",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-08T22:59:59Z",
-        "startTime": "2026-12-25T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 288.99,
-         "currency": "EUR",
-         "displayAmount": "288,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 144.5,
-         "currency": "EUR",
-         "displayAmount": "144,50 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 339.99,
-          "currency": "EUR",
-          "displayAmount": "339,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 51.0,
-          "currency": "EUR",
-          "displayAmount": "51,00 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 277.43,
-         "currency": "EUR",
-         "displayAmount": "277,43 €"
-        },
-        "pricePerUnit": {
-         "amount": 138.72,
-         "currency": "EUR",
-         "displayAmount": "138,72 € / Stück"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0H1PPZBRW",
-    "detailPageURL": "https://www.amazon.de/dp/B0H1PPZBRW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51Oed-Il7lL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Nadolig",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Nadolig",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Bastelset Kinder ab 6-10 Jahre Mädchen Geschenk Malen Nach Zahlen Spielzeug | Basteln Mädchen 7 8 9 11 Jahre Malen Nach Zahlen Kinder Spielzeug Junge 5-12 Jahre Schmetterlings Paint by Number Zimmer Deko",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 8.54,
-         "currency": "EUR",
-         "displayAmount": "8,54 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 13.99,
-          "currency": "EUR",
-          "displayAmount": "13,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.45,
-          "currency": "EUR",
-          "displayAmount": "5,45 €"
-         },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BBB76WYQ",
-    "detailPageURL": "https://www.amazon.de/dp/B0BBB76WYQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41aUB9iRSdL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Nourished Bodynskin",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Nourished Bodynskin",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Nourished Bodynskin LED Lichttherapie Gesichts- & Halsmaske - Gesichtspflegegerät - 7 Farben Rot & Blau - Verjüngung, Anti-Aging-Produkt gegen Falten",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 117.55,
-         "currency": "EUR",
-         "displayAmount": "117,55 €"
-        },
-        "pricePerUnit": {
-         "amount": 117.55,
-         "currency": "EUR",
-         "displayAmount": "117,55 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 199.99,
-          "currency": "EUR",
-          "displayAmount": "199,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 82.44,
-          "currency": "EUR",
-          "displayAmount": "82,44 €"
-         },
-         "percentage": 41
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07TJG9VB2",
-    "detailPageURL": "https://www.amazon.de/dp/B07TJG9VB2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51j9GBz7nRL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31fIdDydNKL._SL500_.jpg",
        "width": 500
       }
      }
@@ -729,7 +28,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "OZERO Winter Beanie Mütze,Thermo Strickmütze Laufmützen Wintermütze für Herren und Damen, Grau(Dicker Faden), 2",
+      "displayValue": "OZERO Fahrradhandschuhe Herren mit Touchscreen, leichte Winterhandschuhe | Wärmendes Fleecefutter, griffige Silikonhandflächen, Wind- und wasserabweisend – für Radfahren, Laufen und Alltag",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -756,8 +55,8 @@ HTTP 200
           "currency": "EUR",
           "displayAmount": "14,99 €"
          },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
@@ -766,6 +65,679 @@ HTTP 200
           "displayAmount": "5,00 €"
          },
          "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0B6DVB8XD",
+    "detailPageURL": "https://www.amazon.de/dp/B0B6DVB8XD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51+WMQ3XqpL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Oziral",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Oziral",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Oziral Schneeketten 8 Stück Anti-Rutsch-Einstellbare Ketten mit Plastikschneeschaufel und Handschuhe Einfach Zu Montieren Langlebige Reifen Schneekette für Auto, LKW, SUV Fahrbahn Schnee Straßen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.99,
+         "currency": "EUR",
+         "displayAmount": "26,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 46.99,
+          "currency": "EUR",
+          "displayAmount": "46,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.0,
+          "currency": "EUR",
+          "displayAmount": "20,00 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0C4PFDD31",
+    "detailPageURL": "https://www.amazon.de/dp/B0C4PFDD31?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21K+b3JSL4L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PUMA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PUMA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Puma Herren Teamgoal Casuals Hooded Jacket Sweat, Puma Navy-Puma White, XXL EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T23:00:00Z",
+        "percentClaimed": 22,
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 25.1,
+         "currency": "EUR",
+         "displayAmount": "25,10 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 54.95,
+          "currency": "EUR",
+          "displayAmount": "54,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 29.85,
+          "currency": "EUR",
+          "displayAmount": "29,85 €"
+         },
+         "percentage": 54
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0872RKHBT",
+    "detailPageURL": "https://www.amazon.de/dp/B0872RKHBT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41vVVP43orL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Pipishell",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BESTQI INNOVATION (HONGKONG) TECHNOLOGY CO., LIMITED",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Pipishell Toilettendeckel mit Absenkautomatik, Schnellverschluss, Weiß | Schnellverschluss zur Reinigung, einfache Montage von oben, verstellbare Scharniere, 4 rutschfeste Puffer, universelle O-Form",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 26.97,
+         "currency": "EUR",
+         "displayAmount": "26,97 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 38.99,
+          "currency": "EUR",
+          "displayAmount": "38,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.02,
+          "currency": "EUR",
+          "displayAmount": "12,02 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 24.99,
+         "currency": "EUR",
+         "displayAmount": "24,99 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H5VSSLGZ",
+    "detailPageURL": "https://www.amazon.de/dp/B0H5VSSLGZ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51TPVxXKfCL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PureCozy",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "PureCozy",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "PureCozy Vintage Braun Teppich Wohnzimmer Waschbarer 140x200cm Teppiche | Groß Wohnzimmerteppich,rutschfest Rug,Groß Weich Carpet,Schlafzimmer Esszimmer Büro Carpets,Kurzflor Tepich",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "PRIME_EXCLUSIVE"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 52.49,
+         "currency": "EUR",
+         "displayAmount": "52,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.99,
+          "currency": "EUR",
+          "displayAmount": "69,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.5,
+          "currency": "EUR",
+          "displayAmount": "17,50 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 55.98,
+         "currency": "EUR",
+         "displayAmount": "55,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 69.99,
+          "currency": "EUR",
+          "displayAmount": "69,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.01,
+          "currency": "EUR",
+          "displayAmount": "14,01 €"
+         },
+         "percentage": 20
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07YCG6B8W",
+    "detailPageURL": "https://www.amazon.de/dp/B07YCG6B8W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31-tLQV5h2L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "EUGAD",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "EUGAD",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "EUGAD Bücherregal Baumform, Standregal mit 9 Ebenen 40x127x20 cm, Weiß | CD DVD Regal, Raumteiler Aufbewahrungregal Eckregal für Schlafzimmer, Wohnzimmer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 31.85,
+         "currency": "EUR",
+         "displayAmount": "31,85 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 51.99,
+          "currency": "EUR",
+          "displayAmount": "51,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.14,
+          "currency": "EUR",
+          "displayAmount": "20,14 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0B62SNM2Q",
+    "detailPageURL": "https://www.amazon.de/dp/B0B62SNM2Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51R4rFHHKmL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "FAHEFANA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FAHEFANA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Akkuschrauber mit 2 Akkus, 20V Akku Bohrschrauber Set, 2-Gang, 42Nm, 4.0Ah | Akku Bohrmaschine, 25+1 Drehmomentstufen Akkubohrer, 10mm Bohrfutter, 24 Teiliges, LED-Licht, Für Reparatur & DIY",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 38.98,
+         "currency": "EUR",
+         "displayAmount": "38,98 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 45.99,
+          "currency": "EUR",
+          "displayAmount": "45,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.01,
+          "currency": "EUR",
+          "displayAmount": "7,01 €"
+         },
+         "percentage": 15
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DHVJ6JNP",
+    "detailPageURL": "https://www.amazon.de/dp/B0DHVJ6JNP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41q-N4vaVSL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "FlyFrost",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FlyFrost",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Digitalkamera für Kinder, 44MP 1080P, 16X Zoom, Kompaktkamera ohne Karte | Kompakte Kamera mit Akku, 20 Filtern, Aufhelllicht, Selbstauslöser und Webcam-Modus für Kinder, Jugendliche und Einsteiger",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-05T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 45.94,
+         "currency": "EUR",
+         "displayAmount": "45,94 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 80.4,
+          "currency": "EUR",
+          "displayAmount": "80,40 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 34.46,
+          "currency": "EUR",
+          "displayAmount": "34,46 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FKMQM6DC",
+    "detailPageURL": "https://www.amazon.de/dp/B0FKMQM6DC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/419oExzoStL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "GDOR",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "GDOR",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "GDOR 1100W Pürierstab, 3 In 1 Stabmixer Edelstahl, Stufenlos Geschwindigkeitseinstellung Hand Blender Mit 2 Schneebesen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-25T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H87NB4X9",
+    "detailPageURL": "https://www.amazon.de/dp/B0H87NB4X9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31aZHprjq9L._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "HEEKPEK",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "heekpek",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "heekpek Herren Winterjacke Lang Warm Wintermantel mit Abnehmbare Kapuze | Winddicht Winter Parka, Outdoor Jacke, Dicke Gefüttert Herren Mantel, Casual Steppmantel mit Taschen(Marineblau,L)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 47.48,
+         "currency": "EUR",
+         "displayAmount": "47,48 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 59.98,
+          "currency": "EUR",
+          "displayAmount": "59,98 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.5,
+          "currency": "EUR",
+          "displayAmount": "12,50 €"
+         },
+         "percentage": 21
         }
        },
        "violatesMAP": false
