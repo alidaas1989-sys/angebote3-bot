@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B089ZB8LC3",
+    "detailPageURL": "https://www.amazon.de/dp/B089ZB8LC3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/518+6kKdXOL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Oreo",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Mondelez Deutschland GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "OREO Original Schokoladenkekse mit Vanillecreme, 176 g (12er-Pack) | Knuspriger Schokoladenkeks mit köstlicher Vanillecreme, ideal zum Teilen und als Snack",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-22T17:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.43,
+         "currency": "EUR",
+         "displayAmount": "16,43 €"
+        },
+        "pricePerUnit": {
+         "amount": 7.78,
+         "currency": "EUR",
+         "displayAmount": "7,78 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.88,
+          "currency": "EUR",
+          "displayAmount": "23,88 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.45,
+          "currency": "EUR",
+          "displayAmount": "7,45 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-22T17:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 14.79,
+         "currency": "EUR",
+         "displayAmount": "14,79 €"
+        },
+        "pricePerUnit": {
+         "amount": 7.0,
+         "currency": "EUR",
+         "displayAmount": "7,00 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 23.88,
+          "currency": "EUR",
+          "displayAmount": "23,88 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.09,
+          "currency": "EUR",
+          "displayAmount": "9,09 €"
+         },
+         "percentage": 38
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

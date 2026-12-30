@@ -1,29 +1,15 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B07L5FZ6WW is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B0GXT9CXT1 is not accessible through the Product Advertising API."
-  },
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B096FQL3J4 is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B07HGCFTKD",
-    "detailPageURL": "https://www.amazon.de/dp/B07HGCFTKD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B089ZB8LC3",
+    "detailPageURL": "https://www.amazon.de/dp/B089ZB8LC3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/514ldyO7jlL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/518+6kKdXOL._SL500_.jpg",
        "width": 500
       }
      }
@@ -31,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Cosphera",
+       "displayValue": "Oreo",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Cosphera",
+       "displayValue": "Mondelez Deutschland GmbH",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Biotin Tabletten - Hochdosiert mit 10.000 mcg D-Biotin pro Tablette - 365 vegane Tabletten im 1-Jahresvorrat - für schöne Haare und Haut - Vitamin B7 trägt zur Erhaltung normaler Haut und Haare bei",
+      "displayValue": "OREO Original Schokoladenkekse mit Vanillecreme, 176 g (12er-Pack) | Knuspriger Schokoladenkeks mit köstlicher Vanillecreme, ideal zum Teilen und als Snack",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -53,37 +39,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-10T22:59:59Z",
-        "startTime": "2026-12-27T23:00:00Z"
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-22T17:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 15.89,
+         "amount": 16.43,
          "currency": "EUR",
-         "displayAmount": "15,89 €"
+         "displayAmount": "16,43 €"
         },
         "pricePerUnit": {
-         "amount": 174.62,
+         "amount": 7.78,
          "currency": "EUR",
-         "displayAmount": "174,62 € / kg"
+         "displayAmount": "7,78 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 21.9,
+          "amount": 23.88,
           "currency": "EUR",
-          "displayAmount": "21,90 €"
+          "displayAmount": "23,88 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.01,
+          "amount": 7.45,
           "currency": "EUR",
-          "displayAmount": "6,01 €"
+          "displayAmount": "7,45 €"
          },
-         "percentage": 27
+         "percentage": 31
         }
        },
        "violatesMAP": false
@@ -92,37 +78,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-10T22:59:59Z",
-        "startTime": "2026-12-27T23:00:00Z"
+        "endTime": "2026-12-31T22:59:59Z",
+        "startTime": "2026-12-22T17:00:00Z"
        },
        "isBuyBoxWinner": false,
        "price": {
         "money": {
-         "amount": 15.1,
+         "amount": 14.79,
          "currency": "EUR",
-         "displayAmount": "15,10 €"
+         "displayAmount": "14,79 €"
         },
         "pricePerUnit": {
-         "amount": 165.93,
+         "amount": 7.0,
          "currency": "EUR",
-         "displayAmount": "165,93 € / kg"
+         "displayAmount": "7,00 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 21.9,
+          "amount": 23.88,
           "currency": "EUR",
-          "displayAmount": "21,90 €"
+          "displayAmount": "23,88 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 6.8,
+          "amount": 9.09,
           "currency": "EUR",
-          "displayAmount": "6,80 €"
+          "displayAmount": "9,09 €"
          },
-         "percentage": 31
+         "percentage": 38
         }
        },
        "type": "SUBSCRIBE_AND_SAVE",
