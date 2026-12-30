@@ -31,13 +31,13 @@ CHANNEL = os.environ.get("CHANNEL", "ar").strip() or "ar"
 DE_CHANNEL_URL = "https://t.me/angebote4"
 DE_TITLES = Path(__file__).parent / "titles_de.json"
 ASIN_RE = re.compile(r"/(?:dp|gp/product|gp/aw/d)/([A-Z0-9]{10})(?:[/?]|$)", re.I)
-DAY_START, LAST, STEP = 9 * 60, 23 * 60 + 45, 15  # one deal every 15 minutes all day, every day (owner, 30 Dec)
-FAST_FROM, FAST_STEP = 19 * 60, 15  # same step in the evening (owner, 30 Dec: every 15 min every day)
+DAY_START, LAST, STEP = 9 * 60, 23 * 60 + 45, 15  # one deal every 15 minutes until 19:00, every day (owner, 30 Dec)
+FAST_FROM, FAST_STEP = 19 * 60, 10  # from 19:00 one deal every 10 minutes, every day (owner, 30 Dec)
 
 
 LATE_LIMIT = 3  # minutes after a slot during which it may still be posted
 START_AT = {"2026-12-03": 14 * 60}  # per-day first slot (Berlin minutes); 3 Dec posting starts at 14:00
-DAY_STEP = {"2026-12-30": 15, "2026-12-28": 15, "2026-12-25": 15, "2026-12-26": 15, "2026-11-19": 5, "2026-11-22": 7, "2026-11-25": 10, "2026-11-27": 4, "2026-11-28": 8, "2026-11-29": 5, "2026-11-30": 7, "2026-12-01": 10, "2026-12-02": 8, "2026-12-05": 10, "2026-12-06": 10}  # per-day override: one deal every N minutes all day
+DAY_STEP = {"2026-12-28": 15, "2026-12-25": 15, "2026-12-26": 15, "2026-11-19": 5, "2026-11-22": 7, "2026-11-25": 10, "2026-11-27": 4, "2026-11-28": 8, "2026-11-29": 5, "2026-11-30": 7, "2026-12-01": 10, "2026-12-02": 8, "2026-12-05": 10, "2026-12-06": 10}  # per-day override: one deal every N minutes all day
 STOP_AT = {"2026-12-19": 23 * 60 + 20, "2026-12-23": 23 * 60 + 15}  # owner (19 Dec): stop posting today after 23:20 Berlin
 DAY_SPLIT = {"2026-12-28": 19 * 60, "2026-12-25": 19 * 60, "2026-12-26": 19 * 60, "2026-11-22": 19 * 60, "2026-11-25": 20 * 60, "2026-11-28": 19 * 60, "2026-11-30": 19 * 60, "2026-12-01": 19 * 60, "2026-12-05": 20 * 60, "2026-12-06": 19 * 60 }  # from this minute on that day, use the split step
 SPLIT_STEP = {"2026-12-28": 10, "2026-12-25": 10, "2026-12-26": 10, "2026-11-22": 5, "2026-11-25": 7, "2026-11-28": 5, "2026-11-30": 5, "2026-12-01": 8, "2026-12-05": 7, "2026-12-06": 8 }  # step after the split (default FAST_STEP)
