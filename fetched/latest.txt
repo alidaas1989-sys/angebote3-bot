@@ -1,0 +1,136 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B07L5FZ6WW is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0GXT9CXT1 is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B096FQL3J4 is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B07HGCFTKD",
+    "detailPageURL": "https://www.amazon.de/dp/B07HGCFTKD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/514ldyO7jlL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cosphera",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cosphera",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Biotin Tabletten - Hochdosiert mit 10.000 mcg D-Biotin pro Tablette - 365 vegane Tabletten im 1-Jahresvorrat - für schöne Haare und Haut - Vitamin B7 trägt zur Erhaltung normaler Haut und Haare bei",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-10T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.89,
+         "currency": "EUR",
+         "displayAmount": "15,89 €"
+        },
+        "pricePerUnit": {
+         "amount": 174.62,
+         "currency": "EUR",
+         "displayAmount": "174,62 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.9,
+          "currency": "EUR",
+          "displayAmount": "21,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.01,
+          "currency": "EUR",
+          "displayAmount": "6,01 €"
+         },
+         "percentage": 27
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-10T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 15.1,
+         "currency": "EUR",
+         "displayAmount": "15,10 €"
+        },
+        "pricePerUnit": {
+         "amount": 165.93,
+         "currency": "EUR",
+         "displayAmount": "165,93 € / kg"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.9,
+          "currency": "EUR",
+          "displayAmount": "21,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.8,
+          "currency": "EUR",
+          "displayAmount": "6,80 €"
+         },
+         "percentage": 31
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
