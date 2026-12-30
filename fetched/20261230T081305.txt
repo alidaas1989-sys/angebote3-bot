@@ -1,0 +1,719 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0FFN9ZBRQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0FFN9ZBRQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41vr9Rand0L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "NatureMark",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "NatureMark",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "NatureMark Mikrofaser Spannbettlaken – weich, atmungsaktiv und pflegeleicht – hautfreundlich, schnelltrocknend und formstabil - 90x200 cm, Weiß",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-10T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 5.06,
+         "currency": "EUR",
+         "displayAmount": "5,06 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 8.95,
+          "currency": "EUR",
+          "displayAmount": "8,95 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.89,
+          "currency": "EUR",
+          "displayAmount": "3,89 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GK95NSBF",
+    "detailPageURL": "https://www.amazon.de/dp/B0GK95NSBF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41aaipmgxrL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Epson",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Epson",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Epson EcoTank ET-2959 Tintentankdrucker | für vielbeschäftigte Haushalte | WLAN | A4 | Drucken, Kopieren, Scannen | 3.7 cm LCD-Display | Duplexdruck | inkl. Tinte für bis zu 3 Jahre",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T19:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 199.2,
+         "currency": "EUR",
+         "displayAmount": "199,20 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 359.99,
+          "currency": "EUR",
+          "displayAmount": "359,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 160.79,
+          "currency": "EUR",
+          "displayAmount": "160,79 €"
+         },
+         "percentage": 45
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HKJ6JVXB",
+    "detailPageURL": "https://www.amazon.de/dp/B0HKJ6JVXB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51QgMhUYInL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "EvoSpark",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "EvoSpark",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vibrationsplatte, 2026 Verbesserte Vibrationsplatte mit Doppelmotoren für Abnehmen, Ganzkörpertraining, Muskelaufbau - Massagegerät, 450 LBS Kapazität Vibration Plate für Home Workout",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 69.99,
+         "currency": "EUR",
+         "displayAmount": "69,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 129.99,
+          "currency": "EUR",
+          "displayAmount": "129,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 60.0,
+          "currency": "EUR",
+          "displayAmount": "60,00 €"
+         },
+         "percentage": 46
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H7WS3QQF",
+    "detailPageURL": "https://www.amazon.de/dp/B0H7WS3QQF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41tb2H+lP-L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Arlierss",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Arlierss",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Arlierss Wärmegürtel Rücken und Bauch mit 5000mAh Akku, 3 Heizstufen, Rosa | Elektrisches Heizgürtel Kabellos mit Abschaltautomatik, Schneller Aufheizvorgang, Weiches Mikrofleece Heizkissen Wärmekissen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 45.99,
+          "currency": "EUR",
+          "displayAmount": "45,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 26.0,
+          "currency": "EUR",
+          "displayAmount": "26,00 €"
+         },
+         "percentage": 57
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FM635FJR",
+    "detailPageURL": "https://www.amazon.de/dp/B0FM635FJR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41JguTaWvcL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MyStilo",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "HMY TEKSTIL DOKUMA ITHALAT IHRACAT DIS TICARET LTD STI ( PESHTEMALPARK )",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "MyStilo Strandtuch Saunahandtuch XXL - Dickes, Weiches Badetuch 100x200cm, Schnelltrocknend - Premium Hamamtuch mit Diamantmuster für Männer, Frauen (Orange)",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2026-12-31T22:59:59Z",
+        "percentClaimed": 16,
+        "startTime": "2026-12-23T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 9.49,
+         "currency": "EUR",
+         "displayAmount": "9,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.5,
+          "currency": "EUR",
+          "displayAmount": "10,50 €"
+         },
+         "percentage": 53
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0D8TG31P1",
+    "detailPageURL": "https://www.amazon.de/dp/B0D8TG31P1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41W8Mn0Uv+L._SL500_.jpg",
+       "width": 381
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "NYK1",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "NYK1",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "NYK1 Sulfatfreies Haarshampoo und Conditioner | Starter Set 100ml x2 | Reinigt Sanft, Pflegt & Schützt Extensions, Coloriertes & Keratinbehandeltes Haar - Parabenfrei, Mild & Beugt Haarbruch vor",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-08T22:59:59Z",
+        "startTime": "2026-12-25T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.26,
+         "currency": "EUR",
+         "displayAmount": "15,26 €"
+        },
+        "pricePerUnit": {
+         "amount": 76.3,
+         "currency": "EUR",
+         "displayAmount": "76,30 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 26.99,
+          "currency": "EUR",
+          "displayAmount": "26,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.73,
+          "currency": "EUR",
+          "displayAmount": "11,73 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H3ZT5VY7",
+    "detailPageURL": "https://www.amazon.de/dp/B0H3ZT5VY7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31h-NW0k+sL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "UGREEN",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "‎ Ugreen Group Limited",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "UGREEN FineTrack (1er Pack) Tracker kompatibel mit Apple Find My (nur iOS) | Schlüsselfinder mit austauschbarer Batterie, bis zu 24 Monate Laufzeit, 80 dB Alarm, GPS Tracker für Schlüssel, Koffer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-10T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 8.99,
+         "currency": "EUR",
+         "displayAmount": "8,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 15.99,
+          "currency": "EUR",
+          "displayAmount": "15,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.0,
+          "currency": "EUR",
+          "displayAmount": "7,00 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FWRTBFQT",
+    "detailPageURL": "https://www.amazon.de/dp/B0FWRTBFQT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 234,
+       "url": "https://m.media-amazon.com/images/I/41FrJQjEwKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "FILA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "FILA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "FILA Damen Sneaker KREATIX im Running-Style",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-02T23:00:00Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 33.7,
+         "currency": "EUR",
+         "displayAmount": "33,70 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 65.0,
+          "currency": "EUR",
+          "displayAmount": "65,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 31.3,
+          "currency": "EUR",
+          "displayAmount": "31,30 €"
+         },
+         "percentage": 48
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GVLZLJX6",
+    "detailPageURL": "https://www.amazon.de/dp/B0GVLZLJX6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41Xly4jxFSL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JBER",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "JBER",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JBER 12 Stück Akustikpaneele Selbstklebend, Ziegel-Schallschutzplatten, Hochdichte Akustikwandpaneele für Aufnahmestudios, Spielzimmer, Zuhause, Büro, 30 x 30 x 1 cm, Grau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.99,
+         "currency": "EUR",
+         "displayAmount": "15,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 27.99,
+          "currency": "EUR",
+          "displayAmount": "27,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.0,
+          "currency": "EUR",
+          "displayAmount": "12,00 €"
+         },
+         "percentage": 43
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09DYPBPKP",
+    "detailPageURL": "https://www.amazon.de/dp/B09DYPBPKP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/411LrlBQJlL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Senllen",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Senllen-NK",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Senllen Plüsch Sturmhaube atmungsaktiv Warm Balaclava Winter Skimaske | Schalmütze Kapuzenschal Damen Sturmmaske über Skihelm für Skifahren, Radfahren, Motorradfahren, Unisex Einheitsgröße",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 11.85,
+         "currency": "EUR",
+         "displayAmount": "11,85 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 19.99,
+          "currency": "EUR",
+          "displayAmount": "19,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.14,
+          "currency": "EUR",
+          "displayAmount": "8,14 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
