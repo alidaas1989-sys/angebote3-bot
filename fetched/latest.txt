@@ -1,15 +1,95 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0GVJJ9HTC is not accessible through the Product Advertising API."
+  },
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0FWCBB3RM is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B089ZB8LC3",
-    "detailPageURL": "https://www.amazon.de/dp/B089ZB8LC3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B07V43TD87",
+    "detailPageURL": "https://www.amazon.de/dp/B07V43TD87?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/518+6kKdXOL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41gnlEhd1AL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "EKLENTSON",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "EKLENTSON",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "EKLENTSON Gym Hose Herren Atmungsaktiv Mesh-Futter Fitnesshose | Polyester, Open Leg, Netzfutter, Spaziergang, Schnell trocknend, Fitness, Bodybuilding, Basketball, Schwarz Grau, XL",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 14.96,
+         "currency": "EUR",
+         "displayAmount": "14,96 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.98,
+          "currency": "EUR",
+          "displayAmount": "32,98 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 18.02,
+          "currency": "EUR",
+          "displayAmount": "18,02 €"
+         },
+         "percentage": 55
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BLZ523HP",
+    "detailPageURL": "https://www.amazon.de/dp/B0BLZ523HP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51lcX3w+dEL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +97,358 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Oreo",
+       "displayValue": "EMEMA",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Mondelez Deutschland GmbH",
+       "displayValue": "EMEMA",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "OREO Original Schokoladenkekse mit Vanillecreme, 176 g (12er-Pack) | Knuspriger Schokoladenkeks mit köstlicher Vanillecreme, ideal zum Teilen und als Snack",
+      "displayValue": "EMEMA Kissenbezug 40x40 Kordsamt Kissenbezüge Beige Dekokissen | Sofakissen Cord Kissenhülle Zierkissenbezug Kord Dekorative Weiche für Sofa Wohnzimmer Schlafzimmer 2er Set",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-10T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 7.58,
+         "currency": "EUR",
+         "displayAmount": "7,58 €"
+        },
+        "pricePerUnit": {
+         "amount": 3.79,
+         "currency": "EUR",
+         "displayAmount": "3,79 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 10.99,
+          "currency": "EUR",
+          "displayAmount": "10,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.41,
+          "currency": "EUR",
+          "displayAmount": "3,41 €"
+         },
+         "percentage": 31
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07WMR2PCT",
+    "detailPageURL": "https://www.amazon.de/dp/B07WMR2PCT?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41kcw3JCwxL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "EVERSPRING",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "YUNDA",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "EVERSPRING Wasserfilter für Brita Maxtra+ & Mavea, 6er Pack | Kompatibel mit Brita Maxtra+, Maxtra Plus, Mavea & Anna Duomax – reduziert Kalk und Verunreinigungen für sauberes Wasser",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 16.28,
+         "currency": "EUR",
+         "displayAmount": "16,28 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.71,
+         "currency": "EUR",
+         "displayAmount": "2,71 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.99,
+          "currency": "EUR",
+          "displayAmount": "21,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 5.71,
+          "currency": "EUR",
+          "displayAmount": "5,71 €"
+         },
+         "percentage": 26
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 15.47,
+         "currency": "EUR",
+         "displayAmount": "15,47 €"
+        },
+        "pricePerUnit": {
+         "amount": 2.58,
+         "currency": "EUR",
+         "displayAmount": "2,58 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.99,
+          "currency": "EUR",
+          "displayAmount": "21,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 6.52,
+          "currency": "EUR",
+          "displayAmount": "6,52 €"
+         },
+         "percentage": 30
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FCFG8C1R",
+    "detailPageURL": "https://www.amazon.de/dp/B0FCFG8C1R?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41+kL+H57SL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Ekouaer",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Ekouaer",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Ekouaer Damen 2 Pack Langarmshirt Thermo Tops Schwarz+Weiß M | figurbetont, dehnbar, weicher Thermostoff mit Micro-Fleece, ausreichend lang zur Bauchabdeckung",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-24T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 17.59,
+         "currency": "EUR",
+         "displayAmount": "17,59 €"
+        },
+        "pricePerUnit": {
+         "amount": 8.8,
+         "currency": "EUR",
+         "displayAmount": "8,80 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.4,
+          "currency": "EUR",
+          "displayAmount": "12,40 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07T2ZZDSH",
+    "detailPageURL": "https://www.amazon.de/dp/B07T2ZZDSH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31fm3cdFNYL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Falechay",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Falechay",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Falechay Sneaker Socken Damen 39-42 Füsslinge Herren 8 Paar Schwarz Weiß | Unsichtbare Socken,No Show Socken,Anti Rutsch,Invisible,Unisex,Footies,mit Silikonpad Verhindert Verrutschen",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.97,
+         "currency": "EUR",
+         "displayAmount": "10,97 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.37,
+         "currency": "EUR",
+         "displayAmount": "1,37 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 19.02,
+          "currency": "EUR",
+          "displayAmount": "19,02 €"
+         },
+         "percentage": 63
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DJR4ZJ2T",
+    "detailPageURL": "https://www.amazon.de/dp/B0DJR4ZJ2T?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21ddYMkGANL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Haier",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Haier",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Haier French Door Kühl-Gefrierkombination FD 70 Serie 3 HFR3718ENMM | 402 L French Door Kühlschrank, Freistehend, Doppeltür Kühlschrank mit Gefrierfach, No Frost, LED, Touch-Display",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -40,78 +460,178 @@ HTTP 200
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
         "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-22T17:00:00Z"
+        "startTime": "2026-12-17T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 16.43,
+         "amount": 629.99,
          "currency": "EUR",
-         "displayAmount": "16,43 €"
-        },
-        "pricePerUnit": {
-         "amount": 7.78,
-         "currency": "EUR",
-         "displayAmount": "7,78 € / kg"
+         "displayAmount": "629,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 23.88,
+          "amount": 759.0,
           "currency": "EUR",
-          "displayAmount": "23,88 €"
+          "displayAmount": "759,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.45,
+          "amount": 129.01,
           "currency": "EUR",
-          "displayAmount": "7,45 €"
+          "displayAmount": "129,01 €"
          },
-         "percentage": 31
+         "percentage": 17
         }
        },
        "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HHTHPWNP",
+    "detailPageURL": "https://www.amazon.de/dp/B0HHTHPWNP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41NYsQz9VBL._SL500_.jpg",
+       "width": 333
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JKR Spices",
+       "label": "Brand",
+       "locale": "de_DE"
       },
+      "manufacturer": {
+       "displayValue": "JKR GmbH",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JKR Supplements Myo-Inositol Pulver 200g, 100% rein, vegan, aus Mais | 50 Tagesportionen à 4g, laborgeprüft, geschmacksneutral, wasserlöslich, mit Dosierlöffel und in Deutschland abgefüllt",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
       {
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2026-12-31T22:59:59Z",
-        "startTime": "2026-12-22T17:00:00Z"
+        "endTime": "2027-01-02T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
        },
-       "isBuyBoxWinner": false,
+       "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.79,
+         "amount": 7.99,
          "currency": "EUR",
-         "displayAmount": "14,79 €"
+         "displayAmount": "7,99 €"
         },
         "pricePerUnit": {
-         "amount": 7.0,
+         "amount": 39.95,
          "currency": "EUR",
-         "displayAmount": "7,00 € / kg"
+         "displayAmount": "39,95 € / kg"
         },
         "savingBasis": {
          "money": {
-          "amount": 23.88,
+          "amount": 13.5,
           "currency": "EUR",
-          "displayAmount": "23,88 €"
+          "displayAmount": "13,50 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 9.09,
+          "amount": 5.51,
           "currency": "EUR",
-          "displayAmount": "9,09 €"
+          "displayAmount": "5,51 €"
          },
-         "percentage": 38
+         "percentage": 41
         }
        },
-       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6PSX5LW",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6PSX5LW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41+DkaRzNLL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JMIERR",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "JMIERR",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JMIERR Herren Jogginganzug Set Trainingsanzug Sweatsuit Hellkhaki,L | Polo Kragen Tracksuit,1/4 Reißverschluss,2-Teiliger Sportanzug,Kordelzug Taille Jogger,freizeit,Streatwear",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 28.89,
+         "currency": "EUR",
+         "displayAmount": "28,89 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 44.99,
+          "currency": "EUR",
+          "displayAmount": "44,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.1,
+          "currency": "EUR",
+          "displayAmount": "16,10 €"
+         },
+         "percentage": 36
+        }
+       },
        "violatesMAP": false
       }
      ]
