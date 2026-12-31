@@ -1,0 +1,217 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0FH97HQYS is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B083XLKF33",
+    "detailPageURL": "https://www.amazon.de/dp/B083XLKF33?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31OqF5FexFL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "JAKO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "JAKO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "JAKO Competition 2.0 Polyesterhose rot, L Unisex",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 15.9,
+         "currency": "EUR",
+         "displayAmount": "15,90 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 17.09,
+          "currency": "EUR",
+          "displayAmount": "17,09 €"
+         },
+         "percentage": 52
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0H6MMLHGS",
+    "detailPageURL": "https://www.amazon.de/dp/B0H6MMLHGS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31wWu8HTtEL._SL500_.jpg",
+       "width": 385
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Uniexcosm",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Uniexcosm",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Uniexcosm Jogginganzug Damen Set Lang Activewear Orange M | Zweiteiler Frauen Farbkontrast Freizeitanzug mit Reißverschluss-Jacke, Taschen und Jogginghose für Sport und Alltag",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-20T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 21.67,
+         "currency": "EUR",
+         "displayAmount": "21,67 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.24,
+          "currency": "EUR",
+          "displayAmount": "29,24 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 7.57,
+          "currency": "EUR",
+          "displayAmount": "7,57 €"
+         },
+         "percentage": 26
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HKJ6JVXB",
+    "detailPageURL": "https://www.amazon.de/dp/B0HKJ6JVXB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51QgMhUYInL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "EvoSpark",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "EvoSpark",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Vibrationsplatte, 2026 Verbesserte Vibrationsplatte mit Doppelmotoren für Abnehmen, Ganzkörpertraining, Muskelaufbau - Massagegerät, 450 LBS Kapazität Vibration Plate für Home Workout",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "startTime": "2026-12-21T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 69.99,
+         "currency": "EUR",
+         "displayAmount": "69,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 129.99,
+          "currency": "EUR",
+          "displayAmount": "129,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 60.0,
+          "currency": "EUR",
+          "displayAmount": "60,00 €"
+         },
+         "percentage": 46
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
