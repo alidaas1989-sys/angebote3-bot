@@ -1,34 +1,40 @@
 HTTP 200
 {
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0FVPQJTGB is not accessible through the Product Advertising API."
+  }
+ ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B0C9F3577M",
-    "detailPageURL": "https://www.amazon.de/dp/B0C9F3577M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CHYN18HS",
+    "detailPageURL": "https://www.amazon.de/dp/B0CHYN18HS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41GwdAP-y0L._SL500_.jpg",
-       "width": 401
+       "url": "https://m.media-amazon.com/images/I/31pwdP2uBdL._SL500_.jpg",
+       "width": 400
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "plantomol",
+       "displayValue": "siliteelon",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "plantomol",
+       "displayValue": "siliteelon",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Collagen Gelenke Komplex - Collagen Typ 2-180 Gelenk-Kapseln 1000mg | Collagen Kapseln hochdosiert für Gelenke und Knorpel - Kollagen Kapseln hochdosiert + Hyaluron & Vitamin C - Gelenk Komplex",
+      "displayValue": "siliteelon Business Hemden Herren Langarm Anzughemd Baumwolle Freizeithemd Regular Fit Elegant Abendessen Theater Ernennung Rosa XL",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -45,23 +51,18 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 24.9,
+         "amount": 16.99,
          "currency": "EUR",
-         "displayAmount": "24,90 €"
-        },
-        "pricePerUnit": {
-         "amount": 161.69,
-         "currency": "EUR",
-         "displayAmount": "161,69 € / kg"
+         "displayAmount": "16,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 34.9,
+          "amount": 26.99,
           "currency": "EUR",
-          "displayAmount": "34,90 €"
+          "displayAmount": "26,99 €"
          },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
@@ -69,81 +70,41 @@ HTTP 200
           "currency": "EUR",
           "displayAmount": "10,00 €"
          },
-         "percentage": 29
+         "percentage": 37
         }
        },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-28T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 22.41,
-         "currency": "EUR",
-         "displayAmount": "22,41 €"
-        },
-        "pricePerUnit": {
-         "amount": 145.52,
-         "currency": "EUR",
-         "displayAmount": "145,52 € / kg"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 34.9,
-          "currency": "EUR",
-          "displayAmount": "34,90 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.49,
-          "currency": "EUR",
-          "displayAmount": "12,49 €"
-         },
-         "percentage": 36
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B002TVXOQA",
-    "detailPageURL": "https://www.amazon.de/dp/B002TVXOQA?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CSM1DF6Z",
+    "detailPageURL": "https://www.amazon.de/dp/B0CSM1DF6Z?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51jMd2sKgCL._SL500_.jpg",
-       "width": 310
+       "url": "https://m.media-amazon.com/images/I/21qyf0U62TL._SL500_.jpg",
+       "width": 375
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Schneider",
+       "displayValue": "VERO MODA",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Schneider",
+       "displayValue": "Bestseller A/S",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Schneider K15 Kugelschreiber, 50 Stück, Schwarz | Schreibfarbe: schwarz, dokumentenecht, Strichstärke M, Metallclip und Metalldrücker, nachfüllbar, Made in Germany",
+      "displayValue": "VERO MODA Vmcoco L/S Bomber Noos | Coat",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -154,364 +115,9 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 11.8,
+         "amount": 19.99,
          "currency": "EUR",
-         "displayAmount": "11,80 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.24,
-         "currency": "EUR",
-         "displayAmount": "0,24 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 23.4,
-          "currency": "EUR",
-          "displayAmount": "23,40 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 11.6,
-          "currency": "EUR",
-          "displayAmount": "11,60 €"
-         },
-         "percentage": 50
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0FRSL2JLV",
-    "detailPageURL": "https://www.amazon.de/dp/B0FRSL2JLV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51sArMLYbCL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Lifewit",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Lifewit",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Lifewit 75L Wäschekorb, faltbarer Wäschesammler mit Griffen, Grau | Große selbststehende Wäschebox und Wäschesack als Schmutzwäschebehälter für Bad, Schlafzimmer und Waschküche",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-10T22:59:59Z",
-        "startTime": "2026-12-27T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.95,
-         "currency": "EUR",
-         "displayAmount": "7,95 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 12.99,
-          "currency": "EUR",
-          "displayAmount": "12,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.04,
-          "currency": "EUR",
-          "displayAmount": "5,04 €"
-         },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0B12XKVVR",
-    "detailPageURL": "https://www.amazon.de/dp/B0B12XKVVR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31F3eo2hgFL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "ROSS CAMP",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Turkuaz",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "ROSS CAMP Jogginghose Herren Baumwolle Sporthose, Grau, L | Trainingshose Männer, Freizeithose und Laufhose in einem - Zwei Seitentaschen, 70% Baumwolle und 30% Polyester",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-01T22:59:59Z",
-        "startTime": "2026-12-18T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.68,
-         "currency": "EUR",
-         "displayAmount": "9,68 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 16.98,
-          "currency": "EUR",
-          "displayAmount": "16,98 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.3,
-          "currency": "EUR",
-          "displayAmount": "7,30 €"
-         },
-         "percentage": 43
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F9PPN7JF",
-    "detailPageURL": "https://www.amazon.de/dp/B0F9PPN7JF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51j1PIUrggL._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Pelonis",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "PELONIS",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "PELONIS Keramik Heizlüfter Mini 2000W mit Fernbedienung, 2S Schnellheizung, 5 Stufen inkl. ECO Modus, LED Display, Ultra Leise Tischheizung für Büro & Homeoffice",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-07T22:59:59Z",
-        "startTime": "2026-12-23T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 13.3,
-         "currency": "EUR",
-         "displayAmount": "13,30 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 29.9,
-          "currency": "EUR",
-          "displayAmount": "29,90 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 16.6,
-          "currency": "EUR",
-          "displayAmount": "16,60 €"
-         },
-         "percentage": 56
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DMWM1XKF",
-    "detailPageURL": "https://www.amazon.de/dp/B0DMWM1XKF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41YHt6vy4SL._SL500_.jpg",
-       "width": 457
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Utopia Bedding",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Utopia Bedding",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Utopia Bedding Kuscheldecke flauschig Fleecedecke [150x200 cm, Grau] | leichte Wohndecke Tagesdecke, Weich und atmungsaktive Decke, sofadecke und Couch Blanket - Geschenke für Frauen",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-12T22:59:59Z",
-        "startTime": "2026-12-29T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 11.55,
-         "currency": "EUR",
-         "displayAmount": "11,55 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 18.99,
-          "currency": "EUR",
-          "displayAmount": "18,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.44,
-          "currency": "EUR",
-          "displayAmount": "7,44 €"
-         },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0HCZMZSYK",
-    "detailPageURL": "https://www.amazon.de/dp/B0HCZMZSYK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41TvKC-QAZL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "WGOE",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "WGOE",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "5.0 Neu Heizlüfter Energiesparend,Elektrische Heizung,2,2m Netzkabel | 90% höhere Heizleistung–Branchenführer, 2s Sofortheizung & geräuscharm, Heizlüfter für Zuhause,Büro,Tragbare Heizung(Schwarz)",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.98,
-         "currency": "EUR",
-         "displayAmount": "14,98 €"
+         "displayAmount": "19,99 €"
         },
         "savingBasis": {
          "money": {
@@ -524,11 +130,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 25.01,
+          "amount": 20.0,
           "currency": "EUR",
-          "displayAmount": "25,01 €"
+          "displayAmount": "20,00 €"
          },
-         "percentage": 63
+         "percentage": 50
         }
        },
        "violatesMAP": false
@@ -537,13 +143,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CMTMGFMX",
-    "detailPageURL": "https://www.amazon.de/dp/B0CMTMGFMX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DLQ3BZMB",
+    "detailPageURL": "https://www.amazon.de/dp/B0DLQ3BZMB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31iScQOFNoL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31BsF3OWGNL._SL500_.jpg",
        "width": 500
       }
      }
@@ -551,87 +157,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "hummel",
+       "displayValue": "Cuisinart",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "hummel",
+       "displayValue": "CUISINART",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "hummel Kinder hmlLogo Set, Weiß, Größe 116",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.7,
-         "currency": "EUR",
-         "displayAmount": "7,70 €"
-        },
-        "pricePerUnit": {
-         "amount": 3.85,
-         "currency": "EUR",
-         "displayAmount": "3,85 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 27.95,
-          "currency": "EUR",
-          "displayAmount": "27,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 20.25,
-          "currency": "EUR",
-          "displayAmount": "20,25 €"
-         },
-         "percentage": 72
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CNPLSZBV",
-    "detailPageURL": "https://www.amazon.de/dp/B0CNPLSZBV?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41hQ2HQvqfL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "WATERSY",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "WATERSY",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "WATERSY 40oz Kaffeebecher to Go Thermobecher Doppelwandiger Edelstahl Vakuum Auslaufsicher Trinkbecher mit Griff und Strohhalm Thermal Tumbler Hellbeige",
+      "displayValue": "Cuisinart Solo Scoops Ice Cream Maker | Hausgemachtes Gelato & Eismaschine in 25 Minuten | Sorbet Maker | Frozen Yogurt Maker | Kompakt, platzsparend | 475ml Rührschüssel | ICEM10",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -642,103 +179,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-01T22:59:59Z",
-        "startTime": "2026-12-24T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.56,
-         "currency": "EUR",
-         "displayAmount": "12,56 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 20.99,
-          "currency": "EUR",
-          "displayAmount": "20,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 8.43,
-          "currency": "EUR",
-          "displayAmount": "8,43 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B086832ZXP",
-    "detailPageURL": "https://www.amazon.de/dp/B086832ZXP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31Slae+pqXL._SL500_.jpg",
-       "width": 385
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "JACK & JONES",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Bestseller A/S",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "JACK & JONES Hose Cargo Jogger Pants Paul Flake AKM 542 Twill Gummibund, Navy Blazer,27W / 32L",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-02T23:00:00Z",
-        "percentClaimed": 25,
+        "endTime": "2027-01-12T22:59:59Z",
         "startTime": "2026-12-27T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 15.9,
+         "amount": 22.9,
          "currency": "EUR",
-         "displayAmount": "15,90 €"
+         "displayAmount": "22,90 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 59.99,
+          "amount": 49.9,
           "currency": "EUR",
-          "displayAmount": "59,99 €"
+          "displayAmount": "49,90 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 44.09,
+          "amount": 27.0,
           "currency": "EUR",
-          "displayAmount": "44,09 €"
+          "displayAmount": "27,00 €"
          },
-         "percentage": 73
+         "percentage": 54
         }
        },
        "violatesMAP": false
