@@ -1,0 +1,361 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B08C179W19",
+    "detailPageURL": "https://www.amazon.de/dp/B08C179W19?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41q0+LU2eFL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "PHILIPS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Philips Consumer Lifestyle B.V.",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Philips Sonicare For Kids, elektrische Schallzahnbürste mit App, für Kinder ab 3 Jahren, mit SmarTimer und QuadPacer für eine gründliche Reinigung, Rosa, Modell HX6352/42",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-07T22:59:59Z",
+        "startTime": "2026-12-24T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 24.43,
+         "currency": "EUR",
+         "displayAmount": "24,43 €"
+        },
+        "pricePerUnit": {
+         "amount": 24.43,
+         "currency": "EUR",
+         "displayAmount": "24,43 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 54.99,
+          "currency": "EUR",
+          "displayAmount": "54,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 30.56,
+          "currency": "EUR",
+          "displayAmount": "30,56 €"
+         },
+         "percentage": 56
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GZQYF3D7",
+    "detailPageURL": "https://www.amazon.de/dp/B0GZQYF3D7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/516r4lyjitL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Rolipo",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Rolipo",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Rolipo Dampfreiniger, Dampfdruck: 4 Bar, Leistung: 2000 W, Tank: Max 2 L, Nutzungsdauer: 40 Minuten, mit Bodenreinigungsset, Düsen und Rundbürste von Böden, Sofas, Polstermöbel und Autos Weiß",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-12T22:59:59Z",
+        "startTime": "2026-12-29T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 59.49,
+         "currency": "EUR",
+         "displayAmount": "59,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 129.99,
+          "currency": "EUR",
+          "displayAmount": "129,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 70.5,
+          "currency": "EUR",
+          "displayAmount": "70,50 €"
+         },
+         "percentage": 54
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HR8VH37C",
+    "detailPageURL": "https://www.amazon.de/dp/B0HR8VH37C?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51PYren6HwL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BEWOS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BEWOS",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BEWOS Messerset 7-teilig, Küchenmesser Set aus Edelstahl mit 5 Messern, Schärfstab und Sparschäler, spülmaschinenfest, ergonomischer Griff, Schwarz",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 10.99,
+         "currency": "EUR",
+         "displayAmount": "10,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 1.57,
+         "currency": "EUR",
+         "displayAmount": "1,57 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 21.99,
+          "currency": "EUR",
+          "displayAmount": "21,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 11.0,
+          "currency": "EUR",
+          "displayAmount": "11,00 €"
+         },
+         "percentage": 50
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DDQLHMXX",
+    "detailPageURL": "https://www.amazon.de/dp/B0DDQLHMXX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51Al1EUU1JL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "MACALOCA",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "yiwushiliyanggongyinglianguanliyouxiangongsi",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Kein Loch Badspielzeug, 3PCS Car Badewannenspielzeug Baby Bath Toys for Kinder, Bath Toys ab 1-3 Jahr Babies, Beach Pool Bathtub Toy, BPA-Free, Birthday Gifts for Boys Girls Toddlers Floating Toys",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 5.99,
+         "currency": "EUR",
+         "displayAmount": "5,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 8.99,
+          "currency": "EUR",
+          "displayAmount": "8,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 3.0,
+          "currency": "EUR",
+          "displayAmount": "3,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0HC1H13GR",
+    "detailPageURL": "https://www.amazon.de/dp/B0HC1H13GR?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41yc7HauHLL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "EVERCROSS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "EVERCROSS",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "EVERCROSS E6 E Scooter Kinder,Bluetooth-Musik,bis 20KM Reichweite | 7 Zoll Reifen e Roller Kinder, 7-farbige LED-Lichter, LED-Display, 3 Modi bis 16 km/h, Scooter Kinder für 6–12 Jahre",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 159.99,
+         "currency": "EUR",
+         "displayAmount": "159,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 269.99,
+          "currency": "EUR",
+          "displayAmount": "269,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 110.0,
+          "currency": "EUR",
+          "displayAmount": "110,00 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
