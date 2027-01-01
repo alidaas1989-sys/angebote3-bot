@@ -3,32 +3,32 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0DZVMGHX5",
-    "detailPageURL": "https://www.amazon.de/dp/B0DZVMGHX5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0B7NGDK7J",
+    "detailPageURL": "https://www.amazon.de/dp/B0B7NGDK7J?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51HB39wmsRL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/41fT4KEWKKL._SL500_.jpg",
+       "width": 485
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Rabano Art",
+       "displayValue": "XINDUM",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Rabano Art",
+       "displayValue": "XINDUM",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Rabano Pantomime Spiel Kinder | l Kinderspiel ab 4 für Mädchen und Junge | Pantomime Spiel Kinder | 50 illustrierte Karten | Lustiges Ratespiel für Familie, Freunde & Kindergeburtstag | Spiel ab 4",
+      "displayValue": "XINDUM Rauchmelder 10 Jahre Batterie Eigenständiges 3er Set | TÜV Rheinland Zertifiziert EN14604 Rauchmelder, Mini Fotoelektronischer Feuermelder mit Stumm-Funktion, 85 dB lauter Alarm,",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,32 +39,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-10T22:59:59Z",
-        "startTime": "2026-12-27T23:00:00Z"
+        "endTime": "2027-01-14T22:59:59Z",
+        "startTime": "2026-12-31T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.49,
+         "amount": 22.99,
          "currency": "EUR",
-         "displayAmount": "9,49 €"
+         "displayAmount": "22,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 7.66,
+         "currency": "EUR",
+         "displayAmount": "7,66 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 14.99,
+          "amount": 38.0,
           "currency": "EUR",
-          "displayAmount": "14,99 €"
+          "displayAmount": "38,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 5.5,
+          "amount": 15.01,
           "currency": "EUR",
-          "displayAmount": "5,50 €"
+          "displayAmount": "15,01 €"
          },
-         "percentage": 37
+         "percentage": 40
         }
        },
        "violatesMAP": false
@@ -73,32 +78,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0GVVB5LQ7",
-    "detailPageURL": "https://www.amazon.de/dp/B0GVVB5LQ7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0BRRP352N",
+    "detailPageURL": "https://www.amazon.de/dp/B0BRRP352N?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31G18AFvkFL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31Coi+ObkRL._SL500_.jpg",
+       "width": 315
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Shark",
+       "displayValue": "GAGAKU",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Shark",
+       "displayValue": "Brandworl",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Shark PowerDetect Speed Akku-Staubsauger, Reverse Clean, Salbeigrau | Anti-Allergen-HEPA-Filtration, bis 60 Min. Laufzeit, Wandhalterung & Fugendüse - IA1243EU",
+      "displayValue": "GAGAKU Weiche Stoffpuppe 40cm Einhorn Schutzengel Puppen, Taufe Geschenk Taufgeschenke für Mädchen Baby mit Flügeln Kuschelpuppe Glücksbringer für Kinder von 0-5 Jahren - Rosa",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -109,328 +114,32 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-27T23:00:00Z"
+        "endTime": "2027-01-09T22:59:59Z",
+        "startTime": "2026-12-26T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 249.99,
+         "amount": 11.99,
          "currency": "EUR",
-         "displayAmount": "249,99 €"
+         "displayAmount": "11,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 399.99,
+          "amount": 21.99,
           "currency": "EUR",
-          "displayAmount": "399,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 150.0,
-          "currency": "EUR",
-          "displayAmount": "150,00 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 231.55,
-         "currency": "EUR",
-         "displayAmount": "231,55 €"
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GX9ZFRBW",
-    "detailPageURL": "https://www.amazon.de/dp/B0GX9ZFRBW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41ZXffgMAoL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Shark",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Shark",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Shark PowerLite Clean & Empty Pet Akku-Staubsauger, bis 40 Min. Laufzeit | Automatisch entleerende Basisstation, einfache Reinigung auf Allen Oberflächen, HEPA-Filter - BU3623EUT",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-27T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 249.99,
-         "currency": "EUR",
-         "displayAmount": "249,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 319.99,
-          "currency": "EUR",
-          "displayAmount": "319,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 70.0,
-          "currency": "EUR",
-          "displayAmount": "70,00 €"
-         },
-         "percentage": 22
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DXFZ65BB",
-    "detailPageURL": "https://www.amazon.de/dp/B0DXFZ65BB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41NTQgfFKtL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Floordirekt",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Floordirekt",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Floordirekt Mülleimer 50 Liter, gelber Deckel, Abfalleimer für Küche und Büro, Mülltrennsystem, Tretmülleimer mit Step-On-Mechanismus, Papierkorb, Mülltonne Olaf",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-27T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 29.65,
-         "currency": "EUR",
-         "displayAmount": "29,65 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 39.9,
-          "currency": "EUR",
-          "displayAmount": "39,90 €"
+          "displayAmount": "21,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 10.25,
+          "amount": 10.0,
           "currency": "EUR",
-          "displayAmount": "10,25 €"
+          "displayAmount": "10,00 €"
          },
-         "percentage": 26
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07QLZS3JH",
-    "detailPageURL": "https://www.amazon.de/dp/B07QLZS3JH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51VfVZR1XjL._SL500_.jpg",
-       "width": 365
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "GP",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "GP Batteries",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "GP Extra Lithium Knopfzellen CR2032 3V | 20 Stück Batterien CR 2032 | 2032 Knopfzelle 3 Volt ideal als Airtag Batterie, für LED-Beleuchtung, Autoschlüssel und mehr, langlebig und auslaufsicher",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-11T22:59:59Z",
-        "startTime": "2026-12-31T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 6.63,
-         "currency": "EUR",
-         "displayAmount": "6,63 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.33,
-         "currency": "EUR",
-         "displayAmount": "0,33 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 10.99,
-          "currency": "EUR",
-          "displayAmount": "10,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 4.36,
-          "currency": "EUR",
-          "displayAmount": "4,36 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B07TMHT3JJ",
-    "detailPageURL": "https://www.amazon.de/dp/B07TMHT3JJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51Umtds81YL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Livabliss",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Surya",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Livabliss Rodas Vintage Teppich 160x220 cm – Orange, Braun, Blau",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-08T22:59:59Z",
-        "startTime": "2026-12-22T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 64.79,
-         "currency": "EUR",
-         "displayAmount": "64,79 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 107.99,
-          "currency": "EUR",
-          "displayAmount": "107,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 43.2,
-          "currency": "EUR",
-          "displayAmount": "43,20 €"
-         },
-         "percentage": 40
+         "percentage": 45
         }
        },
        "violatesMAP": false
