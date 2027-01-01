@@ -1,21 +1,15 @@
 HTTP 200
 {
- "errors": [
-  {
-   "code": "ItemNotAccessible",
-   "message": "The ItemId B08WC8Y2FW is not accessible through the Product Advertising API."
-  }
- ],
  "itemsResult": {
   "items": [
    {
-    "asin": "B01MV0F8ZP",
-    "detailPageURL": "https://www.amazon.de/dp/B01MV0F8ZP?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DZVMGHX5",
+    "detailPageURL": "https://www.amazon.de/dp/B0DZVMGHX5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41t2cyOD33L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51HB39wmsRL._SL500_.jpg",
        "width": 500
       }
      }
@@ -23,82 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Nostalgic-Art",
+       "displayValue": "Rabano Art",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Nostalgic-Art",
+       "displayValue": "Rabano Art",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Nostalgic-Art Retro Kaffeebecher, 330 ml, BMW – Garage | Original BMW Lizenzprodukt (OLP), Keramik-Tasse für Kaffee, Vintage Design, Geschenk-Idee für BMW-Fans",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 7.9,
-         "currency": "EUR",
-         "displayAmount": "7,90 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 12.95,
-          "currency": "EUR",
-          "displayAmount": "12,95 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 5.05,
-          "currency": "EUR",
-          "displayAmount": "5,05 €"
-         },
-         "percentage": 39
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F7M43LX8",
-    "detailPageURL": "https://www.amazon.de/dp/B0F7M43LX8?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31JjgBymf0L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Solac",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Solac",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Solac Pro Chef 1501 Stabmixer Set 1500W mit Zerkleinerer und Schneebesen | Stufenlos mit Turbo, vier Edelstahlmesser und Messbecher 700 ml",
+      "displayValue": "Rabano Pantomime Spiel Kinder | l Kinderspiel ab 4 für Mädchen und Junge | Pantomime Spiel Kinder | 50 illustrierte Karten | Lustiges Ratespiel für Familie, Freunde & Kindergeburtstag | Spiel ab 4",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -109,410 +39,15 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-09T22:59:59Z",
-        "startTime": "2026-12-22T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 36.99,
-         "currency": "EUR",
-         "displayAmount": "36,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 49.99,
-          "currency": "EUR",
-          "displayAmount": "49,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 13.0,
-          "currency": "EUR",
-          "displayAmount": "13,00 €"
-         },
-         "percentage": 26
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0BGHVFCRC",
-    "detailPageURL": "https://www.amazon.de/dp/B0BGHVFCRC?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 491,
-       "url": "https://m.media-amazon.com/images/I/41djvg76jmL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "HELDENWERK",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Heldenwerk",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "HELDENWERK® Warnwesten Auto 5er Set 4+1 Europaweit gültig nach EN ISO 20471 | Sicherheitsweste reflektierend inkl. Kinderweste, EU-weit nutzbar, StVZO konform, Starke 360° Reflektion, Einheitsgröße",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
+        "endTime": "2027-01-10T22:59:59Z",
         "startTime": "2026-12-27T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 11.89,
+         "amount": 9.49,
          "currency": "EUR",
-         "displayAmount": "11,89 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 13.99,
-          "currency": "EUR",
-          "displayAmount": "13,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 2.1,
-          "currency": "EUR",
-          "displayAmount": "2,10 €"
-         },
-         "percentage": 15
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B001ENE17A",
-    "detailPageURL": "https://www.amazon.de/dp/B001ENE17A?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31giVKVFwSL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Multi-Gyn",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Multi-Gyn",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Multi-Gyn ActiGel bei bakterieller Vaginose, vermindert Geruch und Ausfluss | Vaginalgel, 50ml, lindert Brennen, Juckreiz und Reizungen, mit Applikator, reicht für ca. 25 Anwendungen",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-14T22:59:59Z",
-        "startTime": "2026-12-31T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.95,
-         "currency": "EUR",
-         "displayAmount": "9,95 €"
-        },
-        "pricePerUnit": {
-         "amount": 199.0,
-         "currency": "EUR",
-         "displayAmount": "199,00 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 15.99,
-          "currency": "EUR",
-          "displayAmount": "15,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.04,
-          "currency": "EUR",
-          "displayAmount": "6,04 €"
-         },
-         "percentage": 38
-        }
-       },
-       "violatesMAP": false
-      },
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-14T22:59:59Z",
-        "startTime": "2026-12-31T23:00:00Z"
-       },
-       "isBuyBoxWinner": false,
-       "price": {
-        "money": {
-         "amount": 9.95,
-         "currency": "EUR",
-         "displayAmount": "9,95 €"
-        },
-        "pricePerUnit": {
-         "amount": 199.0,
-         "currency": "EUR",
-         "displayAmount": "199,00 € / l"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 15.99,
-          "currency": "EUR",
-          "displayAmount": "15,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 6.04,
-          "currency": "EUR",
-          "displayAmount": "6,04 €"
-         },
-         "percentage": 38
-        }
-       },
-       "type": "SUBSCRIBE_AND_SAVE",
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B098Q3CCC6",
-    "detailPageURL": "https://www.amazon.de/dp/B098Q3CCC6?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41CH-eMGUOL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "FINTIE",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Fintie",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Fintie Hybrid Hülle für 10.2 Zoll iPad 9./8./7. Generation 2021/2020/2019 | Schutzhülle mit Stifthalter, Stoßfeste transparenter Hartschale auf der Rückseite, Auto Schlaf/Wach Funktion, Schwarz",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-03T22:59:59Z",
-        "startTime": "2026-12-27T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 8.49,
-         "currency": "EUR",
-         "displayAmount": "8,49 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 18.99,
-          "currency": "EUR",
-          "displayAmount": "18,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.5,
-          "currency": "EUR",
-          "displayAmount": "10,50 €"
-         },
-         "percentage": 55
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B09TLCZ14D",
-    "detailPageURL": "https://www.amazon.de/dp/B09TLCZ14D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41pgkRxBruL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Topcroft",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Topcroft",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Pommesschneider Edelstahl, 2 Schneidegrößen, Rutschfester Gummifuß | Gemüseschneider für einfachen & gesunden Pommesgenuss, Pommespresse, Frittenschneider",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-28T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 21.24,
-         "currency": "EUR",
-         "displayAmount": "21,24 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 30.99,
-          "currency": "EUR",
-          "displayAmount": "30,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.75,
-          "currency": "EUR",
-          "displayAmount": "9,75 €"
-         },
-         "percentage": 31
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0B1CVNP5X",
-    "detailPageURL": "https://www.amazon.de/dp/B0B1CVNP5X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41d2EOSx9IL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Heatigo",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Heatigo",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Japansäge Handsäge, Heatigo Zweischneidig Zugsäge 11/17 TPI Holz Feinsäge | Japanische Säge Bündigschnittsäge für Heimwerken Holzbearbeitungswerkzeuge Outdoor Säge",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.96,
-         "currency": "EUR",
-         "displayAmount": "9,96 €"
+         "displayAmount": "9,49 €"
         },
         "savingBasis": {
          "money": {
@@ -525,11 +60,11 @@ HTTP 200
         },
         "savings": {
          "money": {
-          "amount": 5.03,
+          "amount": 5.5,
           "currency": "EUR",
-          "displayAmount": "5,03 €"
+          "displayAmount": "5,50 €"
          },
-         "percentage": 34
+         "percentage": 37
         }
        },
        "violatesMAP": false
@@ -538,77 +73,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B00004YTTD",
-    "detailPageURL": "https://www.amazon.de/dp/B00004YTTD?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 462,
-       "url": "https://m.media-amazon.com/images/I/41mOKO3O9qL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "BIG Spielwarenfabrik",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "BIG",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "BIG-Bobby-Car Classic - Kinderfahrzeug für Jungen und Mädchen, klassisches Rutschfahrzeug belastbar bis 50 kg, für Kinder ab 1 Jahr, rot",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 29.99,
-         "currency": "EUR",
-         "displayAmount": "29,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 44.99,
-          "currency": "EUR",
-          "displayAmount": "44,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.0,
-          "currency": "EUR",
-          "displayAmount": "15,00 €"
-         },
-         "percentage": 33
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0041G5R3Y",
-    "detailPageURL": "https://www.amazon.de/dp/B0041G5R3Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GVVB5LQ7",
+    "detailPageURL": "https://www.amazon.de/dp/B0GVVB5LQ7?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41fwi15bu-L._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31G18AFvkFL._SL500_.jpg",
        "width": 500
       }
      }
@@ -616,18 +87,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Bosch",
+       "displayValue": "Shark",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Bosch",
+       "displayValue": "Shark",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Bosch Küchenmaschine Serie 4, MUM56340, 3,9L Edelstahlschüssel, Silber | 7 Geschwindigkeitsstufen, 900 W, spülmaschinengeeignetes Patisserie-Set für perfektes Backen, inkl. vielseitigem Zubehör",
+      "displayValue": "Shark PowerDetect Speed Akku-Staubsauger, Reverse Clean, Salbeigrau | Anti-Allergen-HEPA-Filtration, bis 60 Min. Laufzeit, Wandhalterung & Fugendüse - IA1243EU",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -635,29 +106,331 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 299.0,
+         "amount": 249.99,
          "currency": "EUR",
-         "displayAmount": "299,00 €"
+         "displayAmount": "249,99 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 379.0,
+          "amount": 399.99,
           "currency": "EUR",
-          "displayAmount": "379,00 €"
+          "displayAmount": "399,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 80.0,
+          "amount": 150.0,
           "currency": "EUR",
-          "displayAmount": "80,00 €"
+          "displayAmount": "150,00 €"
          },
-         "percentage": 21
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 231.55,
+         "currency": "EUR",
+         "displayAmount": "231,55 €"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0GX9ZFRBW",
+    "detailPageURL": "https://www.amazon.de/dp/B0GX9ZFRBW?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41ZXffgMAoL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Shark",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Shark",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Shark PowerLite Clean & Empty Pet Akku-Staubsauger, bis 40 Min. Laufzeit | Automatisch entleerende Basisstation, einfache Reinigung auf Allen Oberflächen, HEPA-Filter - BU3623EUT",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 249.99,
+         "currency": "EUR",
+         "displayAmount": "249,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 319.99,
+          "currency": "EUR",
+          "displayAmount": "319,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 70.0,
+          "currency": "EUR",
+          "displayAmount": "70,00 €"
+         },
+         "percentage": 22
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DXFZ65BB",
+    "detailPageURL": "https://www.amazon.de/dp/B0DXFZ65BB?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41NTQgfFKtL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Floordirekt",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Floordirekt",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Floordirekt Mülleimer 50 Liter, gelber Deckel, Abfalleimer für Küche und Büro, Mülltrennsystem, Tretmülleimer mit Step-On-Mechanismus, Papierkorb, Mülltonne Olaf",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.65,
+         "currency": "EUR",
+         "displayAmount": "29,65 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.9,
+          "currency": "EUR",
+          "displayAmount": "39,90 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.25,
+          "currency": "EUR",
+          "displayAmount": "10,25 €"
+         },
+         "percentage": 26
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07QLZS3JH",
+    "detailPageURL": "https://www.amazon.de/dp/B07QLZS3JH?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51VfVZR1XjL._SL500_.jpg",
+       "width": 365
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "GP",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "GP Batteries",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "GP Extra Lithium Knopfzellen CR2032 3V | 20 Stück Batterien CR 2032 | 2032 Knopfzelle 3 Volt ideal als Airtag Batterie, für LED-Beleuchtung, Autoschlüssel und mehr, langlebig und auslaufsicher",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-31T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 6.63,
+         "currency": "EUR",
+         "displayAmount": "6,63 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.33,
+         "currency": "EUR",
+         "displayAmount": "0,33 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 10.99,
+          "currency": "EUR",
+          "displayAmount": "10,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.36,
+          "currency": "EUR",
+          "displayAmount": "4,36 €"
+         },
+         "percentage": 40
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07TMHT3JJ",
+    "detailPageURL": "https://www.amazon.de/dp/B07TMHT3JJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51Umtds81YL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Livabliss",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Surya",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Livabliss Rodas Vintage Teppich 160x220 cm – Orange, Braun, Blau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-08T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 64.79,
+         "currency": "EUR",
+         "displayAmount": "64,79 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 107.99,
+          "currency": "EUR",
+          "displayAmount": "107,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 43.2,
+          "currency": "EUR",
+          "displayAmount": "43,20 €"
+         },
+         "percentage": 40
         }
        },
        "violatesMAP": false
