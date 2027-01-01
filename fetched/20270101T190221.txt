@@ -1,0 +1,122 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B07B2Z2ZH1",
+    "detailPageURL": "https://www.amazon.de/dp/B07B2Z2ZH1?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41qauAYWZKL._SL500_.jpg",
+       "width": 400
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Cosphera",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Cosphera",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Cosphera - Hyaluron Performance Creme 50 ml - vegane Tages- und Nachtcreme hochdosiert für Gesicht, Hals, Dekolleté, Augen - Anti-Falten Feuchtigkeitsbehandlung für Frauen und Männer",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-10T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 21.67,
+         "currency": "EUR",
+         "displayAmount": "21,67 €"
+        },
+        "pricePerUnit": {
+         "amount": 433.4,
+         "currency": "EUR",
+         "displayAmount": "433,40 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.9,
+          "currency": "EUR",
+          "displayAmount": "29,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 8.23,
+          "currency": "EUR",
+          "displayAmount": "8,23 €"
+         },
+         "percentage": 28
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-10T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 20.59,
+         "currency": "EUR",
+         "displayAmount": "20,59 €"
+        },
+        "pricePerUnit": {
+         "amount": 411.8,
+         "currency": "EUR",
+         "displayAmount": "411,80 € / l"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.9,
+          "currency": "EUR",
+          "displayAmount": "29,90 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 9.31,
+          "currency": "EUR",
+          "displayAmount": "9,31 €"
+         },
+         "percentage": 31
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
