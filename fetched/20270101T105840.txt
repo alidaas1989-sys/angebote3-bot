@@ -1,0 +1,583 @@
+HTTP 200
+{
+ "errors": [
+  {
+   "code": "ItemNotAccessible",
+   "message": "The ItemId B0CKRYK2XG is not accessible through the Product Advertising API."
+  }
+ ],
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0DXV625BK",
+    "detailPageURL": "https://www.amazon.de/dp/B0DXV625BK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41B4RlQZgjL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "GRANNY SAYS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "GRANNY SAYS",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "GRANNY SAYS Aufbewahrungswürfel Stoff, Regalkörbe 33x33x32,4, Dunkel Bunt | 6 Stück Aufbewahrungsboxen für Würfelregal, Regalboxen mit Griffen, Stoffkisten Aufbewahrung für Kallax Regal",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-14T22:59:59Z",
+        "percentClaimed": 0,
+        "startTime": "2026-12-31T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 3.33,
+         "currency": "EUR",
+         "displayAmount": "3,33 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 29.99,
+          "currency": "EUR",
+          "displayAmount": "29,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 10.0,
+          "currency": "EUR",
+          "displayAmount": "10,00 €"
+         },
+         "percentage": 33
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DDX4NZWJ",
+    "detailPageURL": "https://www.amazon.de/dp/B0DDX4NZWJ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51fVqUuFcKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Magichome",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Magichome",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Magichome Duschkopf mit Schlauch 59\" Hochdruck Duschkopf 5 Strahlarten | Handbrause Duschkopf Wassersparend Duschbrause Groß Sparduschkopf,Grau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-14T22:59:59Z",
+        "startTime": "2026-12-31T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 12.74,
+         "currency": "EUR",
+         "displayAmount": "12,74 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.99,
+          "currency": "EUR",
+          "displayAmount": "16,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 4.25,
+          "currency": "EUR",
+          "displayAmount": "4,25 €"
+         },
+         "percentage": 25
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0BJL3NWRX",
+    "detailPageURL": "https://www.amazon.de/dp/B0BJL3NWRX?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/214FfrR+u+L._SL500_.jpg",
+       "width": 346
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Unisex VS Pace 2.0 Shoes, Core Black / Cloud White / Cloud White, 49 1/3 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.56,
+         "currency": "EUR",
+         "displayAmount": "29,56 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 55.0,
+          "currency": "EUR",
+          "displayAmount": "55,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 25.44,
+          "currency": "EUR",
+          "displayAmount": "25,44 €"
+         },
+         "percentage": 46
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B07S6QLN7X",
+    "detailPageURL": "https://www.amazon.de/dp/B07S6QLN7X?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31A1ehK35zL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Mens Strutter Running Shoe, Blanc Noir Rouge, Blanc Noir Rouge, 43 1/3 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 45.99,
+         "currency": "EUR",
+         "displayAmount": "45,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 65.0,
+          "currency": "EUR",
+          "displayAmount": "65,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 19.01,
+          "currency": "EUR",
+          "displayAmount": "19,01 €"
+         },
+         "percentage": 29
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09YQB73PY",
+    "detailPageURL": "https://www.amazon.de/dp/B09YQB73PY?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31GOLuU6N6L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Herren Essentials Fleece Regular Tapered Pants, Medium Grey Heather / Black, S",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 29.5,
+         "currency": "EUR",
+         "displayAmount": "29,50 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 50.0,
+          "currency": "EUR",
+          "displayAmount": "50,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.5,
+          "currency": "EUR",
+          "displayAmount": "20,50 €"
+         },
+         "percentage": 41
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B08JLYFX3Q",
+    "detailPageURL": "https://www.amazon.de/dp/B08JLYFX3Q?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41GPoJ7KW5L._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "YOLEO",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "YOLEO",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "YOLEO Verstellbare Gewichtbank für das Heimtraining, ENISO-zertifiziert mit 375KG Tragfähigkeit",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-05T22:59:59Z",
+        "startTime": "2026-12-22T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 66.49,
+         "currency": "EUR",
+         "displayAmount": "66,49 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 79.99,
+          "currency": "EUR",
+          "displayAmount": "79,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 13.5,
+          "currency": "EUR",
+          "displayAmount": "13,50 €"
+         },
+         "percentage": 17
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0D4YDKR3W",
+    "detailPageURL": "https://www.amazon.de/dp/B0D4YDKR3W?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/51rtn74wwBL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "Hey-brother",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Hey-brother",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "Hey-brother 188 cm mehrstöckiger Kratzbaum, 2 Plattform, 3 Höhle, MPJ035-MG | XXL Katzenbaum mit 2 groß Plattform, 3 Höhlen, 2 Korb und Sisal Kratzbäume, geeignet für Mehrkatzenhaushalte, Rauchgrau",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "PRIME_EXCLUSIVE",
+        "badge": "Begrenzt auf Prime",
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 67.99,
+         "currency": "EUR",
+         "displayAmount": "67,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 67.99,
+         "currency": "EUR",
+         "displayAmount": "67,99 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 109.99,
+          "currency": "EUR",
+          "displayAmount": "109,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 42.0,
+          "currency": "EUR",
+          "displayAmount": "42,00 €"
+         },
+         "percentage": 38
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 109.99,
+         "currency": "EUR",
+         "displayAmount": "109,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 109.99,
+         "currency": "EUR",
+         "displayAmount": "109,99 € / Stück"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DKNW6SBG",
+    "detailPageURL": "https://www.amazon.de/dp/B0DKNW6SBG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41F01hyzmtL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BEAUTYPEAK",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BEAUTYPEAK",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BEAUTYPEAK 50 cm Runder Spiegel, Wandspiegel mit Schwarz Aluminiumrahmen | Rund Bruchsicherer Badezimmer Spiegel zum Aufhängen und Anlehnen, Wandspiegel für Schlafzimmer, Bad, Wohnzimmer, Tischspiegel",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-04T22:59:59Z",
+        "percentClaimed": 12,
+        "startTime": "2026-12-28T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 25.69,
+         "currency": "EUR",
+         "displayAmount": "25,69 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 45.99,
+          "currency": "EUR",
+          "displayAmount": "45,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 20.3,
+          "currency": "EUR",
+          "displayAmount": "20,30 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
