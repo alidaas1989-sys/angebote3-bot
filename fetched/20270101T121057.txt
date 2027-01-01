@@ -1,0 +1,455 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B0FVDLNGGL",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVDLNGGL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31-++1WOOUL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Herren Essentials Packable Insulated Jackets Coat, Aurora Onix, S",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 65.94,
+         "currency": "EUR",
+         "displayAmount": "65,94 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 80.0,
+          "currency": "EUR",
+          "displayAmount": "80,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.06,
+          "currency": "EUR",
+          "displayAmount": "14,06 €"
+         },
+         "percentage": 18
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FVDS4R5K",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVDS4R5K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31Ltrz8xKnL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Damen Essentials Rain Parka Coat, black, M",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 35.4,
+         "currency": "EUR",
+         "displayAmount": "35,40 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 100.0,
+          "currency": "EUR",
+          "displayAmount": "100,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 64.6,
+          "currency": "EUR",
+          "displayAmount": "64,60 €"
+         },
+         "percentage": 65
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FWSXS792",
+    "detailPageURL": "https://www.amazon.de/dp/B0FWSXS792?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21jw09a4npL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Herren Dayready Track_Suit, Team Navy Blue 2/White, M",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 45.99,
+         "currency": "EUR",
+         "displayAmount": "45,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 75.0,
+          "currency": "EUR",
+          "displayAmount": "75,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 29.01,
+          "currency": "EUR",
+          "displayAmount": "29,01 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FT33HLQQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0FT33HLQQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21lM7mj1okL._SL500_.jpg",
+       "width": 346
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Herren Runfalcon 6 Wide Shoes, Grey Two/Dark Blue/Core Black, 40 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 38.5,
+         "currency": "EUR",
+         "displayAmount": "38,50 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 60.0,
+          "currency": "EUR",
+          "displayAmount": "60,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 21.5,
+          "currency": "EUR",
+          "displayAmount": "21,50 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FSSR2TKL",
+    "detailPageURL": "https://www.amazon.de/dp/B0FSSR2TKL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31zufGs0UsL._SL500_.jpg",
+       "width": 346
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Unisex Kinder Pixar Toy Story Lightorama Runner Children Shoes, FTWR White/Violet/Lucid red, 34 EU",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.06,
+         "currency": "EUR",
+         "displayAmount": "18,06 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 65.0,
+          "currency": "EUR",
+          "displayAmount": "65,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 46.94,
+          "currency": "EUR",
+          "displayAmount": "46,94 €"
+         },
+         "percentage": 72
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09H6WNK1Y",
+    "detailPageURL": "https://www.amazon.de/dp/B09H6WNK1Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/31VIGq7YHKL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Herren Entrada 22 Sweat Hoodie, Team Navy Blue 2, L",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 30.7,
+         "currency": "EUR",
+         "displayAmount": "30,70 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 45.0,
+          "currency": "EUR",
+          "displayAmount": "45,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 14.3,
+          "currency": "EUR",
+          "displayAmount": "14,30 €"
+         },
+         "percentage": 32
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B09GYMBTQF",
+    "detailPageURL": "https://www.amazon.de/dp/B09GYMBTQF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21GYy9noZrL._SL500_.jpg",
+       "width": 375
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "hummel",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "hummel",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "hummel Kids Actus Recycled Sneaker, Blue, Size 31",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 18.62,
+         "currency": "EUR",
+         "displayAmount": "18,62 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 39.95,
+          "currency": "EUR",
+          "displayAmount": "39,95 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 21.33,
+          "currency": "EUR",
+          "displayAmount": "21,33 €"
+         },
+         "percentage": 53
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

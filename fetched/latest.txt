@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0CZP7S4X4",
-    "detailPageURL": "https://www.amazon.de/dp/B0CZP7S4X4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FVDLNGGL",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVDLNGGL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31JLGTcKrKL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31-++1WOOUL._SL500_.jpg",
        "width": 500
       }
      }
@@ -28,7 +28,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "adidas Damen Essentials Linear Full Zip French Terry Hoodie Sweatshirt, Black/White, L",
+      "displayValue": "adidas Herren Essentials Packable Insulated Jackets Coat, Aurora Onix, S",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -39,26 +39,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 30.49,
+         "amount": 65.94,
          "currency": "EUR",
-         "displayAmount": "30,49 €"
+         "displayAmount": "65,94 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 55.0,
+          "amount": 80.0,
           "currency": "EUR",
-          "displayAmount": "55,00 €"
+          "displayAmount": "80,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 24.51,
+          "amount": 14.06,
           "currency": "EUR",
-          "displayAmount": "24,51 €"
+          "displayAmount": "14,06 €"
          },
-         "percentage": 45
+         "percentage": 18
         }
        },
        "violatesMAP": false
@@ -67,13 +67,141 @@ HTTP 200
     }
    },
    {
-    "asin": "B0F33QYYPF",
-    "detailPageURL": "https://www.amazon.de/dp/B0F33QYYPF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FVDS4R5K",
+    "detailPageURL": "https://www.amazon.de/dp/B0FVDS4R5K?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21aZThCO6YL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31Ltrz8xKnL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Damen Essentials Rain Parka Coat, black, M",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 35.4,
+         "currency": "EUR",
+         "displayAmount": "35,40 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 100.0,
+          "currency": "EUR",
+          "displayAmount": "100,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 64.6,
+          "currency": "EUR",
+          "displayAmount": "64,60 €"
+         },
+         "percentage": 65
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FWSXS792",
+    "detailPageURL": "https://www.amazon.de/dp/B0FWSXS792?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21jw09a4npL._SL500_.jpg",
+       "width": 500
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "adidas",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "adidas",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "adidas Herren Dayready Track_Suit, Team Navy Blue 2/White, M",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 45.99,
+         "currency": "EUR",
+         "displayAmount": "45,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 75.0,
+          "currency": "EUR",
+          "displayAmount": "75,00 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 29.01,
+          "currency": "EUR",
+          "displayAmount": "29,01 €"
+         },
+         "percentage": 39
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0FT33HLQQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0FT33HLQQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/21lM7mj1okL._SL500_.jpg",
        "width": 346
       }
      }
@@ -92,7 +220,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "adidas Unisex Kinder Streettalk Junior Shoes, Core Black/Carbon/Core Black, 38 EU",
+      "displayValue": "adidas Herren Runfalcon 6 Wide Shoes, Grey Two/Dark Blue/Core Black, 40 EU",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -103,26 +231,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 24.98,
+         "amount": 38.5,
          "currency": "EUR",
-         "displayAmount": "24,98 €"
+         "displayAmount": "38,50 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 50.0,
+          "amount": 60.0,
           "currency": "EUR",
-          "displayAmount": "50,00 €"
+          "displayAmount": "60,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 25.02,
+          "amount": 21.5,
           "currency": "EUR",
-          "displayAmount": "25,02 €"
+          "displayAmount": "21,50 €"
          },
-         "percentage": 50
+         "percentage": 36
         }
        },
        "violatesMAP": false
@@ -131,14 +259,14 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CL2SWQ62",
-    "detailPageURL": "https://www.amazon.de/dp/B0CL2SWQ62?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FSSR2TKL",
+    "detailPageURL": "https://www.amazon.de/dp/B0FSSR2TKL?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31qukT7ql7L._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/31zufGs0UsL._SL500_.jpg",
+       "width": 346
       }
      }
     },
@@ -156,7 +284,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Adidas Herren TECH LINEAR Graphic Tee, White, S",
+      "displayValue": "adidas Unisex Kinder Pixar Toy Story Lightorama Runner Children Shoes, FTWR White/Violet/Lucid red, 34 EU",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -167,26 +295,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.01,
+         "amount": 18.06,
          "currency": "EUR",
-         "displayAmount": "14,01 €"
+         "displayAmount": "18,06 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 28.0,
+          "amount": 65.0,
           "currency": "EUR",
-          "displayAmount": "28,00 €"
+          "displayAmount": "65,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 13.99,
+          "amount": 46.94,
           "currency": "EUR",
-          "displayAmount": "13,99 €"
+          "displayAmount": "46,94 €"
          },
-         "percentage": 50
+         "percentage": 72
         }
        },
        "violatesMAP": false
@@ -195,13 +323,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CZP6NT8G",
-    "detailPageURL": "https://www.amazon.de/dp/B0CZP6NT8G?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09H6WNK1Y",
+    "detailPageURL": "https://www.amazon.de/dp/B09H6WNK1Y?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21+uLsekNUL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31VIGq7YHKL._SL500_.jpg",
        "width": 500
       }
      }
@@ -214,13 +342,13 @@ HTTP 200
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "adidas",
+       "displayValue": "Adidas",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "adidas Unisex Kinder Essentials 3 Stripes Shirt, White/Black, 11-12 Years",
+      "displayValue": "adidas Herren Entrada 22 Sweat Hoodie, Team Navy Blue 2, L",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -228,36 +356,29 @@ HTTP 200
     "offersV2": {
      "listings": [
       {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-02T23:00:00Z",
-        "percentClaimed": 76,
-        "startTime": "2026-12-27T23:00:00Z"
-       },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 9.0,
+         "amount": 30.7,
          "currency": "EUR",
-         "displayAmount": "9,00 €"
+         "displayAmount": "30,70 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 20.0,
+          "amount": 45.0,
           "currency": "EUR",
-          "displayAmount": "20,00 €"
+          "displayAmount": "45,00 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 11.0,
+          "amount": 14.3,
           "currency": "EUR",
-          "displayAmount": "11,00 €"
+          "displayAmount": "14,30 €"
          },
-         "percentage": 55
+         "percentage": 32
         }
        },
        "violatesMAP": false
@@ -266,32 +387,32 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CZPNLTH5",
-    "detailPageURL": "https://www.amazon.de/dp/B0CZPNLTH5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B09GYMBTQF",
+    "detailPageURL": "https://www.amazon.de/dp/B09GYMBTQF?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31YfPF9MjpL._SL500_.jpg",
-       "width": 500
+       "url": "https://m.media-amazon.com/images/I/21GYy9noZrL._SL500_.jpg",
+       "width": 375
       }
      }
     },
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "adidas",
+       "displayValue": "hummel",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "adidas",
+       "displayValue": "hummel",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "adidas Herren Sportswear Basic 3 Stripes Tricot Track Suit, Black, S",
+      "displayValue": "hummel Kids Actus Recycled Sneaker, Blue, Size 31",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -302,346 +423,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 40.99,
+         "amount": 18.62,
          "currency": "EUR",
-         "displayAmount": "40,99 €"
+         "displayAmount": "18,62 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 75.0,
+          "amount": 39.95,
           "currency": "EUR",
-          "displayAmount": "75,00 €"
+          "displayAmount": "39,95 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 34.01,
+          "amount": 21.33,
           "currency": "EUR",
-          "displayAmount": "34,01 €"
+          "displayAmount": "21,33 €"
          },
-         "percentage": 45
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CZQJCC7D",
-    "detailPageURL": "https://www.amazon.de/dp/B0CZQJCC7D?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31o5o0SnMYL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "adidas",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "adidas",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "adidas Damen Essentials 3-Stripes Track Suit, pure ruby/white, M",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 41.18,
-         "currency": "EUR",
-         "displayAmount": "41,18 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 70.0,
-          "currency": "EUR",
-          "displayAmount": "70,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 28.82,
-          "currency": "EUR",
-          "displayAmount": "28,82 €"
-         },
-         "percentage": 41
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0CZV1GF2M",
-    "detailPageURL": "https://www.amazon.de/dp/B0CZV1GF2M?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31FiZK0bKCL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "adidas",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "adidas",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "adidas Herren Essentials Big Logo French Terry Sweatshirt, Black/White, XXL",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 34.99,
-         "currency": "EUR",
-         "displayAmount": "34,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 50.0,
-          "currency": "EUR",
-          "displayAmount": "50,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.01,
-          "currency": "EUR",
-          "displayAmount": "15,01 €"
-         },
-         "percentage": 30
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0DK3C7K79",
-    "detailPageURL": "https://www.amazon.de/dp/B0DK3C7K79?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31NIVvKG6ZL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "adidas",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "adidas",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "adidas Unisex Kinder Junior Tricot Colourpop Track_Suit, Black/White, 9-10 Years",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 39.99,
-         "currency": "EUR",
-         "displayAmount": "39,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 50.0,
-          "currency": "EUR",
-          "displayAmount": "50,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.01,
-          "currency": "EUR",
-          "displayAmount": "10,01 €"
-         },
-         "percentage": 20
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F3JNPMNK",
-    "detailPageURL": "https://www.amazon.de/dp/B0F3JNPMNK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/31gEJ05gv4L._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "adidas",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "adidas",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "adidas Herren Entrada 26 Training Top Sweatshirt, Black/White, XL",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 30.99,
-         "currency": "EUR",
-         "displayAmount": "30,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 40.0,
-          "currency": "EUR",
-          "displayAmount": "40,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.01,
-          "currency": "EUR",
-          "displayAmount": "9,01 €"
-         },
-         "percentage": 23
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0F57DWWP9",
-    "detailPageURL": "https://www.amazon.de/dp/B0F57DWWP9?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/21Ye15KxHvL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "adidas",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "adidas",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "adidas Unisex Kinder Junior Tricot Colourpop Track_Suit, Grey Six/Black/White, 7-8 Years",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 34.54,
-         "currency": "EUR",
-         "displayAmount": "34,54 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 50.0,
-          "currency": "EUR",
-          "displayAmount": "50,00 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 15.46,
-          "currency": "EUR",
-          "displayAmount": "15,46 €"
-         },
-         "percentage": 31
+         "percentage": 53
         }
        },
        "violatesMAP": false
