@@ -1,17 +1,18 @@
-VARIANTS B0CZPN6S2P ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
-VARIANTS B0CZPN6S2P now=40.95 before=102.54 n=44
-VARIANTS B0F4XP82JL ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
-VARIANTS B0F4XP82JL NO_PRICES
-VARIANTS B0CZP45W8K now=10.99 before=43.00 n=24
-VARIANTS B0CZXT2W7W ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
-VARIANTS B0CZXT2W7W now=12.49 before=20.00 n=12
-VARIANTS B0CZPMWFXN ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
-VARIANTS B0CZPMWFXN now=59.95 before=102.54 n=8
-VARIANTS B0DJG1HMRJ ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
-VARIANTS B0DJG1HMRJ NO_PRICES
-VARIANTS B0D19ND73W ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
-VARIANTS B0D19ND73W NO_PRICES
-VARIANTS B0789QW11S now=65.36 before=104.05 n=64
-VARIANTS B0CZP7S4X4 now=23.72 before=89.99 n=13
-VARIANTS B0F33QYYPF ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
-VARIANTS B0F33QYYPF NO_PRICES
+VARIANTS B0CL2SWQ62 now=14.01 before=32.12 n=9
+VARIANTS B0CZP6NT8G now=9.00 before=28.80 n=25
+VARIANTS B0CZPNLTH5 ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0CZPNLTH5 now=40.95 before=102.54 n=41
+VARIANTS B0CZQJCC7D ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0CZQJCC7D NO_PRICES
+VARIANTS B0CZV1GF2M ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0CZV1GF2M NO_PRICES
+VARIANTS B0DK3C7K79 ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0DK3C7K79 NO_PRICES
+VARIANTS B0F3JNPMNK ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0F3JNPMNK NO_PRICES
+VARIANTS B0F57DWWP9 ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0F57DWWP9 NO_PRICES
+VARIANTS B0FVDLNGGL ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0FVDLNGGL NO_PRICES
+VARIANTS B0FVDS4R5K ERROR HTTP 429 {"message":"Request rate limit exceeded. Learn more: https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/api-rates","type":"ThrottleException"}
+VARIANTS B0FVDS4R5K now=35.40 before=100.00 n=10
