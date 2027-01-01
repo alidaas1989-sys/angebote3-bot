@@ -1,0 +1,98 @@
+HTTP 200
+{
+ "itemsResult": {
+  "items": [
+   {
+    "asin": "B08ZCG5Z98",
+    "detailPageURL": "https://www.amazon.de/dp/B08ZCG5Z98?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41RopYl0iUL._SL500_.jpg",
+       "width": 486
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "BEWOS",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "BEWOS",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "BEWOS Steakbesteck Set für 6 Personen-30 teilig Essbesteck Set inkl. Messer, Gabel, Löffel,Besteck Set Edelstahl Spiegelpoliert, Spülmaschinenfest",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-12T22:59:59Z",
+        "startTime": "2026-12-29T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 20.98,
+         "currency": "EUR",
+         "displayAmount": "20,98 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.7,
+         "currency": "EUR",
+         "displayAmount": "0,70 € / Stück"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 32.99,
+          "currency": "EUR",
+          "displayAmount": "32,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 12.01,
+          "currency": "EUR",
+          "displayAmount": "12,01 €"
+         },
+         "percentage": 36
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 21.44,
+         "currency": "EUR",
+         "displayAmount": "21,44 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.71,
+         "currency": "EUR",
+         "displayAmount": "0,71 € / Stück"
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
