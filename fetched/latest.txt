@@ -3,13 +3,13 @@ HTTP 200
  "itemsResult": {
   "items": [
    {
-    "asin": "B0D87P1RKS",
-    "detailPageURL": "https://www.amazon.de/dp/B0D87P1RKS?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FK4T998F",
+    "detailPageURL": "https://www.amazon.de/dp/B0FK4T998F?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51EFVGDU2dL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/31px5QL5yoL._SL500_.jpg",
        "width": 500
       }
      }
@@ -17,18 +17,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Beyblade",
+       "displayValue": "Tikstoy",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Hasbro",
+       "displayValue": "Tikstoy",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Beyblade X Clash and Carry Beystadium Battle-Arena",
+      "displayValue": "Tikstoy Wasserfilter Kartuschen 6 Stück, Filterkartuschen Ersatz Kompatibel mit Brita® Maxtra+® Plus Maxtra Pro® All-in-1 Kanne, Wasserfilter By Tikstoy, Reduziert Chlor, Schwermetalle, Kalk (6PCS)",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -37,194 +37,106 @@ HTTP 200
      "listings": [
       {
        "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-08T22:59:59Z",
-        "startTime": "2026-12-25T23:00:00Z"
+        "accessType": "PRIME_EXCLUSIVE",
+        "badge": "Begrenzt auf Prime",
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 17.99,
+         "amount": 11.05,
          "currency": "EUR",
-         "displayAmount": "17,99 €"
+         "displayAmount": "11,05 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 29.99,
+          "amount": 16.99,
           "currency": "EUR",
-          "displayAmount": "29,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 12.0,
-          "currency": "EUR",
-          "displayAmount": "12,00 €"
-         },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GHNWHQWK",
-    "detailPageURL": "https://www.amazon.de/dp/B0GHNWHQWK?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51LJn1yDqBL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Monopoly",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Hasbro",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Monopoly Panini Prizm: FIFA World Cup Spiel I Fußball-Brettspiel mit Monopoly Panini Prizm FIFA World Cup 2026 Trading Cards I ab 8 Jahren - Deutsche Version",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-08T22:59:59Z",
-        "startTime": "2026-12-25T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 14.99,
-         "currency": "EUR",
-         "displayAmount": "14,99 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 44.99,
-          "currency": "EUR",
-          "displayAmount": "44,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 30.0,
-          "currency": "EUR",
-          "displayAmount": "30,00 €"
-         },
-         "percentage": 67
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0GHF9SRMN",
-    "detailPageURL": "https://www.amazon.de/dp/B0GHF9SRMN?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51JK121gNZL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Biscpro",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Biscpro",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Biscpro Fußmatte mit Kuhflecken-Muster,rutschfeste Innen‌ 60x90cm,Schwarz | Schmutzfangmatte Maschinenwaschbare Fußmatte,Eingangstürmatte Wasserabsorbierenden,Fussmatte für Hund, Eingang, Haustür",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-14T22:59:59Z",
-        "startTime": "2026-12-31T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.99,
-         "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 18.5,
-         "currency": "EUR",
-         "displayAmount": "18,50 € / Quadratmeter"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 16.98,
-          "currency": "EUR",
-          "displayAmount": "16,98 €"
+          "displayAmount": "16,99 €"
          },
          "savingBasisType": "WAS_PRICE",
          "savingBasisTypeLabel": "Statt:"
         },
         "savings": {
          "money": {
-          "amount": 6.99,
+          "amount": 5.94,
           "currency": "EUR",
-          "displayAmount": "6,99 €"
+          "displayAmount": "5,94 €"
          },
-         "percentage": 41
+         "percentage": 35
         }
        },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 15.99,
+         "currency": "EUR",
+         "displayAmount": "15,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.99,
+          "currency": "EUR",
+          "displayAmount": "16,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 1.0,
+          "currency": "EUR",
+          "displayAmount": "1,00 €"
+         },
+         "percentage": 6
+        }
+       },
+       "violatesMAP": false
+      },
+      {
+       "isBuyBoxWinner": false,
+       "price": {
+        "money": {
+         "amount": 15.19,
+         "currency": "EUR",
+         "displayAmount": "15,19 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 16.99,
+          "currency": "EUR",
+          "displayAmount": "16,99 €"
+         },
+         "savingBasisType": "WAS_PRICE",
+         "savingBasisTypeLabel": "Statt:"
+        },
+        "savings": {
+         "money": {
+          "amount": 1.8,
+          "currency": "EUR",
+          "displayAmount": "1,80 €"
+         },
+         "percentage": 11
+        }
+       },
+       "type": "SUBSCRIBE_AND_SAVE",
        "violatesMAP": false
       }
      ]
     }
    },
    {
-    "asin": "B0C7C535SM",
-    "detailPageURL": "https://www.amazon.de/dp/B0C7C535SM?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0GL2Y8JV5",
+    "detailPageURL": "https://www.amazon.de/dp/B0GL2Y8JV5?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/51oLl+d2vfL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51mRFTqtQwL._SL500_.jpg",
        "width": 500
       }
      }
@@ -243,7 +155,7 @@ HTTP 200
       }
      },
      "title": {
-      "displayValue": "Paco Home Teppich Wohnzimmer Schlafzimmer Kurzflor Waschbar Einfarbiges Muster Flauschig Weich rutschfest Moderne Deko, Grösse:80x150 cm, Farbe:Creme",
+      "displayValue": "Paco Home Vintage Teppich Läufer Flur Waschbar & rutschfest, pflegeleicht, modernes Retro Design im Boho Stil, Beige 3, 80x150 cm",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -260,26 +172,31 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 12.53,
+         "amount": 15.99,
          "currency": "EUR",
-         "displayAmount": "12,53 €"
+         "displayAmount": "15,99 €"
+        },
+        "pricePerUnit": {
+         "amount": 133.47,
+         "currency": "EUR",
+         "displayAmount": "133,47 € / Quadratmeter"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 24.99,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "24,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 7.46,
+          "amount": 9.0,
           "currency": "EUR",
-          "displayAmount": "7,46 €"
+          "displayAmount": "9,00 €"
          },
-         "percentage": 37
+         "percentage": 36
         }
        },
        "violatesMAP": false
@@ -288,88 +205,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0CP6J8P96",
-    "detailPageURL": "https://www.amazon.de/dp/B0CP6J8P96?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 466,
-       "url": "https://m.media-amazon.com/images/I/511cMsSaONL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "STONE REEF",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "STONE REEF",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Silikonentferner Set 23 tlg Fugenmesser Fugenschaber Bad Küche Fliesen | Löst alte Silikonfugen in Bad, Dusche und Küche in wenigen Minuten",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-04T22:59:59Z",
-        "startTime": "2026-12-21T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 9.99,
-         "currency": "EUR",
-         "displayAmount": "9,99 €"
-        },
-        "pricePerUnit": {
-         "amount": 0.43,
-         "currency": "EUR",
-         "displayAmount": "0,43 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "WAS_PRICE",
-         "savingBasisTypeLabel": "Statt:"
-        },
-        "savings": {
-         "money": {
-          "amount": 10.0,
-          "currency": "EUR",
-          "displayAmount": "10,00 €"
-         },
-         "percentage": 50
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0G4WZPFPG",
-    "detailPageURL": "https://www.amazon.de/dp/B0G4WZPFPG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0CQM47L9S",
+    "detailPageURL": "https://www.amazon.de/dp/B0CQM47L9S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/319HmJAPLML._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/51GjvqpegSL._SL500_.jpg",
        "width": 500
       }
      }
@@ -377,18 +219,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Arendo",
+       "displayValue": "Coodoo",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Arendo",
+       "displayValue": "Coodoo",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Arendo - doppelwandige Trinkgläser 350ml - Latte Macchiato Cappuccino Tee - 4er Set – Doppelwandglas - Thermotassen - spülmaschinengeeignet - mikrowellengeeignet - Teetasse Kaffeetasse - Thermogläser",
+      "displayValue": "Magnetische Bausteine Baue Mine Magnet Welt Magnetische Fliesen Spielzeug | Kleinkindspielzeug Outdoor Spielzeug für Jungen und Mädchen ab 3 Jahren, Kreative Kinderspiele Kinder Spielzeug",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -399,37 +241,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-15T22:59:59Z",
-        "startTime": "2027-01-01T23:00:00Z"
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 16.74,
+         "amount": 11.98,
          "currency": "EUR",
-         "displayAmount": "16,74 €"
+         "displayAmount": "11,98 €"
         },
         "pricePerUnit": {
-         "amount": 4.19,
+         "amount": 0.14,
          "currency": "EUR",
-         "displayAmount": "4,19 € / Stück"
+         "displayAmount": "0,14 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 26.85,
+          "amount": 24.99,
           "currency": "EUR",
-          "displayAmount": "26,85 €"
+          "displayAmount": "24,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 10.11,
+          "amount": 13.01,
           "currency": "EUR",
-          "displayAmount": "10,11 €"
+          "displayAmount": "13,01 €"
          },
-         "percentage": 38
+         "percentage": 52
         }
        },
        "violatesMAP": false
@@ -438,13 +280,13 @@ HTTP 200
     }
    },
    {
-    "asin": "B0F7XRKMR3",
-    "detailPageURL": "https://www.amazon.de/dp/B0F7XRKMR3?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0DZHQL72H",
+    "detailPageURL": "https://www.amazon.de/dp/B0DZHQL72H?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
-       "height": 389,
-       "url": "https://m.media-amazon.com/images/I/51ehhTbqDoL._SL500_.jpg",
+       "height": 488,
+       "url": "https://m.media-amazon.com/images/I/51V112Nz7vL._SL500_.jpg",
        "width": 500
       }
      }
@@ -452,18 +294,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "Clementoni",
+       "displayValue": "Apluses",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "Clementoni",
+       "displayValue": "SHENZHEN DELU BRAND MANAGEMENT CO.,LTD.",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "Clementoni Idea Nachrichten-Stift Atelier - Stift Bastelset | mit Buchstaben, Perlen, Aufklebern & mehr - Personalisierter Stift, Geschenk-Set für Kinder ab 6 Jahren, 59455",
+      "displayValue": "Apluses Magnetische Bausteine, Kinderspielzeug, Magnetisches Bauspielzeug | Puzzlebaustein, Magnetisches Konstruktionsspielzeug für Kinder, Geeignet für Jungen und Mädchen ab 3 Jahren",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -474,32 +316,37 @@ HTTP 200
        "dealDetails": {
         "accessType": "ALL",
         "badge": "Befristetes Angebot",
-        "endTime": "2027-01-10T22:59:59Z",
-        "startTime": "2027-01-01T23:00:00Z"
+        "endTime": "2027-01-11T22:59:59Z",
+        "startTime": "2026-12-28T23:00:00Z"
        },
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 14.9,
+         "amount": 12.8,
          "currency": "EUR",
-         "displayAmount": "14,90 €"
+         "displayAmount": "12,80 €"
+        },
+        "pricePerUnit": {
+         "amount": 0.4,
+         "currency": "EUR",
+         "displayAmount": "0,40 € / Stück"
         },
         "savingBasis": {
          "money": {
-          "amount": 34.99,
+          "amount": 20.99,
           "currency": "EUR",
-          "displayAmount": "34,99 €"
+          "displayAmount": "20,99 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 20.09,
+          "amount": 8.19,
           "currency": "EUR",
-          "displayAmount": "20,09 €"
+          "displayAmount": "8,19 €"
          },
-         "percentage": 57
+         "percentage": 39
         }
        },
        "violatesMAP": false
@@ -508,13 +355,83 @@ HTTP 200
     }
    },
    {
-    "asin": "B0H5KP2SKG",
-    "detailPageURL": "https://www.amazon.de/dp/B0H5KP2SKG?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "asin": "B0FLQ88PB2",
+    "detailPageURL": "https://www.amazon.de/dp/B0FLQ88PB2?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
     "images": {
      "primary": {
       "large": {
        "height": 500,
-       "url": "https://m.media-amazon.com/images/I/41Mz29Ub3dL._SL500_.jpg",
+       "url": "https://m.media-amazon.com/images/I/41VKWKRYsTL._SL500_.jpg",
+       "width": 341
+      }
+     }
+    },
+    "itemInfo": {
+     "byLineInfo": {
+      "brand": {
+       "displayValue": "SFreeBo",
+       "label": "Brand",
+       "locale": "de_DE"
+      },
+      "manufacturer": {
+       "displayValue": "Lushan Rainrui garment factory",
+       "label": "Manufacturer",
+       "locale": "de_DE"
+      }
+     },
+     "title": {
+      "displayValue": "SFreeBo Baby Winter Overall Zwei-Wege Reißverschluss Schneeanzug mit Kapuze | Doppelreißverschluss Fleecefutter Winterkleidung mitFleecekapuze Casual Baby Jungen Mädchen Winter Strampler 0-6 Monate Rosa",
+      "label": "Title",
+      "locale": "de_DE"
+     }
+    },
+    "offersV2": {
+     "listings": [
+      {
+       "dealDetails": {
+        "accessType": "ALL",
+        "badge": "Befristetes Angebot",
+        "endTime": "2027-01-03T22:59:59Z",
+        "startTime": "2026-12-27T23:00:00Z"
+       },
+       "isBuyBoxWinner": true,
+       "price": {
+        "money": {
+         "amount": 19.99,
+         "currency": "EUR",
+         "displayAmount": "19,99 €"
+        },
+        "savingBasis": {
+         "money": {
+          "amount": 35.99,
+          "currency": "EUR",
+          "displayAmount": "35,99 €"
+         },
+         "savingBasisType": "LIST_PRICE",
+         "savingBasisTypeLabel": "UVP:"
+        },
+        "savings": {
+         "money": {
+          "amount": 16.0,
+          "currency": "EUR",
+          "displayAmount": "16,00 €"
+         },
+         "percentage": 44
+        }
+       },
+       "violatesMAP": false
+      }
+     ]
+    }
+   },
+   {
+    "asin": "B0DL36GLTQ",
+    "detailPageURL": "https://www.amazon.de/dp/B0DL36GLTQ?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
+    "images": {
+     "primary": {
+      "large": {
+       "height": 500,
+       "url": "https://m.media-amazon.com/images/I/41W4p9YGooL._SL500_.jpg",
        "width": 500
       }
      }
@@ -522,18 +439,18 @@ HTTP 200
     "itemInfo": {
      "byLineInfo": {
       "brand": {
-       "displayValue": "OOPOR",
+       "displayValue": "Dream Reach",
        "label": "Brand",
        "locale": "de_DE"
       },
       "manufacturer": {
-       "displayValue": "OOPOR",
+       "displayValue": "Dream Reach",
        "label": "Manufacturer",
        "locale": "de_DE"
       }
      },
      "title": {
-      "displayValue": "OOPOR Kinder Winter Warme Wasserdicht Skihandschuhe - Anti-Rutsch Skating Handschuhe Thermal Winterhandschuhe Verdickt Schneehandschuhe Outdoor Sport Winddicht Handschuhe für Junge Mädche",
+      "displayValue": "Dream Reach 3PCS Axt handgeschmiedet Beil mit Carbon-Holzgriff | Universalaxt, hochwertig & robust, carbonisierter Holzgriff, für Camping & Wandern, gartengeräte",
       "label": "Title",
       "locale": "de_DE"
      }
@@ -550,171 +467,26 @@ HTTP 200
        "isBuyBoxWinner": true,
        "price": {
         "money": {
-         "amount": 11.99,
+         "amount": 17.09,
          "currency": "EUR",
-         "displayAmount": "11,99 €"
+         "displayAmount": "17,09 €"
         },
         "savingBasis": {
          "money": {
-          "amount": 19.99,
+          "amount": 34.22,
           "currency": "EUR",
-          "displayAmount": "19,99 €"
+          "displayAmount": "34,22 €"
          },
          "savingBasisType": "LIST_PRICE",
          "savingBasisTypeLabel": "UVP:"
         },
         "savings": {
          "money": {
-          "amount": 8.0,
+          "amount": 17.13,
           "currency": "EUR",
-          "displayAmount": "8,00 €"
+          "displayAmount": "17,13 €"
          },
-         "percentage": 40
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0D6Z23CH4",
-    "detailPageURL": "https://www.amazon.de/dp/B0D6Z23CH4?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/511jk0CbDTL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Lifewit",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Lifewit",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Lifewit 2er-Set faltbare Wäschekörbe je 80L mit Griffen, Grau | Große selbststehende Wäscheboxen und Schmutzwäschebehälter mit verstärkten Tragegriffen für Schlafzimmer, Bad und Waschküche",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-10T22:59:59Z",
-        "startTime": "2026-12-27T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 12.98,
-         "currency": "EUR",
-         "displayAmount": "12,98 €"
-        },
-        "pricePerUnit": {
-         "amount": 6.49,
-         "currency": "EUR",
-         "displayAmount": "6,49 € / Stück"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 7.01,
-          "currency": "EUR",
-          "displayAmount": "7,01 €"
-         },
-         "percentage": 35
-        }
-       },
-       "violatesMAP": false
-      }
-     ]
-    }
-   },
-   {
-    "asin": "B0D87Q157S",
-    "detailPageURL": "https://www.amazon.de/dp/B0D87Q157S?tag=alidaa-21&linkCode=ogi&th=1&psc=1",
-    "images": {
-     "primary": {
-      "large": {
-       "height": 500,
-       "url": "https://m.media-amazon.com/images/I/518tLvF5hfL._SL500_.jpg",
-       "width": 500
-      }
-     }
-    },
-    "itemInfo": {
-     "byLineInfo": {
-      "brand": {
-       "displayValue": "Play-Doh",
-       "label": "Brand",
-       "locale": "de_DE"
-      },
-      "manufacturer": {
-       "displayValue": "Hasbro",
-       "label": "Manufacturer",
-       "locale": "de_DE"
-      }
-     },
-     "title": {
-      "displayValue": "Play-Doh Bunter Blumenspaß Spielset – kreatives Bastelset für Mädchen und Jungen ab 3 Jahren für fantasievolles Spielen mit bunten Blumen, mit Formen und bunter Modelliermaße",
-      "label": "Title",
-      "locale": "de_DE"
-     }
-    },
-    "offersV2": {
-     "listings": [
-      {
-       "dealDetails": {
-        "accessType": "ALL",
-        "badge": "Befristetes Angebot",
-        "endTime": "2027-01-08T22:59:59Z",
-        "startTime": "2026-12-25T23:00:00Z"
-       },
-       "isBuyBoxWinner": true,
-       "price": {
-        "money": {
-         "amount": 10.49,
-         "currency": "EUR",
-         "displayAmount": "10,49 €"
-        },
-        "savingBasis": {
-         "money": {
-          "amount": 19.99,
-          "currency": "EUR",
-          "displayAmount": "19,99 €"
-         },
-         "savingBasisType": "LIST_PRICE",
-         "savingBasisTypeLabel": "UVP:"
-        },
-        "savings": {
-         "money": {
-          "amount": 9.5,
-          "currency": "EUR",
-          "displayAmount": "9,50 €"
-         },
-         "percentage": 48
+         "percentage": 50
         }
        },
        "violatesMAP": false
